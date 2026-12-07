@@ -49,7 +49,7 @@ and cloud reference so you can retry.
 
 ## How do I contact in-app support?
 
-Open **Settings ▸ Account ▸ Get help**, sign in, choose **Report an issue** or **Request a feature**, and
+Open **Settings ▸ About ▸ Get help**, sign in, choose **Report an issue** or **Request a feature**, and
 send the message. Google sign-in gives the request an owner and gives any reply a private place to return.
 The reply appears on the same screen.
 

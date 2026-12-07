@@ -5,9 +5,15 @@ sidebar_position: 13
 tags: [changelog, releases]
 ---
 
-Latest first. Version 1.5.0, versionCode 5, is the current release, available as a signed APK from the [NetCage website](https://netcage.aoneahsan.com/download). It installs over 1.4.0, the first public release. The 1.0.0/code 1 and 1.2.0/code 2 store candidates were built and superseded before
+Latest first. Version 1.6.0, versionCode 6, is the current release, available as a signed APK from the [NetCage website](https://netcage.aoneahsan.com/download). It uses the same signing certificate as 1.5.0. The 1.0.0/code 1 and 1.2.0/code 2 store candidates were built and superseded before
 upload, so both codes are spent. Earlier sideloaded builds remain recorded under the numbers they used at
 the time.
+
+## 1.6.0 — 2026-12-07
+
+- Choose Uncaged to see apps with no active cage, including apps released by a day pass.
+- Turn on caged-app reminders in Settings if you want a named notification when you open an app you caged.
+- Setup now remembers your permission choices and shows where to change them in Android settings.
 
 ## 1.5.0 — 2026-11-23
 

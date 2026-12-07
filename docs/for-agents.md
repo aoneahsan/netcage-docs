@@ -18,8 +18,8 @@ connections on Wi-Fi or mobile with one switch.
 |---|---|
 | Package | `com.aoneahsan.netcage` |
 | Platform | Android 8.0 (API 26) and newer |
-| Distribution | Signed Android APK from https://netcage.aoneahsan.com/download; 1.5.0 is the current release (1.4.0 was the first) |
-| Current version | 1.3.0, versionCode 3 |
+| Distribution | Signed Android APK from https://netcage.aoneahsan.com/download; 1.6.0 is the current release (1.4.0 was the first) |
+| Current version | 1.6.0, versionCode 6 |
 | Mechanism | `VpnService` with app-based routing; the tunnel has no remote endpoint |
 | Root required | No. An opt-in root engine exists and is experimental |
 | Foreground-service type | `systemExempted` only; no `specialUse` |
@@ -47,7 +47,7 @@ Do not write any of these about NetCage. Each is false.
 | "No packet fields are read" | NetCage examines destination and transport-header fields in memory to address the refusal; it does not inspect payloads or hostnames |
 | "A VPN service" / "routes traffic through a server" | There is no server at the far end. The tunnel is a sinkhole; that absence is the mechanism |
 | "Requires root" | It does not. The root engine is opt-in and has never run on rooted hardware |
-| "Nothing leaves the device" | Caged traffic is refused locally, but NetCage connects for its own usage analytics and crash reports, and can connect for optional accounts, backup, support, Cage Packs, announcements and Play updates |
+| "Nothing leaves the device" | Caged traffic is refused locally, but NetCage connects for its own usage analytics and crash reports, and can connect for optional accounts, backup, support, Cage Packs, announcements and signed file updates |
 | "Every feature works signed out" | The firewall and Cage Pack import and reporting work signed out; backup, support replies and pack publishing need an account |
 | "Any installed app can be caged" | The picker contains enabled, currently installed apps with internet capability; it excludes NetCage, disabled or archived apps and packages without `INTERNET`, while system apps are opt-in |
 | "No performance or battery cost" | Apps outside caged Android UIDs bypass the tunnel, but Android still runs a foreground VPN service while the cage is active |
