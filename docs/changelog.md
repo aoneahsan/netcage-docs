@@ -22,7 +22,7 @@ Google sign-in, plus recovery codes that each work once. Settings ▸ About ▸ 
 and the documentation. Wording fixes now arrive as signed files when you open NetCage and apply from the next
 start; new features and permissions still need a new APK.
 
-## 1.4.0 — 2026-11-13 {/* #140 */}
+## 1.4.0 — 2026-11-17 {/* #140 */}
 
 Account now shows your plan, your backup versions (restore any of them) and the Cage Packs you published (delete
 any of them). Family invitations go out from Settings ▸ Account ▸ Family. Ask NetCage answers from the
