@@ -240,20 +240,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@amplitude/analytics-browser@npm:^2.49.2":
-  version: 2.49.2
-  resolution: "@amplitude/analytics-browser@npm:2.49.2"
+"@amplitude/analytics-browser@npm:^2.52.0":
+  version: 2.52.0
+  resolution: "@amplitude/analytics-browser@npm:2.52.0"
   dependencies:
-    "@amplitude/analytics-core": "npm:2.62.1"
-    "@amplitude/plugin-autocapture-browser": "npm:1.31.2"
-    "@amplitude/plugin-custom-enrichment-browser": "npm:1.0.0"
-    "@amplitude/plugin-event-property-attribution-browser": "npm:0.2.26"
-    "@amplitude/plugin-network-capture-browser": "npm:1.11.1"
-    "@amplitude/plugin-page-url-enrichment-browser": "npm:0.7.36"
-    "@amplitude/plugin-page-view-tracking-browser": "npm:2.12.1"
-    "@amplitude/plugin-web-vitals-browser": "npm:1.2.9"
+    "@amplitude/analytics-core": "npm:2.65.0"
+    "@amplitude/plugin-autocapture-browser": "npm:1.31.8"
+    "@amplitude/plugin-engaged-time-tracking-browser": "npm:1.1.0"
+    "@amplitude/plugin-event-property-attribution-browser": "npm:0.2.31"
+    "@amplitude/plugin-network-capture-browser": "npm:1.11.6"
+    "@amplitude/plugin-page-url-enrichment-browser": "npm:0.8.0"
+    "@amplitude/plugin-page-view-tracking-browser": "npm:2.13.0"
+    "@amplitude/plugin-web-vitals-browser": "npm:1.2.14"
     tslib: "npm:^2.4.1"
-  checksum: 10c0/6bf83df6aec706f1705e7d512d53157d35a0c28267c5010782d947c908a6c97dc6fb89e0554f4aeeb276ac1e1a71c453d98328f2cd36eb55f6f2ee77d88944f9
+  checksum: 10c0/713b9df073db316fa85232368a24821158e971d3af64428d72291f7a42c6442b564773453349b97a5ff460b960442bcc978366324af282c8fba1464b5a8cf856
   languageName: node
   linkType: hard
 
@@ -264,16 +264,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@amplitude/analytics-core@npm:2.62.1":
-  version: 2.62.1
-  resolution: "@amplitude/analytics-core@npm:2.62.1"
+"@amplitude/analytics-core@npm:2.65.0":
+  version: 2.65.0
+  resolution: "@amplitude/analytics-core@npm:2.65.0"
   dependencies:
     "@amplitude/analytics-connector": "npm:^1.7.0"
     "@types/zen-observable": "npm:0.8.3"
     safe-json-stringify: "npm:1.2.0"
     tslib: "npm:^2.4.1"
     zen-observable: "npm:0.10.0"
-  checksum: 10c0/80fe6dbff0904dc9b258eb881e439030bf426f63565d61c15abecd80205ccf3efdec6f6cb98dc8f0f0ce479cd530fcdd9905ca22edf8493b9ece509c6392dead
+  checksum: 10c0/65dc6339cbcdf535eda3b9fa7445ccea8d8c0fd51ece839f5096f689ca0c1b102cacabe18dee1ee7318a9a67fa5a04cdf85c9e3dd846e24a42262777fe5246c7
   languageName: node
   linkType: hard
 
@@ -286,76 +286,75 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@amplitude/plugin-autocapture-browser@npm:1.31.2":
-  version: 1.31.2
-  resolution: "@amplitude/plugin-autocapture-browser@npm:1.31.2"
+"@amplitude/plugin-autocapture-browser@npm:1.31.8":
+  version: 1.31.8
+  resolution: "@amplitude/plugin-autocapture-browser@npm:1.31.8"
   dependencies:
-    "@amplitude/analytics-core": "npm:2.62.1"
+    "@amplitude/analytics-core": "npm:2.65.0"
     "@amplitude/element-selector": "npm:0.3.3"
     tslib: "npm:^2.4.1"
-  checksum: 10c0/8579c320fc100a9a4f32a6ff4eace79a927f9165312d770741590fca3dad8456638c5f2375e01304d8a99a98fcf4b3ae0929f2e1092b8a152cb4f02784714c1b
+  checksum: 10c0/8b635d6bd7abe88fc1166c48e99f5855f44843b9648ceced918db598ec755526616084dd88190a071eff680ce23c1876f1bfefc322e1396819b848d45cd3834a
   languageName: node
   linkType: hard
 
-"@amplitude/plugin-custom-enrichment-browser@npm:1.0.0":
-  version: 1.0.0
-  resolution: "@amplitude/plugin-custom-enrichment-browser@npm:1.0.0"
+"@amplitude/plugin-engaged-time-tracking-browser@npm:1.1.0":
+  version: 1.1.0
+  resolution: "@amplitude/plugin-engaged-time-tracking-browser@npm:1.1.0"
   dependencies:
+    "@amplitude/analytics-core": "npm:2.65.0"
     tslib: "npm:^2.4.1"
-  peerDependencies:
-    "@amplitude/analytics-core": ^2.61.0
-  checksum: 10c0/7dff058ff4fb8fd0e7ea33a5102cc75c04f73498a2026348ba3038355277a20b48f3dd27fff0c1e73af66d11307082e8d3c2f76a5159b37afcdd95993826c7cc
+  checksum: 10c0/97f6d324436ab2b027f6613b7b40b6893204a1bddf3532edf4d2261edc2a06548c3aa42a3216ce71f44d5c4125532121419549b8bd6b987df463ad74c5bccab2
   languageName: node
   linkType: hard
 
-"@amplitude/plugin-event-property-attribution-browser@npm:0.2.26":
-  version: 0.2.26
-  resolution: "@amplitude/plugin-event-property-attribution-browser@npm:0.2.26"
+"@amplitude/plugin-event-property-attribution-browser@npm:0.2.31":
+  version: 0.2.31
+  resolution: "@amplitude/plugin-event-property-attribution-browser@npm:0.2.31"
   dependencies:
-    "@amplitude/analytics-core": "npm:2.62.1"
+    "@amplitude/analytics-core": "npm:2.65.0"
     tslib: "npm:^2.4.1"
-  checksum: 10c0/3e3e529fddfa6a40926b771e8ecfccb2e376a0b593872059c9711973187376f619bfcad8c212b7935e7f633ea7f70236e920891040e1d8b76698b8dac16e64d0
+  checksum: 10c0/53dfd46e9e0e1cbfce8d79c3d5c5ad7704654b871f1ec0bd7c0c11d960ab23fa1a1aafffd19f69914da358dc0d84a3291f023d221d887035ccacedff07f41541
   languageName: node
   linkType: hard
 
-"@amplitude/plugin-network-capture-browser@npm:1.11.1":
-  version: 1.11.1
-  resolution: "@amplitude/plugin-network-capture-browser@npm:1.11.1"
+"@amplitude/plugin-network-capture-browser@npm:1.11.6":
+  version: 1.11.6
+  resolution: "@amplitude/plugin-network-capture-browser@npm:1.11.6"
   dependencies:
-    "@amplitude/analytics-core": "npm:2.62.1"
+    "@amplitude/analytics-core": "npm:2.65.0"
     tslib: "npm:^2.4.1"
-  checksum: 10c0/27764a067050698cb080e8aa368175c1551eaf5afe586a60a82e63417613a98970eb585096c6c809294989344f4839c7dee3d25acfe7614d1ce85620cd34937e
+  checksum: 10c0/b531d57d0211c630b7fb1bed82eadaeba331852cf0d25b25ee9dc2baf3ab7db0c9729f786f390bd3e490a2bbdb01b4595fc709a5b239bdac327a9cd38ac90388
   languageName: node
   linkType: hard
 
-"@amplitude/plugin-page-url-enrichment-browser@npm:0.7.36":
-  version: 0.7.36
-  resolution: "@amplitude/plugin-page-url-enrichment-browser@npm:0.7.36"
+"@amplitude/plugin-page-url-enrichment-browser@npm:0.8.0":
+  version: 0.8.0
+  resolution: "@amplitude/plugin-page-url-enrichment-browser@npm:0.8.0"
   dependencies:
-    "@amplitude/analytics-core": "npm:2.62.1"
+    "@amplitude/analytics-core": "npm:2.65.0"
     tslib: "npm:^2.4.1"
-  checksum: 10c0/a983dbf4ec69d4957bc1ae5f1683b21b426e009f6229718d717df12e3f64e07d3a5890b5955d351a268c819db1be4475856fff09a3e6b0eeb789e5513f5e89b5
+  checksum: 10c0/6bf50a212196739f125f5d18137fc80825342613b9baba5ca65e2f5e8568591d06d4e28107a93b16b144ee24df4203c611245e29de4b373687b754deababea9a
   languageName: node
   linkType: hard
 
-"@amplitude/plugin-page-view-tracking-browser@npm:2.12.1":
-  version: 2.12.1
-  resolution: "@amplitude/plugin-page-view-tracking-browser@npm:2.12.1"
+"@amplitude/plugin-page-view-tracking-browser@npm:2.13.0":
+  version: 2.13.0
+  resolution: "@amplitude/plugin-page-view-tracking-browser@npm:2.13.0"
   dependencies:
-    "@amplitude/analytics-core": "npm:2.62.1"
+    "@amplitude/analytics-core": "npm:2.65.0"
     tslib: "npm:^2.4.1"
-  checksum: 10c0/06189dc99d84e9332b7f54148b123ec58ba0e7c64eea9efd5311c4d47c044cd60198c6e8e9d9e89bb8d4a4f3d8e1c7e3b9c72cc94e6593b359c29594e426e9c4
+  checksum: 10c0/d18a823a3494950846ea0312c3b73504bda64d711f61c19316f3d5d80f81446de90e3c9a7f411feac354b348b610adcda361f414150a677bdcbea13d809db048
   languageName: node
   linkType: hard
 
-"@amplitude/plugin-web-vitals-browser@npm:1.2.9":
-  version: 1.2.9
-  resolution: "@amplitude/plugin-web-vitals-browser@npm:1.2.9"
+"@amplitude/plugin-web-vitals-browser@npm:1.2.14":
+  version: 1.2.14
+  resolution: "@amplitude/plugin-web-vitals-browser@npm:1.2.14"
   dependencies:
-    "@amplitude/analytics-core": "npm:2.62.1"
+    "@amplitude/analytics-core": "npm:2.65.0"
     tslib: "npm:^2.4.1"
     web-vitals: "npm:6.2.1"
-  checksum: 10c0/e803f759a072b75f982ec6e724c7d36497df11dfb826a1a6a5203433b926b31b1fbeacce6a5645a7007b53979371aa83ee047a0961e6bc20fa13e61226f74310
+  checksum: 10c0/b18d7697a3e8aeea72cbbe3beece5895d5d85295e331cd3f37e783928e7cd683e35c2b7c607270186c65cc5c867e4d51092eb377cd5036424aac73dc29743b40
   languageName: node
   linkType: hard
 
@@ -4753,12 +4752,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/react@npm:*, @types/react@npm:^19.3.0":
-  version: 19.3.0
-  resolution: "@types/react@npm:19.3.0"
+"@types/react@npm:*, @types/react@npm:^19.3.3":
+  version: 19.3.3
+  resolution: "@types/react@npm:19.3.3"
   dependencies:
     csstype: "npm:^3.2.2"
-  checksum: 10c0/fbcabf303f935ca9f36ed2dcf81751cf84744098c5a683c8a62a0fa7edd31714b48d5c46b12fd0014f7f2dfe4d9ec6de428a850748eec719a70294e51029551b
+  checksum: 10c0/b435951e715578f769df747431bcdd95e07b93238008365622b76d46e3ec76235c869d3007b2ea9063c30f05c35dc3baa2d9833bf09c3faf1e548f0e028f79ec
   languageName: node
   linkType: hard
 
@@ -10168,7 +10167,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "netcage-docs@workspace:."
   dependencies:
-    "@amplitude/analytics-browser": "npm:^2.49.2"
+    "@amplitude/analytics-browser": "npm:^2.52.0"
     "@docusaurus/core": "npm:3.10.2"
     "@docusaurus/faster": "npm:3.10.2"
     "@docusaurus/module-type-aliases": "npm:3.10.2"
@@ -10179,12 +10178,12 @@ __metadata:
     "@easyops-cn/docusaurus-search-local": "npm:^0.55.3"
     "@mdx-js/react": "npm:^3.1.1"
     "@microsoft/clarity": "npm:^1.0.2"
-    "@types/react": "npm:^19.3.0"
+    "@types/react": "npm:^19.3.3"
     clsx: "npm:^2.1.1"
     prism-react-renderer: "npm:^2.4.1"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
-    strata-storage: "npm:3.1.4"
+    strata-storage: "npm:4.0.1"
     typescript: "npm:~7.0.2"
   languageName: unknown
   linkType: soft
@@ -12751,13 +12750,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"strata-storage@npm:3.1.4":
-  version: 3.1.4
-  resolution: "strata-storage@npm:3.1.4"
+"strata-storage@npm:4.0.1":
+  version: 4.0.1
+  resolution: "strata-storage@npm:4.0.1"
   peerDependencies:
     "@angular/core": ">=21.0.6"
     "@angular/forms": ">=21.0.6"
-    "@capacitor/core": ">=8.0.0"
+    "@capacitor/core": ^9.0.0
     firebase: ">=10.0.0"
     react: ">=19.2.3"
     vue: ">=3.5.26"
@@ -12776,7 +12775,7 @@ __metadata:
       optional: true
   bin:
     strata-storage: bin/cli.js
-  checksum: 10c0/22b18c77a57c26e1fe4afd5141a27e47a1ddcab98f7c51985e69967416b50392a32eeb04d2cf93bdbad19db4620c874072a183365b444fd9d84a3edfae66728e
+  checksum: 10c0/933bd91dad0d6ff76cce05e75080c810f1182148a7e015aa80327950368dc66d511e9826614366f3ff6e89cf95054281d7cd216782e1e7ca30557975194444fb
   languageName: node
   linkType: hard
 

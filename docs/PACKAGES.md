@@ -1,6 +1,6 @@
 # Packages — NetCage docs
 
-Last Updated: 2026-11-16
+Last Updated: 2026-12-07
 
 Node 26.13.1 LTS (`.nvmrc`, `engines.node >=26.13.1`), Yarn 4.18.1 (`packageManager`), node-modules linker,
 `npmMinimalAgeGate: 0`. Upgraded with `npx -y npm-check-updates -u`, latest stable. This file is excluded from the
@@ -10,14 +10,14 @@ published site (`docusaurus.config.ts` → docs `exclude`).
 |---|---|---|---|
 | `@docusaurus/core`, `faster`, `plugin-content-docs`, `preset-classic`, `theme-common` | 3.10.2 | runtime | Site generator, Rspack build, docs plugin and theme |
 | `@easyops-cn/docusaurus-search-local` | ^0.55.3 | runtime | Offline search |
-| `@amplitude/analytics-browser`, `@microsoft/clarity` | ^2.49.2 / ^1.0.2 | runtime | Analytics, on only when the build-time ids are set |
+| `@amplitude/analytics-browser`, `@microsoft/clarity` | ^2.52.0 / ^1.0.2 | runtime | Analytics, on only when the build-time ids are set |
 | `@mdx-js/react` | ^3.1.1 | runtime | MDX rendering |
 | `clsx` | ^2.1.1 | runtime | Class names |
 | `prism-react-renderer` | ^2.4.1 | runtime | Code highlighting themes |
 | `react`, `react-dom` | ^19.3.1 | runtime | UI runtime |
-| `strata-storage` | 3.1.4 | runtime | The only storage layer |
+| `strata-storage` | 4.0.1 | runtime | The only storage layer |
 | `@docusaurus/module-type-aliases`, `@docusaurus/types` | 3.10.2 | dev | Types for `@site/*`, `@theme/*` and the config |
-| `@types/react` | ^19.3.0 | dev | React types |
+| `@types/react` | ^19.3.3 | dev | React types |
 | `typescript` | ~7.0.2 | dev | `yarn typecheck`; no typescript-eslint or Capacitor here, so the fleet's 6.0 pin does not apply |
 
 ## Notes
@@ -29,6 +29,8 @@ published site (`docusaurus.config.ts` → docs `exclude`).
   its options without `baseUrl`; relative `paths` still resolve.
 
 ## History
+
+- 2026-12-07: Updated Amplitude, `strata-storage` and React types. `yarn up -R @types/react` aligned Docusaurus' transitive React types after typecheck exposed incompatible duplicate types. Typecheck and the static build pass. Browser runtime checks were skipped at the owner's request.
 
 - 2026-11-16: Node 26.13.1 pin (`engines.node` was `>=20.0`); Yarn 4.10.3 → 4.18.1, because 4.10.3's built-in
   TypeScript patch fails on TS 7 (`ENOENT … typescript/lib/_tsc.js`). Yarn 4.18 wrote `enableScripts: true` and

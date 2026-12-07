@@ -15,7 +15,7 @@
     "typecheck": "tsc"
   },
   "dependencies": {
-    "@amplitude/analytics-browser": "^2.49.2",
+    "@amplitude/analytics-browser": "^2.52.0",
     "@docusaurus/core": "3.10.2",
     "@docusaurus/faster": "3.10.2",
     "@docusaurus/plugin-content-docs": "3.10.2",
@@ -28,12 +28,12 @@
     "prism-react-renderer": "^2.4.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "strata-storage": "3.1.4"
+    "strata-storage": "4.0.1"
   },
   "devDependencies": {
     "@docusaurus/module-type-aliases": "3.10.2",
     "@docusaurus/types": "3.10.2",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "typescript": "~7.0.2"
   },
   "browserslist": {
