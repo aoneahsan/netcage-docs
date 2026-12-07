@@ -7,6 +7,13 @@
     <description>Release notes for NetCage, the per-app Android firewall.</description>
     <language>en</language>
     <item>
+      <title>NetCage 1.6.0</title>
+      <link>https://netcage-docs.aoneahsan.com/changelog#160</link>
+      <guid isPermaLink="false">netcage-1.6.0</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>- Choose Uncaged to see apps with no active cage, including apps released by a day pass. - Turn on caged-app reminders in Settings if you want a named notification when you open an app you caged. - Setup now remembers your permission choices and shows where to change them in Android settings.</description>
+    </item>
+    <item>
       <title>NetCage 1.5.0</title>
       <link>https://netcage-docs.aoneahsan.com/changelog#150</link>
       <guid isPermaLink="false">netcage-1.5.0</guid>
