@@ -1,8 +1,10 @@
 ---
 title: White-label & licensing
-description: What a NetCage white-label licence is, what we run for a licensed copy, what stays with us, and how a source buyout differs.
+description: How NetCage is licensed under another business's name, who runs the app afterwards, and how a licence differs from buying the source outright.
 sidebar_position: 1
 tags: [white-label, licence, buyout]
+last_update:
+  date: 2026-12-20
 ---
 
 A business can offer NetCage to its own customers under its own name. We build the Android app with that
@@ -36,6 +38,20 @@ have confirmed the transfer.
 NetCage is an Android app, and only an Android app. A licence therefore covers one platform and there is no
 bundle discount to apply. There is no iPhone version today; if a buyer wants one, it is built on request once
 the buyer provides or funds an Apple developer account.
+
+## Who is this for?
+
+A business that already has Android customers and a reason to hand them a per-app firewall: a phone repair shop, a
+company that sets up staff phones, a seller of handsets. NetCage has a narrow job and a licensed copy has the same one.
+It takes a chosen app off Wi-Fi, mobile data or both. If your customers expect an ad blocker, a content filter or a VPN
+service, this isn't the product to put your name on, and [Limitations](../limitations.md) shows why before you pay
+anything.
+
+## Does a licensed copy replace NetCage on a phone?
+
+No. It has a package name of its own, so Android treats it as a different app. Someone with both installed would find
+two firewalls asking for [one VPN slot](../limitations.md#why-can-only-one-vpn-run), and starting either one stops the
+other.
 
 ## Changes made only for you
 

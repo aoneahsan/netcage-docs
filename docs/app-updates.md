@@ -1,8 +1,10 @@
 ---
 title: Updates
-description: How NetCage tells you about a new version and what a required update does.
+description: NetCage comes as an APK, so no store updates it for you. How to install a new version over the old one, and why Android sometimes refuses.
 sidebar_position: 8.6
 tags: [updates, release]
+last_update:
+  date: 2026-12-20
 ---
 
 NetCage tells you when a new version is out. The Update action opens the signed APK download from the NetCage website.
@@ -15,9 +17,28 @@ it's updated.
 
 ## How do I update NetCage?
 
-Use the Update action in the app, or return to the [NetCage website](https://netcage.aoneahsan.com/download). Install the new APK over your existing copy.
+1. Use the Update action in the app, or return to the [NetCage website](https://netcage.aoneahsan.com/download).
+2. Read [what changed](./changelog.md) if you'd like to know first. The [release feed](/feed) has the same list for a
+   feed reader.
+3. Compare the file's SHA-256 with the value on the website's home page.
+4. Open the file and install it over your existing copy. Don't uninstall first: removing the app removes the rules
+   stored on this phone.
+5. Open NetCage and check that the header still says **Cage active**. The apps you caged are online while the cage is
+   down, so look before you put the phone away.
 
 Keep a backup. Android will reject a replacement whose signing certificate differs from the installed copy, so export your setup before removing the old app, then import it after installing the new one.
+
+## Why does Android refuse the new version?
+
+The usual reason is the signing certificate. Android installs an APK over another only if both were signed by the same
+key. NetCage 1.6.0 uses the same certificate as 1.5.0, so that update goes straight over. A copy from somewhere other
+than the NetCage website may not match, and Android is right to refuse it.
+
+## Which changes arrive without a new APK?
+
+Corrections to wording, from version 1.5.0 on. NetCage fetches signed files with the corrected words when you open it
+and uses them from the next start. New features and new permissions always need a new APK.
+[The privacy page](./privacy.md#which-providers-can-receive-data) lists what that check sends.
 
 ## What if I'm offline?
 

@@ -1,22 +1,41 @@
 ---
 title: "Coming from Rethink"
-description: "How Rethink: DNS + Firewall + VPN and NetCage differ, what to read first in these docs, and the dated facts behind it. NetCage is available as a signed APK."
+description: "Rethink is a DNS resolver, firewall and WireGuard client in one app. NetCage replaces only the firewall. What happens to your DNS and tunnels if you switch."
 sidebar_label: "From Rethink"
 sidebar_position: 3
 tags: [comparison]
 last_update:
-  date: 2026-12-07
+  date: 2026-12-20
 ---
 
 Rethink suits you if you want encrypted DNS, blocklists and WireGuard in the same app, and you’re happy to configure them. NetCage suits you if you only want to take the internet away from chosen apps and leave DNS, VPN servers and blocklists out of it.
-
-NetCage for Android is ready to install from its website. [Download the signed APK](https://netcage.aoneahsan.com/download), then check its SHA-256 against the value on the home page before opening it.
 
 ## What would NetCage replace in Rethink?
 
 One of its three parts. Rethink combines an encrypted DNS resolver, a firewall and WireGuard connections; NetCage is a per-app firewall only, and a narrower one than Rethink’s. It sets no DNS server, connects to no VPN server and has no block lists. If you use Rethink for DNS or WireGuard, nothing here takes that over.
 
 Running both may not work either. Android allows one VPN at a time, so while Rethink holds that slot, NetCage can’t.
+
+## Which parts of Rethink would you miss?
+
+- **Encrypted DNS and blocklists.** If you chose a resolver in Rethink, keep Rethink. NetCage sets no DNS server, so
+  your online apps go back to whatever your network gives them.
+- **WireGuard.** NetCage connects to no server. A WireGuard user who moves loses the tunnel.
+- **A rule for background use only.** Rethink’s F-Droid page says it uses Android’s Accessibility Service to tell which
+  apps are in the background. NetCage doesn’t look: a caged app is refused whether it’s on screen or not.
+
+The person who gains is the one who opened Rethink’s settings once, blocked three apps and never went back.
+
+## What happens when NetCage takes over?
+
+1. Write down the apps Rethink blocks, then disconnect any WireGuard tunnel you still need elsewhere.
+2. Accept Android’s VPN request in NetCage. Rethink loses the slot, and with it all three of its jobs stop, not just
+   the firewall. This is the step to think about first.
+3. Open a browser and check that the web still loads. You’re now on your network’s own DNS.
+4. [Cage your apps](../caging-apps.md#how-do-i-cage-one-app). Their DNS requests are
+   [refused along with everything else](../limitations.md#what-happens-to-dns), so there’s nothing to set.
+
+If you want Rethink back, connect it again. NetCage reports that another VPN took over and keeps your selection.
 
 ## Which pages answer a Rethink user’s questions?
 
@@ -28,7 +47,7 @@ Rethink settings don’t carry over, so you’d choose your apps again. Start wi
 
 ## What does each one state?
 
-Checked 7 December 2026. The Rethink column comes from the linked pages, and NetCage’s from its code.
+Rethink’s answers were read on F-Droid and Google Play on 7 December 2026, and NetCage’s in its code. One row is blank on Rethink’s side because neither page says whether it needs root.
 
 | Feature | Rethink: DNS + Firewall + VPN | NetCage |
 |---|---|---|
@@ -45,7 +64,7 @@ Checked 7 December 2026. The Rethink column comes from the linked pages, and Net
 |---|---|---|---|---|
 | App | Free | Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices. The official site describes the Android app as free and open source | [play.google.com](https://play.google.com/store/apps/details?id=com.celzero.bravedns) | 7 December 2026 |
 
-NetCage’s prices are on its [pricing page](https://netcage.aoneahsan.com/pricing), which shows whether each plan is on sale.
+Rethink’s website also mentions a paid tier for its cloud DNS, which is separate from the app. NetCage has [plans of its own](https://netcage.aoneahsan.com/pricing), and no plan changes what the firewall does.
 
 ## Where can I check this?
 

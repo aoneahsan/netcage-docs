@@ -1,22 +1,43 @@
 ---
 title: "Coming from Blokada"
-description: "How Blokada and NetCage differ, what to read first in these docs, and the dated facts behind the comparison. NetCage is available as a signed APK."
+description: "Blokada removes ads and trackers on Android and iOS. NetCage has no ad lists and runs on Android only. What comes back if you replace one with the other."
 sidebar_label: "From Blokada"
 sidebar_position: 7
 tags: [comparison]
 last_update:
-  date: 2026-12-07
+  date: 2026-12-20
 ---
 
 Blokada is what you want if the goal is ads and trackers removed across every app and browser, with a family edition on top. NetCage does something else: it takes a chosen app fully offline by closing its route, and leaves ad lists and content filtering to apps like Blokada.
-
-NetCage for Android is ready to install from its website. [Download the signed APK](https://netcage.aoneahsan.com/download), then check its SHA-256 against the value on the home page before opening it.
 
 ## Is NetCage a replacement for Blokada?
 
 No. Blokada filters what an app loads while you keep using it; NetCage has no lists and filters no content, and an app you leave online keeps everything it had. If you want ads gone from apps you still use, stay with Blokada.
 
-Android lets one app hold the VPN slot at a time. Where Blokada holds it on your phone, NetCage can’t start until it’s free.
+Android lets one app hold the VPN slot at a time. The Blokada pages we read don’t say whether every edition uses it. If yours shows up under Android’s VPN settings, the two can’t run side by side.
+
+## Which one fits your household?
+
+- **Somebody has an iPhone.** Blokada covers Android and iOS. NetCage is an Android app and there is no iPhone version.
+- **The complaint is ads.** Blokada. NetCage blocks no ads in any app or browser.
+- **The complaint is one app.** A game a child keeps opening online, or an app that syncs on mobile data all day. NetCage
+  takes that app offline and leaves the others as they were.
+
+## What comes back if I switch?
+
+The ads, if your Blokada works through Android’s VPN slot. When NetCage takes the slot, that filtering stops in every app and browser, not only in the one you
+wanted offline. If you can’t live with that, don’t switch.
+
+If you can:
+
+1. Turn Blokada off in its own app.
+2. Start the NetCage cage and choose the apps that should have no internet.
+3. If an app you caged opens links in a browser, remember that
+   [the browser still connects](../limitations.md#why-can-a-handoff-still-connect). Cage the browser as well if that
+   matters to you.
+
+On a paid Blokada edition, check its own renewal before you stop using it. Uninstalling an app doesn’t
+cancel a subscription.
 
 ## What should a Blokada user read first?
 
@@ -28,7 +49,7 @@ NetCage imports nothing from Blokada. There are no lists to move, only apps to c
 
 ## What does each one state?
 
-Checked 7 December 2026. The Blokada column comes from the linked pages, and NetCage’s from its code. Blokada’s pages didn’t say whether it blocks one chosen app’s internet, keeps blocking in the background, shows ads or has in-app purchases, so those four rows are left out; a page that doesn’t say isn’t saying no.
+Two rows, both read on blokada.org on 7 December 2026. Its pages don’t say whether it blocks one chosen app’s internet, keeps blocking in the background, shows ads or sells in-app purchases. We left those four out, because a page that doesn’t say isn’t saying no.
 
 | Feature | Blokada | NetCage |
 |---|---|---|
@@ -42,7 +63,7 @@ Checked 7 December 2026. The Blokada column comes from the linked pages, and Net
 | Blokada 5 for Android | Free | Free | [blokada.org](https://blokada.org/faq/#what-does-blokada-cost) | 7 December 2026 |
 | Blokada 6, Blokada Family, Blokada Plus | No figure published | Quote only: subscription with a 7 day free trial; prices differ by country and store and are shown before you pay | [blokada.org](https://blokada.org/faq/#what-does-blokada-cost) | 7 December 2026 |
 
-NetCage’s prices are on its [pricing page](https://netcage.aoneahsan.com/pricing), which shows whether each plan is on sale.
+NetCage has no trial, because [its firewall is free](../plans-and-family.md#do-i-need-a-plan-to-cage-apps).
 
 ## Where can I check this?
 

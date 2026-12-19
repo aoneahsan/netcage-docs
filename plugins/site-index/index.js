@@ -170,7 +170,7 @@ module.exports = function siteIndexPlugin(context, options = {}) {
         .map(
           (release) => `    <item>
       <title>NetCage ${escapeXml(release.version)}</title>
-      <link>${site}/changelog#${escapeXml(release.anchor ?? anchorFor(release.version))}</link>
+      <link>${site}/changelog/#${escapeXml(release.anchor ?? anchorFor(release.version))}</link>
       <guid isPermaLink="false">netcage-${escapeXml(release.version)}</guid>
       <pubDate>${new Date(`${release.date}T00:00:00Z`).toUTCString()}</pubDate>
       <description>${escapeXml(release.summary)}</description>
@@ -182,7 +182,7 @@ module.exports = function siteIndexPlugin(context, options = {}) {
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>NetCage releases</title>
-    <link>${site}/changelog</link>
+    <link>${site}/changelog/</link>
     <atom:link href="${site}/feed.xml" rel="self" type="application/rss+xml" />
     <description>Release notes for NetCage, the per-app Android firewall.</description>
     <language>en</language>

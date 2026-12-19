@@ -2,7 +2,7 @@
 
 > Mirror: `CLAUDE.md` — keep byte-identical except this header block.
 
-**Last Updated:** 2026-11-17
+**Last Updated:** 2026-12-20
 
 <!-- fleet:node-26-13-1 v1 --> Node 26.13.1 LTS (.nvmrc), packages latest — 2026-11-16
 
@@ -15,7 +15,7 @@ deployment was verified on 2026-11-17. The app repository's private task record 
 implementation scope. Update public documentation only from implemented behaviour and GATE 4-approved copy.
 
 The **public** documentation site for NetCage, a per-app Android firewall. Docusaurus 3.10.2, React 19,
-TypeScript ~6, yarn 4, GitHub Pages. product guides plus two custom pages (`/sitemap`, `/feed`).
+TypeScript 7, yarn 4, GitHub Pages. Product guides plus four custom pages (`/apps/`, `/ecosystem/`, `/feed/`, `/sitemap/`).
 
 `README.md` is the working guide — local dev, the front-matter contract, the two content rules. **This file
 carries only what a fresh session must hold before its first edit.** Do not restate the README here.
@@ -65,10 +65,29 @@ claim about behaviour, check it against the app:
 - **Never frame NetCage as an ad blocker or content blocker** — Play's Device and Network Abuse policy. It
   does no domain, hosts, DNS or content filtering. `docs/for-agents.md` holds the correction table.
 
+## What the build holds (`plugins/seo-contract.mts`, the last step of `yarn build`)
+
+It reads the built HTML and fails on: a title over 70 characters or repeated, a repeated or missing description, a
+canonical that is not the page's own slashed address, `noindex`, a missing Person, Organization, WebSite or app node,
+offers that differ from the three plans, FAQPage words a reader cannot see, "More from Zaions" missing, reordered or
+not followed, a home page short of its standard, a comparison or licence page sharing over 20% of its text with another
+page, a sitemap address that is not a page or has fewer than two links from other pages' text, a removed address that no
+longer forwards, and a private path. A new page must be linked from two pages besides `/sitemap/`.
+
+- **`trailingSlash: true`.** Every page is `<route>/index.html`; the sitemap, feed, `llms.txt` and canonicals use `/x/`.
+- **Publisher data** is `src/data/publisher.ts`. **Plans** are `src/data/plans.ts`, copied from the live pricing page
+  with the date read; the table on `/plans-and-family/` and every page's offers come from it. Change both together.
+- **A release** changes the changelog, `CURRENT_VERSION` in `src/data/publisher.ts` and the first home-page question.
+- **"More from Zaions"** is `src/data/ecosystem.json`: names, links and order from the product roster, each line written
+  for this site only. The band sits above the footer of every page (`src/theme/Footer`); `/ecosystem/` lists them all.
+- **Tag pages are off.** Front-matter `tags` stay for the site index; `plugins/removed-paths` forwards the old
+  `/tags/…` addresses. Drop a page later → add its address to `removed-paths.json`.
+- **`last_update.date`** in front matter changes only when that page's words change.
+
 ## Three mechanisms that do not defend themselves
 
-1. 🔴 **The FAQ's `FAQPage` JSON-LD is HAND-MAINTAINED, not generated** (`docs/faq.md`, in `<head>`).
-   Editing an answer does **not** update it. Change an answer → change its `text` in the same commit.
+1. 🔴 **`FAQPage` JSON-LD is HAND-MAINTAINED, not generated** (`docs/faq.md`, `docs/index.md`,
+   `docs/white-label/faq.md`, in `<head>`). Editing an answer does **not** update it; the build then fails. Change an answer → change its `text` in the same commit.
    Its comment used to claim the two "cannot disagree"; they did — three answers were truncated
    mid-sentence at a markdown line break and one carried raw `**`. Keep every `text` plain prose.
 2. **Outbound-link policy lives in `src/lib/linkPolicy.ts`**, applied to every markdown link by
@@ -83,7 +102,7 @@ claim about behaviour, check it against the app:
 3. 🔴 **Search is ejected so the query stays out of URLs, titles and recordings** (2026-11-08; analytics law: no
    free text in any payload). `src/theme/SearchBar/` and `src/theme/SearchPage/` (`SearchPage.jsx`,
    `useSearchQuery.js`) are ejected from `@easyops-cn/docusaurus-search-local` 0.55.3; templates, styles, worker
-   and helpers still come from the package. "See all results" opens `/search` with the query in history state,
+   and helpers still come from the package. "See all results" opens `/search/` with the query in history state,
    never `?q=`; results open without `?_highlight=` (`highlightSearchTermsOnTargetPage: false`); the tab title
    stays "Search the documentation", because GA4 sends the title as `page_title`; the navbar search and the
    search page body carry `data-clarity-mask="true"`; Amplitude counts a page only when the path changes. On
@@ -159,7 +178,8 @@ clean push. Never `--force`, never `--admin`.
 
 Working guide `README.md` · contribution rules `CONTRIBUTING.md` and `LICENSE` (all rights reserved, owner
 decision 2026-11-06) · content `docs/*.md` ·
-custom pages `src/pages/` · generator `plugins/site-index/` · crawler surfaces `static/robots.txt`,
+custom pages `src/pages/` · generators `plugins/site-index/`, `plugins/removed-paths/` · search record
+`docs/search-consoles/fix-log.md` (not published on the site) · crawler surfaces `static/robots.txt`,
 `static/llms.txt`, `static/CNAME`.
 
 ## Links
@@ -182,7 +202,7 @@ landed on 2026-11-06 (all rights reserved), and the analytics wiring on 2026-09-
 |---|---|
 | Last optimized | 2026-11-16 |
 | Next routine optimization eligible | 2026-12-16 |
-| Guide bytes | 12,968 B |
+| Guide bytes | 14,744 B |
 | Covered subtree | `netcage-docs/` repo root |
 | Method | Already inside cap; the superseded 10-day cadence line replaced by this row, its verification prose kept inline. No content moved |
 | Fleet record | the workspace context-budget tracker (see the `netcage-root` umbrella guide) |

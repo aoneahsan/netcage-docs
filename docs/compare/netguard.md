@@ -1,22 +1,42 @@
 ---
 title: "Coming from NetGuard"
-description: "How NetGuard and NetCage differ, what to read first in these docs, and the dated facts behind the comparison. NetCage is available as a signed APK."
+description: "NetGuard filters by address and keeps a traffic log; NetCage only switches a whole app off. Who should stay, and how to carry your rules over by hand."
 sidebar_label: "From NetGuard"
 sidebar_position: 2
 tags: [comparison]
 last_update:
-  date: 2026-12-07
+  date: 2026-12-20
 ---
 
 NetGuard is the one to keep if you want an open-source firewall you can get today, from Google Play or F-Droid, with optional per-address filtering and traffic logs. NetCage is narrower: one switch per app and nothing to tune. A caged app is refused on this phone, in the foreground and the background, and the rest of your phone stays online.
-
-NetCage for Android is ready to install from its website. [Download the signed APK](https://netcage.aoneahsan.com/download), then check its SHA-256 against the value on the home page before opening it.
 
 ## Where does NetGuard go further?
 
 Inside an app. Both decide internet access app by app without root, but NetGuard’s paid features add filtering by address, and it can keep traffic logs. NetCage has no address rules and keeps no traffic log: a caged app is refused outright and an uncaged app isn’t touched.
 
 Android gives its VPN slot to one app at a time. If NetGuard has it on your phone, NetCage can’t run beside it.
+
+## Who should stay with NetGuard?
+
+- **You allow an app to reach some addresses and not others.** That rule has no equivalent here. In NetCage the app is
+  online or it’s caged.
+- **You read the traffic log.** NetCage’s [event log](../settings-and-data.md#how-do-i-read-the-event-log) records
+  what the cage did, such as a schedule opening, and never what an app tried to reach.
+- **You want to read the source, or update from a store.** NetGuard is on F-Droid and Google Play. NetCage is closed
+  source and comes as an APK from its own website.
+
+Change over if your NetGuard setup is a list of blocked apps and nothing more. Then the things NetCage adds,
+such as [profiles](../profiles.md) and [schedules](../schedules-and-day-passes.md), are the reason to bother.
+
+## How do I carry my NetGuard rules over?
+
+1. In NetGuard, note which apps you blocked on Wi-Fi only and which on mobile only. You’ll set those again by hand.
+2. [Install NetCage](../install-and-setup.md#how-do-i-install-netcage) and accept Android’s VPN request. Android
+   gives the slot to NetCage, and NetGuard stops filtering at that moment.
+3. Cage the same apps. A new cage blocks both networks, so open the ones from your note and change
+   [Block on](../caging-apps.md#how-do-i-change-one-apps-rule).
+4. NetGuard can let an app through while the screen is on. NetCage has no such exception. A
+   [day pass](../schedules-and-day-passes.md#how-do-i-grant-a-day-pass) of a few minutes is the nearest thing.
 
 ## Which pages here map to NetGuard?
 
@@ -28,7 +48,7 @@ NetCage imports none of NetGuard’s settings, so you pick your apps again. Thes
 
 ## What does each one state?
 
-Checked 7 December 2026. The NetGuard column comes from the linked pages, and NetCage’s from its code.
+NetGuard’s column was read from its own site, F-Droid and Google Play on 7 December 2026. NetCage’s comes from its code.
 
 | Feature | NetGuard | NetCage |
 |---|---|---|
@@ -46,7 +66,7 @@ Checked 7 December 2026. The NetGuard column comes from the linked pages, and Ne
 | App | Free | Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices | [play.google.com](https://play.google.com/store/apps/details?id=eu.faircode.netguard) | 7 December 2026 |
 | Pro features outside Google Play | €0.10 once | A one-time donation of EUR 0.10 or more unlocks the pro features once; EUR 7 or more unlocks them on every device you own | [netguard.me](https://netguard.me/) | 7 December 2026 |
 
-NetCage’s prices are on its [pricing page](https://netcage.aoneahsan.com/pricing), which shows whether each plan is on sale.
+The NetCage firewall is free too. Its [paid plans](../plans-and-family.md#what-do-plus-and-family-add) are for backup history and other online room.
 
 ## Where can I check this?
 

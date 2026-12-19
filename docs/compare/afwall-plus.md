@@ -1,22 +1,39 @@
 ---
 title: "Coming from AFWall+"
-description: "How AFWall+ and NetCage differ, what to read first in these docs, and the dated facts behind the comparison. NetCage is available as a signed APK."
+description: "AFWall+ needs root and leaves the VPN slot free. NetCage needs no root and takes the slot. When each trade makes sense, and how to move off iptables."
 sidebar_label: "From AFWall+"
 sidebar_position: 4
 tags: [comparison]
 last_update:
-  date: 2026-12-07
+  date: 2026-12-20
 ---
 
 AFWall+ is the right tool on a rooted phone: iptables rules, profiles and Tasker hooks, without taking Android’s VPN slot; NetCage is for a phone that isn’t rooted. Its supported engine uses the VPN slot and asks for nothing more.
-
-NetCage for Android is ready to install from its website. [Download the signed APK](https://netcage.aoneahsan.com/download), then check its SHA-256 against the value on the home page before opening it.
 
 ## What do you give up by leaving iptables?
 
 The free VPN slot. AFWall+ writes iptables rules on a rooted phone and leaves that slot alone; NetCage’s supported engine takes it and needs no root. With NetCage up you can’t run any other VPN, and AFWall+ never asked you to make that choice.
 
 NetCage does carry a root engine, but it’s opt-in, experimental and has never run on rooted hardware. Don’t plan a move around it.
+
+## Is your phone still rooted?
+
+That decides most of it.
+
+- **Rooted, and you use a VPN:** stay with AFWall+. It works below the VPN slot, so your VPN keeps running. With NetCage
+  you’d have to pick one or the other.
+- **Rooted, with rules for roaming, LAN or VPN traffic:** stay too. NetCage knows two networks, Wi-Fi and mobile data.
+- **No longer rooted,** because the phone is new or an update took root away: AFWall+ can’t run there. NetCage can, on
+  Android 8.0 or newer.
+
+## How do I move from iptables to the VPN slot?
+
+1. Turn the firewall off inside AFWall+ while the phone still has root. Two sets of rules on one app make it hard to
+   tell which one refused a connection.
+2. Disconnect your VPN, if you use one, and decide whether you can live without it. NetCage needs that slot.
+3. Cage the apps, then rebuild each AFWall+ profile as a [NetCage profile](../profiles.md#how-do-i-create-a-profile).
+4. Where a Tasker task switched AFWall+ profiles, use a [schedule](../schedules-and-day-passes.md#how-do-i-create-a-repeating-schedule).
+   Schedules go by day and time only. NetCage has no Tasker hook.
 
 ## Where do your AFWall+ habits land?
 
@@ -28,7 +45,7 @@ Your rules stay in AFWall+, since NetCage has no importer for them. These pages 
 
 ## What does each one state?
 
-Checked 7 December 2026. The AFWall+ column comes from the linked pages, and NetCage’s from its code.
+AFWall+’s answers come from its F-Droid and Google Play pages, read on 7 December 2026; NetCage’s come from its code. The root row is the one to read first.
 
 | Feature | AFWall+ | NetCage |
 |---|---|---|
@@ -45,7 +62,7 @@ Checked 7 December 2026. The AFWall+ column comes from the linked pages, and Net
 |---|---|---|---|---|
 | App | Free | Free install on Google Play with no ads or in-app purchase label; the GitHub README offers a separate paid unlocker key on Google Play, price not confirmed on the pages we read | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall) | 7 December 2026 |
 
-NetCage’s prices are on its [pricing page](https://netcage.aoneahsan.com/pricing), which shows whether each plan is on sale.
+On NetCage’s side there is no unlocker. Every firewall feature is in the free app, and [Plus and Family](../plans-and-family.md) are for the online account.
 
 ## Where can I check this?
 

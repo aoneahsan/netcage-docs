@@ -1,8 +1,10 @@
 ---
 title: Ask NetCage and Speak
-description: What Ask NetCage reads, and what happens to a Speak recording.
+description: Ask NetCage answers from these pages alone. Which questions it can and can't answer, how many you get a day, and what happens to a Speak recording.
 sidebar_position: 8.4
 tags: [help, ask, speak, privacy]
+last_update:
+  date: 2026-12-20
 ---
 
 Two ways to get unstuck. Ask NetCage answers from the documentation, and Speak turns a spoken request into a
@@ -14,6 +16,20 @@ Ask NetCage answers from the public documentation and links the pages it used. I
 phone, your apps and your account stay out of it. It lives on the Help screen in the app and on the website's Help
 page.
 
+Because it reads the same pages you're on now, the questions that work best are the ones a page here covers:
+
+| Ask this | Not this |
+|---|---|
+| Why does the cage stop when I connect my work VPN? | Why did my cage stop at 3 o'clock today? |
+| Can I cage an app on mobile data only? | Is my banking app caged? |
+| What does a day pass do when it ends? | Which of my apps should I cage? |
+
+The right-hand column needs to see your phone, and Ask NetCage can't. For the first of those, open the
+[event log](./settings-and-data.md#how-do-i-read-the-event-log) on the phone. It records what the cage did and when.
+
+If you'd rather ask an assistant you already use, give it [the page written for agents](./for-agents.md). It states the
+facts in a form they can quote, including the claims about NetCage that are wrong.
+
 ## What if Ask NetCage can't answer?
 
 The documentation doesn't cover that, so we won't guess. A person on the NetCage team can answer it. Write to us, or
@@ -21,7 +37,8 @@ speak the request.
 
 ## How many questions can I ask?
 
-Each day has an allowance: a few without an account, more on each plan. The Help screen shows how many you have left.
+Each day has an allowance: a few without an account, then [10, 40 or 50 a day](./plans-and-family.md#what-do-plus-and-family-add) on Free,
+Plus and Family. The Help screen shows how many you have left.
 They come back at midnight, your time.
 
 ## What is Speak?

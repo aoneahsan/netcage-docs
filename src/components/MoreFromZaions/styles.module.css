@@ -1,0 +1,141 @@
+/*
+ * The band wears the page's opposite appearance in NetCage's own teal. It sets its own text and link
+ * colours in both appearances: inheriting the page's would put dark ink on the dark band.
+ */
+.band {
+  --band-bg: #204e4c;
+  --band-ink: #e6f5f1;
+  --band-link: #bcebe8;
+  --band-rule: #5da9a5;
+  padding-block: 3rem;
+  color: var(--band-ink);
+  background: var(--band-bg);
+}
+
+[data-theme='dark'] .band {
+  --band-bg: #e6f5f1;
+  --band-ink: #10343b;
+  --band-link: #1b4240;
+  --band-rule: #3a6664;
+}
+
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  margin-block-end: 1.75rem;
+}
+
+.title {
+  margin: 0 0 0.35rem;
+  color: var(--band-ink);
+}
+
+.lead {
+  max-width: 38rem;
+  margin: 0;
+}
+
+.controls {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.controls button {
+  display: grid;
+  place-items: center;
+  inline-size: 44px;
+  block-size: 44px;
+  padding: 0;
+  color: var(--band-ink);
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid var(--band-rule);
+  border-radius: 0.4rem;
+}
+
+.controls button:hover {
+  color: var(--band-bg);
+  background: var(--band-ink);
+}
+
+/* `position: relative` holds each card's hidden new-tab hint inside the row; without it the hints,
+   which are positioned, widen the whole page. */
+.row {
+  position: relative;
+  display: grid;
+  grid-template-rows: repeat(2, auto);
+  grid-auto-flow: column;
+  grid-auto-columns: min(84%, 21rem);
+  gap: 1.75rem 2rem;
+  padding: 4px;
+  margin: -4px;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  list-style: none;
+  scroll-snap-type: inline mandatory;
+  scrollbar-width: thin;
+  scrollbar-color: var(--band-rule) transparent;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1rem;
+  align-content: start;
+  padding-block-start: 1rem;
+  border-block-start: 2px solid var(--band-rule);
+  scroll-margin-inline-start: 4px;
+  scroll-snap-align: start;
+}
+
+.item p {
+  margin: 0 0 0.35rem;
+}
+
+.item .name {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+/* The marks were drawn for light pages, so each sits on a white tile in both appearances. */
+.logo {
+  box-sizing: border-box;
+  inline-size: 40px;
+  block-size: 40px;
+  padding: 4px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 0.4rem;
+}
+
+.band a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  font-weight: 600;
+  color: var(--band-link);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.band a:hover {
+  color: var(--band-ink);
+}
+
+.band :is(a, button, ul):focus-visible {
+  outline: 3px solid var(--band-link);
+  outline-offset: 2px;
+}
+
+.all {
+  margin-block-start: 1.25rem;
+}
+
+@media (min-width: 997px) {
+  .row {
+    grid-auto-columns: calc((100% - 4rem) / 3);
+  }
+}

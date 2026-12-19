@@ -176,11 +176,10 @@ export default function SearchBar({ handleSearchBarToggle, }) {
             }
             // The query rides in the new history entry's state, never in its URL, so no address bar,
             // analytics page path or session recording ever holds it. `search` here can only carry
-            // the context and version above, never typed text. The path is the route's own, without a
-            // trailing slash: GitHub Pages answers `/search/` with a 404, which a reload or a
-            // modifier-click would land on.
+            // the context and version above, never typed text. The path is the route's own, with its
+            // trailing slash, so a reload or a modifier-click lands on the page without a redirect.
             const searchLocation = {
-                pathname: `${baseUrl}search`,
+                pathname: `${baseUrl}search/`,
                 search: params.toString(),
                 state: { q: query },
             };

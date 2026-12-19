@@ -1,22 +1,41 @@
 ---
 title: "Coming from InviZible Pro"
-description: "How InviZible Pro and NetCage differ, what to read first in these docs, and the dated facts behind the comparison. NetCage is available as a signed APK."
+description: "InviZible Pro routes traffic through Tor, DNSCrypt and I2P. NetCage routes nothing. Read this before you switch: your Tor traffic will go direct."
 sidebar_label: "From InviZible Pro"
 sidebar_position: 5
 tags: [comparison]
 last_update:
-  date: 2026-12-07
+  date: 2026-12-20
 ---
 
 If you want Tor, encrypted DNS and I2P routing, with a firewall as one part of the package, InviZible Pro is built for that. NetCage is for not routing your traffic anywhere: caged connections end on this phone, and everything else takes its normal path.
-
-NetCage for Android is ready to install from its website. [Download the signed APK](https://netcage.aoneahsan.com/download), then check its SHA-256 against the value on the home page before opening it.
 
 ## Does NetCage do any of InviZible Pro’s routing?
 
 None of it. InviZible Pro sends traffic through Tor, DNSCrypt and I2P; NetCage routes nothing anywhere. A caged app’s connection ends on the phone and every other app goes out as usual, so NetCage gives you no anonymity and no encrypted DNS.
 
 And if InviZible Pro is using Android’s VPN slot, NetCage can’t take it too; Android allows one VPN at a time.
+
+## Who needs InviZible Pro and not NetCage?
+
+Anyone who uses it to hide where they connect from. NetCage can’t stand in for Tor, DNSCrypt or I2P, and nothing in
+these docs should be read as a privacy network.
+
+NetCage suits the opposite wish: an app that shouldn’t connect at all. A game that only needs to run offline, or a
+keyboard that has no reason to reach the internet, doesn’t need a route through Tor. It needs no route.
+
+## What changes the moment I switch?
+
+Read this before you tap anything. If InviZible Pro runs as Android’s VPN on your phone, letting NetCage take that slot
+ends it. Every app you leave uncaged then connects directly, over your ordinary connection, including any that went
+through Tor a minute earlier.
+
+1. Close the apps you only ever use over Tor.
+2. Grant NetCage the VPN slot and cage whatever should stay offline.
+3. Cage the Tor-only apps as well, until you’ve decided what to do with them. Caged is safer than direct.
+
+InviZible Pro can also work through root instead of the VPN slot. We haven’t tested NetCage beside it in that mode, so
+we can’t tell you they get along.
 
 ## What should an InviZible Pro user read here?
 
@@ -28,7 +47,7 @@ Nothing transfers from InviZible Pro, so you’d choose your apps again. Read th
 
 ## What does each one state?
 
-Checked 7 December 2026. The InviZible Pro column comes from the linked pages, and NetCage’s from its code.
+Read on 7 December 2026: F-Droid and Google Play for InviZible Pro, the app’s own code for NetCage. The table covers the firewall alone; routing has no row because NetCage has none.
 
 | Feature | InviZible Pro | NetCage |
 |---|---|---|
@@ -45,7 +64,7 @@ Checked 7 December 2026. The InviZible Pro column comes from the linked pages, a
 |---|---|---|---|---|
 | App | Free | Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices | [play.google.com](https://play.google.com/store/apps/details?id=pan.alexander.tordnscrypt.gp) | 7 December 2026 |
 
-NetCage’s prices are on its [pricing page](https://netcage.aoneahsan.com/pricing), which shows whether each plan is on sale.
+NetCage sells no routing and no premium firewall; [what its plans add](../plans-and-family.md#what-do-plus-and-family-add) is room for backups, icons and shared packs.
 
 ## Where can I check this?
 

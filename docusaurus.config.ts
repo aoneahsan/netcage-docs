@@ -1,7 +1,9 @@
 import type * as Preset from '@docusaurus/preset-classic';
 import type {Config} from '@docusaurus/types';
 import {themes as prismThemes} from 'prism-react-renderer';
+import ecosystem from './src/data/ecosystem.json';
 import {APPS_LASTMOD, OTHER_PLATFORMS} from './src/data/platforms';
+import {PROJECT_PAGE_URL, publisherGraph} from './src/data/publisher';
 
 /**
  * The one product description, taken from the approved overview copy (`docs/index.md`). The
@@ -23,6 +25,7 @@ const DOCS_EXCLUDE = [
   '**/*.test.{js,jsx,ts,tsx}',
   '**/__tests__/**',
   'PACKAGES.md',
+  'search-consoles/**',
 ];
 
 /**
@@ -69,7 +72,9 @@ const config: Config = {
 
   organizationName: 'aoneahsan',
   projectName: 'netcage-docs',
-  trailingSlash: false,
+  // GitHub Pages serves `x/index.html` at `/x/` and 301s `/x` to it. With `false` the slashed form of every
+  // address was a 404, and other sites do link it.
+  trailingSlash: true,
 
   // The build IS the link checker. A page that links to something that does not exist is a defect,
   // not a warning to scroll past.
@@ -77,6 +82,13 @@ const config: Config = {
   onBrokenAnchors: 'throw',
   onDuplicateRoutes: 'throw',
   markdown: {
+    // Tags stay in the front matter, where `/sitemap/` reads them, but never reach the docs plugin: it would
+    // write a page per tag that holds nothing but links. `plugins/removed-paths` forwards the old addresses.
+    parseFrontMatter: async (params) => {
+      const parsed = await params.defaultParseFrontMatter(params);
+      delete parsed.frontMatter.tags;
+      return parsed;
+    },
     hooks: {
       onBrokenMarkdownLinks: 'throw',
       onBrokenMarkdownImages: 'throw',
@@ -118,11 +130,8 @@ const config: Config = {
           // information (SA-NETCAGE-007). `null` drops the elements from sitemap.xml.
           changefreq: null,
           priority: null,
-          // 🔴 Only real pages. The generated sitemap carried 47 URLs: 13 documents and 34 pieces
-          // of chrome - 32 tag pages, /tags and /search - each ~10 KB of navigation with no unique
-          // prose. Submitting 34 empty URLs beside 13 real ones is how a site earns
-          // "Crawled - currently not indexed" on the pages that matter.
-          ignorePatterns: ['/tags/**', '/tags', '/search'],
+          // Only real pages: the search page has no words of its own.
+          ignorePatterns: ['/search', '/search/'],
           // `/feed` and `/sitemap` are plugin pages with no file history, so the default leaves them
           // undated. Each takes the date of what its words come from: the feed is built from the
           // changelog alone, and the sitemap page from every page's title, description and tags.
@@ -142,6 +151,8 @@ const config: Config = {
               if (routeOf(item.url) === '/sitemap') return {...item, lastmod: newestPage};
               // `/apps` lists the released surfaces; it changes when their proof date does.
               if (routeOf(item.url) === '/apps') return {...item, lastmod: APPS_LASTMOD};
+              // `/ecosystem` changes when its product list does.
+              if (routeOf(item.url) === '/ecosystem') return {...item, lastmod: ecosystem.vendoredOn};
               return item;
             });
           },
@@ -161,6 +172,8 @@ const config: Config = {
     // Docusaurus does not generate here, since this site deliberately has no blog. It skips the
     // same files the docs plugin does, so /sitemap never lists a page that was not built.
     ['./plugins/site-index', {exclude: DOCS_EXCLUDE}],
+    // Before security-meta, so the pages it writes get a policy too.
+    './plugins/removed-paths',
     // GitHub Pages sends no headers of our choosing, so each built page carries its own
     // Content-Security-Policy <meta>, with its inline scripts hashed after the build.
     './plugins/security-meta',
@@ -184,10 +197,7 @@ const config: Config = {
     ],
   ],
 
-  // 🔴 Structured data. Until 2026-08-28 every page carried only Docusaurus's default
-  // `BreadcrumbList` — nothing said what the product actually is. `SoftwareApplication` is the
-  // schema an Android app's documentation should emit, and it is what lets a search or answer
-  // engine state the platform and price without inferring them.
+  // Who publishes these docs and what NetCage is, on every page: `src/data/publisher.ts`.
   headTags: [
     /*
      * 🔴 Keep the github.io copy out of search results.
@@ -235,20 +245,7 @@ const config: Config = {
     {
       tagName: 'script',
       attributes: {type: 'application/ld+json'},
-      innerHTML: JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'SoftwareApplication',
-        name: 'NetCage',
-        applicationCategory: 'UtilitiesApplication',
-        operatingSystem: 'Android 8.0+',
-        description: PRODUCT_DESCRIPTION,
-        url: 'https://netcage.aoneahsan.com',
-        author: {
-          '@type': 'Person',
-          name: 'Ahsan Mahmood',
-          url: 'https://aoneahsan.com',
-        },
-      }),
+      innerHTML: JSON.stringify(publisherGraph(PRODUCT_DESCRIPTION)),
     },
   ],
 
@@ -323,11 +320,14 @@ const config: Config = {
           items: [
             {label: 'Changelog', to: '/changelog'},
             {label: 'FAQ', to: '/faq'},
+            {label: 'Plans and prices', href: 'https://netcage.aoneahsan.com/pricing'},
           ],
         },
         {
           title: 'More',
           items: [
+            {label: 'More from Zaions', to: '/ecosystem/'},
+            {label: 'The NetCage project page', href: PROJECT_PAGE_URL},
             {label: 'aoneahsan.com', href: 'https://aoneahsan.com'},
             {label: 'GitHub', href: 'https://github.com/aoneahsan/netcage-docs'},
             {label: 'For agents', to: '/for-agents'},

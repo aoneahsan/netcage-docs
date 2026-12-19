@@ -1,9 +1,13 @@
 ---
 title: Plans, Family and referrals
-description: What every NetCage plan keeps, what Plus and Family add, and what happens when a plan ends.
+description: Free, Plus and Family side by side, with prices, backup versions, icons, Cage Packs and daily questions, and what happens when a plan ends.
 sidebar_position: 8.2
 tags: [plans, family, referrals]
+last_update:
+  date: 2026-12-20
 ---
+
+import PlanTable from '@site/src/components/PlanTable';
 
 NetCage's firewall is the same on every plan. A plan only changes the room your account has in the cloud and how
 many questions Ask NetCage answers a day.
@@ -16,9 +20,19 @@ with or without an account.
 ## What do Plus and Family add?
 
 More room. Plus keeps more backup versions and more custom icons and publishes any number of Cage Packs. It also
-answers more Ask NetCage questions a day. Family gives each person on it its own room and the deepest answers. The
-[pricing page](https://netcage.aoneahsan.com/pricing) shows every plan's current limits and price, and whether it is
-on sale.
+answers more Ask NetCage questions a day. Family gives each person on it their own room and the deepest answers.
+
+<PlanTable />
+
+Prices are in US dollars, read on 20 December 2026. The [pricing page](https://netcage.aoneahsan.com/pricing) is where a
+plan is bought, and it shows the price on the day.
+
+## Will I ever fill the Free plan?
+
+Maybe not. Backup keeps the newest 30 versions of your setup and drops the oldest, so one phone with a settled list of
+cages always has a recent one to go back to. The 30 custom icons count only images you picked yourself; the apps' own
+icons are free of any limit. Plus starts to matter when you change your cages often and want to reach further back, or
+when you publish packs for other people.
 
 ## How does Family work?
 
@@ -33,9 +47,8 @@ can be cancelled from the same place.
 
 ## Can I earn Plus without paying?
 
-Yes. Share your link from the account page. Friends who create an account with it earn you months of Plus; the
-account page shows the rule and every month you've earned. A friend counts once their Google account confirms their
-email.
+Not at the moment: the referral programme is paused, so sharing a link earns no months of Plus. The
+[pricing page](https://netcage.aoneahsan.com/pricing) shows whether it is running.
 
 ## What happens when a plan ends?
 

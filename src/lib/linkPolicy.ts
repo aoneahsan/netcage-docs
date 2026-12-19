@@ -16,8 +16,8 @@
 /** This site's own host. An absolute link to it is internal, not external. */
 export const SITE_HOST = 'netcage-docs.aoneahsan.com';
 
-/** Hosts wholly owned by the developer — the apex and every subdomain under it. */
-const OWN_HOST_SUFFIX = 'aoneahsan.com';
+/** Hosts wholly owned by the developer: each apex and every subdomain under it. */
+const OWN_HOST_SUFFIXES = ['aoneahsan.com', 'zaions.com', 'trizlink.com'] as const;
 
 /**
  * Shared hosts where only certain paths are his. Each entry is `host` plus the path prefix that
@@ -27,6 +27,8 @@ const OWN_HOST_PATHS: ReadonlyArray<{ host: string; pathPrefix: string }> = [
   { host: 'github.com', pathPrefix: '/aoneahsan' },
   { host: 'www.npmjs.com', pathPrefix: '/~aoneahsan' },
   { host: 'npmjs.com', pathPrefix: '/~aoneahsan' },
+  { host: 'www.npmjs.com', pathPrefix: '/package/strata-storage' },
+  { host: 'www.npmjs.com', pathPrefix: '/package/capacitor-auth-manager' },
   { host: 'www.linkedin.com', pathPrefix: '/in/aoneahsan' },
   { host: 'linkedin.com', pathPrefix: '/in/aoneahsan' },
   { host: 'play.google.com', pathPrefix: '/store/apps/dev' },
@@ -35,7 +37,7 @@ const OWN_HOST_PATHS: ReadonlyArray<{ host: string; pathPrefix: string }> = [
 export interface LinkPolicy {
   /** Always `_blank` — an external link never replaces the page the reader is on. */
   readonly target: '_blank';
-  /** `noopener noreferrer`, plus `nofollow` when the destination is not the owner's. */
+  /** `noopener` for the owner's own sites; `nofollow noopener noreferrer` for anyone else's. */
   readonly rel: string;
   /** True when the destination is one of the developer's own products or profiles. */
   readonly isOwn: boolean;
@@ -43,7 +45,7 @@ export interface LinkPolicy {
 
 function isOwnDestination(url: URL): boolean {
   const host = url.hostname.toLowerCase();
-  if (host === OWN_HOST_SUFFIX || host.endsWith(`.${OWN_HOST_SUFFIX}`)) {
+  if (OWN_HOST_SUFFIXES.some((own) => host === own || host.endsWith(`.${own}`))) {
     return true;
   }
   return OWN_HOST_PATHS.some(
@@ -82,7 +84,7 @@ export function externalLinkPolicy(href: string | undefined): LinkPolicy | null 
   const isOwn = isOwnDestination(url);
   return {
     target: '_blank',
-    rel: isOwn ? 'noopener noreferrer' : 'noopener noreferrer nofollow',
+    rel: isOwn ? 'noopener' : 'nofollow noopener noreferrer',
     isOwn,
   };
 }

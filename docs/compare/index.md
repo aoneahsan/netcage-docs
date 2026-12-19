@@ -1,16 +1,16 @@
 ---
 title: "Coming from another firewall"
-description: "Eleven Android firewalls and filters, how each differs from NetCage and what to read first here. NetCage is available as a signed APK."
+description: "Moving to NetCage from NetGuard, Rethink, AFWall+, AdGuard or seven other Android apps: who should stay put, and how to carry your rules over by hand."
 sidebar_label: "All comparisons"
 sidebar_position: 1
 tags: [comparison]
 last_update:
-  date: 2026-12-07
+  date: 2026-12-20
 ---
 
-NetCage for Android is ready to install from its website. [Download the signed APK](https://netcage.aoneahsan.com/download), then check its SHA-256 against the value on the home page before opening it.
+Every app on this page wants to control what your other apps can reach, and most of them use Android’s single VPN slot to do it. So this is rarely a question of adding NetCage to what you have. You’re choosing which app holds the slot.
 
-Each page says how that app differs from NetCage, who it suits better and which pages here to read first. Facts about the other app come from its own pages, with the link and the date. Where its pages don’t say, the row reads “Not stated on the pages we checked”.
+Each page says who should stay where they are, what stops working when you switch and how to rebuild your rules, because NetCage imports nothing from another firewall. Facts about the other app come from its own pages, with the link and the date. Where its pages don’t say, the row reads “Not stated on the pages we checked”.
 
 ## Which app are you coming from?
 
@@ -27,6 +27,13 @@ Each page says how that app differs from NetCage, who it suits better and which 
 | [AdGuard Ad Blocker for Android](./adguard-android.md) | An ad blocker for Android that filters ads and trackers in browsers and apps through a local VPN, sold as a yearly or lifetime licence. | 7 December 2026 |
 | [PCAPdroid](./pcapdroid.md) | An open-source network monitor for Android that captures and analyses app traffic without root, with a paid firewall add-on. | 7 December 2026 |
 | [Firewall No Root: App Firewall](./firewall-no-root.md) | A no-root Android firewall from Germany that allows or blocks internet per app, separately for Wi-Fi and cellular, with optional host rules and a DNS changer. | 7 December 2026 |
+
+## What is the same whichever app I leave?
+
+1. Keep the old app installed until you’re happy, but let only one of them run. Connecting the old one again stops NetCage, and NetCage says so.
+2. If Always-on VPN is set for the old app in Android’s VPN settings, turn it off there. Otherwise Android starts that app again after a restart.
+3. [Install the NetCage APK](../install-and-setup.md#how-do-i-install-netcage), accept the VPN request and cage one app as a test. Open that app: it should say it has no internet, while your browser still loads a page.
+4. Cage the rest, then [export the setup](../settings-and-data.md#how-do-i-export-a-configuration) so you never do this by hand again.
 
 ## What should I know about NetCage first?
 

@@ -1,0 +1,18 @@
+/** `/ecosystem/`, in the docs site's Infima tokens. */
+.lead { max-width: 42rem; font-size: 1.15rem; }
+.views { display: inline-flex; margin-block: .5rem 2rem; border: 1px solid var(--ifm-color-emphasis-400); border-radius: .4rem; overflow: hidden; }
+.views button { min-block-size: 44px; padding-inline: 1.1rem; border: 0; font: inherit; color: var(--ifm-font-color-base); background: transparent; cursor: pointer; }
+.views button[aria-pressed='true'] { color: var(--ifm-background-color); background: var(--ifm-color-primary); font-weight: 700; }
+.views button:focus-visible { outline: 3px solid var(--ifm-color-primary); outline-offset: -3px; }
+.grid, .list { position: relative; display: grid; gap: 2rem; padding: 0; list-style: none; }
+.grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+.list { max-width: 46rem; }
+.grid > li, .list > li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1rem; padding-block-start: 1.1rem; border-block-start: 2px solid var(--ifm-color-primary); }
+.grid img, .list img { box-sizing: border-box; padding: 4px; object-fit: contain; background: #fff; border-radius: .4rem; }
+.name { margin: 0; font-size: 1.2rem; }
+.kind { margin: 0 0 .4rem; font-size: .9rem; color: var(--ifm-color-emphasis-800); }
+.links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+.links a { display: inline-flex; align-items: center; min-block-size: 44px; font-weight: 600; text-decoration: underline; text-underline-offset: .18em; }
+.scroll { position: relative; overflow-x: auto; }
+.scroll table { display: table; min-width: 46rem; }
+.scroll th, .scroll td { vertical-align: top; text-align: start; }

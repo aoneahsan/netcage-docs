@@ -62,7 +62,13 @@ export default function SitemapPage(): React.ReactElement {
             </a>
           </li>
           <li>
+            <Link to="/apps">Get NetCage</Link>
+          </li>
+          <li>
             <Link to="/feed">Release feed</Link>
+          </li>
+          <li>
+            <Link to="/ecosystem">More from Zaions</Link>
           </li>
         </ul>
       </main>

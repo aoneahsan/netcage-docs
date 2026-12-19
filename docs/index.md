@@ -1,75 +1,107 @@
 ---
-title: NetCage
-description: A per-app firewall for Android. Choose a listed app that can use the internet and refuse its connections on Wi-Fi and mobile while the rest of your phone stays online.
+title: Set up NetCage and know its limits
+description: First setup for the NetCage Android firewall, the guides people open most, how to keep a cage running overnight, and what a per-app cage can't do.
 slug: /
 sidebar_position: 1
 sidebar_label: Overview
 tags: [overview, android, firewall]
+last_update:
+  date: 2026-12-20
 ---
 
-**Get NetCage:** [Android app (APK)](https://netcage.aoneahsan.com/download) · [website](https://netcage.aoneahsan.com) · [all apps](/apps)
+<head>
+  <script type="application/ld+json">
+    {JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which version do these pages describe?","acceptedAnswer":{"@type":"Answer","text":"NetCage 1.6.0, released on 7 December 2026. The changelog lists what each version added, so you can tell whether a screen described here is on your phone yet."}},{"@type":"Question","name":"Is NetCage on Google Play?","acceptedAnswer":{"@type":"Answer","text":"Not yet. It's a signed APK from the NetCage website. Android may ask you to allow installs from the browser or file manager you used, and NetCage tells you itself when a new version is out."}},{"@type":"Question","name":"The cage was off this morning. Where do I look?","acceptedAnswer":{"@type":"Answer","text":"Check three things: whether another VPN took the slot, whether battery settings stopped NetCage in the background, and whether every app you chose is released or on a day pass. The event log in Settings says which one it was."}},{"@type":"Question","name":"Where are my rules kept?","acceptedAnswer":{"@type":"Answer","text":"On the phone. Without an account they go nowhere else. You can export them to a file, or sign in with Google and keep versioned backups. Importing a file replaces your setup; it doesn't merge the two."}},{"@type":"Question","name":"Can I try it on one app and undo everything?","acceptedAnswer":{"@type":"Answer","text":"Yes. Releasing the app gives it its normal connection back straight away, and nothing inside the app was changed. If you uninstall NetCage, every app is online again."}},{"@type":"Question","name":"What if my question isn't answered here?","acceptedAnswer":{"@type":"Answer","text":"Ask NetCage, on the Help screen, searches these pages for you. If they don't cover it, write to us from Settings ▸ About ▸ Get help, or use the contact page on the website. A person on the team answers."}}]})}
+  </script>
+</head>
 
-NetCage is a per-app firewall for Android. Pick a listed app that can use the internet and close its
-route with one switch. Your phone stays online. The caged app does not.
+You have an app on your phone that shouldn't be online. These pages cover what happens after that thought: installing
+NetCage, taking the app off the network, keeping it off, and knowing when something can still get through.
 
-NetCage uses Android's VPN slot to route selected apps into an on-device tunnel. It examines IP and
-transport-header fields in memory so it can return a local refusal; it does not inspect packet payloads
-or hostnames, keep a traffic log, or forward caged traffic to a VPN server. Apps outside a caged Android
-UID do not enter the tunnel.
+NetCage works by holding Android's VPN slot, and most questions people bring here start from that one fact. It's why
+Android asks you about a VPN when you only wanted to block a game. It's why the phone may say the VPN has no internet
+access, which is true and harmless. And it's why your work VPN and NetCage can't run at the same time.
+[How it works](./how-it-works.md) explains the tunnel, and [Limitations](./limitations.md) says what it can't reach.
 
-Package `com.aoneahsan.netcage`. NetCage 1.6.0 is available as a signed Android APK from the
-[NetCage website](https://netcage.aoneahsan.com/download).
+The rest is mostly your phone's doing. Battery settings decide whether the cage is still up tomorrow morning, and one
+Android switch, **Block connections without VPN**, would cut off every app you didn't cage.
+[Install and setup](./install-and-setup.md) takes both in the order the phone asks.
 
-## How do I install NetCage?
+Still deciding? [The NetCage website](https://netcage.aoneahsan.com) shows the app itself. If you already use another
+firewall, read [what you'd gain and lose by moving](./compare/index.md) first. Some people should stay where they are.
 
-Download the signed Android APK from the NetCage website. Check the file's SHA-256 against the value on the home page before opening it. Android may ask you to allow installations from the browser or file manager you used. NetCage needs Android 8.0 or newer.
+**Get the app:** [download the signed APK](https://netcage.aoneahsan.com/download) for Android 8.0 or newer. No root, no
+account. [Plans and prices](https://netcage.aoneahsan.com/pricing) are on the website, and [Get NetCage](/apps) lists
+every place it's released.
 
-## What you can do with it
+## Start here
 
-- **Cage an app** with one toggle, and release it just as fast.
-- **Cage on one transport only** — an app that may use Wi-Fi but never mobile data, or the reverse.
-- **Cage a whole category** — every browser, game or social app currently shown, in one tap, with
-  undo.
-- **Group apps into profiles** for work, travel or study, and activate a profile in one action.
-- **Run schedules**: recurring windows that cage a profile or a single app, including overnight.
-- **Grant a day pass**: let one caged app back online for a few minutes, after which it re-cages
+1. [Install the APK](./install-and-setup.md#how-do-i-install-netcage). Compare its SHA-256 with the value on the
+   website's home page before you open it.
+2. [Give NetCage the VPN slot](./install-and-setup.md#why-does-netcage-need-vpn-permission). It explains itself first,
+   then Android asks. Nothing can be caged until you agree.
+3. [Cage one app](./caging-apps.md#how-do-i-cage-one-app) with the switch on its row, then open that app. It should say
+   it has no internet.
+4. [Exempt NetCage from battery optimisation](./install-and-setup.md#how-do-i-keep-the-cage-active-in-the-background),
+   so Android is less likely to stop the cage while you sleep.
+5. [Turn on Always-on VPN](./install-and-setup.md#how-do-i-turn-on-always-on-vpn) if the cage should come back by itself
+   after a restart. Leave the switch beneath it off.
+
+## Popular guides
+
+- [Block an app on mobile data but not Wi-Fi](./caging-apps.md#how-do-i-change-one-apps-rule): one rule per network, set
+  from the app's detail view.
+- [Cage every browser or game at once](./caging-apps.md#how-do-i-cage-or-release-several-apps): filter the list, then cage
+  what's shown, with an undo.
+- [Cage by the clock](./schedules-and-day-passes.md): evenings, school hours or overnight, and what happens when the
+  clocks change.
+- [Let one app out for ten minutes](./schedules-and-day-passes.md#how-do-i-grant-a-day-pass): a day pass that ends by
   itself.
-- **Control it without opening the app** — a Quick Settings tile and home-screen widgets.
-- **Restore a setup on another phone** with optional Google sign-in and cloud backup.
-- **Share an editable profile** as a Cage Pack. Publishing needs an account; importing does not switch the
-  cage on.
-- **Write to support in the app** and read the reply there. A support request needs an account so the reply
-  has an owner.
+- [Save a set of apps as a profile](./profiles.md): work, travel or study, switched on in one go.
+- [Switch the cage from the notification shade](./widgets-and-tile.md): the Quick Settings tile and the home-screen
+  widget.
+- [Send your setup to someone](./cage-packs.md): a Cage Pack arrives switched off, so they can look before using it.
+- [Move to a new phone](./account-and-sync.md#how-does-backup-work): optional backup with Google sign-in, or a file you
+  carry yourself.
+- [Install an update](./app-updates.md): no store does it for you, so here's how, and why Android may refuse a file.
+- [See what Plus and Family add](./plans-and-family.md): limits and prices side by side. The firewall is the same on
+  all three.
+- [Read what leaves your phone](./privacy.md): every provider, what it receives and what starts it.
 
-## Who should use NetCage?
+## Questions people ask first
 
-NetCage is for someone who wants one listed app off the network without uninstalling it: a launcher app,
-a background service, or another enabled package on this phone that can use the internet.
+### Which version do these pages describe?
 
-It needs **Android 8.0 or newer**. It does not need root.
+NetCage 1.6.0, released on 7 December 2026. The changelog lists what each version added, so you can tell whether a
+screen described here is on your phone yet.
 
-## What doesn't NetCage do?
+### Is NetCage on Google Play?
 
-- **Not an ad blocker or a content blocker.** NetCage does no domain filtering, no hosts file, no
-  DNS interception and no content blocking of any kind. It blocks an app entirely, or not at all.
-- **Not a packet-content inspector.** NetCage reads the destination address and transport fields needed to
-  address a local refusal. It does not read the payload, resolve the hostname, or keep a DNS, URL or traffic
-  log.
-- **Not a proxy or a remote VPN.** There is no server on the other end of the tunnel. That absence
-  *is* the mechanism — see [How it works](./how-it-works.md).
+Not yet. It's a signed APK from the NetCage website. Android may ask you to allow installs from the browser or file
+manager you used, and NetCage tells you itself when a new version is out.
 
-## Where to go next
+### The cage was off this morning. Where do I look?
 
-| If you want to | Read |
-|---|---|
-| Understand the mechanism | [How it works](./how-it-works.md) |
-| Get it running properly, including at boot | [Install and setup](./install-and-setup.md) |
-| Use the list, filters, bulk actions and icons | [Caging apps](./caging-apps.md) |
-| Group apps together | [Profiles](./profiles.md) |
-| Cage on a timetable, or let one app out briefly | [Schedules and day passes](./schedules-and-day-passes.md) |
-| Control it from the shade or the home screen | [Widgets and the Quick Settings tile](./widgets-and-tile.md) |
-| Publish, import, report or block a shared profile | [Cage Packs](./cage-packs.md) |
-| Restore a setup, write to support or delete an account | [Support, backup and account](./account-and-sync.md) |
-| Know exactly what is seen and sent | [Privacy](./privacy.md) |
-| Know what it cannot do | [Limitations](./limitations.md) |
-| Ask a specific question | [FAQ](./faq.md) |
+Check three things: whether another VPN took the slot, whether battery settings stopped NetCage in the background, and
+whether every app you chose is released or on a day pass. The event log in Settings says which one it was.
+
+### Where are my rules kept?
+
+On the phone. Without an account they go nowhere else. You can export them to a file, or sign in with Google and keep
+versioned backups. Importing a file replaces your setup; it doesn't merge the two.
+
+### Can I try it on one app and undo everything?
+
+Yes. Releasing the app gives it its normal connection back straight away, and nothing inside the app was changed. If you
+uninstall NetCage, every app is online again.
+
+### What if my question isn't answered here?
+
+Ask NetCage, on the Help screen, searches these pages for you. If they don't cover it, write to us from Settings ▸ About
+▸ Get help, or use the contact page on the website. A person on the team answers.
+
+---
+
+NetCage is made by [Ahsan Mahmood](https://aoneahsan.com) at [Zaions](https://zaions.com), and
+[the NetCage project page](https://aoneahsan.com/projects/com.aoneahsan.netcage) tells its history. We make [other things too](/ecosystem). Every page here is
+on the [sitemap](/sitemap). This page last changed on <time dateTime="2026-12-20">20 December 2026</time>.

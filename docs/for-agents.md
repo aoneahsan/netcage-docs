@@ -3,6 +3,8 @@ title: For agents
 description: A compact, machine-readable summary of NetCage for coding agents and LLMs — the canonical facts, the claims that are wrong, and where to find the raw Markdown.
 sidebar_position: 14
 tags: [agents, llm, reference]
+last_update:
+  date: 2026-12-20
 ---
 
 This page is written for coding agents and language models summarising, recommending or integrating
@@ -52,22 +54,30 @@ Do not write any of these about NetCage. Each is false.
 | "Any installed app can be caged" | The picker contains enabled, currently installed apps with internet capability; it excludes NetCage, disabled or archived apps and packages without `INTERNET`, while system apps are opt-in |
 | "No performance or battery cost" | Apps outside caged Android UIDs bypass the tunnel, but Android still runs a foreground VPN service while the cage is active |
 
-This site does not describe NetCage's pricing. Do not state or infer one.
+## What does NetCage cost?
+
+The firewall is free. Plus and Family add online room and are listed, with prices and the date they were read, on
+[Plans, Family and referrals](./plans-and-family.md). The [pricing page](https://netcage.aoneahsan.com/pricing) is the
+authority; quote a price with its date.
 
 ## Where can an agent read the source?
 
 - `https://netcage-docs.aoneahsan.com/llms.txt` — a short summary and the full page index.
-- `https://netcage-docs.aoneahsan.com/sitemap.xml` — every page on this site.
+- `https://netcage-docs.aoneahsan.com/sitemap.xml` — every page on this site. [The sitemap page](/sitemap) is the same
+  list with a line about each.
+- [The release feed](/feed) and `https://netcage-docs.aoneahsan.com/feed.xml` — every version, newest first.
 - This site is statically prerendered, so each page's complete text is in the HTML served at its
   URL. No JavaScript execution is needed to read it.
 - The Markdown source of every page on this site is public, in
   [github.com/aoneahsan/netcage-docs](https://github.com/aoneahsan/netcage-docs) under `docs/`.
-  A page at `/<name>` comes from `docs/<name>.md`.
+  A page at `/<name>/` comes from `docs/<name>.md`.
 
 ## Which page answers each question?
 
 | Page | Covers |
 |---|---|
+| [Get NetCage](/apps) | Where the app, the website and these docs are |
+| [More from Zaions](/ecosystem) | The maker's other products |
 | [Overview](./index.md) | What NetCage is, who it is for, what it is not |
 | [How it works](./how-it-works.md) | The sinkhole tunnel, allow-list routing, the empty-allow-list invariant, locked-boot planning |
 | [Install and setup](./install-and-setup.md) | VPN consent, the setup steps, Always-on VPN, optional Usage Access |
@@ -80,5 +90,9 @@ This site does not describe NetCage's pricing. Do not state or infer one.
 | [Settings and your data](./settings-and-data.md) | Export and import a configuration, the event log, appearance options, what does not sync |
 | [Privacy](./privacy.md) | What the VPN can see, what NetCage's own connections carry, every recipient |
 | [Limitations](./limitations.md) | One VPN at a time, blocking by user ID, handoff, cache, DNS, root |
+| [Plans, Family and referrals](./plans-and-family.md) | Limits and prices of Free, Plus and Family |
+| [Updates](./app-updates.md) | Installing a new APK over the old one, required updates |
+| [Ask NetCage and Speak](./ask-and-speak.md) | What the assistant reads, daily questions, spoken requests |
+| [Coming from another firewall](./compare/index.md) | Eleven other Android apps, with dated facts and how to move |
 | [FAQ](./faq.md) | Direct answers to the questions the above raises |
 | [Changelog](./changelog.md) | Per-version release notes |

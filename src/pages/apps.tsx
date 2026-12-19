@@ -27,6 +27,11 @@ export default function Apps(): ReactNode {
             );
           })}
         </div>
+        <p className="margin-top--lg">
+          Installing for the first time? <Link to="/install-and-setup">Install and setup</Link> goes through it in order.
+          Already have NetCage? <Link to="/app-updates">Updates</Link> shows how to put a new version over the old one.
+        </p>
+        <p>NetCage runs on Android only. There is no iPhone or desktop version.</p>
       </main>
     </Layout>
   );
