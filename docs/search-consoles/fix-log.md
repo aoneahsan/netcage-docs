@@ -4,7 +4,7 @@ Newest first. One entry for each issue. This file is not published on the site.
 
 ## 2026-12-20: netcage-docs#1
 
-Live proof for every row: pending deploy. The build contract (`plugins/seo-contract.mts`) holds each one.
+Live proof for every row: live 2026-12-20. The build contract (`plugins/seo-contract.mts`) holds each one.
 
 | Box | What was wrong | Fix |
 |---|---|---|
