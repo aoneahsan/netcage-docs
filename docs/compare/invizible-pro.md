@@ -47,7 +47,7 @@ Nothing transfers from InviZible Pro, so you’d choose your apps again. Read th
 
 ## What does each one state?
 
-Read on 7 December 2026: F-Droid and Google Play for InviZible Pro, the app’s own code for NetCage. The table covers the firewall alone; routing has no row because NetCage has none.
+Read on 20 December 2026: F-Droid and Google Play for InviZible Pro, the app’s own code for NetCage. The table covers the firewall alone; routing has no row because NetCage has none.
 
 | Feature | InviZible Pro | NetCage |
 |---|---|---|
@@ -62,7 +62,7 @@ Read on 7 December 2026: F-Droid and Google Play for InviZible Pro, the app’s 
 
 | Plan | Price | As stated | Source | Checked |
 |---|---|---|---|---|
-| App | Free | Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices | [play.google.com](https://play.google.com/store/apps/details?id=pan.alexander.tordnscrypt.gp) | 7 December 2026 |
+| App | Free | Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices | [play.google.com](https://play.google.com/store/apps/details?id=pan.alexander.tordnscrypt.gp) | 20 December 2026 |
 
 NetCage sells no routing and no premium firewall; [what its plans add](../plans-and-family.md#what-do-plus-and-family-add) is room for backups, icons and shared packs.
 

@@ -45,7 +45,7 @@ Nothing imports from GlassWire. Once you know the apps you’d cage, these pages
 
 ## What does each one state?
 
-Read on GlassWire’s Google Play page on 7 December 2026. That page doesn’t mention root, background blocking or source code, so three rows on its side say only that.
+Read on GlassWire’s Google Play page on 20 December 2026. That page doesn’t mention root, background blocking or source code, so three rows on its side say only that.
 
 | Feature | GlassWire Data Usage Monitor | NetCage |
 |---|---|---|
@@ -60,7 +60,7 @@ Read on GlassWire’s Google Play page on 7 December 2026. That page doesn’t m
 
 | Plan | Price | As stated | Source | Checked |
 |---|---|---|---|---|
-| App | Free | Free install on Google Play with no ads or in-app purchase label; the listing says the company earns from its Windows software | [play.google.com](https://play.google.com/store/apps/details?id=com.glasswire.android) | 7 December 2026 |
+| App | Free | Free install on Google Play with no ads or in-app purchase label; the listing says the company earns from its Windows software | [play.google.com](https://play.google.com/store/apps/details?id=com.glasswire.android) | 20 December 2026 |
 
 Neither charges for blocking an app. NetCage earns from [Plus and Family](../plans-and-family.md), GlassWire from its Windows product.
 

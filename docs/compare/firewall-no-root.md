@@ -51,7 +51,7 @@ Your host rules have nowhere to go; NetCage imports nothing from Firewall No Roo
 
 ## What does each one state?
 
-Firewall No Root’s side was read on its Google Play page, the only page we found for it, on 7 December 2026.
+Firewall No Root’s side was read on its Google Play page, the only page we found for it, on 20 December 2026.
 
 | Feature | Firewall No Root: App Firewall | NetCage |
 |---|---|---|
@@ -66,7 +66,7 @@ Firewall No Root’s side was read on its Google Play page, the only page we fou
 
 | Plan | Price | As stated | Source | Checked |
 |---|---|---|---|---|
-| App | Free | Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices | [play.google.com](https://play.google.com/store/apps/details?id=com.cbinnovations.firewall) | 7 December 2026 |
+| App | Free | Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices | [play.google.com](https://play.google.com/store/apps/details?id=com.cbinnovations.firewall) | 20 December 2026 |
 
 NetCage sells no unlocks inside the app. [Its plans](../plans-and-family.md) are bought on the website.
 

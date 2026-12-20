@@ -47,7 +47,7 @@ Rethink settings don’t carry over, so you’d choose your apps again. Start wi
 
 ## What does each one state?
 
-Rethink’s answers were read on F-Droid and Google Play on 7 December 2026, and NetCage’s in its code. One row is blank on Rethink’s side because neither page says whether it needs root.
+Rethink’s answers were read on F-Droid and Google Play on 20 December 2026, and NetCage’s in its code. One row is blank on Rethink’s side because neither page says whether it needs root.
 
 | Feature | Rethink: DNS + Firewall + VPN | NetCage |
 |---|---|---|
@@ -62,7 +62,7 @@ Rethink’s answers were read on F-Droid and Google Play on 7 December 2026, and
 
 | Plan | Price | As stated | Source | Checked |
 |---|---|---|---|---|
-| App | Free | Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices. The official site describes the Android app as free and open source | [play.google.com](https://play.google.com/store/apps/details?id=com.celzero.bravedns) | 7 December 2026 |
+| App | Free | Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices. The official site describes the Android app as free and open source | [play.google.com](https://play.google.com/store/apps/details?id=com.celzero.bravedns) | 20 December 2026 |
 
 Rethink’s website also mentions a paid tier for its cloud DNS, which is separate from the app. NetCage has [plans of its own](https://netcage.aoneahsan.com/pricing), and no plan changes what the firewall does.
 

@@ -47,7 +47,7 @@ Your Karma list doesn’t transfer, so you’d pick the apps again. Start from t
 
 ## What does each one state?
 
-Only two facts could be read on Karma Firewall’s F-Droid page on 7 December 2026. Root, background blocking, ads and in-app purchases aren’t mentioned there or on its own page, so those rows are missing here.
+Only two facts could be read on Karma Firewall’s F-Droid page on 20 December 2026. Root, background blocking, ads and in-app purchases aren’t mentioned there or on its own page, so those rows are missing here.
 
 | Feature | Karma Firewall | NetCage |
 |---|---|---|
@@ -58,13 +58,13 @@ Only two facts could be read on Karma Firewall’s F-Droid page on 7 December 20
 
 | Plan | Price | As stated | Source | Checked |
 |---|---|---|---|---|
-| App | Free | Free download from F-Droid, GitHub releases or the developer’s site; the developer accepts a voluntary coffee donation | [f-droid.org](https://f-droid.org/en/packages/net.stargw.fok/) | 7 December 2026 |
+| App | Free | Free download from F-Droid, GitHub releases or the developer’s site; the developer accepts a voluntary coffee donation | [f-droid.org](https://f-droid.org/en/packages/net.stargw.fok/) | 20 December 2026 |
 
 Both are free to use as firewalls. NetCage’s paid plans pay for [online room](../plans-and-family.md), which Karma Firewall has no need of.
 
 ## Where can I check this?
 
-- [Karma Firewall’s own page](https://www.stargw.net/android/karma/)
+- [Karma Firewall’s own page](https://www.stargw.net/android/)
 - [Karma Firewall on F-Droid](https://f-droid.org/en/packages/net.stargw.fok/)
 - [The comparison on the NetCage website](https://netcage.aoneahsan.com/compare/karma-firewall)
 - [All comparisons](./index.md)

@@ -47,7 +47,7 @@ None of your AdGuard filters come across; NetCage imports nothing from it. Read 
 
 ## What does each one state?
 
-One row could be read on adguard.com on 7 December 2026. The site doesn’t say whether AdGuard blocks one chosen app’s internet, keeps blocking in the background, is open source, shows ads or sells in-app purchases, so five rows are left out.
+One row could be read on adguard.com on 20 December 2026. The site doesn’t say whether AdGuard blocks one chosen app’s internet, keeps blocking in the background, is open source, shows ads or sells in-app purchases, so five rows are left out.
 
 | Feature | AdGuard Ad Blocker for Android | NetCage |
 |---|---|---|
@@ -57,9 +57,9 @@ One row could be read on adguard.com on 7 December 2026. The site doesn’t say 
 
 | Plan | Price | As stated | Source | Checked |
 |---|---|---|---|---|
-| Free version | Free | The free version blocks ads in browsers; the site says it cannot filter apps | [adguard.com](https://adguard.com/en/adguard-android/overview.html) | 7 December 2026 |
-| Personal licence | Current quote | Covers 3 devices; one-year and lifetime options are offered. The accessible page did not expose a current price; check the purchase page for a quote | [adguard.com](https://adguard.com/en/license.html) | 7 December 2026 |
-| Family licence | Current quote | Covers 9 devices; one-year and lifetime options are offered. The accessible page did not expose a current price; check the purchase page for a quote | [adguard.com](https://adguard.com/en/license.html) | 7 December 2026 |
+| Free version | Free | The free version blocks ads in browsers; the site says it cannot filter apps | [adguard.com](https://adguard.com/en/adguard-android/overview.html) | 20 December 2026 |
+| Personal licence | Current quote | Covers 3 devices; one-year and lifetime options are offered. The accessible page did not expose a current price; check the purchase page for a quote | [adguard.com](https://adguard.com/en/license.html) | 20 December 2026 |
+| Family licence | Current quote | Covers 9 devices; one-year and lifetime options are offered. The accessible page did not expose a current price; check the purchase page for a quote | [adguard.com](https://adguard.com/en/license.html) | 20 December 2026 |
 
 NetCage has no device licence. The firewall is free on every phone you install it on, and [Family](../plans-and-family.md#how-does-family-work) is about accounts, not devices.
 

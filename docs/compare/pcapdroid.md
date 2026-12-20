@@ -48,7 +48,7 @@ No capture settings carry over; NetCage imports nothing from PCAPdroid. You’ll
 
 ## What does each one state?
 
-PCAPdroid’s column was read on GitHub, F-Droid and Google Play on 7 December 2026. The first row says “Partly” because its app blocking is a paid feature.
+PCAPdroid’s column was read on GitHub, F-Droid and Google Play on 20 December 2026. The first row says “Partly” because its app blocking is a paid feature.
 
 | Feature | PCAPdroid | NetCage |
 |---|---|---|
@@ -63,7 +63,7 @@ PCAPdroid’s column was read on GitHub, F-Droid and Google Play on 7 December 2
 
 | Plan | Price | As stated | Source | Checked |
 |---|---|---|---|---|
-| App | Free | Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices. The firewall is listed as a paid feature | [play.google.com](https://play.google.com/store/apps/details?id=com.emanuelef.remote_capture) | 7 December 2026 |
+| App | Free | Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices. The firewall is listed as a paid feature | [play.google.com](https://play.google.com/store/apps/details?id=com.emanuelef.remote_capture) | 20 December 2026 |
 
 In NetCage the order is reversed: blocking is the free part, and [the paid part](../plans-and-family.md) is online storage.
 

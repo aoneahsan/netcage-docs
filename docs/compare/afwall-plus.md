@@ -45,7 +45,7 @@ Your rules stay in AFWall+, since NetCage has no importer for them. These pages 
 
 ## What does each one state?
 
-AFWall+’s answers come from its F-Droid and Google Play pages, read on 7 December 2026; NetCage’s come from its code. The root row is the one to read first.
+AFWall+’s answers come from its F-Droid and Google Play pages, read on 20 December 2026; NetCage’s come from its code. The root row is the one to read first.
 
 | Feature | AFWall+ | NetCage |
 |---|---|---|
@@ -60,7 +60,7 @@ AFWall+’s answers come from its F-Droid and Google Play pages, read on 7 Decem
 
 | Plan | Price | As stated | Source | Checked |
 |---|---|---|---|---|
-| App | Free | Free install on Google Play with no ads or in-app purchase label; the GitHub README offers a separate paid unlocker key on Google Play, price not confirmed on the pages we read | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall) | 7 December 2026 |
+| App | Free | Free install on Google Play with no ads or in-app purchase label; the GitHub README offers a separate paid unlocker key on Google Play, price not confirmed on the pages we read | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall) | 20 December 2026 |
 
 On NetCage’s side there is no unlocker. Every firewall feature is in the free app, and [Plus and Family](../plans-and-family.md) are for the online account.
 

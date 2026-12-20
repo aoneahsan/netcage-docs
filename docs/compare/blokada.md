@@ -49,7 +49,7 @@ NetCage imports nothing from Blokada. There are no lists to move, only apps to c
 
 ## What does each one state?
 
-Two rows, both read on blokada.org on 7 December 2026. Its pages don’t say whether it blocks one chosen app’s internet, keeps blocking in the background, shows ads or sells in-app purchases. We left those four out, because a page that doesn’t say isn’t saying no.
+Two rows, both read on blokada.org on 20 December 2026. Its pages don’t say whether it blocks one chosen app’s internet, keeps blocking in the background, shows ads or sells in-app purchases. We left those four out, because a page that doesn’t say isn’t saying no.
 
 | Feature | Blokada | NetCage |
 |---|---|---|
@@ -60,8 +60,8 @@ Two rows, both read on blokada.org on 7 December 2026. Its pages don’t say whe
 
 | Plan | Price | As stated | Source | Checked |
 |---|---|---|---|---|
-| Blokada 5 for Android | Free | Free | [blokada.org](https://blokada.org/faq/#what-does-blokada-cost) | 7 December 2026 |
-| Blokada 6, Blokada Family, Blokada Plus | No figure published | Quote only: subscription with a 7 day free trial; prices differ by country and store and are shown before you pay | [blokada.org](https://blokada.org/faq/#what-does-blokada-cost) | 7 December 2026 |
+| Blokada 5 for Android | Free | Free | [blokada.org](https://blokada.org/faq/#what-does-blokada-cost) | 20 December 2026 |
+| Blokada 6, Blokada Family, Blokada Plus | No figure published | Quote only: subscription with a 7 day free trial; prices differ by country and store and are shown before you pay | [blokada.org](https://blokada.org/faq/#what-does-blokada-cost) | 20 December 2026 |
 
 NetCage has no trial, because [its firewall is free](../plans-and-family.md#do-i-need-a-plan-to-cage-apps).
 
