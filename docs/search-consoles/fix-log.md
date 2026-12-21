@@ -27,3 +27,10 @@ Also changed:
 
 - Deploy, then check status, canonical, JSON-LD and sitemap on the live site.
 - Request indexing once the live check passes.
+
+### 2026-12-21 · seo-submit · docs
+
+- IndexNow: 41 addresses, 200
+- Google sitemap: sc-domain:netcage-docs.aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
