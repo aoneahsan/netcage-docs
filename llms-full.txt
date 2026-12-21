@@ -1748,168 +1748,696 @@ You’re reading the NetCage documentation. Zaions makes 24 other things, listed
 ## Rent Party
 
 Web app Players share one phone, face CPU characters or open an online room, and the game does the banking.
-Visit Rent Party (opens in a new tab) Rent Party documentation (opens in a new tab)
+Details Visit Rent Party (opens in a new tab) Rent Party documentation (opens in a new tab)
 
 -
 
 ## LifeWell
 
 Web app Families can grow one tree across generations, with notes and photos kept beside the person and the day.
-Visit LifeWell (opens in a new tab) LifeWell documentation (opens in a new tab)
+Details Visit LifeWell (opens in a new tab) LifeWell documentation (opens in a new tab)
 
 -
 
 ## Native Update
 
 Developer service Mobile teams can send a web-bundle fix, ask for a store review or prompt a store update; Flutter and React Native have SDKs.
-Visit Native Update (opens in a new tab) Native Update documentation (opens in a new tab)
+Details Visit Native Update (opens in a new tab) Native Update documentation (opens in a new tab)
 
 -
 
 ## Ahsan Mahmood
 
 Website Clients anywhere can hire the developer of NetCage, and the job comes with its full repository and thirty days of bug fixes.
-Visit aoneahsan.com (opens in a new tab) Ahsan Mahmood documentation (opens in a new tab)
+Details Visit aoneahsan.com (opens in a new tab) aoneahsan.com documentation (opens in a new tab)
 
 -
 
 ## LabFlow
 
 Web app Lab staff carry patients, orders, samples and results through validation, from draft to released.
-Visit LabFlow (opens in a new tab) LabFlow documentation (opens in a new tab)
+Details Visit LabFlow (opens in a new tab) LabFlow documentation (opens in a new tab)
 
 -
 
 ## Video Controls Plus
 
 Browser extension Viewers who take notes get timestamps, screenshots and 40+ shortcuts on top of frame-step and speed control.
-Visit Video Controls Plus (opens in a new tab) Video Controls Plus documentation (opens in a new tab)
+Details Visit Video Controls Plus (opens in a new tab) Video Controls Plus documentation (opens in a new tab)
 
 -
 
 ## ZTools
 
 Web app Visitors with a small job find converters, encoders and a random picker here, on the web, Google Play and the Chrome Web Store.
-Visit ZTools (opens in a new tab) ZTools documentation (opens in a new tab)
+Details Visit ZTools (opens in a new tab) ZTools documentation (opens in a new tab)
 
 -
 
 ## windowsweep
 
 Desktop app and command line Windows users choose personal files row by row; npx windowsweep or the desktop app names each path first.
-Visit windowsweep (opens in a new tab)
+Details Visit windowsweep (opens in a new tab) windowsweep documentation (opens in a new tab)
 
 -
 
 ## AchatAI
 
 Web app People who keep their phone number private can still be found on AchatAI, by username, invite link or QR code.
-Visit AchatAI (opens in a new tab) AchatAI documentation (opens in a new tab)
+Details Visit AchatAI (opens in a new tab) AchatAI documentation (opens in a new tab)
 
 -
 
 ## ClearHire
 
 Web app Job seekers can ask a past employer to confirm the title and the dates, and the answer shows beside that line.
-Visit ClearHire (opens in a new tab) ClearHire documentation (opens in a new tab)
+Details Visit ClearHire (opens in a new tab) ClearHire documentation (opens in a new tab)
 
 -
 
 ## HabitForge
 
 Web app Friends can join a challenge or a leaderboard, and leave it, while each habit shows as a rope on the web and Android.
-Visit HabitForge (opens in a new tab) HabitForge documentation (opens in a new tab)
+Details Visit HabitForge (opens in a new tab) HabitForge documentation (opens in a new tab)
 
 -
 
 ## Empora
 
 WordPress plugin Shop owners on WooCommerce get their extra modules from a single plugin, and manage its licences from the web.
-Visit Empora (opens in a new tab) Empora documentation (opens in a new tab)
+Details Visit Empora (opens in a new tab) Empora documentation (opens in a new tab)
 
 -
 
 ## Trizlink
 
 Web app Creators keep a link-in-bio page and short links whose destinations can change while the link stays the same.
-Visit Trizlink (opens in a new tab) Trizlink documentation (opens in a new tab)
+Details Visit Trizlink (opens in a new tab) Trizlink documentation (opens in a new tab)
 
 -
 
 ## CallVault
 
 Android app Android users who record calls get playback, search and notes in one library, and decide for themselves about cloud backup.
-Visit CallVault (opens in a new tab) CallVault documentation (opens in a new tab)
+Details Visit CallVault (opens in a new tab) CallVault documentation (opens in a new tab)
 
 -
 
 ## PregnancyPal
 
 Web app Expectant parents on Plus or Family can take a one-page report to the doctor; week-by-week tracking covers nutrition and exercise.
-Visit PregnancyPal (opens in a new tab) PregnancyPal documentation (opens in a new tab)
+Details Visit PregnancyPal (opens in a new tab) PregnancyPal documentation (opens in a new tab)
 
 -
 
 ## Tilawah
 
 Web app Students of recitation can book a live one-on-one session in their own timezone, or work through recorded Tajweed and Tafseer lessons.
-Visit Tilawah (opens in a new tab)
+Details Visit Tilawah (opens in a new tab)
 
 -
 
 ## macleanup
 
 Desktop app and command line Mac owners are asked before a section deletes files, by default, and a dry run only reports.
-Visit macleanup (opens in a new tab) macleanup documentation (opens in a new tab)
+Details Visit macleanup (opens in a new tab) macleanup documentation (opens in a new tab)
 
 -
 
 ## linux-cleanup
 
 Desktop app and command line Terminal users run it with npx, everyone else takes the AppImage or .deb; scan and dry run never delete.
-Visit linux-cleanup (opens in a new tab) linux-cleanup documentation (opens in a new tab)
+Details Visit linux-cleanup (opens in a new tab) linux-cleanup documentation (opens in a new tab)
 
 -
 
 ## Waylock
 
 Android app Drivers with several stops will be able to hold one in place while the others are reordered; it is still in internal testing.
-Visit Waylock (opens in a new tab) Waylock documentation (opens in a new tab)
+Details Visit Waylock (opens in a new tab) Waylock documentation (opens in a new tab)
 
 -
 
 ## Capacitor Auth Manager
 
 Developer package Capacitor developers write one Google sign-in call and reuse it on web, Android and iOS; version 4 enables Google only.
-Visit Capacitor Auth Manager (opens in a new tab) Capacitor Auth Manager documentation (opens in a new tab)
+Details Visit Capacitor Auth Manager (opens in a new tab) Capacitor Auth Manager documentation (opens in a new tab)
 
 -
 
 ## Eat This
 
 Android app Shoppers after a nutrient see what one serving gives, which pick is cheap and when the question belongs with a doctor.
-Visit Eat This (opens in a new tab) Eat This documentation (opens in a new tab)
+Details Visit Eat This (opens in a new tab) Eat This documentation (opens in a new tab)
 
 -
 
 ## SlackVault
 
 Slack archive Slack teams that lose old threads can sync them every 15 minutes, read-only, into Firebase storage of their own, at no cost.
-Visit SlackVault (opens in a new tab) SlackVault documentation (opens in a new tab)
+Details Visit SlackVault (opens in a new tab) SlackVault documentation (opens in a new tab)
 
 -
 
 ## SMS App
 
 Android app Senders in Pakistan build a job from contacts, a CSV or typed numbers, and nothing goes out until they release it.
-Visit SMS App (opens in a new tab) SMS App documentation (opens in a new tab)
+Details Visit SMS App (opens in a new tab) SMS App documentation (opens in a new tab)
 
 -
 
 ## Strata Storage
 
 Developer package App developers reach every storage layer, web or native, through one API with zero dependencies.
+Details Visit Strata Storage (opens in a new tab) Strata Storage documentation (opens in a new tab)
+
+---
+
+# AchatAI accounts, anonymous rooms and encryption
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/achat/
+
+AchatAI offers personal chats, groups and communities with an account, and anonymous rooms without one. It runs in a web browser and on phones with Android too. AchatAI Web app
+Visit AchatAI (opens in a new tab) AchatAI documentation (opens in a new tab)
+
+## When do you need an account?
+
+For personal chats, groups and communities. You sign in with Google and choose a username. An anonymous room asks for a display name and gives you a link to pass on.
+
+## What is encrypted?
+
+Personal chats, private groups and their files, from end to end. The site names those three, so don’t assume the same of a public community or a room.
+
+## What does Free cover?
+
+Everyday messaging, with no end date. Paid plans raise the allowances.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# Working with Ahsan Mahmood, who develops NetCage
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/aoneahsan-portfolio/
+
+Ahsan Mahmood develops NetCage and writes these pages with the team. His own site lists his live products, his npm packages and the services that he offers. Ahsan Mahmood Website
+Visit aoneahsan.com (opens in a new tab) aoneahsan.com documentation (opens in a new tab)
+
+## Where do you report a NetCage problem?
+
+On NetCage’s contact page, not on his site. His site is for hiring him, reading about the other products and downloading his CV.
+
+## How does an engagement run?
+
+A free call, a written scope, then dated work. Afterwards you own the repository and its full history. Nothing renews on its own when the thirty days of bug fixes end.
+
+## What does he work with?
+
+React and TypeScript for the web, Android apps and browser extensions, and Kotlin where an app has to be native, as this one does. He has shipped production software since January 2018.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# Installing CallVault and checking its APK
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/callvault/
+
+CallVault is an Android call recorder that you install from a signed APK, like NetCage. Its releases page gives a checksum file, and it needs Android 8.0 or up. CallVault Android app
+Visit CallVault (opens in a new tab) CallVault documentation (opens in a new tab)
+
+## How do you check the download?
+
+Compare the APK’s SHA-256 with the line in SHA256SUMS on the releases page. If the two differ, don’t install the file. The current release is marked as a prerelease for device testing.
+
+## What do paid plans change?
+
+Backup and nothing else. Recording and the library on the phone are the same on every plan. Free includes 2 GB of private cloud backup.
+
+## What can’t it promise?
+
+Both voices on every phone. Android and the phone’s maker decide which audio an app may record. Some countries need everyone’s consent before a call is recorded.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# Adding Google sign-in with Capacitor Auth Manager
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/
+
+Capacitor Auth Manager puts Google’s web, iOS and Android sign-in behind one function. NetCage’s website uses it, and its documentation starts at installation. Capacitor Auth Manager Developer package
+Visit Capacitor Auth Manager (opens in a new tab) Capacitor Auth Manager documentation (opens in a new tab)
+
+## What do you prepare?
+
+Google client ids: one for the web and one for iOS. Android uses the web id, and it needs your signing fingerprint registered as well.
+
+## What do you get back?
+
+A user and a credential, in the same shape on each platform. Your server or Firebase then checks the token. Only the profile is saved between visits.
+
+## What isn’t included?
+
+Any provider except Google. The others have pages marked as not yet available. Capacitor core 9 is required, even in an app that only runs on the web.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# How ClearHire’s employer check works
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/clearhire/
+
+ClearHire holds one career profile and makes as many resumes from it as you need. Its difference is a countersignature: a named company confirms a line of it. ClearHire Web app
+Visit ClearHire (opens in a new tab) ClearHire documentation (opens in a new tab)
+
+## What are the states of a claim?
+
+Not claimed, awaiting, countersigned, expired or declined. A company has seven days. An expired request can be sent again, and it counts as unconfirmed until someone answers.
+
+## What does a reader see?
+
+The job, and the confirmation beside it with the company’s name and the date. A line without one simply shows no confirmation.
+
+## What is private?
+
+Your job applications, which sit in a tracker only you see, and any history you haven’t published.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# How Eat This picks a food for a nutrient
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/eatthis/
+
+Eat This ranks 128 whole foods by what one normal serving gives you. Each number names its source, for example an entry in the USDA’s food database. Eat This Android app
+Visit Eat This (opens in a new tab) Eat This documentation (opens in a new tab)
+
+## Why by serving and not by 100 g?
+
+Because nobody eats 100 g of a dried herb. A food has to give at least 5% of a day’s need in one serving, or it isn’t listed for that nutrient.
+
+## How do you ask?
+
+In one of four ways: what’s good right now, what you need, how you’re feeling, or a search by name. English and local names both work.
+
+## When does it send you to a doctor?
+
+When the feeling could be more than a missing food. It gives food information and doesn’t diagnose, so take that line seriously when it appears.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# What Empora needs on a WooCommerce shop
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/empora/
+
+Empora needs WordPress 6.6, WooCommerce 8.0 and PHP 8.1, or newer. It adds one menu to your admin, where each of its 82 modules has its own on-off switch. Empora WordPress plugin
+Visit Empora (opens in a new tab) Empora documentation (opens in a new tab)
+
+## Which modules should you start with?
+
+Only what the shop already misses. Eight are free, so you can try the menu before paying. A module that’s off adds no code to the pages your customers see.
+
+## What leaves the shop?
+
+Your licence, your account and the update check go to Empora. Orders, customers and products don’t.
+
+## Where do you get it?
+
+From empora.aoneahsan.com. The plugin isn’t listed on WordPress.org yet, so be wary of a copy offered anywhere else, as you would with an APK.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# How HabitForge scores each habit
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/habitforge/
+
+HabitForge shows each habit as a rope that thickens with check-ins. A strength score out of 100 sits behind it, and the site publishes how it is worked out too. HabitForge Web app
+Visit HabitForge (opens in a new tab) HabitForge documentation (opens in a new tab)
+
+## What goes into the score?
+
+Three parts: the current streak, the average over your active habits and today’s share of what you planned. A fortnight of effort on one habit won’t hide the ones you dropped.
+
+## What if a habit won’t stick?
+
+Write down its cue, routine and reward, then rate five things about it. HabitForge points at the weakest of them, which is usually easier to change than your willpower.
+
+## Can you keep it to yourself?
+
+Yes. Friends and challenges are optional, and you can hide yourself from the leaderboard.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# The records LabFlow keeps for a laboratory
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/labflow/
+
+LabFlow keeps separate records for patients, orders, specimens, tests, results and reports, so a laboratory can trace each result back to the person it is for. LabFlow Web app
+Visit LabFlow (opens in a new tab) LabFlow documentation (opens in a new tab)
+
+## Why six records and not one?
+
+Because the real work isn’t one-to-one. An order can need several tubes, and a tube can serve several tests. Merging any two of them would make a common situation impossible to enter.
+
+## Who can release a result?
+
+Someone other than the person who entered it. Roles include technician, quality officer, pathologist, receptionist and billing clerk, and each sees the work that belongs to them.
+
+## What else is included?
+
+Billing, stock and quality control. It’s laboratory software for staff, so a patient looking for their own result should ask the laboratory.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# What LifeWell records, and what it leaves out
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/lifewell/
+
+LifeWell is a private record of family, friends, memories and plans, for adults. It runs in any current browser and on Android phones, from Android 9 upwards. LifeWell Web app
+Visit LifeWell (opens in a new tab) LifeWell documentation (opens in a new tab)
+
+## Where do you begin?
+
+With yourself, then one person. Add what they told you and what they like, and attach a photo to the day it belongs to. The family tree fills in as you add relatives.
+
+## Which parts are optional?
+
+Everything around the people: health, mind, life stages and the everyday. They stay out of the way until you open them.
+
+## What isn’t it?
+
+It isn’t a medical service, and there’s no iPhone app. The Free plan doesn’t expire. Pro and Family are paid plans for people who need more than it includes.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# The scan, dry run and receipt in linux-cleanup
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/linux-cleanup/
+
+linux-cleanup works in three steps: read the candidates, walk through the run, then choose. The desktop app won’t start a real run until it has shown a dry one. linux-cleanup Desktop app and command line
+Visit linux-cleanup (opens in a new tab) linux-cleanup documentation (opens in a new tab)
+
+## What is safe to remove?
+
+Things the system can make again, such as image previews and package caches. Each path has its own rule, and the preview shows it.
+
+## What if you remove the wrong thing?
+
+There’s no undo, no Trash and no backup. The receipt tells you what went, which helps you fetch it again but doesn’t bring it back.
+
+## Which systems does it support?
+
+The desktop app is for x86_64 Linux, as an AppImage or a .deb. The command line needs Node for npx.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# Reading a macleanup section before running it
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/macleanup/
+
+macleanup is a free Bash script and a Mac app with the same 28 sections. Each section says what it touches, whether it deletes for good, and how to rebuild it. macleanup Desktop app and command line
+Visit macleanup (opens in a new tab) macleanup documentation (opens in a new tab)
+
+## How do you list the sections?
+
+npx macleanup --list. Then pick one by number: --only 3 --dry-run previews the package caches and shows how each would be downloaded again.
+
+## Which sections need care?
+
+Those that delete directly. The tool asks before them by default. Data left by apps you removed deserves a slow read, because the tool can’t know what you meant to keep.
+
+## What does the Mac app add?
+
+A window. It runs the same script, so the result and the limits don’t change.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# How Native Update delivers a release to phones
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/native-update/
+
+Native Update sends signed update files to apps that are already installed, in stages. The private key stays with the developer and the app holds a public half. Native Update Developer service
+Visit Native Update (opens in a new tab) Native Update documentation (opens in a new tab)
+
+## What are the steps of a release?
+
+Build, sign, roll out, watch and widen. Each can be done from the dashboard or the command line, and a rollout usually starts at a few per cent of devices.
+
+## What can’t it change?
+
+Native code. A new permission, a new library or a new screen in Kotlin needs a full build. That’s why NetCage’s releases are still APK files, listed on the releases page with their checksums.
+
+## Which kits are there?
+
+A Capacitor plugin, a Flutter SDK, a React Native SDK and a Kotlin one for native Android. You can use the hosted service, or run your own server to the documented HTTP contract.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# The three chapters of a PregnancyPal record
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/pregnancypal/
+
+PregnancyPal has a chapter for before, one for during and one for after a pregnancy. They share one history, so the details you wrote early on are still there. PregnancyPal Web app
+Visit PregnancyPal (opens in a new tab) PregnancyPal documentation (opens in a new tab)
+
+## What do you enter first?
+
+Your dates. The week is worked out from them. Visits, medication and the questions you want to ask can be added as they come up.
+
+## What does a partner get?
+
+A read-only view of the parts you turned on. Turning one off again removes it from their view.
+
+## What are its limits?
+
+Fertile days are an estimate, and nothing in it is a diagnosis. If a reading worries you, call your clinic and don’t wait for an app.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# Set up a Rent Party game, online or in one room
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/rentparty/
+
+Rent Party runs in a browser and on Android. One person can start a game without an account, and the bank, the rent and the deeds are worked out for everyone. Rent Party Web app
+Visit Rent Party (opens in a new tab) Rent Party documentation (opens in a new tab)
+
+## What do you choose first?
+
+How you’ll play. Pass-and-play uses one phone, CPU characters fill empty seats, and an online room gives you a code to share. An online game needs Google sign-in, and the room sets how long a turn may take.
+
+## Which rules does it follow?
+
+The classic property-trading ones, applied for you: auctions, rent, building on a full colour set, mortgages and bankruptcy. House rules are chosen before the start.
+
+## Where does it stop?
+
+A paused online seat is kept for 14 days, not forever. The Free plan covers whole games; Pro and Family only raise limits, such as how many online games run at once.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# What SlackVault can copy from a workspace
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/slackvault/
+
+SlackVault copies public channels, private channels, direct and group messages, if you approve the read scope for each. Your data goes into your own Firebase. SlackVault Slack archive
+Visit SlackVault (opens in a new tab) SlackVault documentation (opens in a new tab)
+
+## What do you need to start?
+
+A Slack workspace where you can add an app, a Firebase project, and Chrome, Edge or Brave for the extension. Setup is four steps, and the last is the first sync.
+
+## What can’t it recover?
+
+Messages your Slack plan no longer returns. It copies what Slack still gives out, so it works best when you start before the history is gone.
+
+## How do you get the data out?
+
+Export a channel or the whole archive as JSON, CSV, HTML or Markdown. An official Slack export can be imported too.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# Sending a list of texts with SMS App
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/smsapp/
+
+SMS App has two halves. A web dashboard is where you write the message and check the list; an Android phone that you register sends each text with its own SIM. SMS App Android app
+Visit SMS App (opens in a new tab) SMS App documentation (opens in a new tab)
+
+## What do you need?
+
+A phone with Android 8.0 or newer, the app’s signed APK, and a SIM that can send texts. The dashboard works in any current browser. There’s no iPhone app.
+
+## Which numbers are accepted?
+
+Pakistani mobile numbers from 030 to 036. The app lists the ones it refused and gives a reason for each, so you can correct them before sending.
+
+## What is stored?
+
+Send logs with the last four digits of each number. Messages you receive aren’t read or kept. Text only people who expect to hear from you.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# What Strata Storage does and doesn’t store
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/strata-storage/
+
+Strata Storage gives web and Capacitor apps the same set() and get() for every place a value can live. Its docs cover version 4, with a guide to each option. Strata Storage Developer package
 Visit Strata Storage (opens in a new tab) Strata Storage documentation (opens in a new tab)
+
+## Which place should a value go in?
+
+A preference fits localStorage or Preferences. A secret belongs in the Keychain or Android’s encrypted preferences. The guide for each adapter says where it runs.
+
+## What’s switched off at first?
+
+Encryption, compression, expiry, queries and events between tabs. You turn on the ones you need.
+
+## What won’t it do?
+
+Carry a value to another device, or prove one platform from another. A read that works in a browser says nothing about the same read on a phone, so test both.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# Lessons and live sessions on Tilawah
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/tilawah/
+
+Tilawah has recorded lessons in Tajweed, the rules of recitation, and Tafseer, the meaning of the text. It is free, and designed for phones before desktops. Tilawah Web app
+Visit Tilawah (opens in a new tab)
+
+## How does a live session work?
+
+Choose a teacher and a time, shown in your own timezone. The session is one learner and one teacher, on Google Meet, so you need that as well.
+
+## How is progress kept?
+
+Lesson by lesson, with quizzes, certificates on completion and a streak for regular days.
+
+## Can a family use it?
+
+Yes. Children have profiles that a parent manages. The live lesson needs a connection, so if you use NetCage on that phone, leave the browser and Meet uncaged.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# What a Trizlink link can carry
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/trizlink/
+
+A Trizlink link has its own ending, destination, password, expiry date and QR code. The destination can be edited any time without changing the link you sent. Trizlink Web app
+Visit Trizlink (opens in a new tab) Trizlink documentation (opens in a new tab)
+
+## How do you make one?
+
+Paste an address and see what the short link will look like. Claiming it takes one Google sign-in. A link can also split visitors between two pages.
+
+## How should you read the numbers?
+
+As an estimate. Automatic visits, prefetching and blockers all change the count, on Trizlink as on any shortener. Compare your links with each other and don’t treat a count as people.
+
+## What isn’t ready?
+
+Publishing social posts. Drafts can be written and kept, and the publishing part is switched off.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# Using Video Controls Plus in a desktop browser
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/video-controls-plus/
+
+Video Controls Plus adds playback tools to standard web video in Chrome, Edge and Firefox, with extra ones for YouTube, Netflix and LinkedIn, and shortcut keys. Video Controls Plus Browser extension
+Visit Video Controls Plus (opens in a new tab) Video Controls Plus documentation (opens in a new tab)
+
+## Which keys matter first?
+
+The square brackets: [ slows a video down and ] speeds it up. There are more than 40 shortcuts, including one that saves the current frame as a picture.
+
+## What doesn’t it do?
+
+Boost protected audio. Some services protect their sound, and the extension can’t raise it there. A loop, a boost and saved notes need a connected account.
+
+## Where do bookmarks go?
+
+While you’re signed out, they stay in that browser. Connect an account and your notes can stay with your videos on it.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# What Waylock plans to do, and what isn’t ready
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/waylock/
+
+Waylock is being tested by its own team. It orders the stops of a delivery round or a trip on Android, and it hands the finished list over to Google Maps. Waylock Android app
+Visit Waylock (opens in a new tab) Waylock documentation (opens in a new tab)
+
+## Which controls are planned?
+
+A lock that holds a stop in its position, and rules for first, last and before. A trip planner that finds a stop within a distance range is planned too.
+
+## What is still unproven?
+
+The stop lock, which its site says still needs proof on a device. The same page keeps a clear line between a plan and a promise.
+
+## Can you try it?
+
+Not yet. There’s no public install, and we’d rather say so here than send you to look for one.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# Running windowsweep for the first time
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/windowsweep/
+
+windowsweep is a clean-up tool for Windows 10 and 11, run through npx or as a desktop app. It has 33 sections, numbered 0 to 32, and a scan that only measures. windowsweep Desktop app and command line
+Visit windowsweep (opens in a new tab) windowsweep documentation (opens in a new tab)
+
+## What should the first command be?
+
+npx windowsweep --scan. It measures every place it knows and removes nothing. Read the list, then do a dry run of the section you care about.
+
+## Why does Windows warn about the installer?
+
+It isn’t signed with a paid code-signing certificate, so SmartScreen doesn’t recognise it. Each release has a SHA-256 checksum you can compare, in the way NetCage’s APK does.
+
+## What does it keep?
+
+Caches you used recently, documents, credentials and browser profiles. Files in Downloads are never swept with the caches; you select them yourself.
+Checked on its own site, 22 December 2026 .
+
+---
+
+# Finding the right tool in ZTools, and its limits
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/ztools/
+
+ZTools lists its tools by the job they do, in 20 categories. You can use it in a browser, as an Android app or through its extension in the Chrome Web Store. ZTools Web app
+Visit ZTools (opens in a new tab) ZTools documentation (opens in a new tab)
+
+## How do you find one tool among 500?
+
+Type the job, not the name of a program. “Numbers to words” or “resize image” is enough. Results show what each tool takes in and gives back.
+
+## Which tools use a server?
+
+Those that need one, such as background removal, which deletes the photo right after. The page of each tool says whether it runs on your device.
+
+## What should you be careful with?
+
+Rule-of-thumb calculators, which say that’s what they are. Test card numbers are for developers and can’t buy anything.
+Checked on its own site, 22 December 2026 .
 
 ---
 
