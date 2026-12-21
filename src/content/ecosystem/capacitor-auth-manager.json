@@ -1,0 +1,18 @@
+{
+  "title": "Adding Google sign-in with Capacitor Auth Manager",
+  "intro": "Capacitor Auth Manager puts Google’s web, iOS and Android sign-in behind one function. NetCage’s website uses it, and its documentation starts at installation.",
+  "sections": [
+    {
+      "heading": "What do you prepare?",
+      "body": "Google client ids: one for the web and one for iOS. Android uses the web id, and it needs your signing fingerprint registered as well."
+    },
+    {
+      "heading": "What do you get back?",
+      "body": "A user and a credential, in the same shape on each platform. Your server or Firebase then checks the token. Only the profile is saved between visits."
+    },
+    {
+      "heading": "What isn’t included?",
+      "body": "Any provider except Google. The others have pages marked as not yet available. Capacitor core 9 is required, even in an app that only runs on the web."
+    }
+  ]
+}

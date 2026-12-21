@@ -1,0 +1,18 @@
+{
+  "title": "Running windowsweep for the first time",
+  "intro": "windowsweep is a clean-up tool for Windows 10 and 11, run through npx or as a desktop app. It has 33 sections, numbered 0 to 32, and a scan that only measures.",
+  "sections": [
+    {
+      "heading": "What should the first command be?",
+      "body": "npx windowsweep --scan. It measures every place it knows and removes nothing. Read the list, then do a dry run of the section you care about."
+    },
+    {
+      "heading": "Why does Windows warn about the installer?",
+      "body": "It isn’t signed with a paid code-signing certificate, so SmartScreen doesn’t recognise it. Each release has a SHA-256 checksum you can compare, in the way NetCage’s APK does."
+    },
+    {
+      "heading": "What does it keep?",
+      "body": "Caches you used recently, documents, credentials and browser profiles. Files in Downloads are never swept with the caches; you select them yourself."
+    }
+  ]
+}

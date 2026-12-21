@@ -1,0 +1,18 @@
+{
+  "title": "AchatAI accounts, anonymous rooms and encryption",
+  "intro": "AchatAI offers personal chats, groups and communities with an account, and anonymous rooms without one. It runs in a web browser and on phones with Android too.",
+  "sections": [
+    {
+      "heading": "When do you need an account?",
+      "body": "For personal chats, groups and communities. You sign in with Google and choose a username. An anonymous room asks for a display name and gives you a link to pass on."
+    },
+    {
+      "heading": "What is encrypted?",
+      "body": "Personal chats, private groups and their files, from end to end. The site names those three, so don’t assume the same of a public community or a room."
+    },
+    {
+      "heading": "What does Free cover?",
+      "body": "Everyday messaging, with no end date. Paid plans raise the allowances."
+    }
+  ]
+}

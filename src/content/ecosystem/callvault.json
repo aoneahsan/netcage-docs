@@ -1,0 +1,18 @@
+{
+  "title": "Installing CallVault and checking its APK",
+  "intro": "CallVault is an Android call recorder that you install from a signed APK, like NetCage. Its releases page gives a checksum file, and it needs Android 8.0 or up.",
+  "sections": [
+    {
+      "heading": "How do you check the download?",
+      "body": "Compare the APK’s SHA-256 with the line in SHA256SUMS on the releases page. If the two differ, don’t install the file. The current release is marked as a prerelease for device testing."
+    },
+    {
+      "heading": "What do paid plans change?",
+      "body": "Backup and nothing else. Recording and the library on the phone are the same on every plan. Free includes 2 GB of private cloud backup."
+    },
+    {
+      "heading": "What can’t it promise?",
+      "body": "Both voices on every phone. Android and the phone’s maker decide which audio an app may record. Some countries need everyone’s consent before a call is recorded."
+    }
+  ]
+}

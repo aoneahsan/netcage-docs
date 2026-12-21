@@ -1,0 +1,18 @@
+{
+  "title": "What a Trizlink link can carry",
+  "intro": "A Trizlink link has its own ending, destination, password, expiry date and QR code. The destination can be edited any time without changing the link you sent.",
+  "sections": [
+    {
+      "heading": "How do you make one?",
+      "body": "Paste an address and see what the short link will look like. Claiming it takes one Google sign-in. A link can also split visitors between two pages."
+    },
+    {
+      "heading": "How should you read the numbers?",
+      "body": "As an estimate. Automatic visits, prefetching and blockers all change the count, on Trizlink as on any shortener. Compare your links with each other and don’t treat a count as people."
+    },
+    {
+      "heading": "What isn’t ready?",
+      "body": "Publishing social posts. Drafts can be written and kept, and the publishing part is switched off."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "The records LabFlow keeps for a laboratory",
+  "intro": "LabFlow keeps separate records for patients, orders, specimens, tests, results and reports, so a laboratory can trace each result back to the person it is for.",
+  "sections": [
+    {
+      "heading": "Why six records and not one?",
+      "body": "Because the real work isn’t one-to-one. An order can need several tubes, and a tube can serve several tests. Merging any two of them would make a common situation impossible to enter."
+    },
+    {
+      "heading": "Who can release a result?",
+      "body": "Someone other than the person who entered it. Roles include technician, quality officer, pathologist, receptionist and billing clerk, and each sees the work that belongs to them."
+    },
+    {
+      "heading": "What else is included?",
+      "body": "Billing, stock and quality control. It’s laboratory software for staff, so a patient looking for their own result should ask the laboratory."
+    }
+  ]
+}

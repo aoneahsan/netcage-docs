@@ -19,6 +19,9 @@ export interface EcosystemProduct {
   readonly line: string;
 }
 
+/** The day each product's page was read against the product's own site. */
+export const PAGES_CHECKED_ON: string = roster.pagesCheckedOn;
+
 /** 🔴 A product never advertises itself: it is absent from the JSON and filtered again here. */
 const CURRENT_PRODUCT = 'netcage';
 

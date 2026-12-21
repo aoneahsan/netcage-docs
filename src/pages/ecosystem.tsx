@@ -1,5 +1,6 @@
 import type {ReactNode} from 'react';
 import Head from '@docusaurus/Head';
+import Link from '@docusaurus/Link';
 import {useHistory, useLocation} from '@docusaurus/router';
 import useIsBrowser from '@docusaurus/useIsBrowser';
 import Layout from '@theme/Layout';
@@ -33,8 +34,9 @@ const LIST = {
 function Links({product}: {readonly product: EcosystemProduct}): ReactNode {
   return (
     <span className={styles.links}>
+      <Link to={`/ecosystem/${product.id}/`} aria-label={`Details: ${product.name}`}>Details</Link>
       <OwnLink href={product.url}>Visit {product.visitName}</OwnLink>
-      {product.docsUrl === null ? null : <OwnLink href={product.docsUrl}>{product.name} documentation</OwnLink>}
+      {product.docsUrl === null ? null : <OwnLink href={product.docsUrl}>{product.visitName} documentation</OwnLink>}
     </span>
   );
 }

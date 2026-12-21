@@ -1,0 +1,11 @@
+/** `/ecosystem/<id>/`: a short docs article, with the product and its links in one row. */
+.page > * { max-width: 46rem; }
+.crumbs { margin-bottom: 1rem; font-size: .9rem; color: var(--ifm-color-emphasis-700); }
+.crumbs a { display: inline-flex; align-items: center; min-block-size: 44px; }
+.lead { font-size: 1.15rem; }
+.product { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; margin-block: 1.75rem 2.25rem; padding-block: 1.1rem; border-block: 2px solid var(--ifm-color-primary); }
+.product img { box-sizing: border-box; padding: 4px; object-fit: contain; background: #fff; border-radius: .4rem; }
+.product p { flex: 1 1 12rem; display: grid; margin: 0; }
+.product p span { font-size: .9rem; color: var(--ifm-color-emphasis-800); }
+.product a { display: inline-flex; align-items: center; min-block-size: 44px; white-space: normal; }
+.checked { margin-block: 2rem; font-size: .9rem; color: var(--ifm-color-emphasis-800); }

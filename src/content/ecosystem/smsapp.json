@@ -1,0 +1,18 @@
+{
+  "title": "Sending a list of texts with SMS App",
+  "intro": "SMS App has two halves. A web dashboard is where you write the message and check the list; an Android phone that you register sends each text with its own SIM.",
+  "sections": [
+    {
+      "heading": "What do you need?",
+      "body": "A phone with Android 8.0 or newer, the app’s signed APK, and a SIM that can send texts. The dashboard works in any current browser. There’s no iPhone app."
+    },
+    {
+      "heading": "Which numbers are accepted?",
+      "body": "Pakistani mobile numbers from 030 to 036. The app lists the ones it refused and gives a reason for each, so you can correct them before sending."
+    },
+    {
+      "heading": "What is stored?",
+      "body": "Send logs with the last four digits of each number. Messages you receive aren’t read or kept. Text only people who expect to hear from you."
+    }
+  ]
+}

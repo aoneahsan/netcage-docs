@@ -133,6 +133,12 @@
   outline-offset: 2px;
 }
 
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+}
+
 .all {
   margin-block-start: 1.25rem;
 }

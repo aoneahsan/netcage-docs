@@ -1,0 +1,18 @@
+{
+  "title": "What Waylock plans to do, and what isn’t ready",
+  "intro": "Waylock is being tested by its own team. It orders the stops of a delivery round or a trip on Android, and it hands the finished list over to Google Maps.",
+  "sections": [
+    {
+      "heading": "Which controls are planned?",
+      "body": "A lock that holds a stop in its position, and rules for first, last and before. A trip planner that finds a stop within a distance range is planned too."
+    },
+    {
+      "heading": "What is still unproven?",
+      "body": "The stop lock, which its site says still needs proof on a device. The same page keeps a clear line between a plan and a promise."
+    },
+    {
+      "heading": "Can you try it?",
+      "body": "Not yet. There’s no public install, and we’d rather say so here than send you to look for one."
+    }
+  ]
+}

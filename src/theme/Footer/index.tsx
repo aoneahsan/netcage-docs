@@ -12,7 +12,7 @@ export default function FooterWrapper(props: Props): ReactNode {
   const {pathname} = useLocation();
   return (
     <>
-      {pathname.startsWith('/ecosystem') ? null : <MoreFromZaions />}
+      {pathname.replace(/\/$/, '') === '/ecosystem' ? null : <MoreFromZaions />}
       <Footer {...props} />
     </>
   );

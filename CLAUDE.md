@@ -79,7 +79,8 @@ longer forwards, and a private path. A new page must be linked from two pages be
   with the date read; the table on `/plans-and-family/` and every page's offers come from it. Change both together.
 - **A release** changes the changelog, `CURRENT_VERSION` in `src/data/publisher.ts` and the first home-page question.
 - **"More from Zaions"** is `src/data/ecosystem.json`: names, links and order from the product roster, each line written
-  for this site only. The band sits above the footer of every page (`src/theme/Footer`); `/ecosystem/` lists them all.
+  for this site only. The band sits above the footer of every page (`src/theme/Footer`); `/ecosystem/` lists them all, and
+  `plugins/ecosystem-pages` builds `/ecosystem/<id>/` from `src/content/ecosystem/<id>.json`: words for this site only.
 - **Tag pages are off.** Front-matter `tags` stay for the site index; `plugins/removed-paths` forwards the old
   `/tags/…` addresses. Drop a page later → add its address to `removed-paths.json`.
 - **`last_update.date`** in front matter changes only when that page's words change.

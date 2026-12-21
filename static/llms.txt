@@ -58,6 +58,33 @@ foreground VPN service while a cage is active, so NetCage does not promise an ex
 - [Changelog](https://netcage-docs.aoneahsan.com/changelog/)
 - [For agents](https://netcage-docs.aoneahsan.com/for-agents/)
 
+## More from Zaions
+
+- [Rent Party](https://netcage-docs.aoneahsan.com/ecosystem/rentparty/): Players share one phone, face CPU characters or open an online room, and the game does the banking.
+- [LifeWell](https://netcage-docs.aoneahsan.com/ecosystem/lifewell/): Families can grow one tree across generations, with notes and photos kept beside the person and the day.
+- [Native Update](https://netcage-docs.aoneahsan.com/ecosystem/native-update/): Mobile teams can send a web-bundle fix, ask for a store review or prompt a store update; Flutter and React Native have SDKs.
+- [Ahsan Mahmood](https://netcage-docs.aoneahsan.com/ecosystem/aoneahsan-portfolio/): Clients anywhere can hire the developer of NetCage, and the job comes with its full repository and thirty days of bug fixes.
+- [LabFlow](https://netcage-docs.aoneahsan.com/ecosystem/labflow/): Lab staff carry patients, orders, samples and results through validation, from draft to released.
+- [Video Controls Plus](https://netcage-docs.aoneahsan.com/ecosystem/video-controls-plus/): Viewers who take notes get timestamps, screenshots and 40+ shortcuts on top of frame-step and speed control.
+- [ZTools](https://netcage-docs.aoneahsan.com/ecosystem/ztools/): Visitors with a small job find converters, encoders and a random picker here, on the web, Google Play and the Chrome Web Store.
+- [windowsweep](https://netcage-docs.aoneahsan.com/ecosystem/windowsweep/): Windows users choose personal files row by row; npx windowsweep or the desktop app names each path first.
+- [AchatAI](https://netcage-docs.aoneahsan.com/ecosystem/achat/): People who keep their phone number private can still be found on AchatAI, by username, invite link or QR code.
+- [ClearHire](https://netcage-docs.aoneahsan.com/ecosystem/clearhire/): Job seekers can ask a past employer to confirm the title and the dates, and the answer shows beside that line.
+- [HabitForge](https://netcage-docs.aoneahsan.com/ecosystem/habitforge/): Friends can join a challenge or a leaderboard, and leave it, while each habit shows as a rope on the web and Android.
+- [Empora](https://netcage-docs.aoneahsan.com/ecosystem/empora/): Shop owners on WooCommerce get their extra modules from a single plugin, and manage its licences from the web.
+- [Trizlink](https://netcage-docs.aoneahsan.com/ecosystem/trizlink/): Creators keep a link-in-bio page and short links whose destinations can change while the link stays the same.
+- [CallVault](https://netcage-docs.aoneahsan.com/ecosystem/callvault/): Android users who record calls get playback, search and notes in one library, and decide for themselves about cloud backup.
+- [PregnancyPal](https://netcage-docs.aoneahsan.com/ecosystem/pregnancypal/): Expectant parents on Plus or Family can take a one-page report to the doctor; week-by-week tracking covers nutrition and exercise.
+- [Tilawah](https://netcage-docs.aoneahsan.com/ecosystem/tilawah/): Students of recitation can book a live one-on-one session in their own timezone, or work through recorded Tajweed and Tafseer lessons.
+- [macleanup](https://netcage-docs.aoneahsan.com/ecosystem/macleanup/): Mac owners are asked before a section deletes files, by default, and a dry run only reports.
+- [linux-cleanup](https://netcage-docs.aoneahsan.com/ecosystem/linux-cleanup/): Terminal users run it with npx, everyone else takes the AppImage or .deb; scan and dry run never delete.
+- [Waylock](https://netcage-docs.aoneahsan.com/ecosystem/waylock/): Drivers with several stops will be able to hold one in place while the others are reordered; it is still in internal testing.
+- [Capacitor Auth Manager](https://netcage-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/): Capacitor developers write one Google sign-in call and reuse it on web, Android and iOS; version 4 enables Google only.
+- [Eat This](https://netcage-docs.aoneahsan.com/ecosystem/eatthis/): Shoppers after a nutrient see what one serving gives, which pick is cheap and when the question belongs with a doctor.
+- [SlackVault](https://netcage-docs.aoneahsan.com/ecosystem/slackvault/): Slack teams that lose old threads can sync them every 15 minutes, read-only, into Firebase storage of their own, at no cost.
+- [SMS App](https://netcage-docs.aoneahsan.com/ecosystem/smsapp/): Senders in Pakistan build a job from contacts, a CSV or typed numbers, and nothing goes out until they release it.
+- [Strata Storage](https://netcage-docs.aoneahsan.com/ecosystem/strata-storage/): App developers reach every storage layer, web or native, through one API with zero dependencies.
+
 ## Links
 
 - Product site: https://netcage.aoneahsan.com

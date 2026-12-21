@@ -1,5 +1,6 @@
 {
-  "vendoredOn": "2026-12-20",
+  "vendoredOn": "2026-12-22",
+  "pagesCheckedOn": "2026-12-22",
   "products": [
     {
       "id": "rentparty",
@@ -83,7 +84,7 @@
       "name": "windowsweep",
       "kind": "Desktop app and command line",
       "url": "https://windowsweep.aoneahsan.com",
-      "docsUrl": null,
+      "docsUrl": "https://windowsweep-docs.aoneahsan.com",
       "logo": "/img/ecosystem/windowsweep.svg",
       "visitName": "windowsweep",
       "mainOrder": 8,

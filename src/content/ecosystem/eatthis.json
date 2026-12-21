@@ -1,0 +1,18 @@
+{
+  "title": "How Eat This picks a food for a nutrient",
+  "intro": "Eat This ranks 128 whole foods by what one normal serving gives you. Each number names its source, for example an entry in the USDA’s food database.",
+  "sections": [
+    {
+      "heading": "Why by serving and not by 100 g?",
+      "body": "Because nobody eats 100 g of a dried herb. A food has to give at least 5% of a day’s need in one serving, or it isn’t listed for that nutrient."
+    },
+    {
+      "heading": "How do you ask?",
+      "body": "In one of four ways: what’s good right now, what you need, how you’re feeling, or a search by name. English and local names both work."
+    },
+    {
+      "heading": "When does it send you to a doctor?",
+      "body": "When the feeling could be more than a missing food. It gives food information and doesn’t diagnose, so take that line seriously when it appears."
+    }
+  ]
+}

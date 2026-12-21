@@ -1,0 +1,18 @@
+{
+  "title": "Working with Ahsan Mahmood, who develops NetCage",
+  "intro": "Ahsan Mahmood develops NetCage and writes these pages with the team. His own site lists his live products, his npm packages and the services that he offers.",
+  "sections": [
+    {
+      "heading": "Where do you report a NetCage problem?",
+      "body": "On NetCage’s contact page, not on his site. His site is for hiring him, reading about the other products and downloading his CV."
+    },
+    {
+      "heading": "How does an engagement run?",
+      "body": "A free call, a written scope, then dated work. Afterwards you own the repository and its full history. Nothing renews on its own when the thirty days of bug fixes end."
+    },
+    {
+      "heading": "What does he work with?",
+      "body": "React and TypeScript for the web, Android apps and browser extensions, and Kotlin where an app has to be native, as this one does. He has shipped production software since January 2018."
+    }
+  ]
+}

@@ -4,9 +4,9 @@
  "checklist": "1.0.0",
  "runs": {
   "docs-live": {
-   "verdict": "GATE SEO: FAIL (4 open, 0 waived, 0 not run, 10 waiting on consoles)",
-   "pages": 41,
-   "of": 41,
+   "verdict": "GATE SEO: FAIL (2 open, 0 waived, 0 not run, 10 waiting on consoles)",
+   "pages": 42,
+   "of": 42,
    "results": [
     {
      "id": "SEO-01",
@@ -95,218 +95,14 @@
     {
      "id": "SEO-15",
      "severity": "major",
-     "status": "fail",
-     "count": 20,
-     "evidence": [
-      {
-       "url": "https://netcage-docs.aoneahsan.com/apps/",
-       "measured": "21: Get NetCage | NetCage",
-       "expected": "30-60 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/feed/",
-       "measured": "22: Release feed | NetCage",
-       "expected": "30-60 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/sitemap/",
-       "measured": "17: Sitemap | NetCage",
-       "expected": "30-60 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/app-updates/",
-       "measured": "17: Updates | NetCage",
-       "expected": "30-60 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/cage-packs/",
-       "measured": "20: Cage Packs | NetCage",
-       "expected": "30-60 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/caging-apps/",
-       "measured": "21: Caging apps | NetCage",
-       "expected": "30-60 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/changelog/",
-       "measured": "19: Changelog | NetCage",
-       "expected": "30-60 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/compare/adguard-android/",
-       "measured": "29: Coming from AdGuard | NetCage",
-       "expected": "30-60 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/compare/afwall-plus/",
-       "measured": "29: Coming from AFWall+ | NetCage",
-       "expected": "30-60 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/compare/blokada/",
-       "measured": "29: Coming from Blokada | NetCage",
-       "expected": "30-60 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/compare/rethinkdns/",
-       "measured": "29: Coming from Rethink | NetCage",
-       "expected": "30-60 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/faq/",
-       "measured": "13: FAQ | NetCage",
-       "expected": "30-60 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/for-agents/",
-       "measured": "20: For agents | NetCage",
-       "expected": "30-60 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/how-it-works/",
-       "measured": "22: How it works | NetCage",
-       "expected": "30-60 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/install-and-setup/",
-       "measured": "27: Install and setup | NetCage",
-       "expected": "30-60 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/limitations/",
-       "measured": "21: Limitations | NetCage",
-       "expected": "30-60 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/privacy/",
-       "measured": "17: Privacy | NetCage",
-       "expected": "30-60 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/profiles/",
-       "measured": "18: Profiles | NetCage",
-       "expected": "30-60 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/two-step-sign-in/",
-       "measured": "26: Two-step sign-in | NetCage",
-       "expected": "30-60 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/white-label/verify-a-licence/",
-       "measured": "28: Checking a licence | NetCage",
-       "expected": "30-60 characters"
-      }
-     ]
+     "status": "pass",
+     "count": 0
     },
     {
      "id": "SEO-16",
      "severity": "major",
-     "status": "fail",
-     "count": 20,
-     "evidence": [
-      {
-       "url": "https://netcage-docs.aoneahsan.com/apps/",
-       "measured": "99: Where to get the NetCage Android app, its website and its documentation, with what each one is for.",
-       "expected": "140-160 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/feed/",
-       "measured": "54: Every NetCage release, newest first, with an RSS feed.",
-       "expected": "140-160 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/sitemap/",
-       "measured": "89: Every page on the NetCage documentation site, plus the machine-readable sitemap and feed.",
-       "expected": "140-160 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/account-and-sync/",
-       "measured": "108: Restore a NetCage setup, contact in-app support, understand what sign-in owns, and delete the cloud account.",
-       "expected": "140-160 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/app-updates/",
-       "measured": "138: NetCage comes as an APK, so no store updates it for you. How to install a new version over the old one, and why Android sometimes refuses.",
-       "expected": "140-160 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/cage-packs/",
-       "measured": "117: Publish, import, report, block and unblock shared NetCage profiles without exposing the publisher's account identity.",
-       "expected": "140-160 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/caging-apps/",
-       "measured": "175: The app list, search, filter chips, sort orders, bulk cage and release with undo, the detail view, per-app icons, hiding apps, and rules for apps that are no longer installed.",
-       "expected": "140-160 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/changelog/",
-       "measured": "54: What changed in each release of NetCage, latest first.",
-       "expected": "140-160 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/compare/glasswire/",
-       "measured": "133: GlassWire shows which app uses your data. NetCage cuts off the app you name. How to use the first to choose, then move to the second.",
-       "expected": "140-160 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/faq/",
-       "measured": "110: Answers about NetCage's local VPN, app eligibility, accounts, Cage Packs, battery, notifications and recovery.",
-       "expected": "140-160 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/how-it-works/",
-       "measured": "177: How NetCage routes selected apps into a local VpnService tunnel, reads the header fields needed for a refusal, and keeps an empty allow-list from taking the whole phone offline.",
-       "expected": "140-160 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/limitations/",
-       "measured": "169: What NetCage cannot do, and why — one VPN at a time, blocking by user ID, handoff to another app, cached content, DNS, transport rules, and the experimental root engine.",
-       "expected": "140-160 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/plans-and-family/",
-       "measured": "139: Free, Plus and Family side by side, with prices, backup versions, icons, Cage Packs and daily questions, and what happens when a plan ends.",
-       "expected": "140-160 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/privacy/",
-       "measured": "135: What the local firewall reads, what NetCage and its optional features send, which providers receive it, and how account deletion works.",
-       "expected": "140-160 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/settings-and-data/",
-       "measured": "122: Backing up and restoring your NetCage setup, reading the event log, appearance options, and the settings that do not sync.",
-       "expected": "140-160 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/white-label/delivered/",
-       "measured": "94: Everything a NetCage white-label licence delivers for the Android app, and what it leaves out.",
-       "expected": "140-160 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/white-label/faq/",
-       "measured": "133: Can you change a licensed NetCage copy, sell it as a VPN, or lose it if NetCage is bought out? Short answers, with who pays for what.",
-       "expected": "140-160 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/white-label/setup/",
-       "measured": "100: The order a licensed NetCage copy is set up in, from the licence email to the first published build.",
-       "expected": "140-160 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/white-label/updates-and-renewals/",
-       "measured": "114: What counts as an update to a licensed NetCage copy, how long included updates last, and how renewals extend them.",
-       "expected": "140-160 characters"
-      },
-      {
-       "url": "https://netcage-docs.aoneahsan.com/white-label/verify-a-licence/",
-       "measured": "129: How anyone can check a NetCage white-label licence by its key or by the domain a licensed copy runs on, and what the check shows.",
-       "expected": "140-160 characters"
-      }
-     ]
+     "status": "pass",
+     "count": 0
     },
     {
      "id": "SEO-17",
@@ -412,8 +208,8 @@
      "evidence": [
       {
        "url": "https://netcage-docs.aoneahsan.com/",
-       "measured": "performance 83",
-       "expected": "performance 90"
+       "measured": "performance 79, best-practices 73",
+       "expected": "performance 90, best-practices 95"
       }
      ]
     },
@@ -425,7 +221,7 @@
      "evidence": [
       {
        "url": "https://netcage-docs.aoneahsan.com/",
-       "measured": "TBT 663",
+       "measured": "TBT 904",
        "expected": "LCP 2.5 s, TBT 200 ms"
       }
      ]
@@ -554,8 +350,8 @@
   },
   "docs-build": {
    "verdict": "GATE SEO: NOT FINISHED (0 open, 0 waived, 6 not run, 10 waiting on consoles)",
-   "pages": 42,
-   "of": 42,
+   "pages": 66,
+   "of": 66,
    "results": [
     {
      "id": "SEO-01",

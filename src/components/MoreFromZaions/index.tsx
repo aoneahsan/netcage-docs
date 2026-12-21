@@ -51,7 +51,10 @@ export default function MoreFromZaions(): ReactNode {
               <div>
                 <p className={styles.name}>{product.name}</p>
                 <p>{product.line}</p>
-                <OwnLink href={product.url}>Visit {product.visitName}</OwnLink>
+                <p className={styles.links}>
+                  <OwnLink href={product.url}>Visit {product.visitName}</OwnLink>
+                  <Link to={`/ecosystem/${product.id}/`} aria-label={`Details: ${product.name}`}>Details</Link>
+                </p>
               </div>
             </li>
           ))}

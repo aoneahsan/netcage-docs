@@ -154,6 +154,8 @@ const config: Config = {
               if (routeOf(item.url) === '/apps') return {...item, lastmod: APPS_LASTMOD};
               // `/ecosystem` changes when its product list does.
               if (routeOf(item.url) === '/ecosystem') return {...item, lastmod: ecosystem.vendoredOn};
+              // A product's page changes when it is read against that product's site again.
+              if (routeOf(item.url).startsWith('/ecosystem/')) return {...item, lastmod: ecosystem.pagesCheckedOn};
               // `/about-developer` changes when its words or its dated history do.
               if (routeOf(item.url) === '/about-developer') return {...item, lastmod: ABOUT_PAGE.lastmod};
               return item;
@@ -174,6 +176,8 @@ const config: Config = {
     // Docusaurus does not generate here, since this site deliberately has no blog. It skips the
     // same files the docs plugin does, so /sitemap never lists a page that was not built.
     ['./plugins/site-index', {exclude: DOCS_EXCLUDE}],
+    // One page for each other Zaions product, from words written for these docs.
+    './plugins/ecosystem-pages',
     // Before security-meta, so the pages it writes get a policy too.
     './plugins/removed-paths',
     // The code highlighter loads with a page's first code block, not on every page.

@@ -4,6 +4,7 @@ import Layout from '@theme/Layout';
 import {usePluginData} from '@docusaurus/useGlobalData';
 import type {SiteIndex} from '../../plugins/site-index';
 import NewTabHint from '@site/src/components/NewTabHint';
+import {ECOSYSTEM_PRODUCTS} from '@site/src/data/ecosystem';
 import {externalLinkPolicy} from '@site/src/lib/linkPolicy';
 
 /**
@@ -49,6 +50,15 @@ export default function SitemapPage(): React.ReactElement {
           ))}
         </ul>
 
+        <h2>More from Zaions</h2>
+        <ul>
+          {ECOSYSTEM_PRODUCTS.map((product) => (
+            <li key={product.id}>
+              <Link to={`/ecosystem/${product.id}/`}>{product.name}</Link>
+            </li>
+          ))}
+        </ul>
+
         <h2>Elsewhere</h2>
         <ul>
           <li>
@@ -68,7 +78,7 @@ export default function SitemapPage(): React.ReactElement {
             <Link to="/feed">Release feed</Link>
           </li>
           <li>
-            <Link to="/ecosystem">More from Zaions</Link>
+            <Link to="/ecosystem">All products from Zaions</Link>
           </li>
           <li>
             <Link to="/about-developer">About the developer</Link>

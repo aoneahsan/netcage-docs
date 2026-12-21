@@ -1,0 +1,18 @@
+{
+  "title": "Set up a Rent Party game, online or in one room",
+  "intro": "Rent Party runs in a browser and on Android. One person can start a game without an account, and the bank, the rent and the deeds are worked out for everyone.",
+  "sections": [
+    {
+      "heading": "What do you choose first?",
+      "body": "How you’ll play. Pass-and-play uses one phone, CPU characters fill empty seats, and an online room gives you a code to share. An online game needs Google sign-in, and the room sets how long a turn may take."
+    },
+    {
+      "heading": "Which rules does it follow?",
+      "body": "The classic property-trading ones, applied for you: auctions, rent, building on a full colour set, mortgages and bankruptcy. House rules are chosen before the start."
+    },
+    {
+      "heading": "Where does it stop?",
+      "body": "A paused online seat is kept for 14 days, not forever. The Free plan covers whole games; Pro and Family only raise limits, such as how many online games run at once."
+    }
+  ]
+}

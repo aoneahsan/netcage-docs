@@ -1,0 +1,18 @@
+{
+  "title": "Finding the right tool in ZTools, and its limits",
+  "intro": "ZTools lists its tools by the job they do, in 20 categories. You can use it in a browser, as an Android app or through its extension in the Chrome Web Store.",
+  "sections": [
+    {
+      "heading": "How do you find one tool among 500?",
+      "body": "Type the job, not the name of a program. “Numbers to words” or “resize image” is enough. Results show what each tool takes in and gives back."
+    },
+    {
+      "heading": "Which tools use a server?",
+      "body": "Those that need one, such as background removal, which deletes the photo right after. The page of each tool says whether it runs on your device."
+    },
+    {
+      "heading": "What should you be careful with?",
+      "body": "Rule-of-thumb calculators, which say that’s what they are. Test card numbers are for developers and can’t buy anything."
+    }
+  ]
+}
