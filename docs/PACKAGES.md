@@ -18,6 +18,7 @@ published site (`docusaurus.config.ts` → docs `exclude`).
 | `strata-storage` | 4.0.1 | runtime | The only storage layer |
 | `@docusaurus/module-type-aliases`, `@docusaurus/types` | 3.10.2 | dev | Types for `@site/*`, `@theme/*` and the config |
 | `@types/react` | ^19.3.3 | dev | React types |
+| `@types/react-dom` | ^19.3.0 | dev | React DOM types, for `flushSync` in the navbar menu |
 | `typescript` | ~7.0.2 | dev | `yarn typecheck`; no typescript-eslint or Capacitor here, so the fleet's 6.0 pin does not apply |
 
 ## Notes

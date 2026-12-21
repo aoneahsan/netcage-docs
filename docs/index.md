@@ -6,7 +6,7 @@ sidebar_position: 1
 sidebar_label: Overview
 tags: [overview, android, firewall]
 last_update:
-  date: 2026-12-21
+  date: 2026-12-22
 ---
 
 <head>
@@ -17,6 +17,10 @@ last_update:
 
 NetCage is a per-app firewall for Android that refuses the Wi-Fi and mobile connections of the apps you choose, while
 the rest of the phone stays online. This site is its manual.
+
+**Get the app:** [download the signed APK](https://netcage.aoneahsan.com/download) for Android 8.0 or newer. No root, no
+account. [Plans and prices](https://netcage.aoneahsan.com/pricing) are on the website, and [Get NetCage](/apps) lists
+every place it's released.
 
 You have an app on your phone that shouldn't be online. These pages cover what happens after that thought: installing
 NetCage, taking the app off the network, keeping it off, and knowing when something can still get through.
@@ -32,10 +36,6 @@ Android switch, **Block connections without VPN**, would cut off every app you d
 
 Still deciding? [The NetCage website](https://netcage.aoneahsan.com) shows the app itself. If you already use another
 firewall, read [what you'd gain and lose by moving](./compare/index.md) first. Some people should stay where they are.
-
-**Get the app:** [download the signed APK](https://netcage.aoneahsan.com/download) for Android 8.0 or newer. No root, no
-account. [Plans and prices](https://netcage.aoneahsan.com/pricing) are on the website, and [Get NetCage](/apps) lists
-every place it's released.
 
 ## What your phone needs first
 
