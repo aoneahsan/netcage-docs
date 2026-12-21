@@ -118,8 +118,9 @@ Derived from the product site `netcage.aoneahsan.com` per the fleet `<sub>-docs.
 **enforce-HTTPS** on. `aoneahsan.github.io/netcage-docs/` answers **301** to the custom domain, so no
 duplicate copy is indexable.
 
-**Analytics are wired** (2026-09-05). Three destinations, matching the fleet standard: GA4 through the
-`gtag` preset option, and Amplitude + Clarity through `src/clientModules/telemetry.ts`. Every id arrives
+**Analytics are wired** (2026-09-05). Three destinations, matching the fleet standard: GA4,
+Amplitude and Clarity, all in `src/clientModules/telemetry.ts` and started by `afterQuietStart` (2026-12-22): at the first
+touch, key or scroll, or 8 seconds after load. The `gtag` preset option stays off. Every id arrives
 as a build-time `customField` from the build environment; a deploy build exports them with
 `gh variable get <NAME>` (repository variables, no workflow runs) — they are public identifiers by design, but this repo is public, so they still never
 sit in source. A missing id switches that

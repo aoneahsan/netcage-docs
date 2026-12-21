@@ -178,3 +178,9 @@
     transition-duration: 0.001ms !important;
   }
 }
+
+/* The footer too: every page ends with it, and none opens on it. */
+.theme-layout-footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 24rem;
+}

@@ -1,6 +1,7 @@
 import type * as Preset from '@docusaurus/preset-classic';
 import type {Config} from '@docusaurus/types';
 import {themes as prismThemes} from 'prism-react-renderer';
+import lazyHighlighter from './plugins/lazy-highlighter';
 import ecosystem from './src/data/ecosystem.json';
 import {APPS_LASTMOD, OTHER_PLATFORMS} from './src/data/platforms';
 import {ABOUT_PAGE} from './src/data/about';
@@ -50,10 +51,9 @@ const DOCS_EXCLUDE = [
  * there is no GitHub Actions workflow). They are public identifiers by design (readable in any page that loads
  * them), but a value in source is a value nobody can rotate without a commit.
  *
- * GA4 goes through Docusaurus's own `gtag` preset option below; Amplitude and Clarity have no
- * preset option, so they reach the browser as `customFields` read by `src/clientModules/telemetry.ts`.
+ * All three reach the browser as `customFields`, read by `src/clientModules/telemetry.ts`.
  */
-const gtag = process.env.GOOGLE_ANALYTICS_ID;
+const googleAnalyticsId = process.env.GOOGLE_ANALYTICS_ID ?? '';
 const amplitudeApiKey = process.env.AMPLITUDE_API_KEY ?? '';
 const clarityProjectId = process.env.CLARITY_PROJECT_ID ?? '';
 
@@ -160,13 +160,12 @@ const config: Config = {
             });
           },
         },
-        ...(gtag ? {gtag: {trackingID: gtag, anonymizeIP: true}} : {}),
       } satisfies Preset.Options,
     ],
   ],
 
   // Read by src/clientModules/telemetry.ts in the browser. Build-time values only.
-  customFields: {amplitudeApiKey, clarityProjectId},
+  customFields: {googleAnalyticsId, amplitudeApiKey, clarityProjectId},
 
   clientModules: ['./src/clientModules/telemetry.ts'],
 
@@ -177,6 +176,8 @@ const config: Config = {
     ['./plugins/site-index', {exclude: DOCS_EXCLUDE}],
     // Before security-meta, so the pages it writes get a policy too.
     './plugins/removed-paths',
+    // The code highlighter loads with a page's first code block, not on every page.
+    lazyHighlighter,
     // GitHub Pages sends no headers of our choosing, so each built page carries its own
     // Content-Security-Policy <meta>, with its inline scripts hashed after the build.
     './plugins/security-meta',
@@ -363,7 +364,6 @@ const config: Config = {
     prism: {
       theme: prismThemes.github,
       darkTheme: prismThemes.dracula,
-      additionalLanguages: ['kotlin', 'bash', 'json'],
     },
   } satisfies Preset.ThemeConfig,
 };

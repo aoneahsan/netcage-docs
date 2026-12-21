@@ -2,7 +2,10 @@
  * The band wears the page's opposite appearance in NetCage's own teal. It sets its own text and link
  * colours in both appearances: inheriting the page's would put dark ink on the dark band.
  */
+/* Laid out when it comes near the screen: it sits at the very end of long pages. */
 .band {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 30rem;
   --band-bg: #204e4c;
   --band-ink: #e6f5f1;
   --band-link: #bcebe8;
