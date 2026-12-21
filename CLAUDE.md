@@ -206,3 +206,9 @@ landed on 2026-11-06 (all rights reserved), and the analytics wiring on 2026-09-
 | Covered subtree | `netcage-docs/` repo root |
 | Method | Already inside cap; the superseded 10-day cadence line replaced by this row, its verification prose kept inline. No content moved |
 | Fleet record | the workspace context-budget tracker (see the `netcage-root` umbrella guide) |
+
+## Owner-typed exceptions
+
+| Date | His words (verbatim) | Thing | Exception |
+| --- | --- | --- | --- |
+| 2026-12-21 | "DEPLOY EACH AS YOU FINISH IT AS BEST AS POSSIBLE, I APPROVE" | The long home pages (site and docs home, 3,000+ words) written in the SEO + AEO programme on 21 December 2026 (projects-finalization-record#4, `seo-aeo-fix/home-content-brief.md`) | GATE 4 (owner sign-off before publishing new reader-facing words) is waived for these home pages: each deploys as it is finished. Approved words elsewhere stay as they are. |

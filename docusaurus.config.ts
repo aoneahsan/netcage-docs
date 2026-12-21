@@ -247,6 +247,11 @@ const config: Config = {
       attributes: {type: 'application/ld+json'},
       innerHTML: JSON.stringify(publisherGraph(PRODUCT_DESCRIPTION)),
     },
+    // The release feed, so a reader pointed at any page can find it (the `site-index` plugin writes it).
+    {
+      tagName: 'link',
+      attributes: {rel: 'alternate', type: 'application/rss+xml', title: 'NetCage releases', href: '/feed.xml'},
+    },
   ],
 
   themeConfig: {
@@ -267,13 +272,17 @@ const config: Config = {
       // (product audit F-SEC-005).
       {name: 'referrer', content: 'strict-origin-when-cross-origin'},
       {property: 'og:type', content: 'website'},
-      {property: 'og:site_name', content: 'NetCage documentation'},
+      // The facts file's site name for a docs site (`seo/project.seo.json`), so answer engines join it to NetCage.
+      {property: 'og:site_name', content: 'NetCage Docs'},
     ],
     navbar: {
       title: 'NetCage',
       logo: {
         alt: 'NetCage',
         src: 'img/logo.svg',
+        // The navbar draws it at 32 px; the size stops the bar shifting while the file loads.
+        width: 32,
+        height: 32,
       },
       items: [
         {type: 'docSidebar', sidebarId: 'docsSidebar', position: 'left', label: 'Docs'},

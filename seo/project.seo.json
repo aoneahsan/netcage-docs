@@ -1,0 +1,189 @@
+{
+  "id": "netcage",
+  "name": "NetCage",
+  "alternateNames": ["Net Cage"],
+  "kind": "product",
+  "tagline": "Keep your phone online. Close one app’s gate.",
+  "definition": "NetCage is a per-app firewall for Android that refuses the Wi-Fi and mobile connections of the apps you choose, while the rest of the phone stays online.",
+  "description": "NetCage is a per-app firewall for Android 8.0 and newer: cut chosen apps off Wi-Fi and mobile data, keep the rest online. No root. A signed APK.",
+  "primaryKeyword": "per-app firewall for Android",
+  "secondaryKeywords": [
+    "block internet for one app on Android",
+    "Android firewall without root",
+    "block an app on mobile data but not Wi-Fi",
+    "Android app internet blocker with schedules"
+  ],
+  "audience": "Android phone owners who want one chosen app kept off the internet while the rest of the phone stays online, without rooting the phone.",
+  "category": "UtilitiesApplication",
+  "platforms": ["Android 8.0 and later", "Web browser (account and plan)"],
+  "pages": {
+    "pricing": "/pricing",
+    "download": "/download",
+    "features": "/features",
+    "ecosystem": "/ecosystem",
+    "changelog": "/feed",
+    "compare": "/compare",
+    "faq": "/#faq-title",
+    "privacy": "/privacy",
+    "terms": "/terms"
+  },
+  "pricing": [
+    {
+      "name": "Free",
+      "price": 0,
+      "currency": "USD",
+      "unit": null,
+      "includes": "The whole firewall on the phone, plus 30 backup versions, 30 custom icons, 30 published Cage Packs and 10 Ask NetCage questions a day"
+    },
+    {
+      "name": "Plus",
+      "price": 9.99,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "One person: 365 backup versions, 300 custom icons, unlimited published Cage Packs and 40 Ask NetCage questions a day"
+    },
+    {
+      "name": "Plus",
+      "price": 99.9,
+      "currency": "USD",
+      "unit": "year",
+      "includes": "One person: 365 backup versions, 300 custom icons, unlimited published Cage Packs and 40 Ask NetCage questions a day"
+    },
+    {
+      "name": "Family",
+      "price": 8.99,
+      "currency": "USD",
+      "unit": "seat per month, 3 to 5 people",
+      "includes": "Each person: 500 backup versions, 500 custom icons, unlimited published Cage Packs and 50 Ask NetCage questions a day"
+    },
+    {
+      "name": "Family",
+      "price": 89.9,
+      "currency": "USD",
+      "unit": "seat per year, 3 to 5 people",
+      "includes": "Each person: 500 backup versions, 500 custom icons, unlimited published Cage Packs and 50 Ask NetCage questions a day"
+    }
+  ],
+  "releaseDate": "2026-11-17",
+  "version": "1.6.0",
+  "themeColor": "#204e4c",
+  "author": {
+    "name": "Ahsan Mahmood",
+    "url": "https://aoneahsan.com",
+    "sameAs": ["https://github.com/aoneahsan", "https://www.linkedin.com/in/aoneahsan"]
+  },
+  "publisher": {
+    "name": "Zaions",
+    "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png"
+  },
+  "images": {
+    "logo": "/icons/icon-512.png",
+    "og": "/og/netcage-og.png",
+    "screenshots": [
+      "/captures/app-list-1080.webp",
+      "/captures/network-choice-1080.webp",
+      "/captures/profiles-1080.webp",
+      "/captures/event-log-1080.webp",
+      "/captures/quick-settings-tile-1080.webp"
+    ]
+  },
+  "alternatives": [
+    {
+      "name": "NetGuard",
+      "comparePath": "/compare/netguard",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Rethink",
+      "comparePath": "/compare/rethinkdns",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "AFWall+",
+      "comparePath": "/compare/afwall-plus",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "InviZible Pro",
+      "comparePath": "/compare/invizible-pro",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "TrackerControl",
+      "comparePath": "/compare/trackercontrol",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Blokada",
+      "comparePath": "/compare/blokada",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Karma Firewall",
+      "comparePath": "/compare/karma-firewall",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "GlassWire",
+      "comparePath": "/compare/glasswire",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "AdGuard for Android",
+      "comparePath": "/compare/adguard-android",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "PCAPdroid",
+      "comparePath": "/compare/pcapdroid",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Firewall No Root",
+      "comparePath": "/compare/firewall-no-root",
+      "factsCheckedOn": "2026-12-20"
+    }
+  ],
+  "facts": [
+    {
+      "label": "Price",
+      "value": "Free; Plus $9.99 a month; Family $8.99 a person a month",
+      "source": "/pricing",
+      "checkedOn": "2026-12-20"
+    },
+    {
+      "label": "Current version",
+      "value": "1.6.0, released 2026-12-07",
+      "source": "/feed",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "label": "Runs on",
+      "value": "Android 8.0 and newer, no root",
+      "source": "/",
+      "checkedOn": "2026-12-21"
+    }
+  ],
+  "related": [],
+  "retired": ["available on Google Play", "Get it on Google Play"],
+  "privatePaths": ["/admin", "/account", "/checkout"],
+  "locales": ["en"],
+  "socials": [],
+  "sites": {
+    "product": {
+      "origin": "https://netcage.aoneahsan.com",
+      "indexNowKey": "7e2afcac1345d8d4eb9187d2258d1f08",
+      "touchIcon": "/icons/icon-192.png",
+      "touchIconSize": "192x192"
+    },
+    "docs": {
+      "origin": "https://netcage-docs.aoneahsan.com",
+      "indexNowKey": "7e2afcac1345d8d4eb9187d2258d1f08",
+      "touchIcon": "/img/logo.png",
+      "ecosystem": "/ecosystem/",
+      "touchIconSize": "64x64"
+    }
+  },
+  "lastReviewed": "2026-12-21"
+}
