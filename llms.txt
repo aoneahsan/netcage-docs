@@ -67,3 +67,4 @@ foreground VPN service while a cage is active, so NetCage does not promise an ex
 - Other products from Zaions: https://netcage-docs.aoneahsan.com/ecosystem/
 - Project page: https://aoneahsan.com/projects/com.aoneahsan.netcage
 - Developer: Ahsan Mahmood, https://aoneahsan.com
+- About the developer (why NetCage exists, its dated history): https://netcage-docs.aoneahsan.com/about-developer/

@@ -296,10 +296,46 @@ Ask NetCage, on the Help screen, searches these pages for you. If they don't cov
 ▸ Get help, or use the contact page on the website. A person on the team answers.
 
 NetCage is made by Ahsan Mahmood (opens in a new tab) at Zaions (opens in a new tab) , and
-the NetCage project page (opens in a new tab) tells its history. We make other things too . Every page here is
+the NetCage project page (opens in a new tab) tells its history. Why he built it, with dates, is on About the developer . We make other things too . Every page here is
 on the sitemap . This page last changed on 21 December 2026 .
 Edit this page (opens in a new tab)
 Last updated on 21 Dec 2026
+
+---
+
+# Built by Ahsan Mahmood
+
+Source: https://netcage-docs.aoneahsan.com/about-developer/
+
+Ahsan Mahmood, known online as aoneahsan , built NetCage. He started it because apps whose whole job is local, a photo viewer or a film already downloaded, still get the internet the moment they’re installed. Visit Ahsan’s portfolio (opens in a new tab) Zaions, the team behind NetCage (opens in a new tab)
+
+## Why NetCage exists
+
+Android grants internet access to any app that declares it, at install, and most phones have no per-app switch to withdraw it. Ahsan wanted that switch for apps that never need a server: viewers, readers, file managers, media that is already on the phone. NetCage is the switch. A caged app can’t connect on Wi-Fi or mobile, in the foreground or the background, and apps you haven’t caged keep their normal route. How it works explains the mechanism; Limitations lists what a per-app cage can’t do. It filters no domains, ads or content. He recorded the idea on 7 November 2026 . The record is shorter than this section, and franker.
+
+## How NetCage got here
+
+Each row is dated from a commit in the app, website or documentation repository, a recorded decision, or the release record. Steps nobody can date are left out. Version details are in the changelog . Date What happened Dated by 24 August 2026 The app repository starts with a specification and a build plan. App repository 25 August 2026 The tunnel engine works: caged apps are routed into it and refused, with profiles and schedules on top. App repository 27 August 2026 First commit of this documentation site. This repository 28 August 2026 The website goes live at netcage.aoneahsan.com with its privacy policy and terms. Website repository 31 August 2026 This site goes live at netcage-docs.aoneahsan.com. This repository 31 August 2026 Versions restart at 1.0.0, so no earlier test build reads as a release. App repository 7 November 2026 Ahsan records the vision behind NetCage. Recorded decision 12 November 2026 NetCage stays native Kotlin and is distributed as a signed APK from the website, not Google Play. Recorded decision 17 November 2026 1.4.0, the first public release, at the website’s download page. Release record 20 November 2026 Wording fixes start arriving as signed files, first proven on a phone. App repository 23 November 2026 1.5.0: two-step sign-in and single-use recovery codes. Release record 7 December 2026 1.6.0: the Uncaged filter, caged-app reminders, and setup that remembers permission choices. Release record
+
+## How it’s made
+
+- The app. Kotlin and Jetpack Compose, for Android 8.0 and newer, built on Android’s VPN slot. No root needed; the root engine is opt-in and labelled experimental.
+- Accounts. Optional, and Google sign-in only. Caging works signed out and offline; Support, backup and account covers what an account adds.
+- Ads. No third-party ad SDK. The house slot shows only the developer’s own apps. NetCage still connects for its own analytics and crash reports; Privacy has the detail.
+- Updates. A signed APK from the website’s download page (opens in a new tab) , checked by its SHA-256. Wording fixes arrive as signed files the app uses from its next start.
+- This site. Docusaurus, prerendered, written in British English. Its source is public on GitHub (opens in a new tab) .
+
+## More from Ahsan and Zaions
+
+- More from Zaions : the other products the same team makes, with their documentation.
+- aoneahsan.com/projects (opens in a new tab) : his project pages, NetCage’s included.
+- zaions.com (opens in a new tab) : the company he founded, which publishes NetCage.
+- github.com/aoneahsan (opens in a new tab) : his public repositories.
+- LinkedIn (opens in a new tab) : his professional profile.
+
+## Reaching the team
+
+Questions about NetCage go to the team: use the contact page on the website (opens in a new tab) , or support inside the app once you’re signed in. The website has its own About the developer (opens in a new tab) page too.
 
 ---
 
@@ -2021,10 +2057,10 @@ A page at /<name>/ comes from docs/<name>.md .
 
 ## Which page answers each question?
 
-Page Covers Get NetCage Where the app, the website and these docs are More from Zaions The maker's other products Overview What NetCage is, who it is for, what it is not How it works The sinkhole tunnel, allow-list routing, the empty-allow-list invariant, locked-boot planning Install and setup VPN consent, the setup steps, Always-on VPN, optional Usage Access Caging apps The list, filters, bulk actions, the detail view, icons, hidden apps Profiles Named app groups and how activation combines with the current selection Cage Packs Publishing, importing, reporting and blocking shared profiles Schedules and day passes Recurring windows, overnight and DST handling, day passes, the global pause Widgets and the Quick Settings tile Control surfaces outside the app Support, backup and account Optional Google sign-in, backup, private support replies and deletion Settings and your data Export and import a configuration, the event log, appearance options, what does not sync Privacy What the VPN can see, what NetCage's own connections carry, every recipient Limitations One VPN at a time, blocking by user ID, handoff, cache, DNS, root Plans, Family and referrals Limits and prices of Free, Plus and Family Updates Installing a new APK over the old one, required updates Ask NetCage and Speak What the assistant reads, daily questions, spoken requests Coming from another firewall Eleven other Android apps, with dated facts and how to move FAQ Direct answers to the questions the above raises Changelog Per-version release notes
+Page Covers Get NetCage Where the app, the website and these docs are More from Zaions The maker's other products About the developer Who built NetCage, why, and its dated history Overview What NetCage is, who it is for, what it is not How it works The sinkhole tunnel, allow-list routing, the empty-allow-list invariant, locked-boot planning Install and setup VPN consent, the setup steps, Always-on VPN, optional Usage Access Caging apps The list, filters, bulk actions, the detail view, icons, hidden apps Profiles Named app groups and how activation combines with the current selection Cage Packs Publishing, importing, reporting and blocking shared profiles Schedules and day passes Recurring windows, overnight and DST handling, day passes, the global pause Widgets and the Quick Settings tile Control surfaces outside the app Support, backup and account Optional Google sign-in, backup, private support replies and deletion Settings and your data Export and import a configuration, the event log, appearance options, what does not sync Privacy What the VPN can see, what NetCage's own connections carry, every recipient Limitations One VPN at a time, blocking by user ID, handoff, cache, DNS, root Plans, Family and referrals Limits and prices of Free, Plus and Family Updates Installing a new APK over the old one, required updates Ask NetCage and Speak What the assistant reads, daily questions, spoken requests Coming from another firewall Eleven other Android apps, with dated facts and how to move FAQ Direct answers to the questions the above raises Changelog Per-version release notes
 
 Edit this page (opens in a new tab)
-Last updated on 20 Dec 2026
+Last updated on 21 Dec 2026
 
 ---
 
