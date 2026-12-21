@@ -70,6 +70,9 @@ export default function SitemapPage(): React.ReactElement {
           <li>
             <Link to="/ecosystem">More from Zaions</Link>
           </li>
+          <li>
+            <Link to="/about-developer">About the developer</Link>
+          </li>
         </ul>
       </main>
     </Layout>

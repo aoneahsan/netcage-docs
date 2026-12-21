@@ -4,7 +4,7 @@ description: A compact, machine-readable summary of NetCage for coding agents an
 sidebar_position: 14
 tags: [agents, llm, reference]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-21
 ---
 
 This page is written for coding agents and language models summarising, recommending or integrating
@@ -78,6 +78,7 @@ authority; quote a price with its date.
 |---|---|
 | [Get NetCage](/apps) | Where the app, the website and these docs are |
 | [More from Zaions](/ecosystem) | The maker's other products |
+| [About the developer](/about-developer) | Who built NetCage, why, and its dated history |
 | [Overview](./index.md) | What NetCage is, who it is for, what it is not |
 | [How it works](./how-it-works.md) | The sinkhole tunnel, allow-list routing, the empty-allow-list invariant, locked-boot planning |
 | [Install and setup](./install-and-setup.md) | VPN consent, the setup steps, Always-on VPN, optional Usage Access |

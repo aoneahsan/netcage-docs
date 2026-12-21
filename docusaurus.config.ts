@@ -3,6 +3,7 @@ import type {Config} from '@docusaurus/types';
 import {themes as prismThemes} from 'prism-react-renderer';
 import ecosystem from './src/data/ecosystem.json';
 import {APPS_LASTMOD, OTHER_PLATFORMS} from './src/data/platforms';
+import {ABOUT_PAGE} from './src/data/about';
 import {PROJECT_PAGE_URL, publisherGraph} from './src/data/publisher';
 
 /**
@@ -153,6 +154,8 @@ const config: Config = {
               if (routeOf(item.url) === '/apps') return {...item, lastmod: APPS_LASTMOD};
               // `/ecosystem` changes when its product list does.
               if (routeOf(item.url) === '/ecosystem') return {...item, lastmod: ecosystem.vendoredOn};
+              // `/about-developer` changes when its words or its dated history do.
+              if (routeOf(item.url) === '/about-developer') return {...item, lastmod: ABOUT_PAGE.lastmod};
               return item;
             });
           },
@@ -336,6 +339,7 @@ const config: Config = {
           title: 'More',
           items: [
             {label: 'More from Zaions', to: '/ecosystem/'},
+            {label: 'About the developer', to: '/about-developer/'},
             {label: 'The NetCage project page', href: PROJECT_PAGE_URL},
             {label: 'aoneahsan.com', href: 'https://aoneahsan.com'},
             {label: 'GitHub', href: 'https://github.com/aoneahsan/netcage-docs'},
@@ -353,7 +357,8 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Ahsan Mahmood.`,
+      // The credit names the team; the copyright belongs to the product (about-developer standard).
+      copyright: `NetCage — developed with love by the Zaions team · © ${new Date().getFullYear()} NetCage.`,
     },
     prism: {
       theme: prismThemes.github,
