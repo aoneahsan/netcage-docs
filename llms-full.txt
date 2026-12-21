@@ -418,11 +418,11 @@ support mailbox copies may remain until the developer deletes them manually.
 The firewall, local profiles, schedules, day passes, widgets, export, import, Cage Pack import and Cage
 Pack reporting continue to work. Backup, private support replies and Cage Pack publishing require sign-in.
 Edit this page (opens in a new tab)
-Last updated on 7 Dec 2026
+Last updated on 21 Dec 2026
 
 ---
 
-# Updates
+# Updating the NetCage APK, step by step
 
 Source: https://netcage-docs.aoneahsan.com/app-updates/
 
@@ -559,7 +559,7 @@ Last updated on 20 Dec 2026
 
 ---
 
-# Cage Packs
+# Cage Packs: share and import sets of apps
 
 Source: https://netcage-docs.aoneahsan.com/cage-packs/
 
@@ -626,11 +626,11 @@ blocking work signed out.
 Read the binding Cage Pack Terms (opens in a new tab) and the complete
 privacy explanation before publishing.
 Edit this page (opens in a new tab)
-Last updated on 9 Nov 2026
+Last updated on 21 Dec 2026
 
 ---
 
-# Caging apps
+# Caging apps: the list, rules and Undo
 
 Source: https://netcage-docs.aoneahsan.com/caging-apps/
 
@@ -754,11 +754,11 @@ Those rules are collected under Settings ▸ Data ▸ Rules for apps not on this
 opens a Rules for missing apps screen where each one can be Remove d. The row only appears
 when such rules exist.
 Edit this page (opens in a new tab)
-Last updated on 7 Nov 2026
+Last updated on 21 Dec 2026
 
 ---
 
-# Changelog
+# NetCage changelog, release by release
 
 Source: https://netcage-docs.aoneahsan.com/changelog/
 
@@ -886,7 +886,7 @@ correctly.
 The first working build: per-app caging over the sinkhole VpnService , profiles, schedules, day
 passes, the Quick Settings tile and home-screen widgets.
 Edit this page (opens in a new tab)
-Last updated on 7 Dec 2026
+Last updated on 21 Dec 2026
 
 ---
 
@@ -922,7 +922,7 @@ Last updated on 20 Dec 2026
 
 ---
 
-# Coming from AdGuard
+# Coming from AdGuard for Android
 
 Source: https://netcage-docs.aoneahsan.com/compare/adguard-android/
 
@@ -995,7 +995,7 @@ Last updated on 20 Dec 2026
 
 ---
 
-# Coming from AFWall+
+# Coming from AFWall+ to a no-root cage
 
 Source: https://netcage-docs.aoneahsan.com/compare/afwall-plus/
 
@@ -1070,7 +1070,7 @@ Last updated on 20 Dec 2026
 
 ---
 
-# Coming from Blokada
+# Coming from Blokada to NetCage
 
 Source: https://netcage-docs.aoneahsan.com/compare/blokada/
 
@@ -1584,7 +1584,7 @@ Last updated on 20 Dec 2026
 
 ---
 
-# Coming from Rethink
+# Coming from Rethink DNS + Firewall
 
 Source: https://netcage-docs.aoneahsan.com/compare/rethinkdns/
 
@@ -1913,7 +1913,7 @@ Visit Strata Storage (opens in a new tab) Strata Storage documentation (opens in
 
 ---
 
-# FAQ
+# NetCage FAQ: VPN, battery and accounts
 
 Source: https://netcage-docs.aoneahsan.com/faq/
 
@@ -1998,11 +1998,11 @@ Importing creates an editable profile and leaves it switched off. You can review
 
 Android requires the active VPN to run as a foreground service. If that service stops, selected apps regain their normal network route until you start the cage again, provided Android's Block connections without VPN setting remains off.
 Edit this page (opens in a new tab)
-Last updated on 9 Nov 2026
+Last updated on 21 Dec 2026
 
 ---
 
-# For agents
+# NetCage facts for AI agents
 
 Source: https://netcage-docs.aoneahsan.com/for-agents/
 
@@ -2064,7 +2064,7 @@ Last updated on 21 Dec 2026
 
 ---
 
-# How it works
+# How NetCage’s local VPN tunnel works
 
 Source: https://netcage-docs.aoneahsan.com/how-it-works/
 
@@ -2166,11 +2166,11 @@ Read Limitations before enabling it.
 Nothing above the engine layer knows which engine it got. The set of caged apps is computed the
 same way either way.
 Edit this page (opens in a new tab)
-Last updated on 5 Sept 2026
+Last updated on 21 Dec 2026
 
 ---
 
-# Install and setup
+# Install and set up NetCage
 
 Source: https://netcage-docs.aoneahsan.com/install-and-setup/
 
@@ -2309,11 +2309,11 @@ Always-on VPN, the cage is up before your apps get a chance to reach the network
 - Widgets and the Quick Settings tile — control it without opening the app.
 
 Edit this page (opens in a new tab)
-Last updated on 12 Nov 2026
+Last updated on 21 Dec 2026
 
 ---
 
-# Limitations
+# NetCage limitations, and the reasons
 
 Source: https://netcage-docs.aoneahsan.com/limitations/
 
@@ -2415,7 +2415,7 @@ If you do enable it, two things are worth knowing, and the app says both:
 or use Clean root rules . A reboot also clears them.
 
 Edit this page (opens in a new tab)
-Last updated on 5 Sept 2026
+Last updated on 21 Dec 2026
 
 ---
 
@@ -2476,7 +2476,7 @@ Last updated on 20 Dec 2026
 
 ---
 
-# Privacy
+# NetCage privacy: what leaves the phone
 
 Source: https://netcage-docs.aoneahsan.com/privacy/
 
@@ -2677,11 +2677,11 @@ account and its cloud records; a custom-icon storage failure preserves them and 
 failure. Your phone's cages stay unchanged. Clear the app's data or uninstall it to remove device-only
 records. Use the contact page for a question or complaint.
 Edit this page (opens in a new tab)
-Last updated on 22 Nov 2026
+Last updated on 21 Dec 2026
 
 ---
 
-# Profiles
+# Profiles: cage a group of apps at once
 
 Source: https://netcage-docs.aoneahsan.com/profiles/
 
@@ -2753,7 +2753,7 @@ Profiles keep a device-independent identity through export, import and optional 
 schedule refers to that identity rather than the profile name, so renaming a profile does not detach its
 schedule. See Support, backup and account .
 Edit this page (opens in a new tab)
-Last updated on 7 Nov 2026
+Last updated on 21 Dec 2026
 
 ---
 
@@ -2969,11 +2969,11 @@ deleted or already absent; a storage failure preserves the account and lets you 
 The version, links to the website and this documentation, the privacy policy and terms, a way to
 rate the app, and Other apps by developer .
 Edit this page (opens in a new tab)
-Last updated on 8 Nov 2026
+Last updated on 21 Dec 2026
 
 ---
 
-# Two-step sign-in
+# Two-step sign-in for a NetCage account
 
 Source: https://netcage-docs.aoneahsan.com/two-step-sign-in/
 
@@ -3024,7 +3024,7 @@ The setup key sits with Supabase Auth so it can check your codes. NetCage keeps 
 recovery codes and a log of when codes were tried or used. The privacy
 page lists every record and how long it stays.
 Edit this page (opens in a new tab)
-Last updated on 22 Nov 2026
+Last updated on 21 Dec 2026
 
 ---
 
@@ -3300,7 +3300,7 @@ Last updated on 20 Dec 2026
 
 ---
 
-# Checking a licence
+# Checking a NetCage white-label licence
 
 Source: https://netcage-docs.aoneahsan.com/white-label/verify-a-licence/
 
