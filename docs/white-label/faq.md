@@ -1,6 +1,6 @@
 ---
 title: White-label questions
-description: Can you change a licensed NetCage copy, sell it as a VPN, or lose it if NetCage is bought out? Short answers, with who pays for what.
+description: "Can you change a licensed NetCage copy, sell it as a VPN, or lose it if NetCage is bought out? Short answers to what buyers ask, with who pays for what."
 sidebar_position: 6
 tags: [white-label, faq]
 last_update:

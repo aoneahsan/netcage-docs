@@ -1,5 +1,6 @@
 ---
-title: Profiles
+title: "Profiles: cage a group of apps at once"
+sidebar_label: Profiles
 description: Group apps into a named set — work, travel, study — and cage the whole set in one action, either replacing your current selection or adding to it.
 sidebar_position: 5
 tags: [profiles, usage]

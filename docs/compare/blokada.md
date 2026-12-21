@@ -1,5 +1,5 @@
 ---
-title: "Coming from Blokada"
+title: "Coming from Blokada to NetCage"
 description: "Blokada removes ads and trackers on Android and iOS. NetCage has no ad lists and runs on Android only. What comes back if you replace one with the other."
 sidebar_label: "From Blokada"
 sidebar_position: 7

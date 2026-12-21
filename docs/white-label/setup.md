@@ -1,6 +1,6 @@
 ---
 title: Setting up a licensed copy
-description: The order a licensed NetCage copy is set up in, from the licence email to the first published build.
+description: "The order a licensed NetCage copy is set up in, from the licence email to the first published build, one step after another, with who does each of them."
 sidebar_position: 3
 tags: [white-label, setup]
 last_update:

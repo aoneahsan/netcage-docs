@@ -1,5 +1,6 @@
 ---
-title: Install and setup
+title: "Install and set up NetCage"
+sidebar_label: Install and setup
 description: First launch, the VPN consent, the Finish setup card, Always-on VPN, battery, notifications, optional Usage Access and why schedules need no timing permission.
 sidebar_position: 3
 tags: [setup, permissions, always-on-vpn]

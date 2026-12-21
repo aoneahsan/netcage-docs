@@ -1,6 +1,6 @@
 ---
 title: Updates and renewals
-description: What counts as an update to a licensed NetCage copy, how long included updates last, and how renewals extend them.
+description: "What counts as an update to a licensed NetCage copy, how long the included updates last, and how a renewal extends them, using the key from your licence."
 sidebar_position: 4
 tags: [white-label, updates, renewal]
 last_update:

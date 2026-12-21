@@ -1,5 +1,6 @@
 ---
-title: Two-step sign-in
+title: "Two-step sign-in for a NetCage account"
+sidebar_label: Two-step sign-in
 description: Add an authenticator code after Google sign-in, keep recovery codes, remember an Android device, read Recent sign-ins and get help when the codes are gone.
 sidebar_position: 8.1
 tags: [account, privacy]

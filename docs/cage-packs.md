@@ -1,6 +1,7 @@
 ---
-title: Cage Packs
-description: Publish, import, report, block and unblock shared NetCage profiles without exposing the publisher's account identity.
+title: "Cage Packs: share and import sets of apps"
+sidebar_label: Cage Packs
+description: "Publish, import, report and block shared NetCage profiles, called Cage Packs, without exposing the publisher’s account, and why a pack can become unavailable."
 sidebar_position: 6
 tags: [cage-packs, profiles, sharing, moderation]
 ---

@@ -1,6 +1,7 @@
 ---
-title: Caging apps
-description: The app list, search, filter chips, sort orders, bulk cage and release with undo, the detail view, per-app icons, hiding apps, and rules for apps that are no longer installed.
+title: "Caging apps: the list, rules and Undo"
+sidebar_label: Caging apps
+description: "The app list, search, filter chips and sort orders, bulk caging with Undo, per-app network rules, custom icons, hidden apps, and rules for apps you removed."
 sidebar_position: 4
 tags: [usage, app-list, icons]
 ---

@@ -1,6 +1,7 @@
 ---
-title: FAQ
-description: Answers about NetCage's local VPN, app eligibility, accounts, Cage Packs, battery, notifications and recovery.
+title: "NetCage FAQ: VPN, battery and accounts"
+sidebar_label: FAQ
+description: "Answers about NetCage’s local VPN, which apps it can list, accounts and plans, Cage Packs, battery use, the ongoing notification and getting the cage back."
 sidebar_position: 12
 tags: [faq, troubleshooting]
 ---

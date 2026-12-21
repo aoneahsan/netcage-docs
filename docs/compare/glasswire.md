@@ -1,6 +1,6 @@
 ---
 title: "Coming from GlassWire"
-description: "GlassWire shows which app uses your data. NetCage cuts off the app you name. How to use the first to choose, then move to the second."
+description: "GlassWire shows which app uses your data. NetCage cuts off the app you name. Use the first to find the app worth caging, then the second to take it offline."
 sidebar_label: "From GlassWire"
 sidebar_position: 9
 tags: [comparison]

@@ -1,6 +1,6 @@
 ---
 title: Plans, Family and referrals
-description: Free, Plus and Family side by side, with prices, backup versions, icons, Cage Packs and daily questions, and what happens when a plan ends.
+description: "Free, Plus and Family side by side, with prices, backup versions, icons, Cage Packs and daily questions, how Family seats work, and what happens as a plan ends."
 sidebar_position: 8.2
 tags: [plans, family, referrals]
 last_update:

@@ -1,5 +1,5 @@
 ---
-title: "Coming from AdGuard"
+title: "Coming from AdGuard for Android"
 description: "AdGuard filters ads inside apps; its free version covers browsers only. NetCage filters nothing and cuts a chosen app off. Who needs a licence and who doesn’t."
 sidebar_label: "From AdGuard"
 sidebar_position: 10

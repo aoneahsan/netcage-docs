@@ -1,6 +1,7 @@
 ---
-title: Privacy
-description: What the local firewall reads, what NetCage and its optional features send, which providers receive it, and how account deletion works.
+title: "NetCage privacy: what leaves the phone"
+sidebar_label: Privacy
+description: "What the local firewall reads, what NetCage and its optional features send, which providers receive it, how long it is kept, and how account deletion works."
 sidebar_position: 10
 tags: [privacy, data, telemetry]
 ---

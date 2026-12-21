@@ -1,6 +1,6 @@
 ---
 title: Settings and your data
-description: Backing up and restoring your NetCage setup, reading the event log, appearance options, and the settings that do not sync.
+description: "NetCage settings for cage behaviour and appearance, exporting and importing your setup, reading the event log, hidden apps, and the settings that do not sync."
 sidebar_position: 9
 tags: [settings, backup, export, import, event-log, appearance]
 ---

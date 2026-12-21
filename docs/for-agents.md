@@ -1,5 +1,6 @@
 ---
-title: For agents
+title: "NetCage facts for AI agents"
+sidebar_label: For agents
 description: A compact, machine-readable summary of NetCage for coding agents and LLMs — the canonical facts, the claims that are wrong, and where to find the raw Markdown.
 sidebar_position: 14
 tags: [agents, llm, reference]

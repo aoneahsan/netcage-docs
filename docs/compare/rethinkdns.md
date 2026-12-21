@@ -1,5 +1,5 @@
 ---
-title: "Coming from Rethink"
+title: "Coming from Rethink DNS + Firewall"
 description: "Rethink is a DNS resolver, firewall and WireGuard client in one app. NetCage replaces only the firewall. What happens to your DNS and tunnels if you switch."
 sidebar_label: "From Rethink"
 sidebar_position: 3

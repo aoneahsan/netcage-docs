@@ -1,6 +1,7 @@
 ---
-title: Limitations
-description: What NetCage cannot do, and why — one VPN at a time, blocking by user ID, handoff to another app, cached content, DNS, transport rules, and the experimental root engine.
+title: "NetCage limitations, and the reasons"
+sidebar_label: Limitations
+description: "What NetCage cannot do and why: one VPN at a time, blocking by Android user ID, handoffs to other apps, cached content, DNS, and the experimental root engine."
 sidebar_position: 11
 tags: [limitations, troubleshooting]
 ---

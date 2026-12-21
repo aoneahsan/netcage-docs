@@ -1,5 +1,5 @@
 ---
-title: "Coming from AFWall+"
+title: "Coming from AFWall+ to a no-root cage"
 description: "AFWall+ needs root and leaves the VPN slot free. NetCage needs no root and takes the slot. When each trade makes sense, and how to move off iptables."
 sidebar_label: "From AFWall+"
 sidebar_position: 4

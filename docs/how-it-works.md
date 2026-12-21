@@ -1,6 +1,7 @@
 ---
-title: How it works
-description: How NetCage routes selected apps into a local VpnService tunnel, reads the header fields needed for a refusal, and keeps an empty allow-list from taking the whole phone offline.
+title: "How NetCage’s local VPN tunnel works"
+sidebar_label: How it works
+description: "How NetCage routes chosen apps into a local VpnService tunnel, reads only the header fields a refusal needs, and won’t open a tunnel with an empty allow-list."
 sidebar_position: 2
 tags: [mechanism, vpnservice, architecture]
 ---

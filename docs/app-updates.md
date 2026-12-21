@@ -1,6 +1,7 @@
 ---
-title: Updates
-description: NetCage comes as an APK, so no store updates it for you. How to install a new version over the old one, and why Android sometimes refuses.
+title: "Updating the NetCage APK, step by step"
+sidebar_label: Updates
+description: "NetCage comes as an APK, so no store updates it for you. How to install a new version over the old one, why Android may refuse it, and what word files change."
 sidebar_position: 8.6
 tags: [updates, release]
 last_update:

@@ -23,8 +23,8 @@ export default function SitemapPage(): React.ReactElement {
 
   return (
     <Layout
-      title="Sitemap"
-      description="Every page on the NetCage documentation site, plus the machine-readable sitemap and feed."
+      title="Sitemap of the NetCage documentation"
+      description="Every page on the NetCage documentation site in one list, from setup and caging guides to privacy and the comparisons, plus the sitemap.xml and the feed."
     >
       <main className="container margin-vert--lg">
         <h1>Sitemap</h1>

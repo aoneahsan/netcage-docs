@@ -1,6 +1,6 @@
 ---
 title: What a licensed copy includes
-description: Everything a NetCage white-label licence delivers for the Android app, and what it leaves out.
+description: "Everything a NetCage white-label licence delivers for the Android app, and what it leaves out, set out item by item so you can check it before you buy one."
 sidebar_position: 2
 tags: [white-label, licence, android]
 last_update:

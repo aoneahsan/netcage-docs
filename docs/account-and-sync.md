@@ -1,6 +1,6 @@
 ---
 title: Support, backup and account
-description: Restore a NetCage setup, contact in-app support, understand what sign-in owns, and delete the cloud account.
+description: "Sign in to NetCage with Google, keep versioned backups, restore a setup and its custom icons, contact in-app support, and delete the cloud account."
 sidebar_position: 8
 tags: [account, backup, support, deletion]
 ---

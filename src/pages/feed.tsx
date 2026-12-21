@@ -14,7 +14,7 @@ export default function FeedPage(): React.ReactElement {
   const {releases, status} = usePluginData('site-index') as SiteIndex;
 
   return (
-    <Layout title="Release feed" description="Every NetCage release, newest first, with an RSS feed.">
+    <Layout title="NetCage release feed: every Android version" description="Every NetCage release, newest first, with its version, its date and the changes it brought to the Android app. Subscribe with the RSS feed to hear of the next.">
       <main className="container margin-vert--lg">
         <h1>Release feed</h1>
         <p>

@@ -21,6 +21,8 @@
     "download": "/download",
     "features": "/features",
     "ecosystem": "/ecosystem",
+    "about": "/about-developer",
+    "aboutDeveloper": "/about-developer",
     "changelog": "/feed",
     "compare": "/compare",
     "faq": "/#faq-title",

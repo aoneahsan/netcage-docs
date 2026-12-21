@@ -1,6 +1,7 @@
 ---
-title: Checking a licence
-description: How anyone can check a NetCage white-label licence by its key or by the domain a licensed copy runs on, and what the check shows.
+title: "Checking a NetCage white-label licence"
+sidebar_label: Checking a licence
+description: "How anyone can check a NetCage white-label licence by its key or by the domain a licensed copy runs on, and what the check shows about that licence."
 sidebar_position: 5
 tags: [white-label, verification]
 last_update:
