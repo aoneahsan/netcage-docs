@@ -4,7 +4,8 @@
  * version's dist/client/client/theme/SearchBar/SearchBar.jsx.
  *
  * What differs: "See all results" carries the query in history state, never in the URL; a chosen
- * result opens without `?_highlight=`; the container is masked in session recordings. The
+ * result opens without `?_highlight=`; the container is masked in session recordings; it reads in the
+ * page's own direction (custom.css, "right-to-left page"). The
  * templates, styles and worker are still the package's own.
  */
 import React, { useCallback, useEffect, useRef, useState, } from "react";
@@ -58,7 +59,7 @@ async function fetchOpenAskAI() {
 }
 export default function SearchBar({ handleSearchBarToggle, }) {
     const isBrowser = useIsBrowser();
-    const { siteConfig: { baseUrl }, i18n: { currentLocale }, } = useDocusaurusContext();
+    const { siteConfig: { baseUrl }, i18n: { currentLocale, localeConfigs }, } = useDocusaurusContext();
     // It returns undefined for non-docs pages
     const activePlugin = useActivePlugin();
     let versionUrl = baseUrl;
@@ -360,7 +361,7 @@ export default function SearchBar({ handleSearchBarToggle, }) {
             [styles.focused]: focused,
         })} hidden={hidden} 
     // Manually make the search bar be LTR even if in RTL
-    dir="ltr"
+    dir={localeConfigs[currentLocale].direction}
     // Masked in session recordings: the input and the suggestion list, which autocomplete
     // renders inside this element, both show what the reader typed.
     data-clarity-mask="true">

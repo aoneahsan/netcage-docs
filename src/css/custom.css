@@ -87,8 +87,16 @@
   vertical-align: top;
 }
 
+/* On a phone a wide table scrolls, so a column of sentences keeps the width of a few words. */
+@media (max-width: 640px) {
+  .markdown .tableWrapper :is(th, td) {
+    min-width: 7rem;
+  }
+}
+
 /* The theme keeps a button on one line, which a long name in another language can't fit on a small phone. */
 .button {
+  font-family: inherit; /* a <button> otherwise falls back to Arial, which draws Urdu in the wrong hand */
   white-space: normal;
 }
 
@@ -165,6 +173,7 @@
 
 .navbar__search-input {
   block-size: 44px;
+  font-family: inherit;
 }
 
 /* The theme gives the light and dark button a 32 px box, which left the 44 px button hanging below the bar's middle. */
@@ -295,6 +304,46 @@
   hyphens: auto;
   hyphenate-limit-chars: 14 5 5;
   overflow-wrap: break-word;
+}
+
+/* The menu gives a line 20px and clips what leaves it: too little for marks and tails in these scripts. */
+:root:is(:lang(zh-Hans), :lang(ja), :lang(hi), :lang(ar)) .menu__link {
+  line-height: 1.6;
+}
+
+/* Urdu hangs lower still. */
+:root:lang(ur) :is(.menu__link, .button) {
+  line-height: 2;
+}
+:root:lang(ur) .menu__link {
+  padding-block: 0.2rem;
+}
+
+/* The search box in a right-to-left page. The plugin turns its own box around for these pages, and the build's mirroring
+   turns it back, so its icon and its "ctrl K" keys met on one side. These rules are kept out of the mirroring. */
+/*! rtl:begin:ignore */
+html[dir='rtl'] .navbar .navbar__search :is([class*='searchHintContainer'], [class*='searchClearButton']) {
+  right: auto;
+  left: 0.625rem;
+}
+html[dir='rtl'] .navbar .navbar__search [class*='searchBarLoadingRing'] {
+  right: 0.625rem;
+  left: auto;
+}
+html[dir='rtl'] .navbar .navbar__search .navbar__search-input {
+  padding: 0 2.25rem 0 0.5rem;
+}
+html[dir='rtl'] .navbar__search [class*='dropdownMenu'] {
+  direction: rtl;
+}
+/*! rtl:end:ignore */
+
+/* A found line cut at its end must not grow a scrollbar where letters stand taller than Latin ones. */
+.navbar__search :is([class*='hitWrapper'], [class*='hitTitle'], [class*='hitPath']) {
+  overflow: hidden;
+}
+:root:lang(ur) {
+  --search-local-hit-height: 76px;
 }
 
 /* Code, addresses and commands read left to right in every language. */
