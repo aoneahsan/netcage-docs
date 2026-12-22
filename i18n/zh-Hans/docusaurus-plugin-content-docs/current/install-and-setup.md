@@ -68,7 +68,7 @@ Android 在[前台服务类型参考](https://developer.android.com/develop/back
 要让防火墙一直在，这是最值得设置的一项：它会在开机时、你的应用启动之前就开启防火墙。在中文系统里，路径是**设置 ▸ 网络和互联网 ▸ VPN ▸ NetCage 旁的 ⚙ ▸ 始终开启的 VPN**；英文系统里是：
 
 ```text
-Settings ▸ Network & internet ▸ VPN ▸ ⚙ next to NetCage ▸ Always-on VPN
+设置 ▸ 网络和互联网 ▸ VPN ▸ NetCage 旁的 ⚙ ▸ 始终开启的 VPN
 ```
 
 设置界面上有**打开 VPN 设置**按钮，可以直接带你过去。

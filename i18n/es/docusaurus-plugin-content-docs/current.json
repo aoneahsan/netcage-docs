@@ -1,0 +1,14 @@
+{
+  "version.label": {
+    "message": "Próxima",
+    "description": "Unused: these docs have one version"
+  },
+  "sidebar.docsSidebar.category.Coming from another firewall": {
+    "message": "Si vienes de otro firewall",
+    "description": "The sidebar section over the comparisons"
+  },
+  "sidebar.docsSidebar.category.White-label & licensing": {
+    "message": "Marca blanca y licencias",
+    "description": "The sidebar section over the licence pages"
+  }
+}

@@ -84,7 +84,7 @@ tags: [setup, permissions, always-on-vpn]
 هذه هي آلية الاستمرار التي تستحق الإعداد: تبدأ الحظر عند الإقلاع، قبل أن تعمل تطبيقاتك.
 
 ```text
-Settings ▸ Network & internet ▸ VPN ▸ ⚙ next to NetCage ▸ Always-on VPN
+الإعدادات ◂ الشبكة ◂ شبكة VPN ◂ ⚙ بجانب NetCage ◂ شبكة VPN دائمة التشغيل
 ```
 
 وبالعربية: **الإعدادات ◂ الشبكة والإنترنت ◂ شبكة VPN ◂ ⚙ بجانب NetCage ◂ شبكة VPN دائمة التشغيل**. وفي شاشة الإعداد زر **فتح إعدادات VPN**
