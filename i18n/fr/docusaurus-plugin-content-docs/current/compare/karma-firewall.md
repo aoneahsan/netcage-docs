@@ -30,7 +30,7 @@ Quelques minutes, car l’idée est la même et seule une liste change de place.
 
 1. Recopiez les applis choisies dans Karma Firewall.
 2. Installez NetCage, puis utilisez la recherche et touchez l’interrupteur de chacune. Les [filtres](../caging-apps.md#how-do-i-find-the-right-app) aident si vous bloquiez tout un genre d’applis, comme les jeux.
-3. Activez **Lancer au démarrage** sous Paramètres ▸ Comportement, pour que le blocage revienne après un redémarrage.
+3. Activez **Lancer au démarrage** sous Paramètres › Comportement, pour que le blocage revienne après un redémarrage.
 4. Quand tout marche comme vous voulez, choisissez **Enregistrer la sélection actuelle** dans Profils. Vous n’aurez pas à refaire la liste.
 
 ## Quelles pages parlent de ce qui s’ajoute ? {/* #which-pages-cover-the-extras */}

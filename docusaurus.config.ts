@@ -308,6 +308,7 @@ const config: Config = {
       // (product audit F-SEC-005).
       {name: 'referrer', content: 'strict-origin-when-cross-origin'},
       {property: 'og:type', content: 'website'},
+      {property: 'og:image:alt', content: `${say('site.name')}. ${say('apps.docs.text')}`},
       // The facts file's site name for a docs site (`seo/project.seo.json`), so answer engines join it to NetCage.
       {property: 'og:site_name', content: 'NetCage Docs'},
     ],

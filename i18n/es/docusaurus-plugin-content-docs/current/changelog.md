@@ -16,14 +16,14 @@ De la más reciente a la más antigua. La versión 1.6.0, versionCode 6, es la a
 
 ## 1.5.0 — 2026-11-23 {/* #150--2026-11-23 */}
 
-Activa el [inicio de sesión en dos pasos](./two-step-sign-in.md) en Ajustes ▸ Cuenta ▸ Seguridad: un código de autenticación después de iniciar sesión con Google, más códigos de
-recuperación que sirven una vez cada uno. Ajustes ▸ Acerca de ▸ Consigue NetCage muestra esta app, el sitio web y la documentación. Las correcciones de texto llegan ahora como archivos firmados
+Activa el [inicio de sesión en dos pasos](./two-step-sign-in.md) en Ajustes › Cuenta › Seguridad: un código de autenticación después de iniciar sesión con Google, más códigos de
+recuperación que sirven una vez cada uno. Ajustes › Acerca de › Consigue NetCage muestra esta app, el sitio web y la documentación. Las correcciones de texto llegan ahora como archivos firmados
 cuando abres NetCage y se aplican a partir del siguiente inicio; las funciones y los permisos nuevos siguen necesitando un APK nuevo.
 
 ## 1.4.0 — 2026-11-17 {/* #140 */}
 
 Cuenta muestra ahora tu plan, las versiones de tu copia de seguridad (puedes restaurar cualquiera) y los Cage Packs que publicaste (puedes eliminar cualquiera). Las invitaciones de Family se envían desde
-Ajustes ▸ Cuenta ▸ Family. Pregunta a NetCage responde a partir de la documentación en la pantalla Ayuda. NetCage te avisa cuando una versión nueva es obligatoria, y Actualizar abre la descarga del APK firmado en el sitio web de NetCage. El icono del lanzador dibuja ahora los barrotes de la jaula.
+Ajustes › Cuenta › Family. Pregunta a NetCage responde a partir de la documentación en la pantalla Ayuda. NetCage te avisa cuando una versión nueva es obligatoria, y Actualizar abre la descarga del APK firmado en el sitio web de NetCage. El icono del lanzador dibuja ahora los barrotes de la jaula.
 
 ## 1.3.0 {/* #130 */}
 
@@ -54,7 +54,7 @@ Con más detalle:
   importación crea un perfil inactivo en lugar de un corte en marcha.
 - Los fallos de sincronización nombran su propia causa. Un rechazo dice que es un rechazo y que reintentar no servirá, y un fallo se puede copiar como bloque de diagnóstico.
 - Una promoción de otra app del mismo desarrollador en las pantallas de lista y de detalle. Viene incluida en la app, así que no hace ninguna solicitud de red ni lee ningún identificador de publicidad.
-- Estadísticas de uso e informes de fallos activados desde la primera apertura, sin interruptor; avisos desactivados de entrada, con su propio interruptor en **Ajustes ▸ Privacidad**.
+- Estadísticas de uso e informes de fallos activados desde la primera apertura, sin interruptor; avisos desactivados de entrada, con su propio interruptor en **Ajustes › Privacidad**.
 
 El motor root sigue siendo opcional y con la etiqueta de experimental. Nunca ha funcionado en un equipo con root.
 

@@ -15,7 +15,7 @@ O NetCage lista os apps ativados e instalados que pedem a permissão `INTERNET` 
 O NetCage deixa de fora:
 
 - **O próprio NetCage.** Ele nunca aparece na lista e nunca pode ser bloqueado.
-- **Os apps do sistema**, a menos que você ligue **Configurações ▸ Comportamento ▸ Mostrar apps do sistema**.
+- **Os apps do sistema**, a menos que você ligue **Configurações › Comportamento › Mostrar apps do sistema**.
 - **Os apps desativados e arquivados.** Um app congelado por uma ferramenta de administração ou de desenvolvimento, ou que o Play arquivou automaticamente (o registro e os dados ficam, o APK não), não pode ser executado; por isso, não aparece como app que se possa bloquear.
 
 É por isso que o NetCage pede visibilidade completa dos pacotes. Uma consulta limitada aos apps com ícone deixaria de fora os pacotes de segundo plano que um firewall por aplicativo precisa deixar você escolher. O inventário completo do que está instalado fica neste celular; só os nomes dos pacotes em que você mexe podem sair dele, por um backup explícito ou pela publicação de um Cage Pack.
@@ -77,7 +77,7 @@ O mesmo vale para os números de **Dados usados**: a contagem do Android é por 
 
 ## Como escolho um ícone personalizado? {/* #how-do-i-choose-a-custom-app-icon */}
 
-**Configurações ▸ Aparência ▸ Ícones dos apps** escolhe entre:
+**Configurações › Aparência › Ícones dos apps** escolhe entre:
 
 - **Ícones dos apps instalados**: o ícone real do app.
 - **Genéricos por categoria**: um símbolo neutro por categoria, para uma lista mais calma.
@@ -90,7 +90,7 @@ Um ícone personalizado fica neste celular enquanto você está sem login. Se vo
 
 **Ocultar da lista** é para os apps em que você nunca mais quer pensar. O app some da lista; a regra dele não muda.
 
-Eles ficam em **Configurações ▸ Dados ▸ Apps ocultos (N)**, onde **Mostrar** traz um de volta. A linha só aparece quando há algo oculto.
+Eles ficam em **Configurações › Dados › Apps ocultos (N)**, onde **Mostrar** traz um de volta. A linha só aparece quando há algo oculto.
 
 ## O que acontece com a regra quando um app é desinstalado? {/* #what-happens-to-a-rule-when-an-app-is-uninstalled */}
 
@@ -98,4 +98,4 @@ A regra vai junto. O NetCage exclui a regra, tira o app dos seus perfis e horár
 
 Um backup feito em outro celular ainda pode trazer regras de apps que este não tem. O NetCage as mantém, porque o mesmo backup pode servir ao outro celular. Remova uma aqui, e ela também some do próximo backup.
 
-Essas regras ficam reunidas em **Configurações ▸ Dados ▸ Regras de apps ausentes (N)**, que abre uma tela **Regras de apps ausentes** onde cada uma tem o botão **Remover**. A linha só aparece quando existem regras assim.
+Essas regras ficam reunidas em **Configurações › Dados › Regras de apps ausentes (N)**, que abre uma tela **Regras de apps ausentes** onde cada uma tem o botão **Remover**. A linha só aparece quando existem regras assim.

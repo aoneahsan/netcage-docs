@@ -14,7 +14,7 @@ with NetCage. Everything here is stated once, plainly, so it can be quoted witho
 ## What is NetCage? {/* #what-is-netcage */}
 
 NetCage is a per-app firewall for Android. A user chooses from enabled, currently installed apps that can
-use the internet, including background and non-launcher packages, then refuses a selected app's
+use the internet, including background and non-launcher packages, then refuses a selected app’s
 connections on Wi-Fi or mobile with one switch.
 
 | Fact | Value |
@@ -34,7 +34,7 @@ connections on Wi-Fi or mobile with one switch.
 
 Android lets a `VpnService` route selected apps. NetCage builds an on-device tunnel, adds caged packages to
 its allow-list, and examines IP and transport headers in memory to address a TCP reset or ICMP
-port-unreachable response. Android routing is UID-based, so apps sharing a selected package's UID enter the
+port-unreachable response. Android routing is UID-based, so apps sharing a selected package’s UID enter the
 tunnel too. NetCage does not inspect payloads or hostnames, keep a traffic log, or forward caged traffic.
 Apps outside caged Android UIDs do not enter the tunnel. NetCage never establishes the tunnel unless at
 least one non-self package was added successfully, because Android treats an empty allow-list as the whole
@@ -67,7 +67,7 @@ authority; quote a price with its date.
 - `https://netcage-docs.aoneahsan.com/sitemap.xml` — every page on this site. [The sitemap page](/sitemap) is the same
   list with a line about each.
 - [The release feed](/feed) and `https://netcage-docs.aoneahsan.com/feed.xml` — every version, newest first.
-- This site is statically prerendered, so each page's complete text is in the HTML served at its
+- This site is statically prerendered, so each page’s complete text is in the HTML served at its
   URL. No JavaScript execution is needed to read it.
 - The Markdown source of every page on this site is public, in
   [github.com/aoneahsan/netcage-docs](https://github.com/aoneahsan/netcage-docs) under `docs/`.
@@ -78,7 +78,7 @@ authority; quote a price with its date.
 | Page | Covers |
 |---|---|
 | [Get NetCage](/apps) | Where the app, the website and these docs are |
-| [More from Zaions](/ecosystem) | The maker's other products |
+| [More from Zaions](/ecosystem) | The maker’s other products |
 | [About the developer](/about-developer) | Who built NetCage, why, and its dated history |
 | [Overview](./index.md) | What NetCage is, who it is for, what it is not |
 | [How it works](./how-it-works.md) | The sinkhole tunnel, allow-list routing, the empty-allow-list invariant, locked-boot planning |
@@ -90,7 +90,7 @@ authority; quote a price with its date.
 | [Widgets and the Quick Settings tile](./widgets-and-tile.md) | Control surfaces outside the app |
 | [Support, backup and account](./account-and-sync.md) | Optional Google sign-in, backup, private support replies and deletion |
 | [Settings and your data](./settings-and-data.md) | Export and import a configuration, the event log, appearance options, what does not sync |
-| [Privacy](./privacy.md) | What the VPN can see, what NetCage's own connections carry, every recipient |
+| [Privacy](./privacy.md) | What the VPN can see, what NetCage’s own connections carry, every recipient |
 | [Limitations](./limitations.md) | One VPN at a time, blocking by user ID, handoff, cache, DNS, root |
 | [Plans, Family and referrals](./plans-and-family.md) | Limits and prices of Free, Plus and Family |
 | [Updates](./app-updates.md) | Installing a new APK over the old one, required updates |

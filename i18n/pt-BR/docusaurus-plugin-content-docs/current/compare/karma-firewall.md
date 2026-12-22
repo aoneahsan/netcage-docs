@@ -30,7 +30,7 @@ Uns minutos, porque a ideia é a mesma e só uma lista muda de lugar.
 
 1. Copie os apps que você escolheu no Karma Firewall.
 2. Instale o NetCage, use a busca e toque na chave de cada um. Os [filtros](../caging-apps.md#how-do-i-find-the-right-app) ajudam se você bloqueava um tipo inteiro de app, como jogos.
-3. Ligue **Iniciar ao ligar o celular** em Configurações ▸ Comportamento, para o bloqueio voltar depois de reiniciar.
+3. Ligue **Iniciar ao ligar o celular** em Configurações › Comportamento, para o bloqueio voltar depois de reiniciar.
 4. Quando tudo estiver como você quer, escolha **Salvar seleção atual** em Perfis. Assim você não refaz a lista.
 
 ## Quais páginas tratam dos extras? {/* #which-pages-cover-the-extras */}

@@ -47,7 +47,7 @@ algún permiso útil. Solo enumera los pasos que siguen pendientes y ofrece:
 - **Todos los pasos**: abre la pantalla de configuración completa.
 - **Ahora no**: aparta la tarjeta. Recuerda qué pasos estaban pendientes cuando la cerraste.
 
-La pantalla completa está en **Ajustes ▸ Avanzado ▸ Configuración y permisos** y vuelve a leer cada permiso del sistema cada
+La pantalla completa está en **Ajustes › Avanzado › Configuración y permisos** y vuelve a leer cada permiso del sistema cada
 vez que la abres. Si cambias algo en los ajustes de Android y regresas, ves el estado real y no una respuesta guardada.
 
 ## ¿Qué pasos conviene completar? {/* #which-setup-steps-should-i-complete */}
@@ -91,7 +91,7 @@ Este es el mecanismo de permanencia que vale la pena configurar: inicia el corte
 abran tus apps.
 
 ```text
-Ajustes ▸ Red ▸ VPN ▸ ⚙ junto a NetCage ▸ VPN siempre activada
+Ajustes › Red › VPN › ⚙ junto a NetCage › VPN siempre activada
 ```
 
 La pantalla de configuración tiene un botón **Abrir ajustes de VPN** que te lleva ahí.
@@ -119,7 +119,7 @@ elegiste.
 
 ## ¿Cómo veo los totales de datos en el teléfono? {/* #how-do-i-show-on-device-data-totals */}
 
-**Ajustes ▸ Avanzado ▸ Permitir el acceso a los datos de uso para ver los totales.**
+**Ajustes › Avanzado › Permitir el acceso a los datos de uso para ver los totales.**
 
 Con esto aparecen las cifras de **Datos usados** de cada app en la vista de detalle y el orden “Datos usados (7 días)”. Se
 concede en los ajustes propios de Android, como permiso especial, así que la app no tiene un cuadro para pedirlo.
@@ -128,7 +128,7 @@ El corte nunca depende de ello. Si lo niegas, lo único que cambia es que no ves
 
 ## ¿Cómo hago que el corte empiece con el teléfono? {/* #how-do-i-start-the-cage-with-the-phone */}
 
-**Ajustes ▸ Comportamiento ▸ Inicio automático al encender** recupera el corte después de un reinicio. Junto con VPN siempre
+**Ajustes › Comportamiento › Inicio automático al encender** recupera el corte después de un reinicio. Junto con VPN siempre
 activada, el corte está en marcha antes de que tus apps tengan ocasión de llegar a la red.
 
 ## ¿Qué configuro después? {/* #what-should-i-set-up-next */}

@@ -35,7 +35,7 @@ Com a permissão de VPN concedida, um cartão **Concluir a configuração** apar
 - **Todas as etapas**: abre a tela completa de configuração.
 - **Agora não**: adia o cartão. Ele se lembra de quais etapas estavam abertas quando você o dispensou.
 
-A tela completa é **Configurações ▸ Avançado ▸ Configuração e permissões**, e ela relê cada permissão do sistema toda vez que você a abre. Mudar algo nas configurações do Android e voltar mostra, portanto, a situação real, e não uma resposta guardada.
+A tela completa é **Configurações › Avançado › Configuração e permissões**, e ela relê cada permissão do sistema toda vez que você a abre. Mudar algo nas configurações do Android e voltar mostra, portanto, a situação real, e não uma resposta guardada.
 
 ## Que etapas devo concluir? {/* #which-setup-steps-should-i-complete */}
 
@@ -68,7 +68,7 @@ O Android apresenta `systemExempted` e as condições dele na [referência de ti
 Este é o mecanismo de persistência que vale a pena configurar: ele liga o bloqueio na inicialização, antes de seus apps começarem.
 
 ```text
-Configurações ▸ Rede e internet ▸ VPN ▸ ⚙ ao lado do NetCage ▸ VPN sempre ativa
+Configurações › Rede e internet › VPN › ⚙ ao lado do NetCage › VPN sempre ativa
 ```
 
 A tela de configuração tem um botão **Abrir configurações de VPN** que leva você até lá.
@@ -89,7 +89,7 @@ Alguns minutos antes de um horário ou passe temporário mudar o bloqueio, um al
 
 ## Como mostro os totais de dados no aparelho? {/* #how-do-i-show-on-device-data-totals */}
 
-**Configurações ▸ Avançado ▸ Conceder Acesso ao uso para ver totais de dados.**
+**Configurações › Avançado › Conceder Acesso ao uso para ver totais de dados.**
 
 Isso libera os números de **Dados usados** de cada app na tela de detalhes e a ordenação “Dados usados (7 dias)”. A concessão é feita nas configurações do próprio Android, então não há janela dentro do app para ela.
 
@@ -97,7 +97,7 @@ O bloqueio nunca depende disso. Negar não muda nada, a não ser que os totais n
 
 ## Como inicio o bloqueio junto com o celular? {/* #how-do-i-start-the-cage-with-the-phone */}
 
-**Configurações ▸ Comportamento ▸ Iniciar ao ligar o celular** restaura o bloqueio depois de reiniciar. Com a VPN sempre ativa, o bloqueio está no ar antes que seus apps tenham chance de chegar à rede.
+**Configurações › Comportamento › Iniciar ao ligar o celular** restaura o bloqueio depois de reiniciar. Com a VPN sempre ativa, o bloqueio está no ar antes que seus apps tenham chance de chegar à rede.
 
 ## O que configuro em seguida? {/* #what-should-i-set-up-next */}
 

@@ -10,7 +10,7 @@ respuestas del soporte en la app y la publicación de Cage Packs. Para importar 
 
 ## ¿Cómo inicio sesión? {/* #how-do-i-sign-in */}
 
-Abre **Ajustes ▸ Cuenta** y elige **Continuar con Google**. Google proporciona el nombre y el correo electrónico para la autenticación; Supabase guarda el identificador de la
+Abre **Ajustes › Cuenta** y elige **Continuar con Google**. Google proporciona el nombre y el correo electrónico para la autenticación; Supabase guarda el identificador de la
 cuenta, la fila de contacto y la configuración por versiones.
 
 La cuenta guarda también el idioma que elegiste, desde la versión 1.7.0. Otro teléfono y el sitio web se abren en ese idioma, y los correos que te envía NetCage se escriben en él.
@@ -32,7 +32,7 @@ Los pases temporales en marcha y la pausa general no se incluyen en la copia. So
 
 ## ¿Cómo restauro una copia anterior? {/* #how-do-i-restore-an-earlier-backup */}
 
-Abre **Ajustes ▸ Cuenta ▸ Versiones de la copia de seguridad**. Cada versión muestra su hora y sus apps sin internet, perfiles y horarios, con la más reciente primero. **Restaurar** aplica
+Abre **Ajustes › Cuenta › Versiones de la copia de seguridad**. Cada versión muestra su hora y sus apps sin internet, perfiles y horarios, con la más reciente primero. **Restaurar** aplica
 esa versión en este teléfono. Tu plan decide cuántas versiones se guardan; la más antigua se va cuando una nueva pasaría del límite.
 
 ## ¿Cómo se restauran los iconos personalizados? {/* #how-are-custom-icons-restored */}
@@ -45,7 +45,7 @@ intentarlo.
 
 ## ¿Cómo contacto con el soporte en la app? {/* #how-do-i-contact-in-app-support */}
 
-Abre **Ajustes ▸ Acerca de ▸ Pedir ayuda**, inicia sesión, elige **Informar de un problema** o **Sugerir una función** y envía el mensaje. Iniciar sesión con Google le da un titular a la
+Abre **Ajustes › Acerca de › Pedir ayuda**, inicia sesión, elige **Informar de un problema** o **Sugerir una función** y envía el mensaje. Iniciar sesión con Google le da un titular a la
 solicitud y un lugar privado a la respuesta, que aparece en la misma pantalla.
 
 La solicitud guarda su mensaje y categoría, la versión de la app, la versión de Android y el modelo del teléfono. La notificación al desarrollador puede incluir datos acotados del último fallo
@@ -58,7 +58,7 @@ teléfono.
 
 ## ¿Cómo elimino la cuenta? {/* #how-do-i-delete-the-account */}
 
-Elige **Ajustes ▸ Cuenta ▸ Eliminar cuenta**, o usa la
+Elige **Ajustes › Cuenta › Eliminar cuenta**, o usa la
 [página pública de eliminación de cuentas](https://netcage.aoneahsan.com/delete-account).
 
 El servidor le pide primero al almacenamiento que elimine todos los iconos personalizados a los que hay referencia. Solo una respuesta 2xx, o un 404 que confirme que un objeto ya no existe,

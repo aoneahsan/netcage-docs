@@ -10,7 +10,7 @@ La connexion en deux étapes ajoute un code d’authentification après la conne
 
 ## Comment l’activer ? {/* #how-do-i-turn-it-on */}
 
-Ouvrez **Paramètres ▸ Compte ▸ Sécurité** dans l’appli, ou l’onglet Sécurité de votre compte sur le site, et choisissez **Ajouter un code**. Scannez le code QR avec une application d’authentification, ou saisissez-y la clé de configuration à la main, puis entrez le code à six chiffres qu’elle affiche pour terminer.
+Ouvrez **Paramètres › Compte › Sécurité** dans l’appli, ou l’onglet Sécurité de votre compte sur le site, et choisissez **Ajouter un code**. Scannez le code QR avec une application d’authentification, ou saisissez-y la clé de configuration à la main, puis entrez le code à six chiffres qu’elle affiche pour terminer.
 
 NetCage montre alors dix codes de secours. Vous ne les voyez qu’une fois. Copiez-les ou téléchargez-les, et gardez-les à un endroit accessible sans ce téléphone. Chacun sert une seule fois.
 

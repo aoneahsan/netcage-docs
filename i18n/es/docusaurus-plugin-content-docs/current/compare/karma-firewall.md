@@ -33,7 +33,7 @@ Unos minutos, porque la idea es la misma y solo se traslada una lista.
 1. Anota las apps que elegiste en Karma Firewall.
 2. Instala NetCage, usa el cuadro de búsqueda y toca el interruptor de cada una. Los
    [filtros](../caging-apps.md#how-do-i-find-the-right-app) ayudan si bloqueaste un tipo entero de apps, como los juegos.
-3. Activa **Inicio automático al encender** en Ajustes ▸ Comportamiento para que el corte vuelva después de un reinicio.
+3. Activa **Inicio automático al encender** en Ajustes › Comportamiento para que el corte vuelva después de un reinicio.
 4. Cuando funcione como quieres, elige **Guardar la selección actual** en Perfiles. No tendrás que volver a armar la lista.
 
 ## ¿Qué páginas cubren los extras? {/* #which-pages-cover-the-extras */}

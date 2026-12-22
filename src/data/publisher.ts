@@ -8,7 +8,7 @@ import {PLANS} from './plans';
  */
 export const SITE_URL = 'https://netcage-docs.aoneahsan.com';
 const APP = 'https://netcage.aoneahsan.com';
-const PERSON_ID = 'https://aoneahsan.com/#person';
+export const PERSON_ID = 'https://aoneahsan.com/#person';
 const ORGANIZATION_ID = 'https://zaions.com/#organization';
 const SOFTWARE_ID = `${APP}/#software`;
 

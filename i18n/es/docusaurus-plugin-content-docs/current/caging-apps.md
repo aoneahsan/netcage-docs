@@ -18,7 +18,7 @@ en la lista.
 NetCage deja fuera:
 
 - **NetCage.** Nunca aparece en la lista y no se le puede cortar internet.
-- **Las apps del sistema**, salvo que actives **Ajustes ▸ Comportamiento ▸ Mostrar apps del sistema**.
+- **Las apps del sistema**, salvo que actives **Ajustes › Comportamiento › Mostrar apps del sistema**.
 - **Las apps desactivadas y archivadas.** Una app congelada con una herramienta de administración del dispositivo o de
   desarrollo, o una que Play archivó automáticamente (quedan el registro y los datos, pero no el APK), no puede funcionar, así
   que no se ofrece para cortarle internet.
@@ -98,7 +98,7 @@ apps comparten uno, los totales las incluyen a todas. La vista de detalle lo dic
 
 ## ¿Cómo elijo un icono personalizado? {/* #how-do-i-choose-a-custom-app-icon */}
 
-**Ajustes ▸ Apariencia ▸ Iconos de las apps** permite elegir entre:
+**Ajustes › Apariencia › Iconos de las apps** permite elegir entre:
 
 - **Iconos de las apps instaladas**: el icono real de cada app.
 - **Genéricos por categoría**: un símbolo neutro por categoría, para una lista más tranquila.
@@ -120,7 +120,7 @@ intentarlo. Mira [Soporte, copia de seguridad y cuenta](./account-and-sync.md).
 **Ocultar de la lista** es para las apps en las que no quieres volver a pensar. La app desaparece de la lista; su regla no se
 toca.
 
-Están en **Ajustes ▸ Datos ▸ Apps ocultas (N)**, donde **Mostrar** recupera cada una. Esa fila solo aparece cuando hay algo
+Están en **Ajustes › Datos › Apps ocultas (N)**, donde **Mostrar** recupera cada una. Esa fila solo aparece cuando hay algo
 oculto.
 
 ## ¿Qué pasa con una regla cuando se desinstala la app? {/* #what-happens-to-a-rule-when-an-app-is-uninstalled */}
@@ -131,5 +131,5 @@ app no borra nada.
 Una copia de seguridad hecha en otro teléfono todavía puede traer reglas de apps que este no tiene. NetCage las conserva, porque
 esa misma copia puede servirle al otro teléfono. Si quitas una aquí, tampoco estará en la próxima copia.
 
-Esas reglas se reúnen en **Ajustes ▸ Datos ▸ Reglas de apps que no están en este dispositivo (N)**, que abre una pantalla
+Esas reglas se reúnen en **Ajustes › Datos › Reglas de apps que no están en este dispositivo (N)**, que abre una pantalla
 **Reglas de apps que faltan** donde cada una se puede **Quitar**. La fila solo aparece cuando existen reglas así.

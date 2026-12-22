@@ -1,6 +1,6 @@
 ---
 title: White-label & licensing
-description: How NetCage is licensed under another business's name, who runs the app afterwards, and how a licence differs from buying the source outright.
+description: How NetCage is licensed under another business’s name, who runs the app afterwards, and how a licence differs from buying the source outright.
 sidebar_position: 1
 tags: [white-label, licence, buyout]
 last_update:
@@ -8,7 +8,7 @@ last_update:
 ---
 
 A business can offer NetCage to its own customers under its own name. We build the Android app with that
-business's name, icon and colours, sign it, publish it and run the online services it signs in to. The
+business’s name, icon and colours, sign it, publish it and run the online services it signs in to. The
 business offers it; we keep its updates coming.
 
 Prices are not repeated in these docs. The [white-label pricing page](https://netcage.aoneahsan.com/white-label/pricing)
@@ -44,7 +44,7 @@ the buyer provides or funds an Apple developer account.
 A business that already has Android customers and a reason to hand them a per-app firewall: a phone repair shop, a
 company that sets up staff phones, a seller of handsets. NetCage has a narrow job and a licensed copy has the same one.
 It takes a chosen app off Wi-Fi, mobile data or both. If your customers expect an ad blocker, a content filter or a VPN
-service, this isn't the product to put your name on, and [Limitations](../limitations.md) shows why before you pay
+service, this isn’t the product to put your name on, and [Limitations](../limitations.md) shows why before you pay
 anything.
 
 ## Does a licensed copy replace NetCage on a phone? {/* #does-a-licensed-copy-replace-netcage-on-a-phone */}
@@ -55,7 +55,7 @@ other.
 
 ## Changes made only for you {/* #changes-made-only-for-you */}
 
-A licence covers NetCage as it ships. A change for one buyer's copy, or a product of the buyer's own, is
+A licence covers NetCage as it ships. A change for one buyer’s copy, or a product of the buyer’s own, is
 custom work, quoted before anything starts. Ask on the [custom work page](https://netcage.aoneahsan.com/white-label/custom-work).
 
 ## In this section {/* #in-this-section */}

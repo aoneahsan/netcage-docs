@@ -9,7 +9,7 @@ Le pare-feu fonctionne sans compte. La connexion avec Google sert aux fonctions 
 
 ## Comment me connecter ? {/* #how-do-i-sign-in */}
 
-Ouvrez **Paramètres ▸ Compte** et choisissez **Continuer avec Google**. Google fournit le nom et l’adresse e-mail pour l’authentification ; Supabase conserve l’identifiant du compte, la fiche de contact et la configuration par versions.
+Ouvrez **Paramètres › Compte** et choisissez **Continuer avec Google**. Google fournit le nom et l’adresse e-mail pour l’authentification ; Supabase conserve l’identifiant du compte, la fiche de contact et la configuration par versions.
 
 À partir de la version 1.7.0, le compte garde aussi la langue que vous avez choisie. Un autre téléphone et le site s’ouvrent dans cette langue, et les e-mails que NetCage vous envoie y sont écrits.
 
@@ -27,7 +27,7 @@ Les accès temporaires en cours et la pause générale ne sont pas sauvegardés.
 
 ## Comment rétablir une sauvegarde plus ancienne ? {/* #how-do-i-restore-an-earlier-backup */}
 
-Ouvrez **Paramètres ▸ Compte ▸ Versions de sauvegarde**. Chaque version montre son heure et ses applis bloquées, profils et horaires, la plus récente d’abord. **Restaurer** applique cette version sur ce téléphone. Votre forfait décide du nombre de versions gardées ; la plus ancienne disparaît quand une nouvelle dépasserait la limite.
+Ouvrez **Paramètres › Compte › Versions de sauvegarde**. Chaque version montre son heure et ses applis bloquées, profils et horaires, la plus récente d’abord. **Restaurer** applique cette version sur ce téléphone. Votre forfait décide du nombre de versions gardées ; la plus ancienne disparaît quand une nouvelle dépasserait la limite.
 
 ## Comment les icônes personnalisées sont-elles rétablies ? {/* #how-are-custom-icons-restored */}
 
@@ -37,7 +37,7 @@ La suppression d’une icône enregistrée ne fait rien à moitié. Si le stocka
 
 ## Comment écrire à l’assistance dans l’appli ? {/* #how-do-i-contact-in-app-support */}
 
-Ouvrez **Paramètres ▸ À propos ▸ Obtenir de l’aide**, connectez-vous, choisissez **Signaler un problème** ou **Proposer une fonction**, et envoyez le message. La connexion Google donne un propriétaire à la demande et un endroit privé où revenir à la réponse. Celle-ci apparaît sur le même écran.
+Ouvrez **Paramètres › À propos › Obtenir de l’aide**, connectez-vous, choisissez **Signaler un problème** ou **Proposer une fonction**, et envoyez le message. La connexion Google donne un propriétaire à la demande et un endroit privé où revenir à la réponse. Celle-ci apparaît sur le même écran.
 
 La demande enregistre son message et sa catégorie, la version de l’appli, la version d’Android et le modèle du téléphone. Quelques détails limités du dernier échec de synchronisation peuvent figurer dans l’avis envoyé au développeur. NetCage ne joint jamais les noms des applis bloquées.
 
@@ -47,7 +47,7 @@ Non. Vous pouvez en saisir un ou choisir **Utiliser le mien** pour ouvrir le sé
 
 ## Comment supprimer le compte ? {/* #how-do-i-delete-the-account */}
 
-Choisissez **Paramètres ▸ Compte ▸ Supprimer le compte**, ou passez par la [page publique de suppression du compte](https://netcage.aoneahsan.com/delete-account).
+Choisissez **Paramètres › Compte › Supprimer le compte**, ou passez par la [page publique de suppression du compte](https://netcage.aoneahsan.com/delete-account).
 
 Le serveur demande d’abord au stockage de supprimer chaque icône personnalisée référencée. Seule une réponse 2xx, ou une réponse 404 qui confirme qu’un objet est déjà absent, permet à la suppression de continuer. Toute autre réponse conserve l’identité, les références d’icônes et les autres lignes du compte, pour que vous puissiez réessayer.
 

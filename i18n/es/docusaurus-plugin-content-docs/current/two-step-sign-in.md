@@ -11,7 +11,7 @@ solicitudes de ayuda, los Cage Packs publicados y tu plan. El firewall de tu tel
 
 ## ¿Cómo lo activo? {/* #how-do-i-turn-it-on */}
 
-Abre **Ajustes ▸ Cuenta ▸ Seguridad** en la app, o la pestaña Seguridad de tu cuenta en el sitio web, y elige **Añadir un código**. Escanea el código QR con una app de
+Abre **Ajustes › Cuenta › Seguridad** en la app, o la pestaña Seguridad de tu cuenta en el sitio web, y elige **Añadir un código**. Escanea el código QR con una app de
 autenticación, o escribe en ella la clave de configuración a mano, y termina con el código de seis dígitos que muestra esa app.
 
 NetCage muestra entonces diez códigos de recuperación. Se ven una sola vez. Cópialos o descárgalos y guárdalos en un lugar al que puedas llegar sin este teléfono. Cada uno

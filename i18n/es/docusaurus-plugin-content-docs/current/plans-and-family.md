@@ -40,7 +40,7 @@ cortes; nadie del plan ve la configuración de otra persona.
 
 ## ¿Cómo invito a alguien a Family? {/* #how-do-i-invite-someone-to-family */}
 
-En el teléfono, abre **Ajustes ▸ Cuenta ▸ Family**, escribe su correo electrónico y toca **Enviar invitación**; en el sitio web, usa la pestaña Plan de tu cuenta. La persona
+En el teléfono, abre **Ajustes › Cuenta › Family**, escribe su correo electrónico y toca **Enviar invitación**; en el sitio web, usa la pestaña Plan de tu cuenta. La persona
 acepta con la sesión iniciada en esa dirección, y una invitación pendiente se puede cancelar desde el mismo lugar.
 
 ## ¿Puedo ganar Plus sin pagar? {/* #can-i-earn-plus-without-paying */}

@@ -34,7 +34,7 @@ A few minutes, because the idea is the same and only a list moves.
 1. Copy down the apps you picked in Karma Firewall.
 2. Install NetCage, then use the search box and tap the switch on each one. The
    [filter chips](../caging-apps.md#how-do-i-find-the-right-app) help if you blocked a whole kind of app, such as games.
-3. Turn on **Auto-start on boot** under Settings ▸ Behaviour so that the cage returns after a restart.
+3. Turn on **Auto-start on boot** under Settings › Behaviour so that the cage returns after a restart.
 4. When it works the way you want, choose **Save current selection** in Profiles. You won’t have to build the list again.
 
 ## Which pages cover the extras? {/* #which-pages-cover-the-extras */}

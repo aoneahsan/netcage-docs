@@ -18,7 +18,7 @@ Ne publiez ni haine, ni harcèlement, ni contenu sexuel ou violent, ni instructi
 
 ## Comment voir ou supprimer les packs que j’ai publiés ? {/* #how-do-i-see-or-delete-the-packs-i-published */}
 
-Ouvrez **Paramètres ▸ Compte ▸ Vos Cage Packs** : chaque pack montre ses applis, combien de fois il a été importé et son lien. **Supprimer** coupe son lien pour de bon, et personne ne peut plus l’importer. Les copies déjà importées, votre propre profil et les signalements éventuels sur le pack restent tels quels. Un pack examiné après un signalement ne peut pas être importé avant la fin de l’examen.
+Ouvrez **Paramètres › Compte › Vos Cage Packs** : chaque pack montre ses applis, combien de fois il a été importé et son lien. **Supprimer** coupe son lien pour de bon, et personne ne peut plus l’importer. Les copies déjà importées, votre propre profil et les signalements éventuels sur le pack restent tels quels. Un pack examiné après un signalement ne peut pas être importé avant la fin de l’examen.
 
 ## Comment importer un Cage Pack ? {/* #how-do-i-import-a-cage-pack */}
 
@@ -36,7 +36,7 @@ NetCage envoie le code du pack, le motif, les détails facultatifs et un jeton a
 
 Choisissez **Bloquer** dans l’aperçu de l’import. L’import est désactivé pour ce pack, et ce téléphone refuse les futurs packs qui portent le même identifiant d’éditeur opaque. L’identifiant reste sur ce téléphone ; le blocage n’envoie pas votre choix à l’éditeur.
 
-**Annuler** est proposé aussitôt. Plus tard, ouvrez **Paramètres ▸ Données ▸ Éditeurs bloqués** et choisissez **Débloquer**. Lever le blocage local ne fait pas revenir un pack que son auteur a retiré ou que la modération a rendu indisponible.
+**Annuler** est proposé aussitôt. Plus tard, ouvrez **Paramètres › Données › Éditeurs bloqués** et choisissez **Débloquer**. Lever le blocage local ne fait pas revenir un pack que son auteur a retiré ou que la modération a rendu indisponible.
 
 ## Pourquoi un Cage Pack est-il indisponible ? {/* #why-is-a-cage-pack-unavailable */}
 

@@ -9,7 +9,7 @@ Dois mecanismos põem e tiram apps do bloqueio sozinhos: os **horários**, que s
 
 ## Como crio um horário que se repete? {/* #how-do-i-create-a-repeating-schedule */}
 
-Um horário é um período recorrente em que um alvo fica sem internet. Abra a lista pelo menu (⋮) da lista de apps ▸ **Horários** e depois **Novo horário**.
+Um horário é um período recorrente em que um alvo fica sem internet. Abra a lista pelo menu (⋮) da lista de apps › **Horários** e depois **Novo horário**.
 
 | Campo | O que quer dizer |
 |---|---|
@@ -67,7 +67,7 @@ O app precisa estar bloqueado antes. Se não estiver, os botões ficam desativad
 
 Enquanto um passe vale, a linha do app mostra o selo **Liberado por …**, e a tela de detalhes diz *Liberado por 12 min · volta a ser bloqueado às 14:20*, com um **Cancelar** que encerra o passe na hora.
 
-**Configurações ▸ Comportamento ▸ Duração padrão do passe temporário** (5, 15, 30 ou 60 minutos; 15 por padrão) é o valor com que a janela **Outro** se abre.
+**Configurações › Comportamento › Duração padrão do passe temporário** (5, 15, 30 ou 60 minutos; 15 por padrão) é o valor com que a janela **Outro** se abre.
 
 Se todos os apps bloqueados estiverem com passe ao mesmo tempo, o bloqueio fica inativo até o primeiro terminar: não sobra nada para levar ao túnel, e uma lista vazia nunca é estabelecida. Veja [Como funciona](./how-it-works.md#why-must-the-allow-list-contain-an-app).
 

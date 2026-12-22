@@ -43,7 +43,7 @@ Nothing transfers from InviZible Pro, so you’d choose your apps again. Read th
 
 - [How it works](../how-it-works.md): why no traffic leaves through NetCage.
 - [Caging apps](../caging-apps.md): the switch and how to find an app quickly.
-- [Limitations](../limitations.md): what NetCage won’t do for your other apps' traffic.
+- [Limitations](../limitations.md): what NetCage won’t do for your other apps’ traffic.
 
 ## What does each one state? {/* #what-does-each-one-state */}
 

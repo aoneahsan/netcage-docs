@@ -12,7 +12,7 @@ signed in or not.
 
 ## How do I turn it on? {/* #how-do-i-turn-it-on */}
 
-Open **Settings ▸ Account ▸ Security** in the app, or the Security tab of your account on the website, and
+Open **Settings › Account › Security** in the app, or the Security tab of your account on the website, and
 choose **Add a code**. Scan the QR code with an authenticator app, or type the setup key into it by hand, then
 enter the six-digit code the app shows to finish.
 
@@ -44,7 +44,7 @@ phone** within ten minutes; after that it asks for another code.
 
 Two-step sign-in stays on once it is set up. Only NetCage support turns it off. Write through the public
 contact page from the email address on the account. The developer checks it is you, removes the authenticator,
-recovery codes and remembered devices and signs you out everywhere, and NetCage emails the account's address
+recovery codes and remembered devices and signs you out everywhere, and NetCage emails the account’s address
 once it is done.
 
 ## What does NetCage keep? {/* #what-does-netcage-keep */}

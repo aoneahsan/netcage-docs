@@ -27,14 +27,14 @@ El subtítulo se muestra en Android 10 y posteriores; en Android 8 y 9 el botón
 
 ### ¿Cómo añado el botón de Ajustes rápidos? {/* #how-do-i-add-the-quick-settings-tile */}
 
-En **Android 13 y posteriores**, **Ajustes ▸ Avanzado ▸ Añade el botón de NetCage desde el cuadro de Android** le pide a Android que te ofrezca el
+En **Android 13 y posteriores**, **Ajustes › Avanzado › Añade el botón de NetCage desde el cuadro de Android** le pide a Android que te ofrezca el
 botón directamente.
 
 En versiones anteriores a Android 13 el botón también existe: abre el panel, edita los botones y arrastra **NetCage** desde los disponibles.
 
 ## ¿Cómo controlo apps desde la pantalla de inicio? {/* #how-do-i-control-apps-from-the-home-screen */}
 
-Añádelo como cualquier otro: mantén pulsada la pantalla de inicio ▸ Widgets ▸ NetCage.
+Añádelo como cualquier otro: mantén pulsada la pantalla de inicio › Widgets › NetCage.
 
 Hay un solo widget con dos diseños realmente distintos, según el tamaño que le des:
 

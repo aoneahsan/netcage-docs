@@ -22,13 +22,13 @@ tags: [widgets, quick-settings, usage]
 
 ### 怎样添加快捷设置开关？ {/* #how-do-i-add-the-quick-settings-tile */}
 
-在 **Android 13 及以上版本**中，**设置 ▸ 高级 ▸ 请在弹出的提示中添加 NetCage 快捷设置开关**会请 Android 直接提供添加的提示。
+在 **Android 13 及以上版本**中，**设置 › 高级 › 请在弹出的提示中添加 NetCage 快捷设置开关**会请 Android 直接提供添加的提示。
 
 Android 13 以下的版本也有这个开关：打开通知栏，编辑快捷设置的布局，把 **NetCage** 从可用的开关里拖进来。
 
 ## 怎样从主屏幕控制应用？ {/* #how-do-i-control-apps-from-the-home-screen */}
 
-按平常的方法添加：长按主屏幕 ▸ 小部件 ▸ NetCage。
+按平常的方法添加：长按主屏幕 › 小部件 › NetCage。
 
 小部件只有一个，但有两种完全不同的布局，由你设定的大小决定：
 

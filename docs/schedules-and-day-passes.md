@@ -11,12 +11,12 @@ passes**, which are one-off. A **global pause** stops everything for a quarter o
 ## How do I create a repeating schedule? {/* #how-do-i-create-a-repeating-schedule */}
 
 A schedule is a recurring window during which a target is caged. Open the list from the overflow
-menu (⋮) on the app list ▸ **Schedules**, then **New schedule**.
+menu (⋮) on the app list › **Schedules**, then **New schedule**.
 
 | Field | Meaning |
 |---|---|
 | **Applies to** | Exactly one of **A profile** or **A single app** — never both, never neither |
-| **Start**, **End** | Times of day, in the device's local time |
+| **Start**, **End** | Times of day, in the device’s local time |
 | **Days** | Which days of the week the window starts on |
 | **Enabled** | Turn a schedule off without deleting it |
 
@@ -33,7 +33,7 @@ Schedules **union together and never cancel one another out**. Two overlapping w
 app keep it caged for the whole of both; neither one releases it.
 
 A schedule also never touches your manual selection. An app you caged by hand stays caged when a
-schedule's window closes — the schedule only ever *adds* while it is open. An app contributed by a
+schedule’s window closes — the schedule only ever *adds* while it is open. An app contributed by a
 schedule that has no rule of its own is treated as blocked on both transports, the same default a
 fresh manual cage gets.
 
@@ -53,7 +53,7 @@ is not monotonic resolve unambiguously:
 
 ## What happens at a boundary {/* #what-happens-at-a-boundary */}
 
-At a start boundary the target's apps join the caged set; at an end boundary they leave it. Either
+At a start boundary the target’s apps join the caged set; at an end boundary they leave it. Either
 way NetCage recomputes the whole set and re-establishes the tunnel in place. The service is not
 restarted, and apps that were already caged are not disturbed.
 
@@ -62,7 +62,7 @@ manage*. That is NetCage already awake. It holds no exact-alarm permission, so a
 early, and each wake lands closer than the last; for at most the last 10 minutes, a short foreground service
 keeps the processor awake and makes the change with its own timer.
 
-That service starts only once Android's VPN consent exists, and without the
+That service starts only once Android’s VPN consent exists, and without the
 [battery exemption](./install-and-setup.md#how-do-i-keep-the-cage-active-in-the-background) Android may
 refuse to start it from the background. In either case a regular alarm at the boundary, or a WorkManager
 job, stands behind it, so the boundary may run later than the selected minute. Whichever path runs reads the
@@ -78,7 +78,7 @@ Deadlines are also honoured while the phone is still locked after a reboot.
 A day pass lets one caged app back online for a set time, after which it re-cages itself with no
 further action from you.
 
-Open the app's detail view and use the **Day pass** row:
+Open the app’s detail view and use the **Day pass** row:
 
 - Presets: **5m**, **15m**, **1h**.
 - **Custom** — any value from 1 to 720 minutes.
@@ -86,10 +86,10 @@ Open the app's detail view and use the **Day pass** row:
 The app must be caged first. If it is not, the buttons are disabled and the row says so: *Cage this
 app first — a pass interrupts caging*.
 
-While a pass is running, the app's row shows a **Released for …** pill, and the detail view reads
+While a pass is running, the app’s row shows a **Released for …** pill, and the detail view reads
 *Released for 12m · re-cages at 14:20* with a **Cancel** that ends the pass immediately.
 
-**Settings ▸ Behaviour ▸ Default day pass duration** (5, 15, 30 or 60 minutes; 15 by default) is the
+**Settings › Behaviour › Default day pass duration** (5, 15, 30 or 60 minutes; 15 by default) is the
 value the **Custom** dialog opens with.
 
 If every eligible app is on a day pass at once, the cage goes inactive until the first one expires —
@@ -106,6 +106,6 @@ A pause leaves every selection, profile and schedule exactly as it is. So does t
 switch off, which is the indefinite version of the same idea.
 
 :::note[Neither day passes nor the pause are part of your configuration]
-Both are live deadlines measured against this phone's clock, so neither is exported, imported or stored
+Both are live deadlines measured against this phone’s clock, so neither is exported, imported or stored
 in account backup. Restoring “released until 14:20” after that moment could release an app unexpectedly.
 :::

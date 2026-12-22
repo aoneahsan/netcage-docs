@@ -19,7 +19,7 @@ run until.
 
 ## By domain {/* #by-domain */}
 
-Enter the host the copy's website runs on, such as `app.example.com`. The service fetches the licence file from
+Enter the host the copy’s website runs on, such as `app.example.com`. The service fetches the licence file from
 that host over HTTPS and checks the key it names. The answer says whether the domain is licensed, serves a
 licence the domain is not covered by, serves a file that names no valid licence, serves no file, or could not
 be reached.
@@ -29,17 +29,17 @@ be reached.
 | The check says | What it means for you |
 |---|---|
 | Valid | The company named is licensed for the domains and platforms listed. If you buy or use the app from somebody else, ask them why |
-| Issued and still being set up | The licence is paid for and the copy isn't out yet. A finished-looking app with this answer deserves a question |
-| Revoked | The licence was ended, for use outside its terms or on a domain it didn't cover |
+| Issued and still being set up | The licence is paid for and the copy isn’t out yet. A finished-looking app with this answer deserves a question |
+| Revoked | The licence was ended, for use outside its terms or on a domain it didn’t cover |
 | No licence with that key | Check the key for typing mistakes first, then ask the seller for the certificate |
-| The domain serves no file, or can't be reached | Nothing is proven either way. The site may be down or the file missing. Try the key |
+| The domain serves no file, or can’t be reached | Nothing is proven either way. The site may be down or the file missing. Try the key |
 
-The check is about the licence, not the file on your phone. It can't tell you whether an APK you downloaded was
-altered. For that, compare the file's SHA-256 with the value its publisher gives.
+The check is about the licence, not the file on your phone. It can’t tell you whether an APK you downloaded was
+altered. For that, compare the file’s SHA-256 with the value its publisher gives.
 
 ## The licence file {/* #the-licence-file */}
 
-A licensed copy's website serves `/.well-known/netcage-white-label-license.json`:
+A licensed copy’s website serves `/.well-known/netcage-white-label-license.json`:
 
 ```json
 {
@@ -58,5 +58,5 @@ deploy the copy; the buyer does not write them.
 
 ## What a check never shows {/* #what-a-check-never-shows */}
 
-An email address, a phone number or a price. Only what is public: the client's name, the licensed domains, the
+An email address, a phone number or a price. Only what is public: the client’s name, the licensed domains, the
 platforms, the status and the dates.

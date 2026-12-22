@@ -12,7 +12,7 @@ Firewall No Root is the choice if you want host and domain rules, filter lists a
 
 ## What’s different beyond the switch? {/* #whats-different-beyond-the-switch */}
 
-The extras point in different directions. Both give you a per-app switch on Wi-Fi and cellular without root. Firewall No Root adds host and domain rules, filter lists and a DNS changer, none of which NetCage has. NetCage adds profiles, schedules with day passes, and Cage Packs.
+The extras point in different directions. Both give you a per-app switch for Wi-Fi and mobile data without root. Firewall No Root adds host and domain rules, filter lists and a DNS changer, none of which NetCage has. NetCage adds profiles, schedules with day passes, and Cage Packs.
 
 If Firewall No Root holds Android’s VPN slot, NetCage can’t hold it as well; there is only one.
 
@@ -32,7 +32,7 @@ These two are the closest pair in this section, so the extras decide.
 
 Better than from any other app here, as long as they’re per-app rules.
 
-1. Blocked on Wi-Fi and cellular: flip the switch in NetCage and you’re done.
+1. Blocked on Wi-Fi and mobile data: flip the switch in NetCage and you’re done.
 2. Blocked on one of them: cage the app, then set
    [Block on](../caging-apps.md#how-do-i-change-one-apps-rule) to match.
 3. Host and domain rules: there’s nowhere to put them. Either cage the whole app or stay put.

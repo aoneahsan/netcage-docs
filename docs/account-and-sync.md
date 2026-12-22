@@ -11,11 +11,11 @@ an account.
 
 ## How do I sign in? {/* #how-do-i-sign-in */}
 
-Open **Settings ▸ Account** and choose **Continue with Google**. Google supplies the name and email address
+Open **Settings › Account** and choose **Continue with Google**. Google supplies the name and email address
 for authentication; Supabase stores the account identifier, contact row and versioned configuration.
 
 The account also keeps the language you picked, from version 1.7.0. Another phone and the website open in it, and
-NetCage's emails to you are written in it.
+NetCage’s emails to you are written in it.
 
 To add an authenticator code after Google sign-in, read [Two-step sign-in](./two-step-sign-in.md).
 
@@ -24,7 +24,7 @@ If account features are unavailable in the build, caging still works. Use the pu
 
 ## How does backup work? {/* #how-does-backup-work */}
 
-When **Sync this device** is enabled, NetCage can store a versioned copy of the phone's rules, profiles,
+When **Sync this device** is enabled, NetCage can store a versioned copy of the phone’s rules, profiles,
 schedules, preferences, hidden apps, pinned apps, device details and custom-icon references. The phone
 remains the working source of truth.
 
@@ -32,19 +32,19 @@ If this phone and the stored account configuration differ, NetCage asks which on
 setup** or **Use this phone**. It replaces the other only after that choice. A sync failure leaves the
 current setup on this phone unchanged.
 
-Live day passes and the global pause are not backed up. They are deadlines tied to this phone's clock.
+Live day passes and the global pause are not backed up. They are deadlines tied to this phone’s clock.
 
 ## How do I restore an earlier backup? {/* #how-do-i-restore-an-earlier-backup */}
 
-Open **Settings ▸ Account ▸ Backup versions**. Each version shows its time and its caged apps, profiles and
+Open **Settings › Account › Backup versions**. Each version shows its time and its caged apps, profiles and
 schedules, newest first. **Restore** applies that version on this phone. Your plan decides how many versions are
 kept; the oldest goes when a new one would pass the limit.
 
 ## How are custom icons restored? {/* #how-are-custom-icons-restored */}
 
 A custom icon stays on this phone while you are signed out. If you sign in, the selected image can be
-stored with the backup. Restoration requests only this account's icon rows, then matches their package
-names against eligible apps on the phone; it does not send the phone's installed-app inventory in that
+stored with the backup. Restoration requests only this account’s icon rows, then matches their package
+names against eligible apps on the phone; it does not send the phone’s installed-app inventory in that
 request.
 
 Removing an uploaded icon is fail-closed. If storage cannot confirm deletion, NetCage keeps the local icon
@@ -52,7 +52,7 @@ and cloud reference so you can retry.
 
 ## How do I contact in-app support? {/* #how-do-i-contact-in-app-support */}
 
-Open **Settings ▸ About ▸ Get help**, sign in, choose **Report an issue** or **Request a feature**, and
+Open **Settings › About › Get help**, sign in, choose **Report an issue** or **Request a feature**, and
 send the message. Google sign-in gives the request an owner and gives any reply a private place to return.
 The reply appears on the same screen.
 
@@ -62,12 +62,12 @@ names.
 
 ## Is a phone number required? {/* #is-a-phone-number-required */}
 
-No. You may type one or choose **Use mine** to open Google's Phone Number Hint sheet. NetCage stores a
+No. You may type one or choose **Use mine** to open Google’s Phone Number Hint sheet. NetCage stores a
 number only after you choose it and holds no phone-reading permission.
 
 ## How do I delete the account? {/* #how-do-i-delete-the-account */}
 
-Choose **Settings ▸ Account ▸ Delete account**, or use the public
+Choose **Settings › Account › Delete account**, or use the public
 [account-deletion page](https://netcage.aoneahsan.com/delete-account).
 
 The server first asks storage to delete every referenced custom icon. Only a 2xx response or a 404

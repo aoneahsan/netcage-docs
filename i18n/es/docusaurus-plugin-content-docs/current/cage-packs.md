@@ -23,7 +23,7 @@ impedir nuevas importaciones de un pack mientras se revisa.
 
 ## ¿Cómo veo o elimino los packs que publiqué? {/* #how-do-i-see-or-delete-the-packs-i-published */}
 
-Abre **Ajustes ▸ Cuenta ▸ Tus Cage Packs**: cada pack muestra sus apps, cuántas veces se importó y su enlace. **Eliminar** detiene el enlace para siempre, y
+Abre **Ajustes › Cuenta › Tus Cage Packs**: cada pack muestra sus apps, cuántas veces se importó y su enlace. **Eliminar** detiene el enlace para siempre, y
 nadie puede volver a importarlo. Las copias ya importadas, tu propio perfil y las denuncias sobre el pack se quedan como están. Un pack en revisión por una
 denuncia no se puede importar hasta que la revisión termine.
 
@@ -48,7 +48,7 @@ token, derivado con HMAC, para evitar duplicados y limitar el volumen de denunci
 Elige **Bloquear** en la vista previa de la importación. La importación de ese pack se desactiva, y este teléfono rechaza los packs futuros que lleven el mismo
 ID opaco de publicador. El ID se queda en este teléfono; al bloquear, tu decisión no se le comunica a quien publicó.
 
-Hay un **Deshacer** inmediato. Más adelante, abre **Ajustes ▸ Datos ▸ Publicadores bloqueados** y elige **Desbloquear**. Quitar el bloqueo local no recupera un
+Hay un **Deshacer** inmediato. Más adelante, abre **Ajustes › Datos › Publicadores bloqueados** y elige **Desbloquear**. Quitar el bloqueo local no recupera un
 pack que retiró su autor o que la moderación dejó fuera.
 
 ## ¿Por qué un Cage Pack no está disponible? {/* #why-is-a-cage-pack-unavailable */}

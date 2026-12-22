@@ -35,7 +35,7 @@ Une fois l’autorisation VPN accordée, une carte **Terminer la configuration**
 - **Toutes les étapes** : ouvre l’écran de configuration complet.
 - **Pas maintenant** : met la carte en veille. Elle retient quelles étapes étaient ouvertes quand vous l’avez écartée.
 
-L’écran complet est **Paramètres ▸ Avancé ▸ Configuration et autorisations**. Il relit chaque autorisation dans le système à chaque ouverture : si vous changez quelque chose dans les paramètres d’Android puis revenez, vous voyez l’état réel et non une réponse gardée en mémoire.
+L’écran complet est **Paramètres › Avancé › Configuration et autorisations**. Il relit chaque autorisation dans le système à chaque ouverture : si vous changez quelque chose dans les paramètres d’Android puis revenez, vous voyez l’état réel et non une réponse gardée en mémoire.
 
 ## Quelles étapes de configuration suivre ? {/* #which-setup-steps-should-i-complete */}
 
@@ -68,7 +68,7 @@ Android présente `systemExempted` et ses conditions dans la [référence des ty
 C’est le mécanisme de persistance qui vaut la peine d’être configuré : il rétablit le blocage au démarrage, avant le lancement de vos applis.
 
 ```text
-Paramètres ▸ Réseau ▸ VPN ▸ ⚙ à côté de NetCage ▸ VPN permanent
+Paramètres › Réseau › VPN › ⚙ à côté de NetCage › VPN permanent
 ```
 
 L’écran de configuration a un bouton **Ouvrir les paramètres VPN** qui vous y emmène.
@@ -89,7 +89,7 @@ Quelques minutes avant qu’un horaire ou un accès temporaire ne change le bloc
 
 ## Comment afficher les totaux de données du téléphone ? {/* #how-do-i-show-on-device-data-totals */}
 
-**Paramètres ▸ Avancé ▸ Accorder l’accès aux données d’utilisation pour les totaux.**
+**Paramètres › Avancé › Accorder l’accès aux données d’utilisation pour les totaux.**
 
 Cela débloque les chiffres **Données utilisées** de chaque appli sur sa page, et le tri « Données utilisées (7 jours) ». L’accès s’accorde dans les paramètres d’Android : il n’y a donc pas de fenêtre pour cela dans l’appli.
 
@@ -97,7 +97,7 @@ Le blocage n’en dépend jamais. Le refuser ne change rien, sauf que les totaux
 
 ## Comment démarrer le blocage avec le téléphone ? {/* #how-do-i-start-the-cage-with-the-phone */}
 
-**Paramètres ▸ Comportement ▸ Lancer au démarrage** rétablit le blocage après un redémarrage. Avec le VPN permanent en plus, le blocage est en place avant que vos applis n’aient l’occasion d’atteindre le réseau.
+**Paramètres › Comportement › Lancer au démarrage** rétablit le blocage après un redémarrage. Avec le VPN permanent en plus, le blocage est en place avant que vos applis n’aient l’occasion d’atteindre le réseau.
 
 ## Que configurer ensuite ? {/* #what-should-i-set-up-next */}
 

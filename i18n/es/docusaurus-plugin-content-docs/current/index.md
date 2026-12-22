@@ -11,7 +11,7 @@ last_update:
 
 <head>
   <script type="application/ld+json">
-    {JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Qué versión describen estas páginas?","acceptedAnswer":{"@type":"Answer","text":"NetCage 1.6.0, publicada el 7 de diciembre de 2026. El registro de cambios indica qué añadió cada versión, así que puedes saber si una pantalla descrita aquí ya está en tu teléfono."}},{"@type":"Question","name":"¿NetCage está en Google Play?","acceptedAnswer":{"@type":"Answer","text":"No. Es un APK firmado del sitio web de NetCage. Es posible que Android te pida permitir instalaciones desde el navegador o el gestor de archivos que usaste, y NetCage te avisa por su cuenta cuando sale una versión nueva."}},{"@type":"Question","name":"El corte estaba apagado esta mañana. ¿Dónde miro?","acceptedAnswer":{"@type":"Answer","text":"Revisa tres cosas: si otra VPN tomó el espacio, si los ajustes de batería detuvieron NetCage en segundo plano y si todas las apps que elegiste tienen internet o un pase temporal. El registro de eventos, en Ajustes, dice cuál de ellas fue."}},{"@type":"Question","name":"¿Dónde se guardan mis reglas?","acceptedAnswer":{"@type":"Answer","text":"En el teléfono. Sin cuenta no van a ningún otro lugar. Puedes exportarlas a un archivo, o iniciar sesión con Google y guardar copias de seguridad por versiones. Importar un archivo reemplaza tu configuración; no combina las dos."}},{"@type":"Question","name":"¿Puedo probarlo con una app y deshacerlo todo?","acceptedAnswer":{"@type":"Answer","text":"Sí. Al devolverle internet, la app recupera su conexión normal al momento, y dentro de ella no cambió nada. Si desinstalas NetCage, todas las apps vuelven a estar en línea."}},{"@type":"Question","name":"¿Y si mi pregunta no está respondida aquí?","acceptedAnswer":{"@type":"Answer","text":"Pregunta a NetCage, en la pantalla Ayuda, busca en estas páginas por ti. Si no lo cubren, escríbenos desde Ajustes ▸ Acerca de ▸ Pedir ayuda, o usa la página de contacto del sitio web. Responde una persona del equipo."}}]})}
+    {JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Qué versión describen estas páginas?","acceptedAnswer":{"@type":"Answer","text":"NetCage 1.6.0, publicada el 7 de diciembre de 2026. El registro de cambios indica qué añadió cada versión, así que puedes saber si una pantalla descrita aquí ya está en tu teléfono."}},{"@type":"Question","name":"¿NetCage está en Google Play?","acceptedAnswer":{"@type":"Answer","text":"No. Es un APK firmado del sitio web de NetCage. Es posible que Android te pida permitir instalaciones desde el navegador o el gestor de archivos que usaste, y NetCage te avisa por su cuenta cuando sale una versión nueva."}},{"@type":"Question","name":"El corte estaba apagado esta mañana. ¿Dónde miro?","acceptedAnswer":{"@type":"Answer","text":"Revisa tres cosas: si otra VPN tomó el espacio, si los ajustes de batería detuvieron NetCage en segundo plano y si todas las apps que elegiste tienen internet o un pase temporal. El registro de eventos, en Ajustes, dice cuál de ellas fue."}},{"@type":"Question","name":"¿Dónde se guardan mis reglas?","acceptedAnswer":{"@type":"Answer","text":"En el teléfono. Sin cuenta no van a ningún otro lugar. Puedes exportarlas a un archivo, o iniciar sesión con Google y guardar copias de seguridad por versiones. Importar un archivo reemplaza tu configuración; no combina las dos."}},{"@type":"Question","name":"¿Puedo probarlo con una app y deshacerlo todo?","acceptedAnswer":{"@type":"Answer","text":"Sí. Al devolverle internet, la app recupera su conexión normal al momento, y dentro de ella no cambió nada. Si desinstalas NetCage, todas las apps vuelven a estar en línea."}},{"@type":"Question","name":"¿Y si mi pregunta no está respondida aquí?","acceptedAnswer":{"@type":"Answer","text":"Pregunta a NetCage, en la pantalla Ayuda, busca en estas páginas por ti. Si no lo cubren, escríbenos desde Ajustes › Acerca de › Pedir ayuda, o usa la página de contacto del sitio web. Responde una persona del equipo."}}]})}
   </script>
 </head>
 
@@ -180,23 +180,23 @@ a otro.
 
 | Para hacer esto | Abre |
 | --- | --- |
-| Terminar los permisos que pidió la configuración | **Ajustes ▸ Avanzado ▸ Configuración y permisos** |
-| Mostrar las apps del sistema en la lista | **Ajustes ▸ Comportamiento ▸ Mostrar apps del sistema** |
-| Recuperar el corte después de un reinicio | **Ajustes ▸ Comportamiento ▸ Inicio automático al encender** |
-| Cambiar la duración inicial de un pase temporal propio | **Ajustes ▸ Comportamiento ▸ Duración predeterminada del pase temporal** |
-| Recuperar una app que ocultaste | **Ajustes ▸ Datos ▸ Apps ocultas** |
-| Quitar reglas de apps que este teléfono ya no tiene | **Ajustes ▸ Datos ▸ Reglas de apps que no están en este dispositivo** |
-| Desbloquear a quien publica Cage Packs | **Ajustes ▸ Datos ▸ Publicadores bloqueados** |
-| Elegir cómo se ven los iconos de las apps | **Ajustes ▸ Apariencia ▸ Iconos de las apps** |
-| Iniciar sesión o restaurar una copia anterior | **Ajustes ▸ Cuenta** y luego **Versiones de la copia de seguridad** |
-| Ver los Cage Packs que publicaste | **Ajustes ▸ Cuenta ▸ Tus Cage Packs** |
-| Invitar a alguien a Family | **Ajustes ▸ Cuenta ▸ Family** |
-| Activar el inicio de sesión en dos pasos | **Ajustes ▸ Cuenta ▸ Seguridad** |
-| Eliminar la cuenta en la nube | **Ajustes ▸ Cuenta ▸ Eliminar cuenta** |
-| Escribir al equipo | **Ajustes ▸ Acerca de ▸ Pedir ayuda** |
-| Probar el motor root experimental | **Ajustes ▸ Motor root** |
+| Terminar los permisos que pidió la configuración | **Ajustes › Avanzado › Configuración y permisos** |
+| Mostrar las apps del sistema en la lista | **Ajustes › Comportamiento › Mostrar apps del sistema** |
+| Recuperar el corte después de un reinicio | **Ajustes › Comportamiento › Inicio automático al encender** |
+| Cambiar la duración inicial de un pase temporal propio | **Ajustes › Comportamiento › Duración predeterminada del pase temporal** |
+| Recuperar una app que ocultaste | **Ajustes › Datos › Apps ocultas** |
+| Quitar reglas de apps que este teléfono ya no tiene | **Ajustes › Datos › Reglas de apps que no están en este dispositivo** |
+| Desbloquear a quien publica Cage Packs | **Ajustes › Datos › Publicadores bloqueados** |
+| Elegir cómo se ven los iconos de las apps | **Ajustes › Apariencia › Iconos de las apps** |
+| Iniciar sesión o restaurar una copia anterior | **Ajustes › Cuenta** y luego **Versiones de la copia de seguridad** |
+| Ver los Cage Packs que publicaste | **Ajustes › Cuenta › Tus Cage Packs** |
+| Invitar a alguien a Family | **Ajustes › Cuenta › Family** |
+| Activar el inicio de sesión en dos pasos | **Ajustes › Cuenta › Seguridad** |
+| Eliminar la cuenta en la nube | **Ajustes › Cuenta › Eliminar cuenta** |
+| Escribir al equipo | **Ajustes › Acerca de › Pedir ayuda** |
+| Probar el motor root experimental | **Ajustes › Motor root** |
 
-El interruptor VPN siempre activada es de Android y está en los ajustes del teléfono, normalmente en **Red e Internet ▸ VPN**,
+El interruptor VPN siempre activada es de Android y está en los ajustes del teléfono, normalmente en **Red e Internet › VPN**,
 detrás del engranaje junto a NetCage. [Instalación y configuración](./install-and-setup.md#how-do-i-turn-on-always-on-vpn)
 tiene la ruta completa.
 
@@ -219,7 +219,7 @@ te permite volver a una copia más antigua.
 
 En ambos casos, dos cosas se quedan atrás: un pase temporal en marcha y una pausa en curso. Las dos son plazos ligados al reloj
 del teléfono anterior, así que no viajan. Y una app que el teléfono nuevo no tiene conserva su regla en
-**Ajustes ▸ Datos ▸ Reglas de apps que no están en este dispositivo** hasta que la instales o quites la regla.
+**Ajustes › Datos › Reglas de apps que no están en este dispositivo** hasta que la instales o quites la regla.
 
 ## Lo que se queda en el teléfono {/* #what-stays-on-the-phone */}
 
@@ -332,8 +332,8 @@ NetCage, todas las apps vuelven a estar en línea.
 
 ### ¿Y si mi pregunta no está respondida aquí? {/* #what-if-my-question-isnt-answered-here */}
 
-Pregunta a NetCage, en la pantalla Ayuda, busca en estas páginas por ti. Si no lo cubren, escríbenos desde Ajustes ▸ Acerca de
-▸ Pedir ayuda, o usa la página de contacto del sitio web. Responde una persona del equipo.
+Pregunta a NetCage, en la pantalla Ayuda, busca en estas páginas por ti. Si no lo cubren, escríbenos desde Ajustes › Acerca de
+› Pedir ayuda, o usa la página de contacto del sitio web. Responde una persona del equipo.
 
 ---
 

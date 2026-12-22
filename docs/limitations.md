@@ -19,7 +19,7 @@ Android only allows one VPN at a time.* and does not retry in a loop.
 
 ## Why are some apps caged together? {/* #why-are-some-apps-caged-together */}
 
-Android's app-based routing works on user IDs, not on packages. Apps installed under one shared
+Android’s app-based routing works on user IDs, not on packages. Apps installed under one shared
 user ID are therefore caged together, and there is no way to separate them.
 
 When this applies, the detail view names the siblings so you can see exactly what else is affected.
@@ -41,13 +41,13 @@ internet, because there is nothing at the far end. The notice is cosmetic and no
 
 ## What happens to DNS? {/* #what-happens-to-dns */}
 
-NetCage sets no DNS server. A caged app may inherit the default network's resolver, but its DNS packet
+NetCage sets no DNS server. A caged app may inherit the default network’s resolver, but its DNS packet
 enters the same tunnel and receives a local refusal. NetCage does not read or log the hostname the app
 requested.
 
 ## Why do transport rules follow the default network? {/* #why-do-transport-rules-follow-the-default-network */}
 
-"Block on mobile only" is evaluated against Android's **current default network**. A third-party app
+"Block on mobile only" is evaluated against Android’s **current default network**. A third-party app
 cannot see which transport an individual socket is using, so the rule is as precise as Android
 allows an app to be — not per-connection.
 
@@ -58,7 +58,7 @@ cages ordinary apps you choose, not the platform.
 
 ## Why can data totals cover several apps? {/* #why-can-data-totals-cover-several-apps */}
 
-The **Data used** figures come from Android's own accounting, which is per user ID. Where apps share
+The **Data used** figures come from Android’s own accounting, which is per user ID. Where apps share
 one, the figure covers all of them, and the detail view says so.
 
 Usage Access is optional; denying it changes nothing about caging — you simply do not see the
@@ -66,14 +66,14 @@ totals.
 
 ## Which apps can NetCage list? {/* #which-apps-can-netcage-list */}
 
-The list shows only apps that request Android's `INTERNET` permission, and only apps that can
+The list shows only apps that request Android’s `INTERNET` permission, and only apps that can
 actually run. Disabled apps, apps Play has auto-archived, and NetCage itself are never listed. See
 [Caging apps](./caging-apps.md#what-appears-in-the-list).
 
 ## Why should “Block connections without VPN” stay off? {/* #why-should-block-connections-without-vpn-stay-off */}
 
-Android's **Block connections without VPN** option would drop all traffic outside the VPN. Since
-NetCage's tunnel carries only caged Android UIDs, turning it on cuts off every app outside those UIDs.
+Android’s **Block connections without VPN** option would drop all traffic outside the VPN. Since
+NetCage’s tunnel carries only caged Android UIDs, turning it on cuts off every app outside those UIDs.
 Leave it off — see [Install and setup](./install-and-setup.md#how-do-i-turn-on-always-on-vpn).
 
 ## What should I do if the cage stops? {/* #what-should-i-do-if-the-cage-stops */}
@@ -81,7 +81,7 @@ Leave it off — see [Install and setup](./install-and-setup.md#how-do-i-turn-on
 Check whether another VPN took the slot, whether Android stopped the foreground service, and whether every
 selected app is currently released or paused. Resolve the cause shown in NetCage, then start the cage
 again. While its VPN foreground service is stopped, selected apps use their normal network route, provided
-Android's **Block connections without VPN** setting remains off.
+Android’s **Block connections without VPN** setting remains off.
 
 Battery restrictions and phone-maker background controls can stop the service. Allow the ongoing
 notification, consider the battery exemption, and use Always-on VPN where the phone supports it.
@@ -89,7 +89,7 @@ notification, consider the battery exemption, and use Always-on VPN where the ph
 ## What does experimental root mode mean? {/* #what-does-experimental-root-mode-mean */}
 
 NetCage carries an alternative engine that writes firewall rules directly on a rooted device
-instead of holding the VPN slot. It is opt-in, under **Settings ▸ Root engine**, and the app labels
+instead of holding the VPN slot. It is opt-in, under **Settings › Root engine**, and the app labels
 it *Experimental — not verified on rooted hardware*.
 
 That label is literal: **it has never run on rooted hardware**, because none was available to test

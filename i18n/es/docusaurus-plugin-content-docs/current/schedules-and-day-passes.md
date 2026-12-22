@@ -11,7 +11,7 @@ una sola vez. Una **pausa general** lo detiene todo durante un cuarto de hora.
 ## ¿Cómo creo un horario que se repite? {/* #how-do-i-create-a-repeating-schedule */}
 
 Un horario es una franja que se repite y durante la cual su objetivo está sin internet. Abre la lista desde el menú de más opciones
-(⋮) de la lista de apps ▸ **Horarios** y luego **Nuevo horario**.
+(⋮) de la lista de apps › **Horarios** y luego **Nuevo horario**.
 
 | Campo | Significado |
 |---|---|
@@ -87,7 +87,7 @@ Antes, la app tiene que estar sin internet. Si no lo está, los botones aparecen
 Mientras hay un pase en marcha, la fila de la app muestra una etiqueta **Con internet por…**, y la vista de detalle dice
 *Con internet por 12 min · vuelve el corte: 14:20*, con un **Cancelar** que termina el pase al momento.
 
-**Ajustes ▸ Comportamiento ▸ Duración predeterminada del pase temporal** (5, 15, 30 o 60 minutos; 15 si no la cambias) es el valor con el
+**Ajustes › Comportamiento › Duración predeterminada del pase temporal** (5, 15, 30 o 60 minutos; 15 si no la cambias) es el valor con el
 que se abre el cuadro de **Otra duración**.
 
 Si todas las apps a las que les corresponde el corte tienen un pase a la vez, el corte queda inactivo hasta que vence el primero: no queda

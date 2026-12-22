@@ -29,7 +29,7 @@ only.
 
 ### How do I add the Quick Settings tile? {/* #how-do-i-add-the-quick-settings-tile */}
 
-On **Android 13 and newer**, **Settings ▸ Advanced ▸ Add the NetCage tile from the prompt** asks
+On **Android 13 and newer**, **Settings › Advanced › Add the NetCage tile from the prompt** asks
 Android to offer the tile directly.
 
 Below Android 13 the tile still exists — open the shade, edit the tile layout, and drag **NetCage**
@@ -37,7 +37,7 @@ in from the available tiles.
 
 ## How do I control apps from the home screen? {/* #how-do-i-control-apps-from-the-home-screen */}
 
-Add it the usual way: long-press the home screen ▸ Widgets ▸ NetCage.
+Add it the usual way: long-press the home screen › Widgets › NetCage.
 
 There is one widget with two genuinely different layouts, chosen by the size you give it:
 
@@ -55,8 +55,8 @@ rebuilt in a fresh process shows what is really running.
 
 ### How do I pin apps to the widget? {/* #how-do-i-pin-apps-to-the-widget */}
 
-Open an app's detail view and use **Pin to widget**; **Unpin from widget** removes it. A pinned row
-on the widget toggles that one app's cage directly, without opening NetCage.
+Open an app’s detail view and use **Pin to widget**; **Unpin from widget** removes it. A pinned row
+on the widget toggles that one app’s cage directly, without opening NetCage.
 
 Pinned apps are part of the configuration, so export and import include them. If you enable account
 backup, they are also stored with that versioned configuration for restoration on another phone.

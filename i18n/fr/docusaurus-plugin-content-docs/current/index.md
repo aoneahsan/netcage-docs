@@ -11,7 +11,7 @@ last_update:
 
 <head>
   <script type="application/ld+json">
-    {JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quelle version ces pages décrivent-elles ?","acceptedAnswer":{"@type":"Answer","text":"NetCage 1.6.0, sorti le 7 décembre 2026. Le journal des versions indique ce que chacune a ajouté : vous pouvez donc savoir si un écran décrit ici est déjà sur votre téléphone."}},{"@type":"Question","name":"NetCage est-il sur Google Play ?","acceptedAnswer":{"@type":"Answer","text":"Non. C’est un APK signé, proposé sur le site de NetCage. Android peut vous demander d’autoriser les installations depuis le navigateur ou le gestionnaire de fichiers utilisé, et NetCage vous prévient lui-même quand une nouvelle version sort."}},{"@type":"Question","name":"Le blocage était arrêté ce matin. Où regarder ?","acceptedAnswer":{"@type":"Answer","text":"Vérifiez trois choses : si un autre VPN a pris l’emplacement, si les réglages de batterie ont arrêté NetCage en arrière-plan, et si toutes les applis choisies ont Internet ou un accès temporaire. Le journal des événements, dans Paramètres, dit laquelle c’était."}},{"@type":"Question","name":"Où mes règles sont-elles conservées ?","acceptedAnswer":{"@type":"Answer","text":"Sur le téléphone. Sans compte, elles ne vont nulle part ailleurs. Vous pouvez les exporter dans un fichier, ou vous connecter avec Google et garder des sauvegardes par versions. Importer un fichier remplace votre configuration ; les deux ne sont pas fusionnées."}},{"@type":"Question","name":"Puis-je essayer avec une appli et tout annuler ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Dès que vous lui rendez Internet, l’appli retrouve sa connexion normale, et rien n’a changé à l’intérieur. Si vous désinstallez NetCage, toutes les applis sont de nouveau en ligne."}},{"@type":"Question","name":"Et si ma question n’a pas de réponse ici ?","acceptedAnswer":{"@type":"Answer","text":"Demander à NetCage, sur l’écran Aide, cherche dans ces pages pour vous. Si elles n’en parlent pas, écrivez-nous depuis Paramètres ▸ À propos ▸ Obtenir de l’aide, ou par la page de contact du site. Une personne de l’équipe répond."}}]})}
+    {JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quelle version ces pages décrivent-elles ?","acceptedAnswer":{"@type":"Answer","text":"NetCage 1.6.0, sorti le 7 décembre 2026. Le journal des versions indique ce que chacune a ajouté : vous pouvez donc savoir si un écran décrit ici est déjà sur votre téléphone."}},{"@type":"Question","name":"NetCage est-il sur Google Play ?","acceptedAnswer":{"@type":"Answer","text":"Non. C’est un APK signé, proposé sur le site de NetCage. Android peut vous demander d’autoriser les installations depuis le navigateur ou le gestionnaire de fichiers utilisé, et NetCage vous prévient lui-même quand une nouvelle version sort."}},{"@type":"Question","name":"Le blocage était arrêté ce matin. Où regarder ?","acceptedAnswer":{"@type":"Answer","text":"Vérifiez trois choses : si un autre VPN a pris l’emplacement, si les réglages de batterie ont arrêté NetCage en arrière-plan, et si toutes les applis choisies ont Internet ou un accès temporaire. Le journal des événements, dans Paramètres, dit laquelle c’était."}},{"@type":"Question","name":"Où mes règles sont-elles conservées ?","acceptedAnswer":{"@type":"Answer","text":"Sur le téléphone. Sans compte, elles ne vont nulle part ailleurs. Vous pouvez les exporter dans un fichier, ou vous connecter avec Google et garder des sauvegardes par versions. Importer un fichier remplace votre configuration ; les deux ne sont pas fusionnées."}},{"@type":"Question","name":"Puis-je essayer avec une appli et tout annuler ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Dès que vous lui rendez Internet, l’appli retrouve sa connexion normale, et rien n’a changé à l’intérieur. Si vous désinstallez NetCage, toutes les applis sont de nouveau en ligne."}},{"@type":"Question","name":"Et si ma question n’a pas de réponse ici ?","acceptedAnswer":{"@type":"Answer","text":"Demander à NetCage, sur l’écran Aide, cherche dans ces pages pour vous. Si elles n’en parlent pas, écrivez-nous depuis Paramètres › À propos › Obtenir de l’aide, ou par la page de contact du site. Une personne de l’équipe répond."}}]})}
   </script>
 </head>
 
@@ -119,23 +119,23 @@ Les noms de menus sont ceux que l’appli affiche. Les paramètres d’Android l
 
 | Pour faire ceci | Ouvrez |
 | --- | --- |
-| Terminer les autorisations demandées à la configuration | **Paramètres ▸ Avancé ▸ Configuration et autorisations** |
-| Afficher les applis système dans la liste | **Paramètres ▸ Comportement ▸ Afficher les applis système** |
-| Rétablir le blocage après un redémarrage | **Paramètres ▸ Comportement ▸ Lancer au démarrage** |
-| Changer la durée proposée au départ pour un accès temporaire à votre mesure | **Paramètres ▸ Comportement ▸ Durée d’accès temporaire par défaut** |
-| Faire revenir une appli masquée | **Paramètres ▸ Données ▸ Applis masquées** |
-| Supprimer les règles d’applis que ce téléphone n’a plus | **Paramètres ▸ Données ▸ Règles d’applis absentes** |
-| Débloquer l’éditeur d’un Cage Pack | **Paramètres ▸ Données ▸ Éditeurs bloqués** |
-| Choisir l’aspect des icônes des applis | **Paramètres ▸ Apparence ▸ Icônes des applis** |
-| Se connecter, ou rétablir une sauvegarde plus ancienne | **Paramètres ▸ Compte**, puis **Versions de sauvegarde** |
-| Voir les Cage Packs que vous avez publiés | **Paramètres ▸ Compte ▸ Vos Cage Packs** |
-| Inviter quelqu’un dans Family | **Paramètres ▸ Compte ▸ Family** |
-| Activer la connexion en deux étapes | **Paramètres ▸ Compte ▸ Sécurité** |
-| Supprimer le compte en ligne | **Paramètres ▸ Compte ▸ Supprimer le compte** |
-| Écrire à l’équipe | **Paramètres ▸ À propos ▸ Obtenir de l’aide** |
-| Essayer le moteur root expérimental | **Paramètres ▸ Moteur root** |
+| Terminer les autorisations demandées à la configuration | **Paramètres › Avancé › Configuration et autorisations** |
+| Afficher les applis système dans la liste | **Paramètres › Comportement › Afficher les applis système** |
+| Rétablir le blocage après un redémarrage | **Paramètres › Comportement › Lancer au démarrage** |
+| Changer la durée proposée au départ pour un accès temporaire à votre mesure | **Paramètres › Comportement › Durée d’accès temporaire par défaut** |
+| Faire revenir une appli masquée | **Paramètres › Données › Applis masquées** |
+| Supprimer les règles d’applis que ce téléphone n’a plus | **Paramètres › Données › Règles d’applis absentes** |
+| Débloquer l’éditeur d’un Cage Pack | **Paramètres › Données › Éditeurs bloqués** |
+| Choisir l’aspect des icônes des applis | **Paramètres › Apparence › Icônes des applis** |
+| Se connecter, ou rétablir une sauvegarde plus ancienne | **Paramètres › Compte**, puis **Versions de sauvegarde** |
+| Voir les Cage Packs que vous avez publiés | **Paramètres › Compte › Vos Cage Packs** |
+| Inviter quelqu’un dans Family | **Paramètres › Compte › Family** |
+| Activer la connexion en deux étapes | **Paramètres › Compte › Sécurité** |
+| Supprimer le compte en ligne | **Paramètres › Compte › Supprimer le compte** |
+| Écrire à l’équipe | **Paramètres › À propos › Obtenir de l’aide** |
+| Essayer le moteur root expérimental | **Paramètres › Moteur root** |
 
-L’interrupteur VPN permanent d’Android se trouve dans les paramètres du téléphone, en général sous **Réseau et Internet ▸ VPN**, derrière la roue dentée à côté de NetCage. [Installation et configuration](./install-and-setup.md#how-do-i-turn-on-always-on-vpn) donne le chemin complet.
+L’interrupteur VPN permanent d’Android se trouve dans les paramètres du téléphone, en général sous **Réseau et Internet › VPN**, derrière la roue dentée à côté de NetCage. [Installation et configuration](./install-and-setup.md#how-do-i-turn-on-always-on-vpn) donne le chemin complet.
 
 ## Passer à un nouveau téléphone {/* #moving-to-a-new-phone */}
 
@@ -145,7 +145,7 @@ Il y a deux façons d’emporter une configuration, et elles conviennent à des 
 
 **La sauvegarde avec la connexion Google.** Activez **Synchroniser cet appareil** et NetCage garde des versions de vos règles, profils, horaires, préférences, applis masquées et épinglées, et références d’icônes personnalisées. Connectez-vous sur le nouveau téléphone : NetCage demande quelle configuration garder, **Garder celle du compte** ou **Garder celle du téléphone**, et ne remplace rien avant votre choix. Les [versions de sauvegarde](./account-and-sync.md#how-do-i-restore-an-earlier-backup) permettent de revenir à une copie plus ancienne.
 
-Dans les deux cas, deux choses restent derrière : un accès temporaire en cours et une pause en cours. Ce sont des échéances liées à l’horloge de l’ancien téléphone, elles ne voyagent donc pas. Et une appli absente du nouveau téléphone garde sa règle sous **Paramètres ▸ Données ▸ Règles d’applis absentes** jusqu’à ce que vous l’installiez ou supprimiez la règle.
+Dans les deux cas, deux choses restent derrière : un accès temporaire en cours et une pause en cours. Ce sont des échéances liées à l’horloge de l’ancien téléphone, elles ne voyagent donc pas. Et une appli absente du nouveau téléphone garde sa règle sous **Paramètres › Données › Règles d’applis absentes** jusqu’à ce que vous l’installiez ou supprimiez la règle.
 
 ## Ce qui reste sur le téléphone {/* #what-stays-on-the-phone */}
 
@@ -222,7 +222,7 @@ Oui. Dès que vous lui rendez Internet, l’appli retrouve sa connexion normale,
 
 ### Et si ma question n’a pas de réponse ici ? {/* #what-if-my-question-isnt-answered-here */}
 
-Demander à NetCage, sur l’écran Aide, cherche dans ces pages pour vous. Si elles n’en parlent pas, écrivez-nous depuis Paramètres ▸ À propos ▸ Obtenir de l’aide, ou par la page de contact du site. Une personne de l’équipe répond.
+Demander à NetCage, sur l’écran Aide, cherche dans ces pages pour vous. Si elles n’en parlent pas, écrivez-nous depuis Paramètres › À propos › Obtenir de l’aide, ou par la page de contact du site. Une personne de l’équipe répond.
 
 ---
 

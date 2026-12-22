@@ -16,11 +16,11 @@ La plus récente d’abord. La version 1.6.0, versionCode 6, est la version actu
 
 ## 1.5.0 — 2026-11-23 {/* #150--2026-11-23 */}
 
-Activez la [connexion en deux étapes](./two-step-sign-in.md) sous Paramètres ▸ Compte ▸ Sécurité : un code d’authentification après la connexion Google, plus des codes de secours qui servent chacun une fois. Paramètres ▸ À propos ▸ Obtenir NetCage réunit cette appli, le site et la documentation. Les corrections de texte arrivent désormais sous forme de fichiers signés quand vous ouvrez NetCage et s’appliquent au démarrage suivant ; les nouvelles fonctions et autorisations demandent toujours un nouvel APK.
+Activez la [connexion en deux étapes](./two-step-sign-in.md) sous Paramètres › Compte › Sécurité : un code d’authentification après la connexion Google, plus des codes de secours qui servent chacun une fois. Paramètres › À propos › Obtenir NetCage réunit cette appli, le site et la documentation. Les corrections de texte arrivent désormais sous forme de fichiers signés quand vous ouvrez NetCage et s’appliquent au démarrage suivant ; les nouvelles fonctions et autorisations demandent toujours un nouvel APK.
 
 ## 1.4.0 — 2026-11-17 {/* #140 */}
 
-Compte montre maintenant votre forfait, vos versions de sauvegarde (vous pouvez rétablir n’importe laquelle) et les Cage Packs que vous avez publiés (vous pouvez supprimer n’importe lequel). Les invitations Family partent de Paramètres ▸ Compte ▸ Family. Demander à NetCage répond à partir de la documentation sur l’écran Aide. NetCage vous dit quand une nouvelle version est nécessaire, et l’action de mise à jour ouvre le téléchargement de l’APK signé sur le site de NetCage. L’icône de lancement dessine maintenant les barreaux de la cage.
+Compte montre maintenant votre forfait, vos versions de sauvegarde (vous pouvez rétablir n’importe laquelle) et les Cage Packs que vous avez publiés (vous pouvez supprimer n’importe lequel). Les invitations Family partent de Paramètres › Compte › Family. Demander à NetCage répond à partir de la documentation sur l’écran Aide. NetCage vous dit quand une nouvelle version est nécessaire, et l’action de mise à jour ouvre le téléchargement de l’APK signé sur le site de NetCage. L’icône de lancement dessine maintenant les barreaux de la cage.
 
 ## 1.3.0 {/* #130 */}
 
@@ -44,7 +44,7 @@ Plus en détail :
 - **Les Cage Packs.** Publiez un profil sous forme de lien ; toute personne qui l’ouvre ajoute le même ensemble en un geste. Publier demande un compte, importer non. Rien ne s’applique à l’arrivée : le lien ouvre un aperçu, et l’import crée un profil inactif et non un blocage en cours.
 - Les échecs de synchronisation nomment leur cause. Un refus dit qu’il en est un et que réessayer ne servira à rien, et un échec peut être copié sous forme de bloc de diagnostic.
 - Une promotion pour une autre appli du même développeur, dans la liste et sur la page des applis. Elle est incluse dans l’appli : elle ne fait donc aucune requête réseau et ne lit aucun identifiant publicitaire.
-- Mesure d’utilisation et rapports de plantage actifs dès le premier lancement, sans interrupteur ; annonces désactivées par défaut, derrière leur propre interrupteur dans **Paramètres ▸ Confidentialité**.
+- Mesure d’utilisation et rapports de plantage actifs dès le premier lancement, sans interrupteur ; annonces désactivées par défaut, derrière leur propre interrupteur dans **Paramètres › Confidentialité**.
 
 Le moteur root reste facultatif et indiqué comme expérimental. Il n’a jamais tourné sur un appareil rooté.
 

@@ -8,7 +8,7 @@ tags: [profiles, usage]
 
 Un profil est un groupe d’applis qui porte un nom, avec un emoji facultatif. C’est une sélection enregistrée, pas un mode : en créer un ne change rien en soi, et en activer un est une seule action que vous pouvez annuler.
 
-Ouvrez-le depuis le menu (⋮) de la liste des applis ▸ **Profils**.
+Ouvrez-le depuis le menu (⋮) de la liste des applis › **Profils**.
 
 ## Comment créer un profil ? {/* #how-do-i-create-a-profile */}
 

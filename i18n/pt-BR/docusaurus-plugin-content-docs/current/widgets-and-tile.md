@@ -22,13 +22,13 @@ O subtítulo aparece no Android 10 e mais recentes; no Android 8 e 9, o botão m
 
 ### Como adiciono o botão das Configurações rápidas? {/* #how-do-i-add-the-quick-settings-tile */}
 
-No **Android 13 e mais recentes**, **Configurações ▸ Avançado ▸ Adicione o botão do NetCage pela janela do sistema** pede ao Android que ofereça o botão direto.
+No **Android 13 e mais recentes**, **Configurações › Avançado › Adicione o botão do NetCage pela janela do sistema** pede ao Android que ofereça o botão direto.
 
 Abaixo do Android 13, o botão também existe: abra a aba de notificações, edite os botões e arraste o **NetCage** da lista de botões disponíveis.
 
 ## Como controlo apps pela tela inicial? {/* #how-do-i-control-apps-from-the-home-screen */}
 
-Adicione o widget do jeito de sempre: toque e segure a tela inicial ▸ Widgets ▸ NetCage.
+Adicione o widget do jeito de sempre: toque e segure a tela inicial › Widgets › NetCage.
 
 Há um widget com dois formatos realmente diferentes, escolhidos pelo tamanho que você dá a ele:
 

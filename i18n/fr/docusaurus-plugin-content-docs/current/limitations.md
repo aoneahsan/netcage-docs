@@ -66,7 +66,7 @@ Les restrictions de batterie et les contrôles d’arrière-plan des fabricants 
 
 ## Que veut dire le mode root expérimental ? {/* #what-does-experimental-root-mode-mean */}
 
-NetCage contient un second moteur, qui écrit des règles de pare-feu directement sur un appareil rooté au lieu d’occuper l’emplacement VPN. Il est facultatif, sous **Paramètres ▸ Moteur root**, et l’appli l’indique ainsi : *Expérimental : non vérifié sur un appareil rooté*.
+NetCage contient un second moteur, qui écrit des règles de pare-feu directement sur un appareil rooté au lieu d’occuper l’emplacement VPN. Il est facultatif, sous **Paramètres › Moteur root**, et l’appli l’indique ainsi : *Expérimental : non vérifié sur un appareil rooté*.
 
 Cette mention est à prendre au mot : **il n’a jamais tourné sur un appareil rooté**, car aucun n’était disponible pour le tester. La construction de ses commandes a des tests unitaires, ce qui n’est pas la même chose qu’une vérification. Le moteur VPN reste le choix par défaut pris en charge, et la solution de repli.
 

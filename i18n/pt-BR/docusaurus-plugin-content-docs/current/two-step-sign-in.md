@@ -10,7 +10,7 @@ O login em duas etapas acrescenta um código do app autenticador depois do login
 
 ## Como ativo? {/* #how-do-i-turn-it-on */}
 
-Abra **Configurações ▸ Conta ▸ Segurança** no app, ou a aba Segurança da sua conta no site, e escolha **Adicionar um código**. Leia o código QR com um app autenticador, ou digite nele a chave de configuração à mão, e depois informe o código de seis dígitos que o app mostra para terminar.
+Abra **Configurações › Conta › Segurança** no app, ou a aba Segurança da sua conta no site, e escolha **Adicionar um código**. Leia o código QR com um app autenticador, ou digite nele a chave de configuração à mão, e depois informe o código de seis dígitos que o app mostra para terminar.
 
 O NetCage então mostra dez códigos de recuperação. Você os vê uma vez. Copie ou baixe os códigos e guarde-os em algum lugar que você alcance sem este celular. Cada um funciona uma vez.
 

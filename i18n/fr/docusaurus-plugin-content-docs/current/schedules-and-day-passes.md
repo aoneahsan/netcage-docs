@@ -9,7 +9,7 @@ Deux mécanismes font entrer et sortir des applis du blocage par eux-mêmes : 
 
 ## Comment créer un horaire qui se répète ? {/* #how-do-i-create-a-repeating-schedule */}
 
-Un horaire est une plage régulière pendant laquelle une cible est bloquée. Ouvrez la liste depuis le menu (⋮) de la liste des applis ▸ **Horaires**, puis **Nouvel horaire**.
+Un horaire est une plage régulière pendant laquelle une cible est bloquée. Ouvrez la liste depuis le menu (⋮) de la liste des applis › **Horaires**, puis **Nouvel horaire**.
 
 | Champ | Signification |
 |---|---|
@@ -67,7 +67,7 @@ L’appli doit d’abord être bloquée. Si elle ne l’est pas, les boutons son
 
 Tant qu’un accès est en cours, la ligne de l’appli affiche une pastille **Encore … d’accès**, et sa page indique *Encore 12 min d’accès · nouveau blocage à 14:20*, avec **Annuler**, qui met fin à l’accès aussitôt.
 
-**Paramètres ▸ Comportement ▸ Durée d’accès temporaire par défaut** (5, 15, 30 ou 60 minutes ; 15 par défaut) est la valeur avec laquelle s’ouvre la fenêtre **Autre durée**.
+**Paramètres › Comportement › Durée d’accès temporaire par défaut** (5, 15, 30 ou 60 minutes ; 15 par défaut) est la valeur avec laquelle s’ouvre la fenêtre **Autre durée**.
 
 Si toutes les applis concernées ont un accès temporaire en même temps, le blocage devient inactif jusqu’à la fin du premier : il ne reste rien à diriger, et une liste d’applis vide n’est jamais mise en place. Voir [Comment ça marche](./how-it-works.md#why-must-the-allow-list-contain-an-app).
 

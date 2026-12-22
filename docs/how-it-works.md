@@ -6,7 +6,7 @@ sidebar_position: 2
 tags: [mechanism, vpnservice, architecture]
 ---
 
-Android does not let an ordinary app revoke another app's `INTERNET` permission or write firewall
+Android does not let an ordinary app revoke another app’s `INTERNET` permission or write firewall
 rules. What it *does* allow is a `VpnService` with **app-based routing**, and that is the lever
 NetCage uses.
 
@@ -25,15 +25,15 @@ Android defines the VPN lifecycle in the [`VpnService` reference](https://develo
 and the per-app routing controls in the
 [`VpnService.Builder` reference](https://developer.android.com/reference/android/net/VpnService.Builder).
 
-A caged app's traffic therefore ends on the device, and the app is told so at once rather than
+A caged app’s traffic therefore ends on the device, and the app is told so at once rather than
 waiting out its own timeout. That is the difference between an app that says "no internet" and one
 that sits on a spinner. It is not slowed, redirected or filtered — it is refused.
 
-Apps outside a caged Android UID do not enter NetCage's tunnel, so NetCage does not process their traffic.
+Apps outside a caged Android UID do not enter NetCage’s tunnel, so NetCage does not process their traffic.
 The app does not promise an exact zero cost for the phone as a whole: Android still runs the VPN foreground
 service while at least one app needs the tunnel.
 
-Because there is no server at the far end, Android's own connectivity probe reports that the VPN
+Because there is no server at the far end, Android’s own connectivity probe reports that the VPN
 has no internet access. That report is correct, and it is cosmetic — see
 [Limitations](./limitations.md).
 
@@ -41,7 +41,7 @@ has no internet access. That report is correct, and it is cosmetic — see
 
 **An empty allow-list is not "cage nothing" — it is "route the entire phone into the sinkhole".**
 
-Android's rule is simple: with no allowed applications, the default route applies to everything. A
+Android’s rule is simple: with no allowed applications, the default route applies to everything. A
 tunnel established with an empty allow-list would take the whole device offline.
 
 So NetCage never reaches `establish()` unless at least one non-self package was **successfully
@@ -52,7 +52,7 @@ When the effective set is empty, the service is torn down instead — the cage g
 app says why.
 
 :::note
-NetCage's own package is never added to the allow-list, and the tunnel never uses `allowBypass()`.
+NetCage’s own package is never added to the allow-list, and the tunnel never uses `allowBypass()`.
 :::
 
 ## How does NetCage choose the caged set? {/* #how-does-netcage-choose-the-caged-set */}
@@ -67,7 +67,7 @@ shows you that reason rather than a blank screen:
    right now.
 3. **Day passes** — an active pass removes an otherwise-eligible app from the set.
 4. **Transport** — a rule only applies on the transports it was configured for, evaluated against
-   the device's current default network.
+   the device’s current default network.
 5. **Defensive filtering** — blanks, duplicates, and NetCage itself.
 
 If the result is empty at any stage, the cage goes inactive. It is never handed to `establish()`.
@@ -77,8 +77,8 @@ short debounce, so a run of quick toggles produces one re-establish rather than 
 
 ## What happens before the phone is unlocked? {/* #what-happens-before-the-phone-is-unlocked */}
 
-After a reboot, and before the device has been unlocked for the first time, the app's own database
-is unreadable — Android's file-based encryption has not been opened yet. NetCage still needs to
+After a reboot, and before the device has been unlocked for the first time, the app’s own database
+is unreadable — Android’s file-based encryption has not been opened yet. NetCage still needs to
 know what to cage.
 
 It plans that first tunnel from a device-protected snapshot instead, and feeds that snapshot

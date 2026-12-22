@@ -66,7 +66,7 @@ As restrições de bateria e os controles de segundo plano dos fabricantes podem
 
 ## O que significa o modo root experimental? {/* #what-does-experimental-root-mode-mean */}
 
-O NetCage contém um segundo mecanismo, que escreve regras de firewall direto em um aparelho com root em vez de ocupar a vaga de VPN. Ele é opcional, em **Configurações ▸ Mecanismo root**, e o app o indica assim: *Experimental: não verificado em aparelhos com root*.
+O NetCage contém um segundo mecanismo, que escreve regras de firewall direto em um aparelho com root em vez de ocupar a vaga de VPN. Ele é opcional, em **Configurações › Mecanismo root**, e o app o indica assim: *Experimental: não verificado em aparelhos com root*.
 
 Essa indicação é literal: **ele nunca funcionou em um aparelho com root**, porque não havia nenhum disponível para testá-lo. A montagem dos comandos dele tem testes unitários, o que não é o mesmo que uma verificação. O mecanismo VPN continua sendo o padrão com suporte e a alternativa de reserva.
 

@@ -30,7 +30,7 @@ plan is bought, and it shows the price on the day.
 ## Will I ever fill the Free plan? {/* #will-i-ever-fill-the-free-plan */}
 
 Maybe not. Backup keeps the newest 30 versions of your setup and drops the oldest, so one phone with a settled list of
-cages always has a recent one to go back to. The 30 custom icons count only images you picked yourself; the apps' own
+cages always has a recent one to go back to. The 30 custom icons count only images you picked yourself; the apps’ own
 icons are free of any limit. Plus starts to matter when you change your cages often and want to reach further back, or
 when you publish packs for other people.
 
@@ -41,7 +41,7 @@ Google account and keeps their own cages; nobody on the plan sees anyone else's 
 
 ## How do I invite someone to Family? {/* #how-do-i-invite-someone-to-family */}
 
-On the phone, open **Settings ▸ Account ▸ Family**, enter their email address and tap **Send invite**; on the
+On the phone, open **Settings › Account › Family**, enter their email address and tap **Send invite**; on the
 website, use the Plan tab of your account. They accept while signed in with that address, and a pending invitation
 can be cancelled from the same place.
 

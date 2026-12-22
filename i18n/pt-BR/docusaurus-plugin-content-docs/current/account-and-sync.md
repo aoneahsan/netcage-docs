@@ -9,7 +9,7 @@ O firewall funciona sem login. O login do Google serve para os recursos cujos re
 
 ## Como entro na conta? {/* #how-do-i-sign-in */}
 
-Abra **Configurações ▸ Conta** e escolha **Continuar com o Google**. O Google fornece o nome e o endereço de e-mail para a autenticação; a Supabase guarda o identificador da conta, a ficha de contato e a configuração em versões.
+Abra **Configurações › Conta** e escolha **Continuar com o Google**. O Google fornece o nome e o endereço de e-mail para a autenticação; a Supabase guarda o identificador da conta, a ficha de contato e a configuração em versões.
 
 A conta também guarda o idioma que você escolheu, a partir da versão 1.7.0. Outro celular e o site se abrem nele, e os e-mails do NetCage para você são escritos nele.
 
@@ -27,7 +27,7 @@ Os passes temporários em andamento e a pausa geral não entram no backup. São 
 
 ## Como restauro um backup anterior? {/* #how-do-i-restore-an-earlier-backup */}
 
-Abra **Configurações ▸ Conta ▸ Versões de backup**. Cada versão mostra a hora e os apps bloqueados, perfis e horários dela, da mais nova para a mais antiga. **Restaurar** aplica essa versão neste celular. Seu plano decide quantas versões são guardadas; a mais antiga sai quando uma nova passaria do limite.
+Abra **Configurações › Conta › Versões de backup**. Cada versão mostra a hora e os apps bloqueados, perfis e horários dela, da mais nova para a mais antiga. **Restaurar** aplica essa versão neste celular. Seu plano decide quantas versões são guardadas; a mais antiga sai quando uma nova passaria do limite.
 
 ## Como os ícones personalizados são restaurados? {/* #how-are-custom-icons-restored */}
 
@@ -37,7 +37,7 @@ A remoção de um ícone enviado é à prova de falhas. Se o armazenamento não 
 
 ## Como falo com o suporte dentro do app? {/* #how-do-i-contact-in-app-support */}
 
-Abra **Configurações ▸ Sobre ▸ Obter ajuda**, entre na conta, escolha **Relatar um problema** ou **Pedir um recurso** e envie a mensagem. O login do Google dá um dono ao pedido e um lugar privado para a resposta voltar. A resposta aparece na mesma tela.
+Abra **Configurações › Sobre › Obter ajuda**, entre na conta, escolha **Relatar um problema** ou **Pedir um recurso** e envie a mensagem. O login do Google dá um dono ao pedido e um lugar privado para a resposta voltar. A resposta aparece na mesma tela.
 
 O pedido guarda a mensagem e a categoria, a versão do app, a versão do Android e o modelo do celular. Detalhes limitados da última falha de sincronização podem ser incluídos no aviso ao desenvolvedor. O NetCage nunca anexa nomes de apps bloqueados.
 
@@ -47,7 +47,7 @@ Não. Você pode digitar um ou escolher **Usar o meu** para abrir a janela de su
 
 ## Como excluo a conta? {/* #how-do-i-delete-the-account */}
 
-Escolha **Configurações ▸ Conta ▸ Excluir conta**, ou use a [página de exclusão de conta](https://netcage.aoneahsan.com/delete-account) pública.
+Escolha **Configurações › Conta › Excluir conta**, ou use a [página de exclusão de conta](https://netcage.aoneahsan.com/delete-account) pública.
 
 O servidor primeiro pede ao armazenamento que exclua cada ícone personalizado referenciado. Só uma resposta 2xx, ou um 404 que confirme que o objeto já não existe, permite que a exclusão continue. Qualquer outra resposta preserva a identidade, as referências de ícones e as outras linhas da conta, para você tentar de novo.
 

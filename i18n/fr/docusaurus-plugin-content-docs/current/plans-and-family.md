@@ -33,7 +33,7 @@ Un compte achète les places, la sienne comprise, et invite les autres par e-mai
 
 ## Comment inviter quelqu’un dans Family ? {/* #how-do-i-invite-someone-to-family */}
 
-Sur le téléphone, ouvrez **Paramètres ▸ Compte ▸ Family**, saisissez son adresse e-mail et touchez **Envoyer l’invitation** ; sur le site, utilisez l’onglet Forfait de votre compte. La personne accepte en se connectant avec cette adresse, et une invitation en attente s’annule au même endroit.
+Sur le téléphone, ouvrez **Paramètres › Compte › Family**, saisissez son adresse e-mail et touchez **Envoyer l’invitation** ; sur le site, utilisez l’onglet Forfait de votre compte. La personne accepte en se connectant avec cette adresse, et une invitation en attente s’annule au même endroit.
 
 ## Puis-je obtenir Plus sans payer ? {/* #can-i-earn-plus-without-paying */}
 

@@ -9,7 +9,7 @@ tags: [profiles, usage]
 A profile is a named group of apps with an optional emoji. It is a saved selection, not a mode:
 creating one changes nothing on its own, and activating one is a single action you can undo.
 
-Open it from the overflow menu (⋮) on the app list ▸ **Profiles**.
+Open it from the overflow menu (⋮) on the app list › **Profiles**.
 
 ## How do I create a profile? {/* #how-do-i-create-a-profile */}
 
@@ -26,7 +26,7 @@ you tap save:
 
 ## How do I edit a profile? {/* #how-do-i-edit-a-profile */}
 
-Each profile's menu offers:
+Each profile’s menu offers:
 
 | Action | What it does |
 |---|---|
@@ -35,16 +35,16 @@ Each profile's menu offers:
 | **Duplicate** | Copies it, so a variant does not cost you the original |
 | **Delete** | Removes the profile |
 
-Editing a profile's members does not change what is caged right now. Activate it again to apply
+Editing a profile’s members does not change what is caged right now. Activate it again to apply
 the new set.
 
 ## How do I activate a profile? {/* #how-do-i-activate-a-profile */}
 
 Activating asks how it should combine with what is already caged:
 
-- **Replace selection** — your manual selection becomes exactly this profile's apps. This is the
+- **Replace selection** — your manual selection becomes exactly this profile’s apps. This is the
   default.
-- **Add to selection** — the profile's apps are added to what is already caged; nothing is
+- **Add to selection** — the profile’s apps are added to what is already caged; nothing is
   released.
 
 The confirmation names the profile — *Activated Evening* — and offers **Undo**, which restores the
@@ -59,13 +59,13 @@ schedule, and a schedule can never overwrite the selection you made by hand.
 
 A [schedule](./schedules-and-day-passes.md) can target a profile rather than a single app. That is
 the usual way to run something like "cage the *Focus* profile on weekdays from 09:00 to 17:00" —
-edit the profile's members and every schedule pointing at it follows.
+edit the profile’s members and every schedule pointing at it follows.
 
 ### Share a profile as a Cage Pack {/* #share-a-profile-as-a-cage-pack */}
 
 A signed-in user can publish a profile as a Cage Pack after accepting the current publishing terms. The
 link exposes the pack name, emoji and Android package list, plus an opaque publisher ID used for blocking;
-it does not expose the publisher's Google or Supabase identity.
+it does not expose the publisher’s Google or Supabase identity.
 
 Importing needs no account. It creates an editable profile and leaves it switched off, so the recipient
 reviews the installed matches before choosing whether to activate it. Reporting and publisher blocking

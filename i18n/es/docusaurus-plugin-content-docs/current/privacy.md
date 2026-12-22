@@ -41,7 +41,7 @@ IP de cada sesión hasta que esa sesión termina: cuando cierras sesión, usas C
 
 ## ¿Qué pasa cuando activo el inicio de sesión en dos pasos? {/* #what-happens-when-i-turn-on-two-step-sign-in */}
 
-El inicio de sesión en dos pasos es opcional. Actívalo en **Ajustes ▸ Cuenta ▸ Seguridad** en la app, o en la pestaña Seguridad de
+El inicio de sesión en dos pasos es opcional. Actívalo en **Ajustes › Cuenta › Seguridad** en la app, o en la pestaña Seguridad de
 tu cuenta en el sitio web, y Supabase Auth guarda la clave de configuración que usa tu app de autenticación para poder comprobar
 cada código de seis dígitos. NetCage crea diez códigos de recuperación a la vez y guarda solo sus hashes con clave, así que no puede
 mostrarte dos veces el mismo juego. Registra la hora de cada intento y uso de un código de recuperación, cada juego nuevo de
@@ -140,7 +140,7 @@ Android documenta el límite de la lista en su
 
 ## ¿Cómo funciona la eliminación? {/* #how-does-deletion-work */}
 
-Elimina la cuenta en la nube en **Ajustes ▸ Cuenta ▸ Eliminar cuenta**, o usa la página pública de eliminación. El servidor le pide
+Elimina la cuenta en la nube en **Ajustes › Cuenta › Eliminar cuenta**, o usa la página pública de eliminación. El servidor le pide
 primero al almacenamiento del propio desarrollador que elimine todos los iconos personalizados a los que hay referencia. Solo una
 respuesta 2xx, o un 404 que confirme que un objeto ya no existe, permite que la eliminación continúe. Cualquier otra respuesta conserva
 la identidad, las referencias de los iconos y las demás filas de la cuenta para que puedas volver a intentarlo. Una eliminación completa
@@ -206,7 +206,7 @@ usa la página pública de contacto para que el desarrollador pueda eliminarla j
 Inicia sesión en el sitio web para exportar la configuración guardada de tu cuenta. Corrígela en NetCage y sincroniza de nuevo, o desactiva los avisos en
 Ajustes.
 
-Elimina la cuenta en la nube en **Ajustes ▸ Cuenta ▸ Eliminar cuenta**. La página pública de eliminación enlaza con el inicio de sesión con Google y la
+Elimina la cuenta en la nube en **Ajustes › Cuenta › Eliminar cuenta**. La página pública de eliminación enlaza con el inicio de sesión con Google y la
 confirmación, en la página de la cuenta. Una solicitud completada quita la cuenta y sus registros en la nube; un fallo en el almacenamiento de iconos
 personalizados los conserva y devuelve un error que se puede reintentar. Los cortes de tu teléfono no cambian. Borra los datos de la app o desinstálala para
 quitar los registros que solo están en el dispositivo. Usa la página de contacto para una pregunta o una queja.

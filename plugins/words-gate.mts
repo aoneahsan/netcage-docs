@@ -39,7 +39,7 @@ export function bones(source: string): Record<string, string> {
     'table rows': all(prose, /^\|.*$/gm).map((row) => row.split('|').length).join(' '),
     'list items': String(all(prose, /^\s*(?:[-*]|\d+\.) /gm).length),
     // A `text` block is a menu path, so it is words: it keeps its place, its steps and nothing else.
-    'code blocks': all(body, /^```[\s\S]*?^```/gm).map((block) => (block.startsWith('```text\n') ? `text ${String(block.split(/[▸◂]/).length)}` : block)).join('\n'),
+    'code blocks': all(body, /^```[\s\S]*?^```/gm).map((block) => (block.startsWith('```text\n') ? `text ${String(block.split(/›/).length)}` : block)).join('\n'),
     'questions in the head': String(all(body, /"@type":"Question"/g).length),
   };
 }

@@ -18,15 +18,15 @@ the time.
 
 ## 1.5.0 — 2026-11-23 {/* #150--2026-11-23 */}
 
-Turn on [two-step sign-in](./two-step-sign-in.md) under Settings ▸ Account ▸ Security: an authenticator code after
-Google sign-in, plus recovery codes that each work once. Settings ▸ About ▸ Get NetCage lists this app, the website
+Turn on [two-step sign-in](./two-step-sign-in.md) under Settings › Account › Security: an authenticator code after
+Google sign-in, plus recovery codes that each work once. Settings › About › Get NetCage lists this app, the website
 and the documentation. Wording fixes now arrive as signed files when you open NetCage and apply from the next
 start; new features and permissions still need a new APK.
 
 ## 1.4.0 — 2026-11-17 {/* #140 */}
 
 Account now shows your plan, your backup versions (restore any of them) and the Cage Packs you published (delete
-any of them). Family invitations go out from Settings ▸ Account ▸ Family. Ask NetCage answers from the
+any of them). Family invitations go out from Settings › Account › Family. Ask NetCage answers from the
 documentation on the Help screen. NetCage tells you when a new version is required, and Update opens the signed APK download on the NetCage website. The launcher icon now draws the cage bars.
 
 ## 1.3.0 {/* #130 */}
@@ -36,14 +36,14 @@ support and Cage Packs. Before submission, Cage Packs gained versioned publishin
 unblock, immediate quarantine and publisher-suspension controls. Importing still creates an inactive,
 editable profile.
 
-- Close an enabled, installed app's internet route on Wi-Fi and mobile
+- Close an enabled, installed app’s internet route on Wi-Fi and mobile
 - Use profiles, schedules, day passes and a global pause
 - Restore your setup on another phone with optional account backup
 - Publish or import editable Cage Packs; imports stay inactive
 - Contact support in the app and read the reply there
 
 The release removes the redundant `specialUse` foreground-service type and keeps `systemExempted`,
-Android's documented type for the configured VPN service. Usage analytics and crash reporting are on from
+Android’s documented type for the configured VPN service. Usage analytics and crash reporting are on from
 the first launch, with no switch to turn them off, and NetCage says so once. Announcements start off.
 Clarity records only approved replay-safe screens; Settings, app lists, app details, support and Cage Pack
 moderation remain excluded.
@@ -51,7 +51,7 @@ moderation remain excluded.
 In more detail:
 
 - The app list is the first screen. Setup is a dismissible **Finish setup** card at the top of that
-  list, and a disclosure sheet explains what the tunnel does — and does not do — before Android's
+  list, and a disclosure sheet explains what the tunnel does — and does not do — before Android’s
   own VPN consent dialog appears.
 - Category detection with filter chips, and one-tap cage or release for everything currently shown,
   with undo.
@@ -62,7 +62,7 @@ In more detail:
   signing in once.
 - **In-app support.** Write in from inside the app and read the answer there. A message carries the
   app version, Android version and device model so a report is actionable — never the names of
-  caged apps. An optional phone number can be attached from Google's own picker; NetCage holds no
+  caged apps. An optional phone number can be attached from Google’s own picker; NetCage holds no
   phone permission of any kind.
 - **Cage Packs.** Publish a profile as a link; anyone opening it adds the same set in one tap.
   Publishing needs an account, importing does not. Nothing is applied on arrival: the link opens a
@@ -72,7 +72,7 @@ In more detail:
 - A promotion for another app by the same developer on the list and detail screens. It is bundled
   in the app, so it makes no network request and reads no advertising identifier.
 - Usage analytics and crash reporting on from the first launch, with no switch; announcements off by
-  default, behind their own switch in **Settings ▸ Privacy**.
+  default, behind their own switch in **Settings › Privacy**.
 
 The root engine remains opt-in and labelled experimental. It has never run on rooted hardware.
 
@@ -88,7 +88,7 @@ Everything it contained ships in 1.3.0, so no device ever ran a public 1.0.0.
 
 ## Pre-Play builds — sideloaded only, never published {/* #pre-play-builds--sideloaded-only-never-published */}
 
-These ran on the developer's own device before the version reset and reused the numbers 1.0.0,
+These ran on the developer’s own device before the version reset and reused the numbers 1.0.0,
 1.2.0 and 2.0.0. They are not store releases.
 
 ### "2.0.0" (sideloaded) {/* #200-sideloaded */}

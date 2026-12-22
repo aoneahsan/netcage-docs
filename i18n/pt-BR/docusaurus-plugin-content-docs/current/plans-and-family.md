@@ -33,7 +33,7 @@ Uma conta compra as vagas, incluindo a dela, e convida os outros por e-mail. Cad
 
 ## Como convido alguém para o Family? {/* #how-do-i-invite-someone-to-family */}
 
-No celular, abra **Configurações ▸ Conta ▸ Family**, informe o endereço de e-mail da pessoa e toque em **Enviar convite**; no site, use a aba Plano da sua conta. A pessoa aceita com login feito nesse endereço, e um convite pendente pode ser cancelado no mesmo lugar.
+No celular, abra **Configurações › Conta › Family**, informe o endereço de e-mail da pessoa e toque em **Enviar convite**; no site, use a aba Plano da sua conta. A pessoa aceita com login feito nesse endereço, e um convite pendente pode ser cancelado no mesmo lugar.
 
 ## Posso ganhar o Plus sem pagar? {/* #can-i-earn-plus-without-paying */}
 

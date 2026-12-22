@@ -85,7 +85,7 @@ permanente, considera la exención de batería y usa VPN siempre activada si el 
 ## ¿Qué significa el modo root experimental? {/* #what-does-experimental-root-mode-mean */}
 
 NetCage incluye otro motor que, en un dispositivo con root, escribe reglas de firewall directamente en lugar de ocupar el espacio
-de VPN. Es opcional, está en **Ajustes ▸ Motor root** y la app lo etiqueta como
+de VPN. Es opcional, está en **Ajustes › Motor root** y la app lo etiqueta como
 *Experimental: no se ha verificado en equipos con root*.
 
 Esa etiqueta es literal: **nunca ha funcionado en un equipo con root**, porque no hubo ninguno disponible para probarlo. La

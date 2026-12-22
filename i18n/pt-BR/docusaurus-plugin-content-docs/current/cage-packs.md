@@ -18,7 +18,7 @@ Não publique ódio, assédio, conteúdo sexual ou violento, instruções ilegai
 
 ## Como vejo ou excluo os packs que publiquei? {/* #how-do-i-see-or-delete-the-packs-i-published */}
 
-Abra **Configurações ▸ Conta ▸ Seus Cage Packs**: cada pack mostra os apps, quantas vezes foi importado e o link. **Excluir** desativa o link de vez, e ninguém mais pode importá-lo. As cópias que outras pessoas já importaram, seu próprio perfil e as denúncias sobre o pack ficam como estão. Um pack em análise depois de uma denúncia não pode ser importado até a análise terminar.
+Abra **Configurações › Conta › Seus Cage Packs**: cada pack mostra os apps, quantas vezes foi importado e o link. **Excluir** desativa o link de vez, e ninguém mais pode importá-lo. As cópias que outras pessoas já importaram, seu próprio perfil e as denúncias sobre o pack ficam como estão. Um pack em análise depois de uma denúncia não pode ser importado até a análise terminar.
 
 ## Como importo um Cage Pack? {/* #how-do-i-import-a-cage-pack */}
 
@@ -36,7 +36,7 @@ O NetCage envia o código do pack, o motivo, os detalhes opcionais e um token al
 
 Escolha **Bloquear** na prévia da importação. A importação desse pack é desativada, e este celular recusa futuros packs com o mesmo ID opaco de autor. O ID fica neste celular; bloquear não informa sua escolha ao autor.
 
-Um **Desfazer** fica disponível na hora. Mais tarde, abra **Configurações ▸ Dados ▸ Autores bloqueados** e escolha **Desbloquear**. Remover o bloqueio local não traz de volta um pack que o autor removeu ou que a moderação tornou indisponível.
+Um **Desfazer** fica disponível na hora. Mais tarde, abra **Configurações › Dados › Autores bloqueados** e escolha **Desbloquear**. Remover o bloqueio local não traz de volta um pack que o autor removeu ou que a moderação tornou indisponível.
 
 ## Por que um Cage Pack está indisponível? {/* #why-is-a-cage-pack-unavailable */}
 

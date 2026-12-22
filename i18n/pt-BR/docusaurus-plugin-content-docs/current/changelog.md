@@ -16,11 +16,11 @@ Da mais nova para a mais antiga. A versão 1.6.0, versionCode 6, é a atual, dis
 
 ## 1.5.0 — 2026-11-23 {/* #150--2026-11-23 */}
 
-Ative o [login em duas etapas](./two-step-sign-in.md) em Configurações ▸ Conta ▸ Segurança: um código do autenticador depois do login do Google, mais códigos de recuperação que funcionam uma vez cada. Configurações ▸ Sobre ▸ Baixar o NetCage reúne este app, o site e a documentação. As correções de texto agora chegam como arquivos assinados quando você abre o NetCage e valem a partir da abertura seguinte; recursos e permissões novos ainda precisam de um APK novo.
+Ative o [login em duas etapas](./two-step-sign-in.md) em Configurações › Conta › Segurança: um código do autenticador depois do login do Google, mais códigos de recuperação que funcionam uma vez cada. Configurações › Sobre › Baixar o NetCage reúne este app, o site e a documentação. As correções de texto agora chegam como arquivos assinados quando você abre o NetCage e valem a partir da abertura seguinte; recursos e permissões novos ainda precisam de um APK novo.
 
 ## 1.4.0 — 2026-11-17 {/* #140 */}
 
-Conta agora mostra seu plano, suas versões de backup (você pode restaurar qualquer uma) e os Cage Packs que publicou (você pode excluir qualquer um). Os convites do Family são enviados em Configurações ▸ Conta ▸ Family. O Pergunte ao NetCage responde com base na documentação, na tela Ajuda. O NetCage avisa quando uma versão nova é obrigatória, e a ação de atualizar abre o download do APK assinado no site do NetCage. O ícone do app agora desenha as barras da gaiola.
+Conta agora mostra seu plano, suas versões de backup (você pode restaurar qualquer uma) e os Cage Packs que publicou (você pode excluir qualquer um). Os convites do Family são enviados em Configurações › Conta › Family. O Pergunte ao NetCage responde com base na documentação, na tela Ajuda. O NetCage avisa quando uma versão nova é obrigatória, e a ação de atualizar abre o download do APK assinado no site do NetCage. O ícone do app agora desenha as barras da gaiola.
 
 ## 1.3.0 {/* #130 */}
 
@@ -44,7 +44,7 @@ Em mais detalhes:
 - **Cage Packs.** Publique um perfil como link; qualquer pessoa que o abra adiciona o mesmo conjunto em um toque. Publicar precisa de conta, importar não. Nada é aplicado na chegada: o link abre uma prévia, e a importação cria um perfil desligado, e não um bloqueio ativo.
 - As falhas de sincronização dizem a causa. Uma recusa diz que é uma recusa e que tentar de novo não vai adiantar, e uma falha pode ser copiada como um bloco de diagnóstico.
 - Uma promoção de outro app do mesmo desenvolvedor, na lista e na tela de detalhes. Ela vem dentro do app, então não faz nenhum pedido de rede nem lê identificador de publicidade.
-- Análise de uso e relatórios de falhas ativos desde a primeira abertura, sem chave para desligá-los; comunicados desligados por padrão, com chave própria em **Configurações ▸ Privacidade**.
+- Análise de uso e relatórios de falhas ativos desde a primeira abertura, sem chave para desligá-los; comunicados desligados por padrão, com chave própria em **Configurações › Privacidade**.
 
 O mecanismo root continua opcional e indicado como experimental. Ele nunca funcionou em um aparelho com root.
 

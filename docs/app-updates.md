@@ -12,17 +12,17 @@ NetCage tells you when a new version is out. The Update action opens the signed 
 
 ## Why does NetCage ask me to update? {/* #why-does-netcage-ask-me-to-update */}
 
-A version has been replaced. For a normal update you'll see "NetCage has a new version, required when you next open
+A version has been replaced. For a normal update you’ll see "NetCage has a new version, required when you next open
 it." For an urgent one, NetCage shows "This version has to be updated" with the reason, and stays on that screen until
-it's updated.
+it’s updated.
 
 ## How do I update NetCage? {/* #how-do-i-update-netcage */}
 
 1. Use the Update action in the app, or return to the [NetCage website](https://netcage.aoneahsan.com/download).
-2. Read [what changed](./changelog.md) if you'd like to know first. The [release feed](/feed) has the same list for a
+2. Read [what changed](./changelog.md) if you’d like to know first. The [release feed](/feed) has the same list for a
    feed reader.
-3. Compare the file's SHA-256 with the value on the website's home page.
-4. Open the file and install it over your existing copy. Don't uninstall first: removing the app removes the rules
+3. Compare the file’s SHA-256 with the value on the website’s home page.
+4. Open the file and install it over your existing copy. Don’t uninstall first: removing the app removes the rules
    stored on this phone.
 5. Open NetCage and check that the header still says **Cage active**. The apps you caged are online while the cage is
    down, so look before you put the phone away.
@@ -41,9 +41,9 @@ Corrections to wording, from version 1.5.0 on. NetCage fetches signed files with
 and uses them from the next start. New features and new permissions always need a new APK.
 [The privacy page](./privacy.md#which-providers-can-receive-data) lists what that check sends.
 
-## What if I'm offline? {/* #what-if-im-offline */}
+## What if I’m offline? {/* #what-if-im-offline */}
 
-NetCage keeps working. Nothing is blocked because a check couldn't reach the server; an update NetCage already told
+NetCage keeps working. Nothing is blocked because a check couldn’t reach the server; an update NetCage already told
 you about still applies the next time you open it.
 
 ## Does the website update the same way? {/* #does-the-website-update-the-same-way */}

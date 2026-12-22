@@ -15,7 +15,7 @@ NetCage énumère les applis activées et installées qui demandent l’autorisa
 NetCage écarte :
 
 - **NetCage lui-même.** Il n’est jamais dans la liste et ne peut jamais être bloqué.
-- **Les applis système**, sauf si vous activez **Paramètres ▸ Comportement ▸ Afficher les applis système**.
+- **Les applis système**, sauf si vous activez **Paramètres › Comportement › Afficher les applis système**.
 - **Les applis désactivées ou archivées.** Une appli gelée par un outil d’administration ou de développement, ou archivée automatiquement par Play (la fiche et les données restent, l’APK non), ne peut pas s’exécuter : elle n’est donc pas proposée.
 
 C’est pour cela que NetCage demande à voir tous les packages. Une recherche limitée aux applis qui ont une icône oublierait les packages d’arrière-plan qu’un pare-feu par application doit vous laisser choisir. L’inventaire complet des applis installées reste sur ce téléphone ; seuls les noms des packages sur lesquels vous agissez peuvent en sortir, par une sauvegarde ou la publication d’un Cage Pack que vous demandez.
@@ -77,7 +77,7 @@ Il en va de même des chiffres **Données utilisées** : Android compte par id
 
 ## Comment choisir une icône personnalisée ? {/* #how-do-i-choose-a-custom-app-icon */}
 
-**Paramètres ▸ Apparence ▸ Icônes des applis** propose deux choix :
+**Paramètres › Apparence › Icônes des applis** propose deux choix :
 
 - **Icônes des applis installées** : la vraie icône de lancement de l’appli.
 - **Génériques par catégorie** : un symbole neutre par catégorie, pour une liste plus calme.
@@ -90,7 +90,7 @@ Sans connexion à un compte, une icône personnalisée reste sur ce téléphone.
 
 **Masquer de la liste** est fait pour les applis auxquelles vous ne voulez plus jamais penser. L’appli disparaît de la liste ; sa règle ne change pas.
 
-On les retrouve sous **Paramètres ▸ Données ▸ Applis masquées (N)**, où **Afficher** en fait revenir une. La ligne n’apparaît que si quelque chose est masqué.
+On les retrouve sous **Paramètres › Données › Applis masquées (N)**, où **Afficher** en fait revenir une. La ligne n’apparaît que si quelque chose est masqué.
 
 ## Que devient une règle quand une appli est désinstallée ? {/* #what-happens-to-a-rule-when-an-app-is-uninstalled */}
 
@@ -98,4 +98,4 @@ Sa règle part avec elle. NetCage supprime la règle, retire l’appli de vos pr
 
 Une sauvegarde faite sur un autre téléphone peut tout de même apporter des règles pour des applis que celui-ci n’a pas. NetCage les garde, car la même sauvegarde peut servir à l’autre téléphone. Supprimez-en une ici, et elle disparaît aussi de la sauvegarde suivante.
 
-Ces règles sont réunies sous **Paramètres ▸ Données ▸ Règles d’applis absentes (N)**, qui ouvre un écran **Règles d’applis absentes** où un bouton **Supprimer** enlève chacune d’elles. La ligne n’apparaît que s’il existe de telles règles.
+Ces règles sont réunies sous **Paramètres › Données › Règles d’applis absentes (N)**, qui ouvre un écran **Règles d’applis absentes** où un bouton **Supprimer** enlève chacune d’elles. La ligne n’apparaît que s’il existe de telles règles.

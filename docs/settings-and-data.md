@@ -28,7 +28,7 @@ backup can restore them on another phone.
 **Language**, from version 1.7.0, picks one of the ten languages NetCage speaks: English, Simplified Chinese,
 Hindi, Spanish, Arabic, French, Brazilian Portuguese, Russian, Japanese and Urdu. The globe at the top of
 every screen opens the same list. Until you pick one, NetCage follows the phone. Earlier versions are in
-English. The choice isn't in an exported file. Signed in, it's kept with your account instead.
+English. The choice isn’t in an exported file. Signed in, it’s kept with your account instead.
 
 ## How do I manage my data? {/* #how-do-i-manage-my-data */}
 
@@ -74,7 +74,7 @@ crash reporting, not to anything. **Clear event log** empties it.
 
 **Hidden apps** lists everything you have hidden from the main list, so you can bring one back. **Rules for
 apps not on this device** lists rules that came with a backup or an imported setup, for apps this phone
-doesn't have. They're kept rather than deleted because the same backup may serve another phone. Both are
+doesn’t have. They’re kept rather than deleted because the same backup may serve another phone. Both are
 covered in [Caging apps](/caging-apps).
 
 ### Blocked Cage Pack publishers {/* #blocked-cage-pack-publishers */}

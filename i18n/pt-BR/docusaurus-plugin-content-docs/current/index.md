@@ -11,7 +11,7 @@ last_update:
 
 <head>
   <script type="application/ld+json">
-    {JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Que versão estas páginas descrevem?","acceptedAnswer":{"@type":"Answer","text":"O NetCage 1.6.0, lançado em 7 de dezembro de 2026. O histórico de versões lista o que cada uma acrescentou, então você consegue saber se uma tela descrita aqui já está no seu celular."}},{"@type":"Question","name":"O NetCage está no Google Play?","acceptedAnswer":{"@type":"Answer","text":"Não. É um APK assinado, no site do NetCage. O Android pode pedir que você permita instalações pelo navegador ou gerenciador de arquivos usado, e o próprio NetCage avisa quando sai uma versão nova."}},{"@type":"Question","name":"O bloqueio estava desligado de manhã. Onde olhar?","acceptedAnswer":{"@type":"Answer","text":"Verifique três coisas: se outra VPN ocupou a vaga, se as configurações de bateria pararam o NetCage em segundo plano e se todos os apps escolhidos estão com internet ou com um passe temporário. O registro de eventos, em Configurações, diz qual delas foi."}},{"@type":"Question","name":"Onde ficam minhas regras?","acceptedAnswer":{"@type":"Answer","text":"No celular. Sem uma conta, elas não vão a nenhum outro lugar. Você pode exportá-las para um arquivo, ou entrar com o Google e guardar backups com versões. Importar um arquivo substitui sua configuração; as duas não são mescladas."}},{"@type":"Question","name":"Posso testar com um app e desfazer tudo?","acceptedAnswer":{"@type":"Answer","text":"Pode. Ao liberar a internet do app, ele volta na hora à conexão normal, e nada dentro dele foi mudado. Se você desinstalar o NetCage, todos os apps voltam a ficar online."}},{"@type":"Question","name":"E se minha dúvida não estiver respondida aqui?","acceptedAnswer":{"@type":"Answer","text":"O Pergunte ao NetCage, na tela Ajuda, procura nestas páginas para você. Se elas não tratarem do assunto, escreva para nós em Configurações ▸ Sobre ▸ Obter ajuda, ou use a página de contato do site. Quem responde é uma pessoa da equipe."}}]})}
+    {JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Que versão estas páginas descrevem?","acceptedAnswer":{"@type":"Answer","text":"O NetCage 1.6.0, lançado em 7 de dezembro de 2026. O histórico de versões lista o que cada uma acrescentou, então você consegue saber se uma tela descrita aqui já está no seu celular."}},{"@type":"Question","name":"O NetCage está no Google Play?","acceptedAnswer":{"@type":"Answer","text":"Não. É um APK assinado, no site do NetCage. O Android pode pedir que você permita instalações pelo navegador ou gerenciador de arquivos usado, e o próprio NetCage avisa quando sai uma versão nova."}},{"@type":"Question","name":"O bloqueio estava desligado de manhã. Onde olhar?","acceptedAnswer":{"@type":"Answer","text":"Verifique três coisas: se outra VPN ocupou a vaga, se as configurações de bateria pararam o NetCage em segundo plano e se todos os apps escolhidos estão com internet ou com um passe temporário. O registro de eventos, em Configurações, diz qual delas foi."}},{"@type":"Question","name":"Onde ficam minhas regras?","acceptedAnswer":{"@type":"Answer","text":"No celular. Sem uma conta, elas não vão a nenhum outro lugar. Você pode exportá-las para um arquivo, ou entrar com o Google e guardar backups com versões. Importar um arquivo substitui sua configuração; as duas não são mescladas."}},{"@type":"Question","name":"Posso testar com um app e desfazer tudo?","acceptedAnswer":{"@type":"Answer","text":"Pode. Ao liberar a internet do app, ele volta na hora à conexão normal, e nada dentro dele foi mudado. Se você desinstalar o NetCage, todos os apps voltam a ficar online."}},{"@type":"Question","name":"E se minha dúvida não estiver respondida aqui?","acceptedAnswer":{"@type":"Answer","text":"O Pergunte ao NetCage, na tela Ajuda, procura nestas páginas para você. Se elas não tratarem do assunto, escreva para nós em Configurações › Sobre › Obter ajuda, ou use a página de contato do site. Quem responde é uma pessoa da equipe."}}]})}
   </script>
 </head>
 
@@ -119,23 +119,23 @@ Os nomes de menu aqui são os que o app mostra. As configurações do próprio A
 
 | Para fazer isto | Abra |
 | --- | --- |
-| Concluir as permissões que a configuração pediu | **Configurações ▸ Avançado ▸ Configuração e permissões** |
-| Mostrar apps do sistema na lista | **Configurações ▸ Comportamento ▸ Mostrar apps do sistema** |
-| Trazer o bloqueio de volta depois de reiniciar | **Configurações ▸ Comportamento ▸ Iniciar ao ligar o celular** |
-| Mudar a duração inicial de um passe temporário personalizado | **Configurações ▸ Comportamento ▸ Duração padrão do passe temporário** |
-| Trazer de volta um app que você ocultou | **Configurações ▸ Dados ▸ Apps ocultos** |
-| Remover regras de apps que este celular não tem mais | **Configurações ▸ Dados ▸ Regras de apps ausentes** |
-| Desbloquear o autor de um Cage Pack | **Configurações ▸ Dados ▸ Autores bloqueados** |
-| Escolher a aparência dos ícones | **Configurações ▸ Aparência ▸ Ícones dos apps** |
-| Entrar ou restaurar um backup mais antigo | **Configurações ▸ Conta**, depois **Versões de backup** |
-| Ver os Cage Packs que você publicou | **Configurações ▸ Conta ▸ Seus Cage Packs** |
-| Convidar alguém para o Family | **Configurações ▸ Conta ▸ Family** |
-| Ativar o login em duas etapas | **Configurações ▸ Conta ▸ Segurança** |
-| Excluir a conta online | **Configurações ▸ Conta ▸ Excluir conta** |
-| Escrever para a equipe | **Configurações ▸ Sobre ▸ Obter ajuda** |
-| Experimentar o mecanismo root experimental | **Configurações ▸ Mecanismo root** |
+| Concluir as permissões que a configuração pediu | **Configurações › Avançado › Configuração e permissões** |
+| Mostrar apps do sistema na lista | **Configurações › Comportamento › Mostrar apps do sistema** |
+| Trazer o bloqueio de volta depois de reiniciar | **Configurações › Comportamento › Iniciar ao ligar o celular** |
+| Mudar a duração inicial de um passe temporário personalizado | **Configurações › Comportamento › Duração padrão do passe temporário** |
+| Trazer de volta um app que você ocultou | **Configurações › Dados › Apps ocultos** |
+| Remover regras de apps que este celular não tem mais | **Configurações › Dados › Regras de apps ausentes** |
+| Desbloquear o autor de um Cage Pack | **Configurações › Dados › Autores bloqueados** |
+| Escolher a aparência dos ícones | **Configurações › Aparência › Ícones dos apps** |
+| Entrar ou restaurar um backup mais antigo | **Configurações › Conta**, depois **Versões de backup** |
+| Ver os Cage Packs que você publicou | **Configurações › Conta › Seus Cage Packs** |
+| Convidar alguém para o Family | **Configurações › Conta › Family** |
+| Ativar o login em duas etapas | **Configurações › Conta › Segurança** |
+| Excluir a conta online | **Configurações › Conta › Excluir conta** |
+| Escrever para a equipe | **Configurações › Sobre › Obter ajuda** |
+| Experimentar o mecanismo root experimental | **Configurações › Mecanismo root** |
 
-A chave VPN sempre ativa do Android fica nas configurações do próprio celular, em geral em **Rede e internet ▸ VPN**, atrás da engrenagem ao lado do NetCage. [Instalação e configuração](./install-and-setup.md#how-do-i-turn-on-always-on-vpn) traz o caminho completo.
+A chave VPN sempre ativa do Android fica nas configurações do próprio celular, em geral em **Rede e internet › VPN**, atrás da engrenagem ao lado do NetCage. [Instalação e configuração](./install-and-setup.md#how-do-i-turn-on-always-on-vpn) traz o caminho completo.
 
 ## Passar para um celular novo {/* #moving-to-a-new-phone */}
 
@@ -145,7 +145,7 @@ Há duas maneiras de levar uma configuração, e cada uma serve a pessoas difere
 
 **Backup com login do Google.** Ative **Sincronizar este dispositivo** e o NetCage guarda versões das suas regras, perfis, horários, preferências, apps ocultos e fixados e referências de ícones personalizados. Entre no celular novo e ele pergunta qual configuração manter, **Usar a da conta** ou **Usar a deste celular**, e não substitui nada até você escolher. As [versões de backup](./account-and-sync.md#how-do-i-restore-an-earlier-backup) permitem voltar a uma cópia mais antiga.
 
-De um jeito ou de outro, duas coisas ficam para trás: um passe temporário em andamento e uma pausa em curso. As duas são prazos presos ao relógio do celular antigo, então não viajam. E um app que o celular novo não tem mantém a regra em **Configurações ▸ Dados ▸ Regras de apps ausentes** até você instalá-lo ou remover a regra.
+De um jeito ou de outro, duas coisas ficam para trás: um passe temporário em andamento e uma pausa em curso. As duas são prazos presos ao relógio do celular antigo, então não viajam. E um app que o celular novo não tem mantém a regra em **Configurações › Dados › Regras de apps ausentes** até você instalá-lo ou remover a regra.
 
 ## O que fica no celular {/* #what-stays-on-the-phone */}
 
@@ -222,7 +222,7 @@ Pode. Ao liberar a internet do app, ele volta na hora à conexão normal, e nada
 
 ### E se minha dúvida não estiver respondida aqui? {/* #what-if-my-question-isnt-answered-here */}
 
-O Pergunte ao NetCage, na tela Ajuda, procura nestas páginas para você. Se elas não tratarem do assunto, escreva para nós em Configurações ▸ Sobre ▸ Obter ajuda, ou use a página de contato do site. Quem responde é uma pessoa da equipe.
+O Pergunte ao NetCage, na tela Ajuda, procura nestas páginas para você. Se elas não tratarem do assunto, escreva para nós em Configurações › Sobre › Obter ajuda, ou use a página de contato do site. Quem responde é uma pessoa da equipe.
 
 ---
 

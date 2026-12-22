@@ -14,7 +14,7 @@ creates a profile and leaves it switched off. Review the apps first, then decide
 Sign in, open **Profiles**, choose a profile and select **Publish Cage Pack**. Review what becomes public,
 accept the current Cage Pack Terms, then choose **Publish**.
 
-Anyone with the link can read the pack's name, emoji and Android package list. Opening the link also
+Anyone with the link can read the pack’s name, emoji and Android package list. Opening the link also
 returns an opaque publisher ID so another phone can recognise and block packs from the same publisher. It
 does not return your Google identity or Supabase user ID.
 
@@ -23,9 +23,9 @@ promotion or deceptive links. Reports can remove a pack from new imports while i
 
 ## How do I see or delete the packs I published? {/* #how-do-i-see-or-delete-the-packs-i-published */}
 
-Open **Settings ▸ Account ▸ Your Cage Packs**: each pack shows its apps, how often it was imported and its link.
+Open **Settings › Account › Your Cage Packs**: each pack shows its apps, how often it was imported and its link.
 **Delete** stops its link for good, and nobody can import it again. Copies people already imported, your own
-profile and any reports about the pack stay as they are. A pack under review after a report can't be imported
+profile and any reports about the pack stay as they are. A pack under review after a report can’t be imported
 until the review ends.
 
 ## How do I import a Cage Pack? {/* #how-do-i-import-a-cage-pack */}
@@ -51,7 +51,7 @@ Choose **Block** in the import preview. Import is disabled for that pack, and th
 packs carrying the same opaque publisher ID. The ID stays on this phone; blocking does not send your
 choice to the publisher.
 
-An immediate **Undo** is available. Later, open **Settings ▸ Data ▸ Blocked publishers** and choose
+An immediate **Undo** is available. Later, open **Settings › Data › Blocked publishers** and choose
 **Unblock**. Removing the local block does not restore a pack its author removed or moderation made
 unavailable.
 

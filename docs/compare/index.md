@@ -26,7 +26,7 @@ Each page says who should stay where they are, what stops working when you switc
 | [GlassWire Data Usage Monitor](./glasswire.md) | A data usage monitor for Android with graphs, data-limit alerts and a VpnService-based firewall for blocking apps. | 20 December 2026 |
 | [AdGuard Ad Blocker for Android](./adguard-android.md) | An ad blocker for Android that filters ads and trackers in browsers and apps through a local VPN, sold as a yearly or lifetime licence. | 20 December 2026 |
 | [PCAPdroid](./pcapdroid.md) | An open-source network monitor for Android that captures and analyses app traffic without root, with a paid firewall add-on. | 20 December 2026 |
-| [Firewall No Root: App Firewall](./firewall-no-root.md) | A no-root Android firewall from Germany that allows or blocks internet per app, separately for Wi-Fi and cellular, with optional host rules and a DNS changer. | 20 December 2026 |
+| [Firewall No Root: App Firewall](./firewall-no-root.md) | A no-root Android firewall from Germany that allows or blocks internet per app, separately for Wi-Fi and mobile data, with optional host rules and a DNS changer. | 20 December 2026 |
 
 ## What is the same whichever app I leave? {/* #what-is-the-same-whichever-app-i-leave */}
 
