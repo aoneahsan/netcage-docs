@@ -1,7 +1,7 @@
 ---
 title: "Histórico de versões do NetCage"
 sidebar_label: "Histórico de versões"
-description: "O que cada versão do app NetCage para Android mudou, da mais nova para a mais antiga, desde a primeira versão pública até a atual, com a data de cada uma."
+description: "O que cada versão do app NetCage para Android mudou, da mais nova para a mais antiga, desde a primeira versão pública até a atual, com datas a partir da 1.4.0."
 sidebar_position: 13
 tags: [changelog, releases]
 ---

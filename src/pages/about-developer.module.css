@@ -3,7 +3,7 @@
 .lead { max-width: 42rem; font-size: 1.15rem; color: var(--ifm-color-emphasis-700); }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.5rem 0 2.5rem; }
 .note { max-width: 42rem; padding-inline-start: 1rem; border-inline-start: 3px solid var(--ifm-blockquote-border-color); color: var(--ifm-blockquote-color); }
-.scroll { overflow-x: auto; margin-bottom: 2rem; }
+.scroll { position: relative; overflow-x: auto; margin-bottom: 2rem; }
 .scroll table { display: table; width: 100%; }
 .scroll td:first-child { white-space: nowrap; }
 .facts, .places { max-width: 46rem; }

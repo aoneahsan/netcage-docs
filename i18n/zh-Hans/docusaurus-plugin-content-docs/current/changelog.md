@@ -1,7 +1,7 @@
 ---
 title: "NetCage 更新日志，逐个版本"
 sidebar_label: 更新日志
-description: "NetCage Android 应用每个版本的变化，最新的在前，从首个公开版本到当前版本，各附日期。"
+description: "NetCage Android 应用每个版本的变化，最新的在前，从首个公开版本到当前版本，1.4.0 起附日期。"
 sidebar_position: 13
 tags: [changelog, releases]
 ---

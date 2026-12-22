@@ -67,9 +67,9 @@ Obligatorio. Sin él no se le puede cortar internet a nada.
 
 ### ¿Cómo mantengo activo el corte en segundo plano? {/* #how-do-i-keep-the-cage-active-in-the-background */}
 
-*Excluye a NetCage de la optimización de batería para que sea menos probable que Android detenga el corte en segundo plano.*
+*Dale a NetCage uso de batería sin restricciones para que sea menos probable que Android detenga el corte en segundo plano.*
 
-Muy recomendable. Sin la exención, Doze puede detener el servicio y el corte se cae sin avisar.
+Muy recomendable. Sin esto, Android puede detener el servicio y el corte se cae sin avisar. **Abrir ajustes de la app** te lleva a la información de NetCage: elige Batería y luego el uso sin restricciones. En Xiaomi, la opción se llama “Sin restricciones”. La exención de Doze, que Android gestiona aparte, es opcional.
 
 ### ¿Por qué Android muestra una notificación de VPN permanente? {/* #why-does-android-show-an-ongoing-vpn-notification */}
 

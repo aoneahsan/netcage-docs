@@ -60,7 +60,7 @@ Le journal n’existe que sur l’appareil. Il n’est jamais synchronisé ni en
 
 ## Comment choisir les réglages avancés ? {/* #how-do-i-choose-advanced-controls */}
 
-Le **moteur root** se trouve ici, facultatif et clairement indiqué comme expérimental. Il n’a jamais tourné sur un appareil rooté : voir [Limites](/limitations) pour savoir exactement ce que cela veut dire.
+Le **moteur root** a sa propre section, juste sous **Avancé**. Il est facultatif et clairement indiqué comme expérimental. Il n’a jamais tourné sur un appareil rooté : voir [Limites](/limitations) pour savoir exactement ce que cela veut dire.
 
 ## Comment choisir les réglages de confidentialité ? {/* #how-do-i-choose-privacy-controls */}
 

@@ -1,7 +1,7 @@
 ---
 title: "NetCage の変更履歴：リリースごとの変更点"
 sidebar_label: 変更履歴
-description: "NetCage の Android アプリの変更点を、最初の一般公開版から現在のバージョンまで、リリースごとに新しい順でまとめました。それぞれの日付もわかります。"
+description: "NetCage の Android アプリの変更点を、最初の一般公開版から現在のバージョンまで、リリースごとに新しい順でまとめました。1.4.0 以降は日付もわかります。"
 sidebar_position: 13
 tags: [changelog, releases]
 ---

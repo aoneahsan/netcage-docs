@@ -1,7 +1,7 @@
 ---
 title: スケジュールと一時許可
 description: プロファイルや 1 つのアプリを繰り返し通信オフにする時間帯、しばらくだけオンラインに戻す一時許可、全体の一時停止、そして切り替わりの時刻に起こること。
-sidebar_position: 6
+sidebar_position: 6.5
 tags: [schedules, day-pass, timing]
 ---
 

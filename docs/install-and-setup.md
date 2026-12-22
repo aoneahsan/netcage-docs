@@ -69,9 +69,11 @@ Required. Nothing can be caged without it.
 
 ### How do I keep the cage active in the background? {/* #how-do-i-keep-the-cage-active-in-the-background */}
 
-*Exempt NetCage from battery optimisation so Android is less likely to stop the cage in the background.*
+*Give NetCage unrestricted battery use, so Android is less likely to stop the cage in the background.*
 
-Strongly recommended. Without the exemption, Doze can stop the service and the cage silently drops.
+Strongly recommended. Without it, Android can stop the service and the cage silently drops. **Open app settings**
+opens NetCage's App info: choose **Battery**, then **Unrestricted**. On Xiaomi the choice is called
+**No restrictions**. Android's separate Doze exemption is optional.
 
 ### Why does Android show an ongoing VPN notification? {/* #why-does-android-show-an-ongoing-vpn-notification */}
 

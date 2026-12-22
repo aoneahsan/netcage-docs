@@ -1,7 +1,7 @@
 ---
 title: "Registro de cambios de NetCage, versión a versión"
 sidebar_label: "Registro de cambios"
-description: "Qué cambió en cada versión de la app NetCage para Android, de la más reciente a la más antigua, desde la primera pública hasta la actual, con la fecha de cada una."
+description: "Qué cambió en cada versión de la app NetCage para Android, de la más reciente a la más antigua, desde la primera pública hasta la actual, con fechas desde la 1.4.0."
 sidebar_position: 13
 tags: [changelog, releases]
 ---

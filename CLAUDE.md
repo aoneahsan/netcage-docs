@@ -2,7 +2,7 @@
 
 > Mirror: `AGENTS.md` — keep byte-identical except this header block.
 
-**Last Updated:** 2026-12-20
+**Last Updated:** 2026-12-22
 
 <!-- fleet:node-26-13-1 v1 --> Node 26.13.1 LTS (.nvmrc), packages latest — 2026-11-16
 
@@ -141,9 +141,22 @@ thing here that touches web storage), gone after 10 seconds unless hovered or fo
 🔴 **`i18n.defaultLocale` is `en-GB`, and it is a DATE setting as much as a language one.** That tag
 is what Docusaurus hands `Intl`, so a bare `en` resolved to US conventions and every page footer read
 *"Sep 5, 2026"* until 2026-09-05 — on a site whose Story Bible has specified `en-GB` since GATE 1. It also
-reaches `<html lang>`. The search plugin's lunr stemmer stays **pinned to `en`**: a stemmer is a property
-of the language, not the region, and `en-GB` is not one it ships. There is still exactly one language and
-no `i18n/` tree.
+reaches `<html lang>`.
+
+## Ten languages (2026-12-22)
+
+English (`en-GB`, at the root) and nine more under `/<locale>/`: zh-Hans, hi, es, ar, fr, pt-BR, ru, ja, ur. The one list is
+`src/i18n/locales.ts`, with each language's direction, date format and search splitters.
+
+- **Where words live.** Guides: `docs/` and `i18n/<locale>/docusaurus-plugin-content-docs/current/`. Page and band words:
+  `src/words/<locale>/*.json`. Theme strings: `i18n/<locale>/code.json`. English is the source of all of them.
+- **A change to an English page changes all ten in the same commit.** `yarn words` fails on a missing file, key, heading,
+  link, code block, table row or placeholder; the build runs it first.
+- 🔴 **App labels and menu paths repeat the app's own label in that language**, never a translation of the English one.
+- **Each language is a build process of its own** (`plugins/build-locales.mts`), because the search plugin sets its word
+  splitting up once per process. It waits for free memory. One language: `node plugins/build-locales.mts ja`.
+- Commit a new language's files before building it: Docusaurus warns about untracked pages, and a warning fails the build.
+- The script fonts are self-hosted, and only a page in that language asks for them (`plugins/languages.ts`).
 
 Deploy is **by hand, GitHub Pages only, never Firebase**; this repo has no GitHub Actions (owner,
 2026-10-31). Build locally with the three ids in the environment, then publish `build/` as the orphan

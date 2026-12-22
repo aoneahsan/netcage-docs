@@ -77,11 +77,19 @@
 .markdown .tableWrapper {
   overflow-x: auto;
   max-width: 100%;
+  /* A link's hidden "(opens in a new tab)" is absolutely placed: without this it hangs from the page, not from the
+     scrolling box, and widens the page by however far the table scrolls. */
+  position: relative;
 }
 
 .markdown table th,
 .markdown table td {
   vertical-align: top;
+}
+
+/* The theme keeps a button on one line, which a long name in another language can't fit on a small phone. */
+.button {
+  white-space: normal;
 }
 
 /* A slightly calmer measure than the default: these are pages people read, not skim. */

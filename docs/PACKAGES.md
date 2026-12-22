@@ -1,6 +1,6 @@
 # Packages — NetCage docs
 
-Last Updated: 2026-12-07
+Last Updated: 2026-12-22
 
 Node 26.13.1 LTS (`.nvmrc`, `engines.node >=26.13.1`), Yarn 4.18.1 (`packageManager`), node-modules linker,
 `npmMinimalAgeGate: 0`. Upgraded with `npx -y npm-check-updates -u`, latest stable. This file is excluded from the
@@ -12,6 +12,7 @@ published site (`docusaurus.config.ts` → docs `exclude`).
 | `@easyops-cn/docusaurus-search-local` | ^0.55.3 | runtime | Offline search |
 | `@amplitude/analytics-browser`, `@microsoft/clarity` | ^2.52.0 / ^1.0.2 | runtime | Analytics, on only when the build-time ids are set |
 | `@mdx-js/react` | ^3.1.1 | runtime | MDX rendering |
+| `@fontsource-variable/noto-sans`, `-arabic`, `-devanagari`, `-jp`, `-sc`, `noto-nastaliq-urdu` | ^5.3.1 / ^5.3.2 | runtime | Self-hosted script fonts, each loaded only by the languages written in it (`plugins/languages.ts`) |
 | `clsx` | ^2.1.1 | runtime | Class names |
 | `prism-react-renderer` | ^2.4.1 | runtime | Code highlighting themes |
 | `react`, `react-dom` | ^19.3.1 | runtime | UI runtime |
@@ -30,6 +31,9 @@ published site (`docusaurus.config.ts` → docs `exclude`).
   its options without `baseUrl`; relative `paths` still resolve.
 
 ## History
+
+- 2026-12-22: Ten languages. Added the six Noto fonts. The word splitters come with `@easyops-cn/docusaurus-search-local`
+  (`lunr-languages`); which one each language uses is in `src/i18n/locales.ts`.
 
 - 2026-12-07: Updated Amplitude, `strata-storage` and React types. `yarn up -R @types/react` aligned Docusaurus' transitive React types after typecheck exposed incompatible duplicate types. Typecheck and the static build pass. Browser runtime checks were skipped at the owner's request.
 

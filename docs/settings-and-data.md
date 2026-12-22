@@ -84,8 +84,8 @@ choice. It does not restore a pack that its author removed or that moderation ma
 
 ## How do I choose advanced controls? {/* #how-do-i-choose-advanced-controls */}
 
-The **root engine** lives here, opt-in and clearly labelled experimental. It has never run on rooted
-hardware — see [Limitations](/limitations) for exactly what that means.
+The **root engine** has its own section, right below **Advanced**. It is opt-in and clearly labelled
+experimental. It has never run on rooted hardware — see [Limitations](/limitations) for exactly what that means.
 
 ## How do I choose privacy controls? {/* #how-do-i-choose-privacy-controls */}
 

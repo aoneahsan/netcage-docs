@@ -1,7 +1,7 @@
 ---
 title: Schedules and day passes
 description: Recurring windows that cage a profile or a single app, day passes that let one app back online briefly, the global pause, and what happens at a boundary.
-sidebar_position: 6
+sidebar_position: 6.5
 tags: [schedules, day-pass, timing]
 ---
 

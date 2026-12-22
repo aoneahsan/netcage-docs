@@ -1,7 +1,7 @@
 ---
 title: "Journal des versions de NetCage"
 sidebar_label: "Journal des versions"
-description: "Ce que chaque version de l’appli Android NetCage a changé, la plus récente d’abord, de la première version publique à l’actuelle, avec la date de chacune."
+description: "Ce que chaque version de l’appli Android NetCage a changé, la plus récente d’abord, de la première version publique à l’actuelle, avec les dates depuis la 1.4.0."
 sidebar_position: 13
 tags: [changelog, releases]
 ---

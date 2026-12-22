@@ -51,9 +51,9 @@ Android 在 [VPN 开发者指南](https://developer.android.com/develop/connecti
 
 ### 怎样让防火墙在后台保持运行？ {/* #how-do-i-keep-the-cage-active-in-the-background */}
 
-让 NetCage 不受电池优化限制，Android 就不太会在后台停止防火墙。
+把 NetCage 的电池用量设为“无限制”，Android 就不太会在后台停止防火墙。
 
-强烈建议。没有这项豁免，低电耗模式可能会停止服务，防火墙就悄悄关掉了。
+强烈建议。不这样设置，Android 可能会停止服务，防火墙就悄悄关掉了。点**打开应用设置**会进入 NetCage 的“应用信息”：打开电池选项，选“无限制”。小米手机上，先选“省电策略”，再选“无限制”。Android 另有一项低电耗模式豁免，可设可不设。
 
 ### 为什么 Android 会一直显示 VPN 通知？ {/* #why-does-android-show-an-ongoing-vpn-notification */}
 

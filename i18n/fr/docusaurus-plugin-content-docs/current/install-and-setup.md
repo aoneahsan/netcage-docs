@@ -51,9 +51,9 @@ Obligatoire. Rien ne peut être bloqué sans elle.
 
 ### Comment garder le blocage actif en arrière-plan ? {/* #how-do-i-keep-the-cage-active-in-the-background */}
 
-*Exemptez NetCage de l’optimisation de la batterie, pour qu’Android risque moins d’arrêter le blocage en arrière-plan.*
+*Autorisez NetCage à utiliser la batterie sans restriction, pour qu’Android risque moins d’arrêter le blocage en arrière-plan.*
 
-Vivement recommandé. Sans l’exemption, le mode Doze peut arrêter le service, et le blocage tombe sans rien dire.
+Vivement recommandé. Sans cela, Android peut arrêter le service, et le blocage tombe sans rien dire. **Ouvrir les paramètres de l’appli** affiche les infos de NetCage : choisissez Batterie, puis l’utilisation sans restriction. Sur Xiaomi, l’option s’appelle « Aucune restriction ». L’exemption Doze d’Android, distincte, est facultative.
 
 ### Pourquoi Android affiche-t-il une notification VPN permanente ? {/* #why-does-android-show-an-ongoing-vpn-notification */}
 

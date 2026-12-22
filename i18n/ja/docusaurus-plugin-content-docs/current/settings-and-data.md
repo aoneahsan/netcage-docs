@@ -60,7 +60,7 @@ tags: [settings, backup, export, import, event-log, appearance]
 
 ## 詳細設定では何を選べますか？ {/* #how-do-i-choose-advanced-controls */}
 
-**root エンジン**はここにあります。自分で選んだときだけ使うもので、試験運用版とはっきり表示しています。root 化した実機で動かしたことは一度もありません。それが具体的に何を意味するかは、[制限](/limitations)をご覧ください。
+**root エンジン**には、**詳細設定**のすぐ下に専用の項目があります。自分で選んだときだけ使うもので、試験運用版とはっきり表示しています。root 化した実機で動かしたことは一度もありません。それが具体的に何を意味するかは、[制限](/limitations)をご覧ください。
 
 ## プライバシーの設定はどう選びますか？ {/* #how-do-i-choose-privacy-controls */}
 

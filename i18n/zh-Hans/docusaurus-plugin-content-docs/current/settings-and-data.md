@@ -60,7 +60,7 @@ tags: [settings, backup, export, import, event-log, appearance]
 
 ## 怎样选择高级选项？ {/* #how-do-i-choose-advanced-controls */}
 
-**Root 引擎**在这里，要你自己开启，并清楚地标为实验性功能。它从未在已 Root 的真机上运行过，具体意味着什么，见[限制](/limitations)。
+**Root 引擎**单独成一节，就在**高级**下面。它要你自己开启，并清楚地标为实验性功能。它从未在已 Root 的真机上运行过，具体意味着什么，见[限制](/limitations)。
 
 ## 怎样选择隐私选项？ {/* #how-do-i-choose-privacy-controls */}
 

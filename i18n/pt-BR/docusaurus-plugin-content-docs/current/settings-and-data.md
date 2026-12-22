@@ -60,7 +60,7 @@ O registro fica só no aparelho. Ele nunca é sincronizado nem enviado: nem para
 
 ## Como escolho os controles avançados? {/* #how-do-i-choose-advanced-controls */}
 
-O **mecanismo root** fica aqui, opcional e claramente indicado como experimental. Ele nunca funcionou em um aparelho com root; veja em [Limitações](/limitations) exatamente o que isso quer dizer.
+O **mecanismo root** tem uma seção própria, logo abaixo de **Avançado**. Ele é opcional e claramente indicado como experimental. Nunca funcionou em um aparelho com root; veja em [Limitações](/limitations) exatamente o que isso quer dizer.
 
 ## Como escolho os controles de privacidade? {/* #how-do-i-choose-privacy-controls */}
 

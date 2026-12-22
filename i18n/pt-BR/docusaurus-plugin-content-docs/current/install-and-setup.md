@@ -51,9 +51,9 @@ Obrigatória. Nada pode ser bloqueado sem ela.
 
 ### Como mantenho o bloqueio ativo em segundo plano? {/* #how-do-i-keep-the-cage-active-in-the-background */}
 
-*Libere o NetCage da otimização de bateria para que seja menos provável o Android parar o bloqueio em segundo plano.*
+*Libere o uso de bateria sem restrições para o NetCage, para que seja menos provável o Android parar o bloqueio em segundo plano.*
 
-Muito recomendado. Sem a exceção, o modo Soneca pode parar o serviço, e o bloqueio cai sem avisar.
+Muito recomendado. Sem isso, o Android pode parar o serviço, e o bloqueio cai sem avisar. **Abrir configurações do app** leva às informações do NetCage: escolha Bateria e depois o uso sem restrições. Em um Xiaomi, a opção se chama “Sem restrições”. A isenção do modo Soneca do Android, que é separada, é opcional.
 
 ### Por que o Android mostra uma notificação permanente de VPN? {/* #why-does-android-show-an-ongoing-vpn-notification */}
 

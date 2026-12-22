@@ -1,7 +1,7 @@
 ---
 title: "Horários e passes temporários"
 description: "Horários que se repetem e bloqueiam um perfil ou um app, passes que devolvem a internet por pouco tempo, a pausa geral e o que acontece em cada mudança."
-sidebar_position: 6
+sidebar_position: 6.5
 tags: [schedules, day-pass, timing]
 ---
 

@@ -72,7 +72,7 @@ fuera.
 
 ## ¿Dónde están los controles avanzados? {/* #how-do-i-choose-advanced-controls */}
 
-Aquí está el **motor root**, opcional y claramente etiquetado como experimental. Nunca ha funcionado en un equipo con root; mira [Limitaciones](/limitations) para saber exactamente qué significa eso.
+El **motor root** tiene su propia sección, justo debajo de **Avanzado**. Es opcional y está claramente etiquetado como experimental. Nunca ha funcionado en un equipo con root; mira [Limitaciones](/limitations) para saber exactamente qué significa eso.
 
 ## ¿Cómo elijo los controles de privacidad? {/* #how-do-i-choose-privacy-controls */}
 

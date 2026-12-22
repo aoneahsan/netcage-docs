@@ -1,7 +1,7 @@
 ---
 title: "NetCage changelog, release by release"
 sidebar_label: Changelog
-description: "What changed in each release of the NetCage Android app, latest first, from the first public release to the current version, with the date of each one."
+description: "What changed in each release of the NetCage Android app, latest first, from the first public release to the current version, with dates from 1.4.0 on."
 sidebar_position: 13
 tags: [changelog, releases]
 ---

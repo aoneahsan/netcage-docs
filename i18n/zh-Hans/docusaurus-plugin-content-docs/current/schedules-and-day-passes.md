@@ -1,7 +1,7 @@
 ---
 title: 时间表和临时放行
 description: 定期让一个配置方案或单个应用断网的时间表，让某个应用短时间恢复联网的临时放行，全局暂停，以及到点时会发生什么。
-sidebar_position: 6
+sidebar_position: 6.5
 tags: [schedules, day-pass, timing]
 ---
 

@@ -51,9 +51,9 @@ NetCage のトンネルに入るのは、通信をオフにした Android UID �
 
 ### バックグラウンドでも遮断を保つには？ {/* #how-do-i-keep-the-cage-active-in-the-background */}
 
-*NetCage をバッテリーの最適化から除外すると、Android がバックグラウンドで遮断を止める可能性が下がります。*
+*NetCage のバッテリー使用量を「制限なし」にすると、Android がバックグラウンドで遮断を止める可能性が下がります。*
 
-強くおすすめします。除外しないと、Doze がサービスを止め、気づかないうちに遮断が切れることがあります。
+強くおすすめします。設定しないと、Android がサービスを止め、気づかないうちに遮断が切れることがあります。**アプリの設定を開く**を押すと、NetCage のアプリ情報が開きます。「バッテリー」、「制限なし」の順に選んでください。Android の Doze の除外設定は別の項目で、設定は任意です。
 
 ### Android が VPN の通知を表示し続けるのはなぜですか？ {/* #why-does-android-show-an-ongoing-vpn-notification */}
 

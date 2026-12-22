@@ -1,7 +1,7 @@
 ---
 title: Horarios y pases temporales
 description: Franjas que se repiten para cortar internet a un perfil o a una app, pases temporales que la dejan volver un rato, la pausa general y qué pasa en cada cambio.
-sidebar_position: 6
+sidebar_position: 6.5
 tags: [schedules, day-pass, timing]
 ---
 

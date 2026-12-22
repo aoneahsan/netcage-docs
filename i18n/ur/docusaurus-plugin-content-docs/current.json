@@ -1,0 +1,14 @@
+{
+  "version.label": {
+    "message": "اگلا",
+    "description": "Unused: these docs have one version"
+  },
+  "sidebar.docsSidebar.category.Coming from another firewall": {
+    "message": "دوسری فائر وال سے آنے والوں کے لیے",
+    "description": "The sidebar section over the comparisons"
+  },
+  "sidebar.docsSidebar.category.White-label & licensing": {
+    "message": "وائٹ لیبل اور لائسنس",
+    "description": "The sidebar section over the licence pages"
+  }
+}

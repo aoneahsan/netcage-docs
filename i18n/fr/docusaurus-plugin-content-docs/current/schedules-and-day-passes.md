@@ -1,7 +1,7 @@
 ---
 title: "Horaires et accès temporaires"
 description: "Des plages régulières qui bloquent un profil ou une appli, des accès temporaires qui la remettent en ligne un court moment, la pause générale et les changements."
-sidebar_position: 6
+sidebar_position: 6.5
 tags: [schedules, day-pass, timing]
 ---
 
