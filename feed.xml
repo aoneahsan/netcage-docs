@@ -8,17 +8,17 @@
     <language>en</language>
     <item>
       <title>NetCage 1.6.0</title>
-      <link>https://netcage-docs.aoneahsan.com/changelog/#160</link>
+      <link>https://netcage-docs.aoneahsan.com/changelog/#160--2026-12-07</link>
       <guid isPermaLink="false">netcage-1.6.0</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description>- Choose Uncaged to see apps with no active cage, including apps released by a day pass. - Turn on caged-app reminders in Settings if you want a named notification when you open an app you caged. - Setup now remembers your permission choices and shows where to change them in Android settings.</description>
     </item>
     <item>
       <title>NetCage 1.5.0</title>
-      <link>https://netcage-docs.aoneahsan.com/changelog/#150</link>
+      <link>https://netcage-docs.aoneahsan.com/changelog/#150--2026-11-23</link>
       <guid isPermaLink="false">netcage-1.5.0</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Turn on [two-step sign-in](./two-step-sign-in.md) under Settings ▸ Account ▸ Security: an authenticator code after Google sign-in, plus recovery codes that each work once. Settings ▸ About ▸ Get NetCage lists this app, the website and the documentation. Wording fixes now arrive as signed files when you open NetCage and apply from the next start; new features and permissions still need a new APK.</description>
+      <description>Turn on two-step sign-in under Settings ▸ Account ▸ Security: an authenticator code after Google sign-in, plus recovery codes that each work once. Settings ▸ About ▸ Get NetCage lists this app, the website and the documentation. Wording fixes now arrive as signed files when you open NetCage and apply from the next start; new features and permissions still need a new APK.</description>
     </item>
     <item>
       <title>NetCage 1.4.0</title>

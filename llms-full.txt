@@ -231,10 +231,17 @@ TrackerControl .
 - Filters that work inside apps, which NetCage doesn't do: Blokada and
 AdGuard .
 
-- Apps that watch traffic rather than stop it: GlassWire and
+- Apps built mainly to watch traffic, with blocking second: GlassWire and
 PCAPdroid .
 
 - A root firewall: AFWall+ , which leaves the VPN slot free.
+
+## Ten languages
+
+The globe at the top of these pages opens the same page in English, Simplified Chinese, Hindi, Spanish, Arabic,
+French, Brazilian Portuguese, Russian, Japanese or Urdu. The NetCage website (opens in a new tab) has the
+same ten. So does the Android app from version 1.7.0: tap the globe there, or open Settings and choose
+Language . Earlier versions of the app are in English.
 
 ## Keeping NetCage up to date
 
@@ -272,7 +279,7 @@ screen described here is on your phone yet.
 
 ### Is NetCage on Google Play?
 
-Not yet. It's a signed APK from the NetCage website. Android may ask you to allow installs from the browser or file
+No. It's a signed APK from the NetCage website. Android may ask you to allow installs from the browser or file
 manager you used, and NetCage tells you itself when a new version is out.
 
 ### The cage was off this morning. Where do I look?
@@ -297,7 +304,7 @@ Ask NetCage, on the Help screen, searches these pages for you. If they don't cov
 
 NetCage is made by Ahsan Mahmood (opens in a new tab) at Zaions (opens in a new tab) , and
 the NetCage project page (opens in a new tab) tells its history. Why he built it, with dates, is on About the developer . We make other things too . Every page here is
-on the sitemap . This page last changed on 21 December 2026 .
+on the sitemap . This page last changed on 22 December 2026 .
 Edit this page (opens in a new tab)
 Last updated on 22 Dec 2026
 
@@ -323,7 +330,7 @@ Each row is dated from a commit in the app, website or documentation repository,
 - Accounts. Optional, and Google sign-in only. Caging works signed out and offline; Support, backup and account covers what an account adds.
 - Ads. No third-party ad SDK. The house slot shows only the developer’s own apps. NetCage still connects for its own analytics and crash reports; Privacy has the detail.
 - Updates. A signed APK from the website’s download page (opens in a new tab) , checked by its SHA-256. Wording fixes arrive as signed files the app uses from its next start.
-- This site. Docusaurus, prerendered, written in British English. Its source is public on GitHub (opens in a new tab) .
+- This site. Docusaurus, prerendered, written in British English and read in ten languages. Its source is public on GitHub (opens in a new tab) .
 
 ## More from Ahsan and Zaions
 
@@ -351,6 +358,9 @@ an account.
 
 Open Settings ▸ Account and choose Continue with Google . Google supplies the name and email address
 for authentication; Supabase stores the account identifier, contact row and versioned configuration.
+
+The account also keeps the language you picked, from version 1.7.0. Another phone and the website open in it, and
+NetCage's emails to you are written in it.
 
 To add an authenticator code after Google sign-in, read Two-step sign-in .
 
@@ -418,7 +428,7 @@ support mailbox copies may remain until the developer deletes them manually.
 The firewall, local profiles, schedules, day passes, widgets, export, import, Cage Pack import and Cage
 Pack reporting continue to work. Backup, private support replies and Cage Pack publishing require sign-in.
 Edit this page (opens in a new tab)
-Last updated on 21 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -483,22 +493,22 @@ Last updated on 20 Dec 2026
 
 Source: https://netcage-docs.aoneahsan.com/apps/
 
-NetCage for Android is a signed APK on its own website. It isn’t on Google Play yet, so the website is also where its updates come from. NetCage for Android
+NetCage for Android is a signed APK on its own website. It isn’t on Google Play, so the website is also where its updates come from. NetCage for Android
 
 ## The Android app
 
 The firewall itself, for Android 8.0 or newer. It needs no root and no account. Compare the file’s SHA-256 with the one on the website before you open it.
-Download for Android NetCage website
+Download for Android (opens in a new tab) NetCage website
 
 ## The website
 
 What the app does, the current checksum, prices for Plus and Family, and your account page if you use backup.
-Open the website Documentation
+Open the website (opens in a new tab) Documentation
 
 ## These docs
 
 Setup, every screen of the app, what leaves the phone, and what a per-app firewall can’t stop.
-You're reading it
+You’re reading it
 Installing for the first time? Install and setup goes through it in order. Already have NetCage? Updates shows how to put a new version over the old one. NetCage runs on Android only. There is no iPhone or desktop version.
 
 ---
@@ -626,7 +636,7 @@ blocking work signed out.
 Read the binding Cage Pack Terms (opens in a new tab) and the complete
 privacy explanation before publishing.
 Edit this page (opens in a new tab)
-Last updated on 21 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -675,7 +685,7 @@ Search apps matches on the app's name.
 Filter chips sit above the list. A chip is only offered when the list actually contains
 something it would match, so you never tap a chip that returns nothing:
 
-Group Chips Scope All · Caged · User · System Transport Wi-Fi only · Mobile only Category Browsers · Games · Social · Media · Shopping · Finance · News · Maps · Productivity
+Group Chips Scope All · Caged · Uncaged · User · System Transport Wi-Fi only · Mobile only Category Browsers · Games · Social · Media · Shopping · Finance · News · Maps · Productivity
 
 Caged means effectively blocked right now — by hand or by a schedule.
 
@@ -746,15 +756,17 @@ row only appears when something is hidden.
 
 ## What happens to a rule when an app is uninstalled?
 
-Uninstalling an app does not delete its rule. If you use account backup, a rule for an app missing from
-this phone may still belong in the stored configuration and appear after a restore; deleting it here would
-remove it from the next backup.
+Its rule goes with it. NetCage deletes the rule, takes the app out of your profiles and schedules, and
+removes its pin from the widget. Updating an app deletes nothing.
+
+A backup made on another phone can still bring rules for apps this one doesn't have. NetCage keeps them,
+because the same backup may serve the other phone. Remove one here and it's gone from the next backup too.
 
 Those rules are collected under Settings ▸ Data ▸ Rules for apps not on this device (N) , which
 opens a Rules for missing apps screen where each one can be Remove d. The row only appears
 when such rules exist.
 Edit this page (opens in a new tab)
-Last updated on 21 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -886,7 +898,7 @@ correctly.
 The first working build: per-app caging over the sinkhole VpnService , profiles, schedules, day
 passes, the Quick Settings tile and home-screen widgets.
 Edit this page (opens in a new tab)
-Last updated on 21 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -1402,7 +1414,7 @@ Your Karma list doesn’t transfer, so you’d pick the apps again. Start from t
 
 - Profiles : grouping apps under one name.
 
-- Account and sync : what NetCage itself can connect for.
+- Support, backup and account : what NetCage itself can connect for.
 
 ## What does each one state?
 
@@ -2508,7 +2520,7 @@ Check whether another VPN took the slot, whether Android stopped the foreground 
 
 ## What happens when I uninstall an app I had caged?
 
-NetCage keeps the rule. If you use account backup, a rule for an app missing from this phone may still belong in the stored configuration and appear after a restore. You can remove it under Rules for apps not on this device.
+NetCage deletes its rule and takes it out of your profiles and schedules. Updating an app deletes nothing. A restored backup can still bring rules for apps this phone doesn't have. You can remove those under Rules for apps not on this device.
 
 ## Why does NetCage need full installed-app access?
 
@@ -2526,7 +2538,7 @@ Importing creates an editable profile and leaves it switched off. You can review
 
 Android requires the active VPN to run as a foreground service. If that service stops, selected apps regain their normal network route until you start the cage again, provided Android's Block connections without VPN setting remains off.
 Edit this page (opens in a new tab)
-Last updated on 21 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -2694,7 +2706,7 @@ Read Limitations before enabling it.
 Nothing above the engine layer knows which engine it got. The set of caged apps is computed the
 same way either way.
 Edit this page (opens in a new tab)
-Last updated on 21 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -2766,9 +2778,11 @@ Required. Nothing can be caged without it.
 
 ### How do I keep the cage active in the background?
 
-Exempt NetCage from battery optimisation so Android is less likely to stop the cage in the background.
+Give NetCage unrestricted battery use, so Android is less likely to stop the cage in the background.
 
-Strongly recommended. Without the exemption, Doze can stop the service and the cage silently drops.
+Strongly recommended. Without it, Android can stop the service and the cage silently drops. Open app settings
+opens NetCage's App info: choose Battery , then Unrestricted . On Xiaomi the choice is called
+No restrictions . Android's separate Doze exemption is optional.
 
 ### Why does Android show an ongoing VPN notification?
 
@@ -2837,7 +2851,7 @@ Always-on VPN, the cage is up before your apps get a chance to reach the network
 - Widgets and the Quick Settings tile — control it without opening the app.
 
 Edit this page (opens in a new tab)
-Last updated on 21 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -2943,7 +2957,7 @@ If you do enable it, two things are worth knowing, and the app says both:
 or use Clean root rules . A reboot also clears them.
 
 Edit this page (opens in a new tab)
-Last updated on 21 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -3069,7 +3083,7 @@ remain and when a code was last typed or a support reset made, never a code, key
 
 ## Which providers can receive data?
 
-Provider What it can receive Gate Supabase Account, contact, backup, support, device and Cage Pack records Sign-in or an explicit account action The developer's own file storage The custom-icon image you selected Sign-in and a custom icon Google Analytics for Firebase Bounded screen and feature events, app/install identifiers, advertising ID, and approximate region First launch; no switch Amplitude Bounded events, sessions and a random identifier for this app installation; no advertising ID, App Set ID, IP address or location fields First launch; no switch Microsoft Clarity Interaction data from Setup, Help and Other apps by developer; sensitive and unknown routes stay masked and paused Opening a replay-safe screen; no switch Sentry Exception type, stack frames, bounded tags, device, OS and app version; no event message, exception value, breadcrumb or request data First launch; no switch Native Update, the developer's own update service A random ID for this installation, the app and word-file versions, the platform, the package name and a signing-certificate fingerprint Opening NetCage 1.5.0 or later; no switch Polar Checkout for Plus and Family: your account ID and email address from NetCage; your name, billing country and payment details on its own pages Choosing a paid plan OneSignal Push subscription, sessions, notification interactions, device/app metadata, country and IP address Announcements
+Provider What it can receive Gate Supabase Account, contact, backup, support, device and Cage Pack records Sign-in or an explicit account action The developer's own file storage The custom-icon image you selected Sign-in and a custom icon Google Analytics for Firebase Bounded screen and feature events, app/install identifiers, advertising ID, and approximate region First launch; no switch Amplitude Bounded events, sessions and a random identifier for this app installation; no advertising ID, App Set ID, IP address or location fields First launch; no switch Microsoft Clarity Interaction data from Setup, Help and More from Zaions (Other apps by developer before 1.7.0); sensitive and unknown routes stay masked and paused Opening a replay-safe screen; no switch Sentry Exception type, stack frames, bounded tags, device, OS and app version; no event message, exception value, breadcrumb or request data First launch; no switch Native Update, the developer's own update service A random ID for this installation, the app and word-file versions, the platform, the package name and a signing-certificate fingerprint Opening NetCage 1.5.0 or later; no switch Polar Checkout for Plus and Family: your account ID and email address from NetCage; your name, billing country and payment details on its own pages Choosing a paid plan Anthropic The question you type into Ask NetCage, or the transcripts of a Speak request Asking, or sending a recording OpenAI The same, when Anthropic can't answer Asking or speaking while signed in Groq The recording of a Speak request, to write it down Sending a recording on the website Your browser's maker Your speech, where the browser offers speech recognition: Google in Chrome, Apple in Safari, Microsoft in Edge Speaking a request on the website OneSignal Push subscription, sessions, notification interactions, device/app metadata, country and IP address Announcements
 
 Usage analytics and crash reporting are on from the first launch, with no switch to turn them off, and
 NetCage says so once. Announcements start off. NetCage does not send those providers your Supabase account
@@ -3146,7 +3160,8 @@ deletes them manually; NetCage promises no fixed mailbox deletion period.
 
 NetCage does not collect precise location, financial information, health or fitness data, contacts,
 calendar entries, audio, video, SMS or email content from your messaging accounts, files and documents,
-or web browsing history. It holds no permission for those data types.
+or web browsing history. It holds no permission for those data types. Speak is on the website,
+not in the app, and records only between Start speaking and Stop .
 
 Approximate region is different: Google Analytics for Firebase can derive it from a masked IP address,
 and Microsoft Clarity can receive country or region. A custom icon is
@@ -3184,9 +3199,9 @@ or uninstall it.
 
 Supabase runs the account database and server functions. Custom icons, word files, website contact email and
 two-step sign-in emails use the developer's own storage and email service, and Native Update, the developer's
-own update service, answers the checks for wording fixes. Google, Microsoft, Amplitude, Sentry, OneSignal and Polar can process
-their respective data in more than one country under their own terms. NetCage cannot promise that every
-optional service uses one jurisdiction.
+own update service, answers the checks for wording fixes. Google, Microsoft, Amplitude, Sentry, OneSignal,
+Anthropic, OpenAI, Groq and Polar can process their respective data in more than one country under their own
+terms. NetCage cannot promise that every optional service uses one jurisdiction.
 
 ## Is NetCage for children?
 
@@ -3205,7 +3220,7 @@ account and its cloud records; a custom-icon storage failure preserves them and 
 failure. Your phone's cages stay unchanged. Clear the app's data or uninstall it to remove device-only
 records. Use the contact page for a question or complaint.
 Edit this page (opens in a new tab)
-Last updated on 21 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -3281,7 +3296,7 @@ Profiles keep a device-independent identity through export, import and optional 
 schedule refers to that identity rather than the profile name, so renaming a profile does not detach its
 schedule. See Support, backup and account .
 Edit this page (opens in a new tab)
-Last updated on 21 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -3392,7 +3407,7 @@ Both are live deadlines measured against this phone's clock, so neither is expor
 in account backup. Restoring “released until 14:20” after that moment could release an app unexpectedly.
 
 Edit this page (opens in a new tab)
-Last updated on 7 Nov 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -3405,7 +3420,7 @@ list. The groups below match the group headings in the app.
 
 ## How do I set cage behaviour?
 
-Setting What it does Auto-start on boot Brings the cage back up after a restart. Pair it with Always-on VPN so caged apps never get a window of connectivity before you unlock — see Install and setup . Show app count in notification Puts the number of caged apps in the ongoing VPN notification. The notification itself is required by Android and cannot be hidden. Default day pass duration How long a day pass lasts when you grant one from an app's detail screen.
+Setting What it does Auto-start on boot Brings the cage back up after a restart. Pair it with Always-on VPN so caged apps never get a window of connectivity before you unlock — see Install and setup . Show app count in notification Puts the number of caged apps in the ongoing VPN notification. The notification itself is required by Android and cannot be hidden. Default day pass duration The length the Custom day pass opens with: 5, 15, 30 or 60 minutes.
 
 ## How do I choose the appearance?
 
@@ -3415,6 +3430,11 @@ Haptics (the small vibration when a cage toggles).
 
 These preferences are part of the configuration. Export and import carry them, and optional account
 backup can restore them on another phone.
+
+Language , from version 1.7.0, picks one of the ten languages NetCage speaks: English, Simplified Chinese,
+Hindi, Spanish, Arabic, French, Brazilian Portuguese, Russian, Japanese and Urdu. The globe at the top of
+every screen opens the same list. Until you pick one, NetCage follows the phone. Earlier versions are in
+English. The choice isn't in an exported file. Signed in, it's kept with your account instead.
 
 ## How do I manage my data?
 
@@ -3459,10 +3479,10 @@ crash reporting, not to anything. Clear event log empties it.
 
 ### How do I restore hidden apps or remove missing-app rules?
 
-Hidden apps lists everything you have hidden from the main list, so you can bring one back.
-Rules for apps not on this device lists rules pointing at apps you no longer have installed;
-they are kept rather than deleted because on a synced account that rule may still be doing work on
-another phone. Both are covered in Caging apps .
+Hidden apps lists everything you have hidden from the main list, so you can bring one back. Rules for
+apps not on this device lists rules that came with a backup or an imported setup, for apps this phone
+doesn't have. They're kept rather than deleted because the same backup may serve another phone. Both are
+covered in Caging apps .
 
 ### Blocked Cage Pack publishers
 
@@ -3471,8 +3491,8 @@ choice. It does not restore a pack that its author removed or that moderation ma
 
 ## How do I choose advanced controls?
 
-The root engine lives here, opt-in and clearly labelled experimental. It has never run on rooted
-hardware — see Limitations for exactly what that means.
+The root engine has its own section, right below Advanced . It is opt-in and clearly labelled
+experimental. It has never run on rooted hardware — see Limitations for exactly what that means.
 
 ## How do I choose privacy controls?
 
@@ -3494,10 +3514,10 @@ deleted or already absent; a storage failure preserves the account and lets you 
 
 ## Where do I find the version and public links?
 
-The version, links to the website and this documentation, the privacy policy and terms, a way to
-rate the app, and Other apps by developer .
+Under About : the version, links to the website and this documentation, the privacy policy and terms, and
+More from Zaions .
 Edit this page (opens in a new tab)
-Last updated on 21 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -3552,7 +3572,7 @@ The setup key sits with Supabase Auth so it can check your codes. NetCage keeps 
 recovery codes and a log of when codes were tried or used. The privacy
 page lists every record and how long it stays.
 Edit this page (opens in a new tab)
-Last updated on 21 Dec 2026
+Last updated on 22 Dec 2026
 
 ---
 
@@ -3745,7 +3765,7 @@ Source: https://netcage-docs.aoneahsan.com/white-label/setup/
 
 Most of the waiting in a setup is for things only the buyer has. Gather these first and the rest goes in one pass:
 
-What we need from you Why it matters The app's name and icon They appear on the phone's home screen, in Android's VPN settings and in the ongoing notification A package name, such as com.yourcompany.firewall Android and Google Play identify the app by it. It can't be changed once the app is published Your colours They replace NetCage's teal throughout the app A domain or subdomain you control It carries the privacy policy, the app's links and the licence file A Google Play developer account, if you want a Play listing The listing has to be yours. An APK on your own site needs no account
+What we need from you Why it matters The app's name and icon They appear on the phone's home screen, in Android's VPN settings and in the ongoing notification A package name, such as com.yourcompany.firewall Android and Google Play identify the app by it. It can't be changed once the app is published. The licence is issued for this name too, and the app sends it when it checks its licence, so send it with your order Your colours They replace NetCage's teal throughout the app A domain or subdomain you control It carries the privacy policy, the app's links and the licence file A Google Play developer account, if you want a Play listing The listing has to be yours. An APK on your own site needs no account
 
 ## What order do the steps happen in?
 
@@ -3959,4 +3979,4 @@ If a configuration import was interrupted, both surfaces say Finishing an import
 until it completes. There is nothing safe for a tap to do while the two halves of a configuration
 disagree, so neither offers a control it could not honour.
 Edit this page (opens in a new tab)
-Last updated on 5 Sept 2026
+Last updated on 22 Dec 2026
