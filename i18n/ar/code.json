@@ -1,0 +1,42 @@
+{
+  "theme.SearchBar.label": {
+    "message": "بحث",
+    "description": "The search box: its name and the words inside it while it is empty"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "لا نتائج",
+    "description": "The search box's list when nothing matches"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "عرض كل النتائج",
+    "description": "The last line of the search box's list: opens the search page"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "عرض كل النتائج ضمن «{context}»",
+    "description": "The same line, for one section"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "عرض كل النتائج خارج «{context}»",
+    "description": "The same line, for everything outside one section"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "نتائج البحث عن «{query}»",
+    "description": "The search page's heading once something was searched for"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "البحث في التوثيق",
+    "description": "The search page's heading before a search"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "كل الأقسام",
+    "description": "The search page: no section chosen"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "لم يُعثر على أي صفحة|عُثر على صفحة واحدة|عُثر على صفحتين|عُثر على {count} صفحات|عُثر على {count} صفحة|عُثر على {count} صفحة",
+    "description": "The search page: how many. One form for each plural category of the language, in CLDR order, separated by |"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "لم يُعثر على أي صفحة",
+    "description": "The search page when nothing matches"
+  }
+}

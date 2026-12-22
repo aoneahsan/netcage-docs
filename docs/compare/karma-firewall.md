@@ -43,7 +43,7 @@ Your Karma list doesn’t transfer, so you’d pick the apps again. Start from t
 
 - [Caging apps](../caging-apps.md): the same idea you already know.
 - [Profiles](../profiles.md): grouping apps under one name.
-- [Account and sync](../account-and-sync.md): what NetCage itself can connect for.
+- [Support, backup and account](../account-and-sync.md): what NetCage itself can connect for.
 
 ## What does each one state? {/* #what-does-each-one-state */}
 

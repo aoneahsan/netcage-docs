@@ -77,6 +77,9 @@ remain and when a code was last typed or a support reset made, never a code, key
 | Sentry | Exception type, stack frames, bounded tags, device, OS and app version; no event message, exception value, breadcrumb or request data | First launch; no switch |
 | Native Update, the developer's own update service | A random ID for this installation, the app and word-file versions, the platform, the package name and a signing-certificate fingerprint | Opening NetCage 1.5.0 or later; no switch |
 | Polar | Checkout for Plus and Family: your account ID and email address from NetCage; your name, billing country and payment details on its own pages | Choosing a paid plan |
+| Anthropic | The question you type into Ask NetCage, or the transcripts of a Speak request | Asking, or sending a recording |
+| OpenAI | The same, when Anthropic can't answer | Asking or speaking while signed in |
+| Groq | The recording of a Speak request, to write it down | Sending a recording on the website |
 | OneSignal | Push subscription, sessions, notification interactions, device/app metadata, country and IP address | **Announcements** |
 
 Usage analytics and crash reporting are on from the first launch, with no switch to turn them off, and
@@ -154,7 +157,8 @@ deletes them manually; NetCage promises no fixed mailbox deletion period.
 
 NetCage does not collect precise location, financial information, health or fitness data, contacts,
 calendar entries, audio, video, SMS or email content from your messaging accounts, files and documents,
-or web browsing history. It holds no permission for those data types.
+or web browsing history. It holds no permission for those data types. Speak is on the website,
+not in the app, and records only between **Start speaking** and **Stop**.
 
 Approximate region is different: Google Analytics for Firebase can derive it from a masked IP address,
 and Microsoft Clarity can receive country or region. A custom icon is
@@ -192,9 +196,9 @@ or uninstall it.
 
 Supabase runs the account database and server functions. Custom icons, word files, website contact email and
 two-step sign-in emails use the developer's own storage and email service, and Native Update, the developer's
-own update service, answers the checks for wording fixes. Google, Microsoft, Amplitude, Sentry, OneSignal and Polar can process
-their respective data in more than one country under their own terms. NetCage cannot promise that every
-optional service uses one jurisdiction.
+own update service, answers the checks for wording fixes. Google, Microsoft, Amplitude, Sentry, OneSignal,
+Anthropic, OpenAI, Groq and Polar can process their respective data in more than one country under their own
+terms. NetCage cannot promise that every optional service uses one jurisdiction.
 
 ## Is NetCage for children? {/* #is-netcage-for-children */}
 

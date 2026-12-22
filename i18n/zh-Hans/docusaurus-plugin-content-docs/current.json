@@ -1,0 +1,14 @@
+{
+  "version.label": {
+    "message": "下一版",
+    "description": "Unused: these docs have one version"
+  },
+  "sidebar.docsSidebar.category.Coming from another firewall": {
+    "message": "从其他防火墙换过来",
+    "description": "The sidebar section over the comparisons"
+  },
+  "sidebar.docsSidebar.category.White-label & licensing": {
+    "message": "白标与许可",
+    "description": "The sidebar section over the licence pages"
+  }
+}

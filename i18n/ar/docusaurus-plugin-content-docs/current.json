@@ -1,0 +1,14 @@
+{
+  "version.label": {
+    "message": "التالي",
+    "description": "Unused: these docs have one version"
+  },
+  "sidebar.docsSidebar.category.Coming from another firewall": {
+    "message": "الانتقال من جدار حماية آخر",
+    "description": "The sidebar section over the comparisons"
+  },
+  "sidebar.docsSidebar.category.White-label & licensing": {
+    "message": "العلامة البيضاء والترخيص",
+    "description": "The sidebar section over the licence pages"
+  }
+}

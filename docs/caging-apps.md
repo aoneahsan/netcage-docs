@@ -47,7 +47,7 @@ something it would match, so you never tap a chip that returns nothing:
 
 | Group | Chips |
 |---|---|
-| Scope | All · Caged · User · System |
+| Scope | All · Caged · Uncaged · User · System |
 | Transport | Wi-Fi only · Mobile only |
 | Category | Browsers · Games · Social · Media · Shopping · Finance · News · Maps · Productivity |
 
@@ -128,9 +128,11 @@ row only appears when something is hidden.
 
 ## What happens to a rule when an app is uninstalled? {/* #what-happens-to-a-rule-when-an-app-is-uninstalled */}
 
-Uninstalling an app does not delete its rule. If you use account backup, a rule for an app missing from
-this phone may still belong in the stored configuration and appear after a restore; deleting it here would
-remove it from the next backup.
+Its rule goes with it. NetCage deletes the rule, takes the app out of your profiles and schedules, and
+removes its pin from the widget. Updating an app deletes nothing.
+
+A backup made on another phone can still bring rules for apps this one doesn't have. NetCage keeps them,
+because the same backup may serve the other phone. Remove one here and it's gone from the next backup too.
 
 Those rules are collected under **Settings ▸ Data ▸ Rules for apps not on this device (N)**, which
 opens a **Rules for missing apps** screen where each one can be **Remove**d. The row only appears

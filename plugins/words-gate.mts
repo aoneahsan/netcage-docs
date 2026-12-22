@@ -70,12 +70,28 @@ function firstDifference(want: string, got: string): string {
   return at === -1 ? `“${given[wanted.length]}” is extra` : `“${wanted[at]}” expected, “${given[at] ?? 'nothing'}” found`;
 }
 
+/** One form for each plural category, split by |. A form may leave the number out only when it stands for a single number: Russian's "one" is also 21. */
+function pluralLoss(source: string, theirs: string, locale: string): string {
+  const rules = new Intl.PluralRules(locale);
+  const {pluralCategories} = rules.resolvedOptions();
+  const alone = (name: string): boolean => Array.from({length: 200}, (_, count) => rules.select(count)).filter((category) => category === name).length === 1;
+  const order = ['zero', 'one', 'two', 'few', 'many', 'other'].filter((name) => pluralCategories.some((category) => category === name));
+  const forms = theirs.split('|');
+  if (forms.length !== order.length) return `has ${forms.length} forms, not ${order.length}`;
+  const wanted = kept(source.split('|').at(-1) ?? '');
+  const bare = order.find((name, index) => !alone(name) && kept(forms[index] ?? '') !== wanted);
+  return bare === undefined ? '' : `loses “${wanted}” in the form for “${bare}”`;
+}
+
 function wordsProblems(file: string, en: Words, said: Words, locale: string): string[] {
   const problems = Object.keys(said).filter((key) => en[key] === undefined).map((key) => `${locale}/${file}: "${key}" is not an English key`);
   for (const [key, sentence] of Object.entries(en)) {
     const theirs = said[key]?.trim();
     if (!theirs) problems.push(`${locale}/${file}: "${key}" is missing`);
-    else if (kept(theirs) !== kept(sentence)) problems.push(`${locale}/${file}: "${key}" keeps “${kept(theirs)}”, not “${kept(sentence)}”`);
+    else if (key.endsWith('.plurals')) {
+      const lost = pluralLoss(sentence, theirs, locale);
+      if (lost !== '') problems.push(`${locale}/${file}: "${key}" ${lost}`);
+    } else if (kept(theirs) !== kept(sentence)) problems.push(`${locale}/${file}: "${key}" keeps “${kept(theirs)}”, not “${kept(sentence)}”`);
     else if (theirs === sentence && sentence.split(' ').length > 5) problems.push(`${locale}/${file}: "${key}" is still English`);
   }
   return problems;

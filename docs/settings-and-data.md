@@ -14,7 +14,7 @@ list. The groups below match the group headings in the app.
 | --- | --- |
 | **Auto-start on boot** | Brings the cage back up after a restart. Pair it with Always-on VPN so caged apps never get a window of connectivity before you unlock — see [Install and setup](/install-and-setup). |
 | **Show app count in notification** | Puts the number of caged apps in the ongoing VPN notification. The notification itself is required by Android and cannot be hidden. |
-| **Default day pass duration** | How long a day pass lasts when you grant one from an app's detail screen. |
+| **Default day pass duration** | The length the **Custom** day pass opens with: 5, 15, 30 or 60 minutes. |
 
 ## How do I choose the appearance? {/* #how-do-i-choose-the-appearance */}
 
@@ -72,10 +72,10 @@ crash reporting, not to anything. **Clear event log** empties it.
 
 ### How do I restore hidden apps or remove missing-app rules? {/* #how-do-i-restore-hidden-apps-or-remove-missing-app-rules */}
 
-**Hidden apps** lists everything you have hidden from the main list, so you can bring one back.
-**Rules for apps not on this device** lists rules pointing at apps you no longer have installed;
-they are kept rather than deleted because on a synced account that rule may still be doing work on
-another phone. Both are covered in [Caging apps](/caging-apps).
+**Hidden apps** lists everything you have hidden from the main list, so you can bring one back. **Rules for
+apps not on this device** lists rules that came with a backup or an imported setup, for apps this phone
+doesn't have. They're kept rather than deleted because the same backup may serve another phone. Both are
+covered in [Caging apps](/caging-apps).
 
 ### Blocked Cage Pack publishers {/* #blocked-cage-pack-publishers */}
 
