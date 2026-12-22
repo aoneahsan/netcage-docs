@@ -10,13 +10,13 @@ Latest first. Version 1.6.0, versionCode 6, is the current release, available as
 upload, so both codes are spent. Earlier sideloaded builds remain recorded under the numbers they used at
 the time.
 
-## 1.6.0 — 2026-12-07
+## 1.6.0 — 2026-12-07 {/* #160--2026-12-07 */}
 
 - Choose Uncaged to see apps with no active cage, including apps released by a day pass.
 - Turn on caged-app reminders in Settings if you want a named notification when you open an app you caged.
 - Setup now remembers your permission choices and shows where to change them in Android settings.
 
-## 1.5.0 — 2026-11-23
+## 1.5.0 — 2026-11-23 {/* #150--2026-11-23 */}
 
 Turn on [two-step sign-in](./two-step-sign-in.md) under Settings ▸ Account ▸ Security: an authenticator code after
 Google sign-in, plus recovery codes that each work once. Settings ▸ About ▸ Get NetCage lists this app, the website
@@ -29,7 +29,7 @@ Account now shows your plan, your backup versions (restore any of them) and the 
 any of them). Family invitations go out from Settings ▸ Account ▸ Family. Ask NetCage answers from the
 documentation on the Help screen. NetCage tells you when a new version is required, and Update opens the signed APK download on the NetCage website. The launcher icon now draws the cage bars.
 
-## 1.3.0
+## 1.3.0 {/* #130 */}
 
 **A superseded release candidate.** It includes the firewall, profiles, schedules, day passes, backup, in-app
 support and Cage Packs. Before submission, Cage Packs gained versioned publishing terms, report, block,
@@ -76,27 +76,27 @@ In more detail:
 
 The root engine remains opt-in and labelled experimental. It has never run on rooted hardware.
 
-## 1.2.0
+## 1.2.0 {/* #120 */}
 
 Built and signed, then superseded before upload. Its account backup, in-app support and first Cage Pack
 implementation ship in 1.3.0 with the moderation controls required for public release.
 
-## 1.0.0
+## 1.0.0 {/* #100 */}
 
 Built and signed for the store, then superseded before it was ever uploaded — never published.
 Everything it contained ships in 1.3.0, so no device ever ran a public 1.0.0.
 
-## Pre-Play builds — sideloaded only, never published
+## Pre-Play builds — sideloaded only, never published {/* #pre-play-builds--sideloaded-only-never-published */}
 
 These ran on the developer's own device before the version reset and reused the numbers 1.0.0,
 1.2.0 and 2.0.0. They are not store releases.
 
-### "2.0.0" (sideloaded)
+### "2.0.0" (sideloaded) {/* #200-sideloaded */}
 
 The build that became the foundation of the later store candidates: sign-in and sync, category filters
 with one-tap bulk caging, real app icons, the cleaner list and in-app updates.
 
-### "1.2.0" (sideloaded)
+### "1.2.0" (sideloaded) {/* #120-sideloaded */}
 
 Offline-only; held no `INTERNET` permission and made no network call of any kind.
 
@@ -107,7 +107,7 @@ Offline-only; held no `INTERNET` permission and made no network call of any kind
 - The root engine became transactional.
 - Import validation became version-specific, behind a reclosable consistency gate.
 
-### "1.0.0" (sideloaded)
+### "1.0.0" (sideloaded) {/* #100-sideloaded */}
 
 The first working build: per-app caging over the sinkhole `VpnService`, profiles, schedules, day
 passes, the Quick Settings tile and home-screen widgets.

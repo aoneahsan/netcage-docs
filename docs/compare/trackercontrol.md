@@ -10,13 +10,13 @@ last_update:
 
 TrackerControl is for watching which companies an app talks to and blocking the trackers while the app stays online. NetCage is for taking the whole app offline instead. It doesn’t filter inside an app you leave online.
 
-## What would you stop seeing?
+## What would you stop seeing? {/* #what-would-you-stop-seeing */}
 
 Everything TrackerControl shows you. It looks inside an app’s traffic to name the companies it contacts; NetCage doesn’t resolve a hostname or keep a record of what an app tried to reach. An app is either caged and offline, or left alone.
 
 TrackerControl runs as a local VPN too, so the two would compete for Android’s single VPN slot.
 
-## Do you still want to use the app online?
+## Do you still want to use the app online? {/* #do-you-still-want-to-use-the-app-online */}
 
 Ask that about each app on your TrackerControl list.
 
@@ -27,7 +27,7 @@ Ask that about each app on your TrackerControl list.
 You can’t mix the two approaches. Both apps need the one VPN slot, so whichever you pick answers for the whole phone.
 If most of your list is a “yes”, stay where you are.
 
-## How do I change over without losing track?
+## How do I change over without losing track? {/* #how-do-i-change-over-without-losing-track */}
 
 1. Look through TrackerControl one last time and note the apps whose contacts worried you. NetCage will never show you
    that list.
@@ -37,7 +37,7 @@ If most of your list is a “yes”, stay where you are.
 4. Expect old content to stay visible. A caged app can still show
    [what it downloaded earlier](../limitations.md#why-does-cached-content-remain).
 
-## Which pages explain the difference?
+## Which pages explain the difference? {/* #which-pages-explain-the-difference */}
 
 There’s no tracker list to bring over; NetCage imports nothing from TrackerControl, and you’d pick whole apps again. Read these in order:
 
@@ -45,7 +45,7 @@ There’s no tracker list to bring over; NetCage imports nothing from TrackerCon
 - [Caging apps](../caging-apps.md): choosing an app and closing its gate.
 - [Limitations](../limitations.md): why a caged app can still show content it fetched earlier.
 
-## What does each one state?
+## What does each one state? {/* #what-does-each-one-state */}
 
 TrackerControl’s side was read on its website, F-Droid and Google Play on 20 December 2026. Its pages describe blocking trackers and never a switch for a whole app, which is why two rows say so.
 
@@ -58,7 +58,7 @@ TrackerControl’s side was read on its website, F-Droid and Google Play on 20 D
 | Shows ads | No ([play.google.com](https://play.google.com/store/apps/details?id=net.kollnig.missioncontrol.play)) | Partly. Promotions for the developer’s own apps only, no ad network |
 | In-app purchases | No ([play.google.com](https://play.google.com/store/apps/details?id=net.kollnig.missioncontrol.play)) | No |
 
-## What does TrackerControl cost?
+## What does TrackerControl cost? {/* #what-does-trackercontrol-cost */}
 
 | Plan | Price | As stated | Source | Checked |
 |---|---|---|---|---|
@@ -66,7 +66,7 @@ TrackerControl’s side was read on its website, F-Droid and Google Play on 20 D
 
 NetCage’s firewall costs nothing either. It isn’t open source, and it shows promotions for its developer’s own apps.
 
-## Where can I check this?
+## Where can I check this? {/* #where-can-i-check-this */}
 
 - [TrackerControl’s own page](https://trackercontrol.org/)
 - [TrackerControl on F-Droid](https://f-droid.org/en/packages/net.kollnig.missioncontrol.fdroid/)

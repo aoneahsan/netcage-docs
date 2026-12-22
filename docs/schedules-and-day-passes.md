@@ -8,7 +8,7 @@ tags: [schedules, day-pass, timing]
 Two mechanisms move apps in and out of the cage on their own: **schedules**, which recur, and **day
 passes**, which are one-off. A **global pause** stops everything for a quarter of an hour.
 
-## How do I create a repeating schedule?
+## How do I create a repeating schedule? {/* #how-do-i-create-a-repeating-schedule */}
 
 A schedule is a recurring window during which a target is caged. Open the list from the overflow
 menu (⋮) on the app list ▸ **Schedules**, then **New schedule**.
@@ -27,7 +27,7 @@ The editor tells you what it has understood:
 
 Validation happens at the field: *Choose a profile or an app*, *Choose at least one day*.
 
-### How do schedules combine?
+### How do schedules combine? {/* #how-do-schedules-combine */}
 
 Schedules **union together and never cancel one another out**. Two overlapping windows on the same
 app keep it caged for the whole of both; neither one releases it.
@@ -37,12 +37,12 @@ schedule's window closes — the schedule only ever *adds* while it is open. An 
 schedule that has no rule of its own is treated as blocked on both transports, the same default a
 fresh manual cage gets.
 
-### How do I run a schedule overnight?
+### How do I run a schedule overnight? {/* #how-do-i-run-a-schedule-overnight */}
 
 An overnight window is anchored to the day it **starts**. A Friday 22:00–06:00 window is still the
 Friday schedule at 02:00 on Saturday, so Saturday not being one of its days does not close it early.
 
-### What happens when the clock changes?
+### What happens when the clock changes? {/* #what-happens-when-the-clock-changes */}
 
 Windows are evaluated as instants, not as wall-clock comparisons, so the two days a year the clock
 is not monotonic resolve unambiguously:
@@ -51,7 +51,7 @@ is not monotonic resolve unambiguously:
 - A window that **spans a repeated hour** (autumn fall-back) covers the whole of it — its start
   uses the earlier occurrence and its end the later one.
 
-## What happens at a boundary
+## What happens at a boundary {/* #what-happens-at-a-boundary */}
 
 At a start boundary the target's apps join the caged set; at an end boundary they leave it. Either
 way NetCage recomputes the whole set and re-establishes the tunnel in place. The service is not
@@ -73,7 +73,7 @@ schedules still runs one chain of wakes at a time.
 
 Deadlines are also honoured while the phone is still locked after a reboot.
 
-## How do I grant a day pass?
+## How do I grant a day pass? {/* #how-do-i-grant-a-day-pass */}
 
 A day pass lets one caged app back online for a set time, after which it re-cages itself with no
 further action from you.
@@ -96,7 +96,7 @@ If every eligible app is on a day pass at once, the cage goes inactive until the
 there is nothing left to route, and an empty allow-list is never established. See
 [How it works](./how-it-works.md#why-must-the-allow-list-contain-an-app).
 
-## How do I pause every cage for 15 minutes?
+## How do I pause every cage for 15 minutes? {/* #how-do-i-pause-every-cage-for-15-minutes */}
 
 The cage notification carries a **Pause 15m** action. It suspends enforcement everywhere for
 fifteen minutes; the header reads **Paused** and names the time it resumes, and the notification

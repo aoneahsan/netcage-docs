@@ -9,7 +9,7 @@ tags: [usage, app-list, icons]
 Caging an app is one toggle on its row in the list. Everything else on this page is about finding
 the right app quickly and managing a lot of them at once.
 
-## What appears in the list
+## What appears in the list {/* #what-appears-in-the-list */}
 
 NetCage lists enabled, currently installed apps that request Android's `INTERNET` permission. That
 includes apps with no launcher icon and other background packages: if an enabled package can connect, it
@@ -30,7 +30,7 @@ phone; only package names you act on can leave through an explicit backup or Cag
 Android explains the difference between targeted app queries and broader visibility in its
 [package-visibility guidance](https://developer.android.com/training/package-visibility).
 
-## How do I cage one app?
+## How do I cage one app? {/* #how-do-i-cage-one-app */}
 
 Tap the toggle on the row. The row gains a **Caged** badge, and the header at the top of the screen
 switches to **Cage active** with a count of how many apps are blocked.
@@ -38,7 +38,7 @@ switches to **Cage active** with a count of how many apps are blocked.
 Toggling the master switch off leaves your selections exactly as they are — it stops enforcing,
 it does not clear anything.
 
-## How do I find the right app?
+## How do I find the right app? {/* #how-do-i-find-the-right-app */}
 
 **Search apps** matches on the app's name.
 
@@ -57,7 +57,7 @@ something it would match, so you never tap a chip that returns nothing:
 Data used (7 days), Recently caged. The usage sort is offered only when Usage Access has been
 granted; see [Install and setup](./install-and-setup.md#how-do-i-show-on-device-data-totals).
 
-## How do I cage or release several apps?
+## How do I cage or release several apps? {/* #how-do-i-cage-or-release-several-apps */}
 
 Once a chip or a search has narrowed the list to two or more apps, an action bar appears at the
 bottom offering **Cage all N** and **Release all N**. Both act on **everything currently shown** —
@@ -71,7 +71,7 @@ phone by mistake.
 So "cage every browser" is: tap **Browsers**, tap **Cage all**. The confirmation reads *Selection
 updated* and carries an **Undo**, which restores exactly what was selected before.
 
-## How do I change one app's rule?
+## How do I change one app's rule? {/* #how-do-i-change-one-apps-rule */}
 
 Tapping a row opens the app's detail view.
 
@@ -88,7 +88,7 @@ Tapping a row opens the app's detail view.
 
 It also shows the app's version, UID, install and update dates, and which store installed it.
 
-### Why are some apps caged together?
+### Why are some apps caged together? {/* #why-are-some-apps-caged-together */}
 
 Some apps are installed under one shared user ID. Android blocks by user ID, so those apps get
 caged together — there is no way to separate them. When this applies, the detail view names the
@@ -97,7 +97,7 @@ siblings so you can see exactly what else is affected.
 The same is true of the **Data used** figures: Android's accounting is per user ID, so where apps
 share one, the totals cover all of them. The detail view says so on the spot.
 
-## How do I choose a custom app icon?
+## How do I choose a custom app icon? {/* #how-do-i-choose-a-custom-app-icon */}
 
 **Settings ▸ Appearance ▸ App icons** chooses between:
 
@@ -118,7 +118,7 @@ the phone's full eligible installed-app inventory in the icon request. Removing 
 fail-closed: if the storage request fails, NetCage keeps its reference and lets you retry. See
 [Support, backup and account](./account-and-sync.md).
 
-## How do I hide or restore an app?
+## How do I hide or restore an app? {/* #how-do-i-hide-or-restore-an-app */}
 
 **Hide from list** is for apps you never want to think about again. The app disappears from the
 list; its rule is untouched.
@@ -126,7 +126,7 @@ list; its rule is untouched.
 They are listed under **Settings ▸ Data ▸ Hidden apps (N)**, where **Unhide** brings one back. The
 row only appears when something is hidden.
 
-## What happens to a rule when an app is uninstalled?
+## What happens to a rule when an app is uninstalled? {/* #what-happens-to-a-rule-when-an-app-is-uninstalled */}
 
 Uninstalling an app does not delete its rule. If you use account backup, a rule for an app missing from
 this phone may still belong in the stored configuration and appear after a restore; deleting it here would

@@ -1,25 +1,28 @@
-import React from 'react';
+import type {ReactNode} from 'react';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import {usePluginData} from '@docusaurus/useGlobalData';
 import type {SiteIndex} from '../../plugins/site-index';
+import {fill, longDate, Rich, useLocale} from '@site/src/i18n/words';
+import W from '@words/lists.json';
 
 /**
  * The browsable half of the feed pair, alongside the generated `/feed.xml`.
  *
  * Both are built from the changelog, so subscribing and reading the page can never disagree about
- * what shipped.
+ * what shipped. The feed itself is English; this page is in the reader's language.
  */
-export default function FeedPage(): React.ReactElement {
+export default function FeedPage(): ReactNode {
   const {releases, status} = usePluginData('site-index') as SiteIndex;
+  const locale = useLocale();
+  const [before = '', after = ''] = W['feed.lead'].split('{feed}');
 
   return (
-    <Layout title="NetCage release feed: every Android version" description="Every NetCage release, newest first, with its version, its date and the changes it brought to the Android app. Subscribe with the RSS feed to hear of the next.">
+    <Layout title={W['feed.head.title']} description={W['feed.head.description']}>
       <main className="container margin-vert--lg">
-        <h1>Release feed</h1>
+        <h1>{W['feed.title']}</h1>
         <p>
-          Subscribe with <a href="/feed.xml">feed.xml</a>, or read the full notes on the{' '}
-          <Link to="/changelog">changelog</Link>.
+          <Rich>{before}</Rich><a href="/feed.xml">feed.xml</a><Rich>{after}</Rich>
         </p>
 
         {releases.length === 0 ? <p>{status}</p> : null}
@@ -28,9 +31,9 @@ export default function FeedPage(): React.ReactElement {
           {releases.map((release) => (
             <li key={release.version} style={{marginBottom: '1rem'}}>
               <Link to="/changelog">
-                <strong>NetCage {release.version}</strong>
+                <strong>{fill(W['feed.release'], {version: release.version})}</strong>
               </Link>{' '}
-              <time dateTime={release.date}>{release.date}</time>
+              <time dateTime={release.date}>{longDate(release.date, locale)}</time>
               {release.summary ? (
                 <div style={{opacity: 0.75, fontSize: '0.9em'}}>{release.summary}</div>
               ) : null}

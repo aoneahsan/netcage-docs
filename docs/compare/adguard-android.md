@@ -10,13 +10,13 @@ last_update:
 
 AdGuard is for filtering ads and trackers out of apps you keep using, on several devices under one licence. NetCage refuses a chosen app outright instead of filtering it, with no certificate to install and no licence to carry.
 
-## Does NetCage filter like AdGuard?
+## Does NetCage filter like AdGuard? {/* #does-netcage-filter-like-adguard */}
 
 It doesn’t filter at all. AdGuard cleans what an app shows while the app stays online; NetCage refuses a chosen app’s connections and leaves every other app alone, with no lists to update. Ads in an app you leave online stay where they are.
 
 AdGuard’s local VPN and NetCage want the same slot, and Android allows one VPN at a time.
 
-## Do you need a filter or a switch?
+## Do you need a filter or a switch? {/* #do-you-need-a-filter-or-a-switch */}
 
 - **You read news and watch videos in apps full of ads.** You need a filter. AdGuard’s free version cleans up browsers,
   but its site says that version can’t filter apps.
@@ -25,7 +25,7 @@ AdGuard’s local VPN and NetCage want the same slot, and Android allows one VPN
 - **One app has no business being online.** You need a switch. Paying for a filter to silence a torch app is
   more than the job asks for.
 
-## What should I do about my licence and filters?
+## What should I do about my licence and filters? {/* #what-should-i-do-about-my-licence-and-filters */}
 
 1. Keep the AdGuard licence details somewhere safe. If you miss the filtering, you’ll want to go back.
 2. Stop protection in AdGuard, then start NetCage. On a phone without root, AdGuard works through a local VPN, and
@@ -37,7 +37,7 @@ AdGuard’s local VPN and NetCage want the same slot, and Android allows one VPN
 You’ll already know how NetCage arrives: like AdGuard for Android, it’s an APK from the maker’s own website. Compare its
 SHA-256 with the one on the NetCage home page before you open it.
 
-## What should an AdGuard user read first?
+## What should an AdGuard user read first? {/* #what-should-an-adguard-user-read-first */}
 
 None of your AdGuard filters come across; NetCage imports nothing from it. Read these to see the different job:
 
@@ -45,7 +45,7 @@ None of your AdGuard filters come across; NetCage imports nothing from it. Read 
 - [Caging apps](../caging-apps.md): what you do in place of setting up filters.
 - [Limitations](../limitations.md): what stays out of reach of a whole-app block.
 
-## What does each one state?
+## What does each one state? {/* #what-does-each-one-state */}
 
 One row could be read on adguard.com on 20 December 2026. The site doesn’t say whether AdGuard blocks one chosen app’s internet, keeps blocking in the background, is open source, shows ads or sells in-app purchases, so five rows are left out.
 
@@ -53,7 +53,7 @@ One row could be read on adguard.com on 20 December 2026. The site doesn’t say
 |---|---|---|
 | Needs no root | Yes ([adguard.com](https://adguard.com/en/adguard-android/overview.html)) | Yes |
 
-## What does AdGuard cost?
+## What does AdGuard cost? {/* #what-does-adguard-cost */}
 
 | Plan | Price | As stated | Source | Checked |
 |---|---|---|---|---|
@@ -63,7 +63,7 @@ One row could be read on adguard.com on 20 December 2026. The site doesn’t say
 
 NetCage has no device licence. The firewall is free on every phone you install it on, and [Family](../plans-and-family.md#how-does-family-work) is about accounts, not devices.
 
-## Where can I check this?
+## Where can I check this? {/* #where-can-i-check-this */}
 
 - [AdGuard Ad Blocker for Android’s own page](https://adguard.com/en/adguard-android/overview.html)
 - [The comparison on the NetCage website](https://netcage.aoneahsan.com/compare/adguard-android)

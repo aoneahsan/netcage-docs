@@ -37,7 +37,7 @@ Android switch, **Block connections without VPN**, would cut off every app you d
 Still deciding? [The NetCage website](https://netcage.aoneahsan.com) shows the app itself. If you already use another
 firewall, read [what you'd gain and lose by moving](./compare/index.md) first. Some people should stay where they are.
 
-## What your phone needs first
+## What your phone needs first {/* #what-your-phone-needs-first */}
 
 NetCage asks for very little, and nothing it asks for is a trade you can't undo.
 
@@ -55,7 +55,7 @@ NetCage asks for very little, and nothing it asks for is a trade you can't undo.
 Schedules need no timing permission. NetCage holds no exact-alarm permission at all, so there's no step for it, and the
 [setup guide](./install-and-setup.md#do-schedules-need-a-timing-permission) explains how it keeps time without one.
 
-## Start here
+## Start here {/* #start-here */}
 
 1. [Install the APK](./install-and-setup.md#how-do-i-install-netcage). Compare its SHA-256 with the value on the
    website's home page before you open it.
@@ -68,7 +68,7 @@ Schedules need no timing permission. NetCage holds no exact-alarm permission at 
 5. [Turn on Always-on VPN](./install-and-setup.md#how-do-i-turn-on-always-on-vpn) if the cage should come back by itself
    after a restart. Leave the switch beneath it off.
 
-## Popular guides
+## Popular guides {/* #popular-guides */}
 
 - [Block an app on mobile data but not Wi-Fi](./caging-apps.md#how-do-i-change-one-apps-rule): one rule per network, set
   from the app's detail view.
@@ -89,11 +89,11 @@ Schedules need no timing permission. NetCage holds no exact-alarm permission at 
   all three.
 - [Read what leaves your phone](./privacy.md): every provider, what it receives and what starts it.
 
-## Four ideas that explain most of NetCage
+## Four ideas that explain most of NetCage {/* #four-ideas-that-explain-most-of-netcage */}
 
 Nearly every surprise people report comes back to one of these. Read them once and the rest of the manual reads faster.
 
-### The cage is a tunnel that goes nowhere
+### The cage is a tunnel that goes nowhere {/* #the-cage-is-a-tunnel-that-goes-nowhere */}
 
 NetCage holds Android's VPN slot and builds a tunnel that ends on the phone. Android routes the apps you caged into it,
 and NetCage answers each connection attempt with a refusal: a TCP reset or an ICMP "port unreachable" where it can
@@ -102,13 +102,13 @@ country to choose. Apps you didn't cage never enter the tunnel. Even a caged app
 and gets the same refusal; NetCage sets no DNS server of its own.
 [How it works](./how-it-works.md#how-does-the-local-tunnel-refuse-a-connection) has the detail.
 
-### Android sorts apps by UID, not by name
+### Android sorts apps by UID, not by name {/* #android-sorts-apps-by-uid-not-by-name */}
 
 Android gives each app a user ID, and VPN routing works on those IDs. Most apps have one to themselves. A few share one,
 usually because the same company built them, and Android can't route those apart. Cage one and its siblings are caged
 with it. [Why are some apps caged together?](./caging-apps.md#why-are-some-apps-caged-together) shows how to tell.
 
-### Schedules only ever add
+### Schedules only ever add {/* #schedules-only-ever-add */}
 
 You can cage an app by hand, through a profile, or on a schedule. Those add up. Two schedules that overlap keep the app
 caged for the whole of both, and a schedule closing never releases an app you caged by hand. Only three things let a
@@ -116,14 +116,14 @@ caged app out: you release it, a [day pass](./schedules-and-day-passes.md#how-do
 pause everything with **Pause 15m** or the master switch. A pause leaves every selection exactly as it was.
 [How do schedules combine?](./schedules-and-day-passes.md#how-do-schedules-combine) walks through an example.
 
-### A network rule follows the phone's default network
+### A network rule follows the phone's default network {/* #a-network-rule-follows-the-phones-default-network */}
 
 "Block on mobile only" is checked against the network Android is using as its default right now. An app can't see which
 network each of another app's connections uses, so the rule changes when the phone moves from Wi-Fi to mobile data, not
 connection by connection. [Limitations](./limitations.md#why-do-transport-rules-follow-the-default-network) explains
 why.
 
-## Your first week, a step a day
+## Your first week, a step a day {/* #your-first-week-a-step-a-day */}
 
 Setup gets the cage running. This is the order we'd learn the rest in, one small thing each day, so each control has a
 day to prove itself before the next.
@@ -145,7 +145,7 @@ day to prove itself before the next.
 7. **Keep a copy.** [Export your configuration](./settings-and-data.md#how-do-i-export-a-configuration) to a file, or
    sign in with Google and let [backup](./account-and-sync.md#how-does-backup-work) keep versions for you.
 
-## When something isn't right
+## When something isn't right {/* #when-something-isnt-right */}
 
 Start from what you can see. Each row points at the page that deals with it.
 
@@ -166,7 +166,7 @@ Start from what you can see. Each row points at the page that deals with it.
 If none of these fits, [Limitations](./limitations.md#what-should-i-do-if-the-cage-stops) lists the three checks to make
 whenever the cage stops.
 
-## Where things live in the app
+## Where things live in the app {/* #where-things-live-in-the-app */}
 
 Menu names here are the ones the app shows. Android's own settings differ a little from one phone maker to another.
 
@@ -191,7 +191,7 @@ Menu names here are the ones the app shows. Android's own settings differ a litt
 Android's Always-on VPN switch is in the phone's own settings, usually under **Network & internet ▸ VPN**, behind the gear
 next to NetCage. [Install and setup](./install-and-setup.md#how-do-i-turn-on-always-on-vpn) has the full path.
 
-## Moving to a new phone
+## Moving to a new phone {/* #moving-to-a-new-phone */}
 
 There are two ways to carry a setup across, and they suit different people.
 
@@ -210,7 +210,7 @@ Either way, two things stay behind: a day pass that is running and a pause in pr
 old phone's clock, so they don't travel. And an app the new phone doesn't have keeps its rule under
 **Settings ▸ Data ▸ Rules for apps not on this device** until you install it or remove the rule.
 
-## What stays on the phone
+## What stays on the phone {/* #what-stays-on-the-phone */}
 
 Your rules, profiles, schedules and the event log live on the phone. Signed out, none of them goes anywhere unless you
 export a file yourself. Signing in with Google adds versioned backups, support replies, stored custom icons and the
@@ -222,7 +222,7 @@ One thing runs whether you sign in or not: usage analytics and crash reports are
 says so once. They get no package names, profile names or search text. [Privacy](./privacy.md#which-providers-can-receive-data)
 names every provider and what it receives.
 
-## Plans, briefly
+## Plans, briefly {/* #plans-briefly */}
 
 Free, Plus and Family run the same firewall. The cage, profiles, schedules, day passes, the widget, the tile and the
 event log need no plan and no account. What changes is the room your account has online: how many backup versions it
@@ -230,7 +230,7 @@ keeps, how many custom icons and published Cage Packs it holds, and how many Ask
 [Plans, Family and referrals](./plans-and-family.md) has the numbers side by side, and the website's
 [pricing page](https://netcage.aoneahsan.com/pricing) is where you choose one.
 
-## Coming from another app
+## Coming from another app {/* #coming-from-another-app */}
 
 If another firewall or filter is already on your phone, read its page before you switch. Each one says what you'd keep,
 what you'd lose and when staying put is the better call. Remember that only one of them can hold the VPN slot at a time.
@@ -245,7 +245,14 @@ what you'd lose and when staying put is the better call. Remember that only one 
   [PCAPdroid](./compare/pcapdroid.md).
 - A root firewall: [AFWall+](./compare/afwall-plus.md), which leaves the VPN slot free.
 
-## Keeping NetCage up to date
+## Ten languages {/* #ten-languages */}
+
+The globe at the top of these pages opens the same page in English, Simplified Chinese, Hindi, Spanish, Arabic,
+French, Brazilian Portuguese, Russian, Japanese or Urdu. The [NetCage website](https://netcage.aoneahsan.com) has the
+same ten. So does the Android app from version 1.7.0: tap the globe there, or open **Settings** and choose
+**Language**. Earlier versions of the app are in English.
+
+## Keeping NetCage up to date {/* #keeping-netcage-up-to-date */}
 
 NetCage isn't installed from a store, so no store updates it. The app checks for you and says when a newer version is
 out; you download the new APK from the website and install it over the old one, with your setup kept. Since 1.5.0,
@@ -254,7 +261,7 @@ feature or a permission still comes as a new APK. Check each new download's SHA-
 way you did the first time. [Updates](./app-updates.md) covers the steps, and the
 [changelog](./changelog.md) lists what each version changed.
 
-## Words these pages use
+## Words these pages use {/* #words-these-pages-use */}
 
 | Word | What it means here |
 | --- | --- |
@@ -271,7 +278,7 @@ way you did the first time. [Updates](./app-updates.md) covers the steps, and th
 | Event log | The on-phone record of what the cage did. It is never uploaded. |
 | Word files | Signed text updates, from 1.5.0, that change wording without a new APK. |
 
-## Getting an answer
+## Getting an answer {/* #getting-an-answer */}
 
 **Ask NetCage**, on the Help screen in the app and on the website's Help page, answers from these pages and links the
 ones it used. It gets your question only, never your phone's details, so it can tell you how a schedule behaves but not
@@ -285,34 +292,34 @@ shows around that time, and your phone's maker and Android version. You don't ne
 last cloud sync failed, the app attaches the few diagnostics we need by itself, and the names of caged apps are never
 among them.
 
-## Questions people ask first
+## Questions people ask first {/* #questions-people-ask-first */}
 
-### Which version do these pages describe?
+### Which version do these pages describe? {/* #which-version-do-these-pages-describe */}
 
 NetCage 1.6.0, released on 7 December 2026. The changelog lists what each version added, so you can tell whether a
 screen described here is on your phone yet.
 
-### Is NetCage on Google Play?
+### Is NetCage on Google Play? {/* #is-netcage-on-google-play */}
 
 Not yet. It's a signed APK from the NetCage website. Android may ask you to allow installs from the browser or file
 manager you used, and NetCage tells you itself when a new version is out.
 
-### The cage was off this morning. Where do I look?
+### The cage was off this morning. Where do I look? {/* #the-cage-was-off-this-morning-where-do-i-look */}
 
 Check three things: whether another VPN took the slot, whether battery settings stopped NetCage in the background, and
 whether every app you chose is released or on a day pass. The event log in Settings says which one it was.
 
-### Where are my rules kept?
+### Where are my rules kept? {/* #where-are-my-rules-kept */}
 
 On the phone. Without an account they go nowhere else. You can export them to a file, or sign in with Google and keep
 versioned backups. Importing a file replaces your setup; it doesn't merge the two.
 
-### Can I try it on one app and undo everything?
+### Can I try it on one app and undo everything? {/* #can-i-try-it-on-one-app-and-undo-everything */}
 
 Yes. Releasing the app gives it its normal connection back straight away, and nothing inside the app was changed. If you
 uninstall NetCage, every app is online again.
 
-### What if my question isn't answered here?
+### What if my question isn't answered here? {/* #what-if-my-question-isnt-answered-here */}
 
 Ask NetCage, on the Help screen, searches these pages for you. If they don't cover it, write to us from Settings ▸ About
 ▸ Get help, or use the contact page on the website. A person on the team answers.

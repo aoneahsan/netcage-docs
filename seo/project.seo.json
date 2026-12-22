@@ -170,7 +170,7 @@
   "related": [],
   "retired": ["available on Google Play", "Get it on Google Play"],
   "privatePaths": ["/admin", "/account", "/checkout"],
-  "locales": ["en"],
+  "locales": ["en", "zh-Hans", "hi", "es", "ar", "fr", "pt-BR", "ru", "ja", "ur"],
   "socials": [],
   "sites": {
     "product": {

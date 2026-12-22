@@ -1,0 +1,42 @@
+{
+  "theme.SearchBar.label": {
+    "message": "Search",
+    "description": "The search box: its name and the words inside it while it is empty"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "No results",
+    "description": "The search box's list when nothing matches"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "See all results",
+    "description": "The last line of the search box's list: opens the search page"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "See all results within \"{context}\"",
+    "description": "The same line, for one section"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "See all results outside \"{context}\"",
+    "description": "The same line, for everything outside one section"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Search results for \"{query}\"",
+    "description": "The search page's heading once something was searched for"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Search the documentation",
+    "description": "The search page's heading before a search"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "Everywhere",
+    "description": "The search page: no section chosen"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "1 document found|{count} documents found",
+    "description": "The search page: how many. One form for each plural category of the language, in CLDR order, separated by |"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "No documents were found",
+    "description": "The search page when nothing matches"
+  }
+}

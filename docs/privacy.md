@@ -10,14 +10,14 @@ The binding version is the privacy policy at
 [netcage.aoneahsan.com/privacy](https://netcage.aoneahsan.com/privacy). This page explains the same
 facts.
 
-## What does the local firewall read?
+## What does the local firewall read? {/* #what-does-the-local-firewall-read */}
 
 NetCage receives packets only from apps in Android UIDs you cage. To return a refusal, it examines the
 destination address and port in the IP and transport headers in memory. It does not inspect packet
 payloads, resolve a hostname, or keep a DNS, URL or traffic log. Apps outside a caged Android UID do not
 enter NetCage's tunnel.
 
-## Do package names leave this phone?
+## Do package names leave this phone? {/* #do-package-names-leave-this-phone */}
 
 The full installed inventory stays on this phone. If you remain signed out, the firewall does not upload
 the apps you cage. Account backup can store package names you acted on, including caged or hidden apps and
@@ -26,7 +26,7 @@ link. Analytics, crash reporting and announcements receive no package names, pro
 search text. Custom-icon restoration requests the signed-in user's icon rows and intersects package
 membership locally; it does not send the eligible installed-app inventory in that icon query.
 
-## Which features need an account?
+## Which features need an account? {/* #which-features-need-an-account */}
 
 The firewall, Cage Pack import and Cage Pack reporting work signed out. Cloud backup, in-app support and
 publishing a Cage Pack require Google sign-in because each stored record needs an owner. A support request
@@ -40,7 +40,7 @@ browser reports about itself. The list keeps no IP address, place or copy of tha
 days are deleted. Supabase Auth, which runs sign-in, keeps each signed-in session's browser report and IP
 address until that session ends: when you sign out, use Sign out everywhere else or delete your account.
 
-## What happens when I turn on two-step sign-in?
+## What happens when I turn on two-step sign-in? {/* #what-happens-when-i-turn-on-two-step-sign-in */}
 
 Two-step sign-in is optional. Turn it on under **Settings ▸ Account ▸ Security** in the app, or on the
 Security tab of your account on the website, and Supabase Auth keeps the setup key your authenticator uses so
@@ -65,7 +65,7 @@ admin audit log keeps your contact message's reference and a note of how they ch
 see only whether two-step sign-in is on, when it was added, how many recovery codes and remembered devices
 remain and when a code was last typed or a support reset made, never a code, key or token.
 
-## Which providers can receive data?
+## Which providers can receive data? {/* #which-providers-can-receive-data */}
 
 | Provider | What it can receive | Gate |
 |---|---|---|
@@ -100,7 +100,7 @@ Sentry from your first visit. A short bar says so once. There is no setting to t
 Sentry removes error messages, breadcrumbs, request fields and user fields; Microsoft Clarity never loads on
 a signed-in page and masks all form text before session replay capture.
 
-## What does this documentation site collect?
+## What does this documentation site collect? {/* #what-does-this-documentation-site-collect */}
 
 This site is separate from the app and from the product website, and it is worth stating on its own because
 a reader arrives here without signing in to anything.
@@ -116,7 +116,7 @@ This site has no account, sign-in or contact form, and what you type into its se
 It never receives a NetCage account ID, an email address, a phone number or the name of any app you have
 caged — those never leave the app except through the features described above.
 
-## What is collected for Cage Pack safety?
+## What is collected for Cage Pack safety? {/* #what-is-collected-for-cage-pack-safety */}
 
 Reporting a Cage Pack needs no account. NetCage sends the pack code, a reason, optional details and a
 random installation token. The report service stores an HMAC-derived hash of that token to limit volume
@@ -124,7 +124,7 @@ and duplicate reports. The first valid report makes the pack unavailable for new
 developer reviews it. Blocking a publisher is local: the opaque publisher ID stays on this phone until
 you unblock it.
 
-## Which permissions define the boundary?
+## Which permissions define the boundary? {/* #which-permissions-define-the-boundary */}
 
 `QUERY_ALL_PACKAGES` fills the picker with enabled, currently installed apps capable of internet access,
 including background and non-launcher packages. `FOREGROUND_SERVICE_SYSTEM_EXEMPTED` is the eligible
@@ -137,7 +137,7 @@ Android documents the picker boundary in its
 in its
 [`systemExempted` reference](https://developer.android.com/develop/background-work/services/fgs/service-types#system-exempted).
 
-## How does deletion work?
+## How does deletion work? {/* #how-does-deletion-work */}
 
 Delete the cloud account under **Settings ▸ Account ▸ Delete account**, or use the public deletion page.
 The server first asks the developer's own storage to delete every referenced custom icon. Only a 2xx
@@ -150,7 +150,7 @@ Provider telemetry follows each provider's retention period. Mailbox copies of w
 and in-app support notifications sit outside the NetCage database and may remain until the developer
 deletes them manually; NetCage promises no fixed mailbox deletion period.
 
-## What does NetCage not collect?
+## What does NetCage not collect? {/* #what-does-netcage-not-collect */}
 
 NetCage does not collect precise location, financial information, health or fitness data, contacts,
 calendar entries, audio, video, SMS or email content from your messaging accounts, files and documents,
@@ -161,7 +161,7 @@ and Microsoft Clarity can receive country or region. A custom icon is
 also a photo you choose through Android's system picker. Export and import use the system document picker
 on this phone; NetCage does not upload the selected backup file.
 
-## How long is data kept?
+## How long is data kept? {/* #how-long-is-data-kept */}
 
 Your contact row and backup configuration remain until you change them or delete the account. Device and
 support records remain until account deletion. The publisher record and published Cage Packs remain until
@@ -188,7 +188,7 @@ manually; NetCage promises no fixed mailbox deletion period. Device-only setting
 random ID used for wording checks and a remembered-device token disappear when you clear NetCage's app data
 or uninstall it.
 
-## Where can data be processed?
+## Where can data be processed? {/* #where-can-data-be-processed */}
 
 Supabase runs the account database and server functions. Custom icons, word files, website contact email and
 two-step sign-in emails use the developer's own storage and email service, and Native Update, the developer's
@@ -196,13 +196,13 @@ own update service, answers the checks for wording fixes. Google, Microsoft, Amp
 their respective data in more than one country under their own terms. NetCage cannot promise that every
 optional service uses one jurisdiction.
 
-## Is NetCage for children?
+## Is NetCage for children? {/* #is-netcage-for-children */}
 
 NetCage is intended for people aged 18 and over. It is not directed at children and does not knowingly
 collect their data. If you believe a child has created an account, use the public contact page so the
 developer can remove it and its associated records.
 
-## How can I access, correct or delete my data?
+## How can I access, correct or delete my data? {/* #how-can-i-access-correct-or-delete-my-data */}
 
 Sign in on the website to export the configuration stored for your account. Correct it in NetCage and
 sync again, or turn off announcements in Settings.

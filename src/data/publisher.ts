@@ -6,7 +6,7 @@ import {PLANS} from './plans';
  * company and one app. The NetCage website carries the same three nodes; the profiles match the list
  * on aoneahsan.com.
  */
-const DOCS = 'https://netcage-docs.aoneahsan.com';
+export const SITE_URL = 'https://netcage-docs.aoneahsan.com';
 const APP = 'https://netcage.aoneahsan.com';
 const PERSON_ID = 'https://aoneahsan.com/#person';
 const ORGANIZATION_ID = 'https://zaions.com/#organization';
@@ -41,8 +41,9 @@ const offers = PLANS.map((plan) => ({
  * The person, the company, this site and the app.
  *
  * @param description - the site's one product description, shared with the default meta description
+ * @param languages - every language the site is written in
  */
-export function publisherGraph(description: string): object {
+export function publisherGraph(description: string, languages: readonly string[]): object {
   return {
     '@context': 'https://schema.org',
     '@graph': [
@@ -76,10 +77,10 @@ export function publisherGraph(description: string): object {
       },
       {
         '@type': 'WebSite',
-        '@id': `${DOCS}/#website`,
+        '@id': `${SITE_URL}/#website`,
         name: 'NetCage documentation',
-        url: `${DOCS}/`,
-        inLanguage: 'en-GB',
+        url: `${SITE_URL}/`,
+        inLanguage: languages,
         about: {'@id': SOFTWARE_ID},
         author: {'@id': PERSON_ID},
         publisher: {'@id': ORGANIZATION_ID},
@@ -96,7 +97,7 @@ export function publisherGraph(description: string): object {
         downloadUrl: `${APP}/download`,
         author: {'@id': PERSON_ID},
         publisher: {'@id': ORGANIZATION_ID},
-        sameAs: [`${DOCS}/`, PROJECT_PAGE_URL],
+        sameAs: [`${SITE_URL}/`, PROJECT_PAGE_URL],
         offers,
       },
     ],

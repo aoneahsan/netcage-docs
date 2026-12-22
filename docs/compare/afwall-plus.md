@@ -10,13 +10,13 @@ last_update:
 
 AFWall+ is the right tool on a rooted phone: iptables rules, profiles and Tasker hooks, without taking Android’s VPN slot; NetCage is for a phone that isn’t rooted. Its supported engine uses the VPN slot and asks for nothing more.
 
-## What do you give up by leaving iptables?
+## What do you give up by leaving iptables? {/* #what-do-you-give-up-by-leaving-iptables */}
 
 The free VPN slot. AFWall+ writes iptables rules on a rooted phone and leaves that slot alone; NetCage’s supported engine takes it and needs no root. With NetCage up you can’t run any other VPN, and AFWall+ never asked you to make that choice.
 
 NetCage does carry a root engine, but it’s opt-in, experimental and has never run on rooted hardware. Don’t plan a move around it.
 
-## Is your phone still rooted?
+## Is your phone still rooted? {/* #is-your-phone-still-rooted */}
 
 That decides most of it.
 
@@ -26,7 +26,7 @@ That decides most of it.
 - **No longer rooted,** because the phone is new or an update took root away: AFWall+ can’t run there. NetCage can, on
   Android 8.0 or newer.
 
-## How do I move from iptables to the VPN slot?
+## How do I move from iptables to the VPN slot? {/* #how-do-i-move-from-iptables-to-the-vpn-slot */}
 
 1. Turn the firewall off inside AFWall+ while the phone still has root. Two sets of rules on one app make it hard to
    tell which one refused a connection.
@@ -35,7 +35,7 @@ That decides most of it.
 4. Where a Tasker task switched AFWall+ profiles, use a [schedule](../schedules-and-day-passes.md#how-do-i-create-a-repeating-schedule).
    Schedules go by day and time only. NetCage has no Tasker hook.
 
-## Where do your AFWall+ habits land?
+## Where do your AFWall+ habits land? {/* #where-do-your-afwall-habits-land */}
 
 Your rules stay in AFWall+, since NetCage has no importer for them. These pages show what you’d set up in their place:
 
@@ -43,7 +43,7 @@ Your rules stay in AFWall+, since NetCage has no importer for them. These pages 
 - [How it works](../how-it-works.md): what replaces iptables here.
 - [Schedules and day passes](../schedules-and-day-passes.md): the nearest thing NetCage has to AFWall+ profiles and Tasker hooks.
 
-## What does each one state?
+## What does each one state? {/* #what-does-each-one-state */}
 
 AFWall+’s answers come from its F-Droid and Google Play pages, read on 20 December 2026; NetCage’s come from its code. The root row is the one to read first.
 
@@ -56,7 +56,7 @@ AFWall+’s answers come from its F-Droid and Google Play pages, read on 20 Dece
 | Shows ads | No ([play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall)) | Partly. Promotions for the developer’s own apps only, no ad network |
 | In-app purchases | No ([play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall)) | No |
 
-## What does AFWall+ cost?
+## What does AFWall+ cost? {/* #what-does-afwall-cost */}
 
 | Plan | Price | As stated | Source | Checked |
 |---|---|---|---|---|
@@ -64,7 +64,7 @@ AFWall+’s answers come from its F-Droid and Google Play pages, read on 20 Dece
 
 On NetCage’s side there is no unlocker. Every firewall feature is in the free app, and [Plus and Family](../plans-and-family.md) are for the online account.
 
-## Where can I check this?
+## Where can I check this? {/* #where-can-i-check-this */}
 
 - [AFWall+’s own page](https://github.com/ukanth/afwall)
 - [AFWall+ on F-Droid](https://f-droid.org/en/packages/dev.ukanth.ufirewall/)

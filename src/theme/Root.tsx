@@ -1,4 +1,6 @@
 import React, {lazy, Suspense, useEffect, useState, type ReactNode} from 'react';
+// The letters of the language being built (`src/css/scripts/<locale>/face.css`).
+import '@script/face.css';
 
 /** Its own file, with the storage library it needs: most page views are not a first visit. */
 const FirstVisitNotice = lazy(() => import('@site/src/components/FirstVisitNotice'));

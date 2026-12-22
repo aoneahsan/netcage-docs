@@ -159,6 +159,29 @@
   block-size: 44px;
 }
 
+/* The theme gives the light and dark button a 32 px box, which left the 44 px button hanging below the bar's middle. */
+.navbar div[class*='colorModeToggle'] {
+  inline-size: 44px;
+  block-size: 44px;
+}
+
+/* On a phone the theme lays the search button over the bar's end, where the language globe stands. */
+@media (max-width: 996px) {
+  .navbar__items--right {
+    margin-inline-end: 3.25rem;
+  }
+}
+
+/* A heading's own link shows on hover. Out of the line, it cannot wrap onto an empty one below a heading that just fits. */
+.markdown .hash-link {
+  position: absolute;
+}
+@media (hover: none) {
+  .markdown .hash-link {
+    display: none;
+  }
+}
+
 /* Where the sidebar is a menu under a thumb (the phone drawer, or any touch screen), each row is a
    44 px target too. A desktop pointer keeps the stock rows, so the long sidebar does not grow. */
 @media (max-width: 996px), (pointer: coarse) {
@@ -174,7 +197,7 @@
    code block. */
 @media (max-width: 996px), (pointer: coarse) {
   a.breadcrumbs__link,
-  main nav[aria-label='Breadcrumbs'] a {
+  main nav[data-crumbs] a {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -205,4 +228,69 @@
 .theme-layout-footer {
   content-visibility: auto;
   contain-intrinsic-size: auto 24rem;
+}
+
+/* What a language asks of the page. Its letters come with it (`src/css/scripts/<locale>/face.css`); Latin names keep the
+   system's own. English changes nothing here. */
+:root {
+  --letters: system-ui, -apple-system, 'Segoe UI', Roboto, Ubuntu, Cantarell, 'Noto Sans';
+}
+:root:lang(zh-Hans) {
+  --ifm-font-family-base: var(--letters), 'Noto Sans SC Variable', sans-serif;
+}
+:root:lang(ja) {
+  --ifm-font-family-base: var(--letters), 'Noto Sans JP Variable', sans-serif;
+}
+:root:lang(hi) {
+  --ifm-font-family-base: 'Noto Sans Devanagari Variable', var(--letters), sans-serif;
+}
+:root:lang(ar) {
+  --ifm-font-family-base: 'Noto Sans Arabic Variable', var(--letters), sans-serif;
+}
+:root:lang(ur) {
+  --ifm-font-family-base: 'Noto Nastaliq Urdu Variable', var(--letters), serif;
+}
+:root:lang(ru) {
+  --ifm-font-family-base: 'Noto Sans Variable', var(--letters), sans-serif;
+}
+
+/* Room between lines, for marks above and below the letters or characters that fill their square. */
+:root:is(:lang(zh-Hans), :lang(ja), :lang(hi), :lang(ar)) {
+  --ifm-line-height-base: 1.75;
+  --ifm-heading-line-height: 1.4;
+}
+:root:lang(ur) {
+  --ifm-line-height-base: 2.1;
+  --ifm-heading-line-height: 1.9;
+}
+:root:is(:lang(zh-Hans), :lang(ja), :lang(hi), :lang(ar), :lang(ur)) {
+  & .markdown {
+    line-height: var(--ifm-line-height-base);
+  }
+  /* Joined and square letters are never spaced apart, and none of these scripts has a slanted form. */
+  & :not(code, pre, kbd, pre *) {
+    letter-spacing: 0;
+  }
+  & :is(em, i, cite) {
+    font-style: normal;
+  }
+}
+
+/* A Japanese heading breaks between phrases, not inside a word. */
+:root:lang(ja) :is(h1, h2, h3, h4, th) {
+  word-break: auto-phrase;
+  line-break: strict;
+}
+
+/* Russian words run long: one that cannot fit is hyphenated. */
+:root:lang(ru) :is(h1, h2, h3, th, td) {
+  hyphens: auto;
+  hyphenate-limit-chars: 14 5 5;
+  overflow-wrap: break-word;
+}
+
+/* Code, addresses and commands read left to right in every language. */
+[dir='rtl'] :is(pre, code, kbd) {
+  direction: ltr;
+  unicode-bidi: isolate;
 }

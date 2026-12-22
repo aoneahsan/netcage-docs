@@ -10,20 +10,20 @@ last_update:
 
 Blokada is what you want if the goal is ads and trackers removed across every app and browser, with a family edition on top. NetCage does something else: it takes a chosen app fully offline by closing its route, and leaves ad lists and content filtering to apps like Blokada.
 
-## Is NetCage a replacement for Blokada?
+## Is NetCage a replacement for Blokada? {/* #is-netcage-a-replacement-for-blokada */}
 
 No. Blokada filters what an app loads while you keep using it; NetCage has no lists and filters no content, and an app you leave online keeps everything it had. If you want ads gone from apps you still use, stay with Blokada.
 
 Android lets one app hold the VPN slot at a time. The Blokada pages we read don’t say whether every edition uses it. If yours shows up under Android’s VPN settings, the two can’t run side by side.
 
-## Which one fits your household?
+## Which one fits your household? {/* #which-one-fits-your-household */}
 
 - **Somebody has an iPhone.** Blokada covers Android and iOS. NetCage is an Android app and there is no iPhone version.
 - **The complaint is ads.** Blokada. NetCage blocks no ads in any app or browser.
 - **The complaint is one app.** A game a child keeps opening online, or an app that syncs on mobile data all day. NetCage
   takes that app offline and leaves the others as they were.
 
-## What comes back if I switch?
+## What comes back if I switch? {/* #what-comes-back-if-i-switch */}
 
 The ads, if your Blokada works through Android’s VPN slot. When NetCage takes the slot, that filtering stops in every app and browser, not only in the one you
 wanted offline. If you can’t live with that, don’t switch.
@@ -39,7 +39,7 @@ If you can:
 On a paid Blokada edition, check its own renewal before you stop using it. Uninstalling an app doesn’t
 cancel a subscription.
 
-## What should a Blokada user read first?
+## What should a Blokada user read first? {/* #what-should-a-blokada-user-read-first */}
 
 NetCage imports nothing from Blokada. There are no lists to move, only apps to choose:
 
@@ -47,7 +47,7 @@ NetCage imports nothing from Blokada. There are no lists to move, only apps to c
 - [Caging apps](../caging-apps.md): what taking one app offline looks like.
 - [Limitations](../limitations.md): the handoffs a whole-app block can’t catch.
 
-## What does each one state?
+## What does each one state? {/* #what-does-each-one-state */}
 
 Two rows, both read on blokada.org on 20 December 2026. Its pages don’t say whether it blocks one chosen app’s internet, keeps blocking in the background, shows ads or sells in-app purchases. We left those four out, because a page that doesn’t say isn’t saying no.
 
@@ -56,7 +56,7 @@ Two rows, both read on blokada.org on 20 December 2026. Its pages don’t say wh
 | Needs no root | Yes ([blokada.org](https://blokada.org/)) | Yes |
 | Open source | Yes ([blokada.org](https://blokada.org/)) | No |
 
-## What does Blokada cost?
+## What does Blokada cost? {/* #what-does-blokada-cost */}
 
 | Plan | Price | As stated | Source | Checked |
 |---|---|---|---|---|
@@ -65,7 +65,7 @@ Two rows, both read on blokada.org on 20 December 2026. Its pages don’t say wh
 
 NetCage has no trial, because [its firewall is free](../plans-and-family.md#do-i-need-a-plan-to-cage-apps).
 
-## Where can I check this?
+## Where can I check this? {/* #where-can-i-check-this */}
 
 - [Blokada’s own page](https://blokada.org/)
 - [The comparison on the NetCage website](https://netcage.aoneahsan.com/compare/blokada)

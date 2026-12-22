@@ -4,17 +4,29 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import lazyHighlighter from './plugins/lazy-highlighter';
 import ecosystem from './src/data/ecosystem.json';
 import {APPS_LASTMOD, OTHER_PLATFORMS} from './src/data/platforms';
-import {ABOUT_PAGE} from './src/data/about';
-import {PROJECT_PAGE_URL, publisherGraph} from './src/data/publisher';
+import {ABOUT_LASTMOD} from './src/data/about';
+import {PROJECT_PAGE_URL, publisherGraph, SITE_URL} from './src/data/publisher';
+import {ENGLISH, inReadersLanguage, LOCALE_META, localPath} from './src/i18n/locales';
+import {currentLocale, nodeWords, writtenIn} from './src/i18n/node-words';
+import languages from './plugins/languages';
+
+/**
+ * The language this process builds. Every language has a process of its own (`plugins/build-locales.mts`): the search
+ * plugin sets its word splitting up once per process, so a second language in the same one would be indexed as English.
+ */
+const LOCALE = currentLocale();
+const IN_ENGLISH = LOCALE === ENGLISH;
+const WRITTEN = writtenIn(__dirname);
+const say = nodeWords(__dirname, LOCALE);
+/** A NetCage website page, in the language being built. */
+const appLink = (href: string): string => inReadersLanguage(href, LOCALE);
 
 /**
  * The one product description, taken from the approved overview copy (`docs/index.md`). The
  * JSON-LD and the site-wide default meta description both read it, so an answer engine never sees
  * two different claims about what NetCage does (SA-NETCAGE-006, 2026-11-06).
  */
-const PRODUCT_DESCRIPTION =
-  'A per-app firewall for Android. Choose a listed app that can use the internet and refuse its ' +
-  'connections on Wi-Fi and mobile while the rest of your phone stays online.';
+const PRODUCT_DESCRIPTION = say('site.description');
 
 /**
  * Files under `docs/` that are not pages. docs/PACKAGES.md is the fleet's fixed-path dependency record;
@@ -60,7 +72,7 @@ const clarityProjectId = process.env.CLARITY_PROJECT_ID ?? '';
 const config: Config = {
   title: 'NetCage',
   // The approved overview's own first sentence; "any app" overclaimed (product audit F-DISC-004).
-  tagline: 'A per-app firewall for Android',
+  tagline: say('site.tagline'),
   favicon: 'img/logo.png',
 
   future: {
@@ -68,7 +80,7 @@ const config: Config = {
     faster: true,
   },
 
-  url: 'https://netcage-docs.aoneahsan.com',
+  url: SITE_URL,
   baseUrl: '/',
 
   organizationName: 'aoneahsan',
@@ -97,16 +109,21 @@ const config: Config = {
   },
 
   i18n: {
-    // 🔴 `en-GB`, not `en`. This tag is what Docusaurus hands `Intl` for every rendered date, and a
-    // bare `en` resolves to US conventions -- the "Last updated on" footer of every page published
-    // "Sep 5, 2026" on a product whose documentation is written in British English. It is also what
-    // reaches `<html lang>`, where the more specific tag is simply more accurate.
-    //
-    // The site still ships exactly one language and no `i18n/` translation tree; this changes the
-    // regional conventions, not the content. Search stays pinned to the `en` stemmer below, because
-    // that is a property of the language rather than of the region.
-    defaultLocale: 'en-GB',
-    locales: ['en-GB'],
+    // 🔴 `en-GB`, not `en`: the reason is in `src/i18n/locales.ts`, the one list of languages.
+    defaultLocale: ENGLISH,
+    locales: WRITTEN,
+    localeConfigs: Object.fromEntries(
+      WRITTEN.map((locale) => [
+        locale,
+        {
+          label: LOCALE_META[locale].label,
+          direction: LOCALE_META[locale].dir,
+          htmlLang: locale,
+          // Stated, because a build of one language alone would otherwise write to the root, over English.
+          baseUrl: localPath(locale, '/'),
+        },
+      ]),
+    ),
   },
 
   presets: [
@@ -118,6 +135,7 @@ const config: Config = {
           routeBasePath: '/',
           exclude: DOCS_EXCLUDE,
           editUrl: 'https://github.com/aoneahsan/netcage-docs/tree/main/',
+          editLocalizedFiles: true,
           showLastUpdateTime: true,
         },
         // No blog: this is product documentation. Release notes live on the Changelog page.
@@ -125,7 +143,8 @@ const config: Config = {
         theme: {
           customCss: './src/css/custom.css',
         },
-        sitemap: {
+        // One sitemap.xml for the site: the English build lists every page in every language.
+        sitemap: IN_ENGLISH && {
           lastmod: 'date',
           // No changefreq or priority: Google ignores both, and one value on every URL carries no
           // information (SA-NETCAGE-007). `null` drops the elements from sitemap.xml.
@@ -146,7 +165,7 @@ const config: Config = {
                 .filter((date): date is string => typeof date === 'string')
                 .sort()
                 .at(-1) ?? null;
-            return items.map((item) => {
+            const dated = items.map((item) => {
               if (item.lastmod) return item;
               if (routeOf(item.url) === '/feed') return {...item, lastmod: changelog ?? null};
               if (routeOf(item.url) === '/sitemap') return {...item, lastmod: newestPage};
@@ -157,8 +176,13 @@ const config: Config = {
               // A product's page changes when it is read against that product's site again.
               if (routeOf(item.url).startsWith('/ecosystem/')) return {...item, lastmod: ecosystem.pagesCheckedOn};
               // `/about-developer` changes when its words or its dated history do.
-              if (routeOf(item.url) === '/about-developer') return {...item, lastmod: ABOUT_PAGE.lastmod};
+              if (routeOf(item.url) === '/about-developer') return {...item, lastmod: ABOUT_LASTMOD};
               return item;
+            });
+            return dated.flatMap((item) => {
+              const path = new URL(item.url).pathname;
+              const links = WRITTEN.map((locale) => ({lang: locale as string, url: `${SITE_URL}${localPath(locale, path)}`}));
+              return links.map(({url}) => ({...item, url, links: [...links, {lang: 'x-default', url: item.url}]}));
             });
           },
         },
@@ -172,6 +196,8 @@ const config: Config = {
   clientModules: ['./src/clientModules/telemetry.ts'],
 
   plugins: [
+    // The words and the script fonts of the language being built.
+    languages,
     // Supplies the browsable /sitemap page and the RSS /feed.xml - the two fleet surfaces
     // Docusaurus does not generate here, since this site deliberately has no blog. It skips the
     // same files the docs plugin does, so /sitemap never lists a page that was not built.
@@ -179,7 +205,7 @@ const config: Config = {
     // One page for each other Zaions product, from words written for these docs.
     './plugins/ecosystem-pages',
     // Before security-meta, so the pages it writes get a policy too.
-    './plugins/removed-paths',
+    IN_ENGLISH && './plugins/removed-paths',
     // The code highlighter loads with a page's first code block, not on every page.
     lazyHighlighter,
     // GitHub Pages sends no headers of our choosing, so each built page carries its own
@@ -191,9 +217,9 @@ const config: Config = {
       '@easyops-cn/docusaurus-search-local',
       {
         hashed: true,
-        // Pinned rather than inferred from the site locale: the plugin resolves a lunr stemmer by
-        // language, and `en-GB` is not one it ships.
-        language: ['en'],
+        // Stated rather than inferred from the site locale: the plugin finds a word splitter by language, and
+        // `en-GB`, `zh-Hans` and `pt-BR` are not names it knows.
+        language: [...LOCALE_META[LOCALE].search],
         indexBlog: false,
         docsRouteBasePath: '/',
         // 🔴 Stays false. Highlighting put every search term into the opened page's URL as
@@ -253,7 +279,7 @@ const config: Config = {
     {
       tagName: 'script',
       attributes: {type: 'application/ld+json'},
-      innerHTML: JSON.stringify(publisherGraph(PRODUCT_DESCRIPTION)),
+      innerHTML: JSON.stringify(publisherGraph(PRODUCT_DESCRIPTION, WRITTEN)),
     },
     // The release feed, so a reader pointed at any page can find it (the `site-index` plugin writes it).
     {
@@ -293,77 +319,78 @@ const config: Config = {
         height: 32,
       },
       items: [
-        {type: 'docSidebar', sidebarId: 'docsSidebar', position: 'left', label: 'Docs'},
-        {to: '/changelog', label: 'Changelog', position: 'left'},
+        {type: 'docSidebar', sidebarId: 'docsSidebar', position: 'left', label: say('nav.docs')},
+        {to: '/changelog', label: say('nav.changelog'), position: 'left'},
         {
           type: 'dropdown',
-          label: 'Get NetCage',
+          label: say('nav.get'),
           position: 'right',
           items: [
-            ...OTHER_PLATFORMS.map((platform) => ({label: platform.name, href: platform.href})),
-            {label: 'All apps', to: '/apps'},
+            ...OTHER_PLATFORMS.map((platform) => ({label: say(`surface.${platform.id}`), href: appLink(platform.href)})),
+            {label: say('nav.allApps'), to: '/apps'},
           ],
         },
         {
           href: 'https://github.com/aoneahsan/netcage-docs',
-          label: 'GitHub',
+          label: say('nav.github'),
           position: 'right',
         },
+        {type: 'custom-language', position: 'right'},
       ],
     },
     footer: {
       style: 'dark',
       links: [
         {
-          title: 'Get NetCage',
+          title: say('nav.get'),
           items: [
-            ...OTHER_PLATFORMS.map((platform) => ({label: platform.name, href: platform.href})),
-            {label: 'All apps', to: '/apps'},
+            ...OTHER_PLATFORMS.map((platform) => ({label: say(`surface.${platform.id}`), href: appLink(platform.href)})),
+            {label: say('nav.allApps'), to: '/apps'},
           ],
         },
         {
-          title: 'Docs',
+          title: say('foot.docs'),
           items: [
-            {label: 'Overview', to: '/'},
-            {label: 'How it works', to: '/how-it-works'},
-            {label: 'Privacy', to: '/privacy'},
-            {label: 'Limitations', to: '/limitations'},
-            {label: 'Coming from another firewall', to: '/compare'},
-            {label: 'White-label & licensing', to: '/white-label'},
+            {label: say('foot.overview'), to: '/'},
+            {label: say('foot.how'), to: '/how-it-works'},
+            {label: say('foot.privacy'), to: '/privacy'},
+            {label: say('foot.limits'), to: '/limitations'},
+            {label: say('foot.compare'), to: '/compare'},
+            {label: say('foot.whiteLabel'), to: '/white-label'},
           ],
         },
         {
           title: 'NetCage',
           items: [
-            {label: 'Changelog', to: '/changelog'},
-            {label: 'FAQ', to: '/faq'},
-            {label: 'Plans and prices', href: 'https://netcage.aoneahsan.com/pricing'},
+            {label: say('nav.changelog'), to: '/changelog'},
+            {label: say('foot.faq'), to: '/faq'},
+            {label: say('foot.plans'), href: appLink('https://netcage.aoneahsan.com/pricing')},
           ],
         },
         {
-          title: 'More',
+          title: say('foot.more'),
           items: [
-            {label: 'More from Zaions', to: '/ecosystem/'},
-            {label: 'About the developer', to: '/about-developer/'},
-            {label: 'The NetCage project page', href: PROJECT_PAGE_URL},
+            {label: say('foot.zaions'), to: '/ecosystem/'},
+            {label: say('foot.about'), to: '/about-developer/'},
+            {label: say('foot.project'), href: PROJECT_PAGE_URL},
             {label: 'aoneahsan.com', href: 'https://aoneahsan.com'},
-            {label: 'GitHub', href: 'https://github.com/aoneahsan/netcage-docs'},
-            {label: 'For agents', to: '/for-agents'},
+            {label: say('nav.github'), href: 'https://github.com/aoneahsan/netcage-docs'},
+            {label: say('foot.agents'), to: '/for-agents'},
           ],
         },
         {
           // The fleet standard: all four discovery surfaces, reachable from every page.
-          title: 'Index',
+          title: say('foot.index'),
           items: [
-            {label: 'Sitemap', to: '/sitemap'},
+            {label: say('foot.sitemap'), to: '/sitemap'},
             {label: 'sitemap.xml', href: 'https://netcage-docs.aoneahsan.com/sitemap.xml'},
-            {label: 'Release feed', to: '/feed'},
+            {label: say('foot.feed'), to: '/feed'},
             {label: 'feed.xml', href: 'https://netcage-docs.aoneahsan.com/feed.xml'},
           ],
         },
       ],
       // The credit names the team; the copyright belongs to the product (about-developer standard).
-      copyright: `NetCage — developed with love by the Zaions team · © ${new Date().getFullYear()} NetCage.`,
+      copyright: say('foot.credit', {year: new Date().getFullYear()}),
     },
     prism: {
       theme: prismThemes.github,

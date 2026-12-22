@@ -7,11 +7,14 @@ import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 import OwnLink from '@site/src/components/OwnLink';
 import {ECOSYSTEM_PRODUCTS, type EcosystemProduct} from '@site/src/data/ecosystem';
+import {SITE_URL} from '@site/src/data/publisher';
+import {localPath, type Locale} from '@site/src/i18n/locales';
+import {fill, useLocale} from '@site/src/i18n/words';
+import W from '@words/ecosystem.json';
 import styles from './ecosystem.module.css';
 
-const SITE = 'https://netcage-docs.aoneahsan.com';
-const VIEWS = [['grid', 'Grid'], ['list', 'List'], ['table', 'Table']] as const;
-type View = (typeof VIEWS)[number][0];
+const VIEWS = ['grid', 'list', 'table'] as const;
+type View = (typeof VIEWS)[number];
 
 /** Each product as schema.org sees it. A developer's own site is a website about a person, not an app. */
 const schemaItem = (product: EcosystemProduct): object =>
@@ -19,34 +22,35 @@ const schemaItem = (product: EcosystemProduct): object =>
     ? {'@type': 'WebSite', name: product.visitName, url: product.url, about: {'@id': 'https://aoneahsan.com/#person'}}
     : {'@type': 'SoftwareApplication', name: product.name, url: product.url, description: product.line, creator: {'@id': 'https://aoneahsan.com/#person'}};
 
-const LIST = {
+const listOf = (locale: Locale): object => ({
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
-  name: 'More from Zaions',
-  url: `${SITE}/ecosystem/`,
+  name: W['eco.title'],
+  url: `${SITE_URL}${localPath(locale, '/ecosystem/')}`,
+  inLanguage: locale,
   publisher: {'@id': 'https://zaions.com/#organization'},
   mainEntity: {
     '@type': 'ItemList',
     itemListElement: ECOSYSTEM_PRODUCTS.map((product, index) => ({'@type': 'ListItem', position: index + 1, item: schemaItem(product)})),
   },
-};
+});
 
 function Links({product}: {readonly product: EcosystemProduct}): ReactNode {
   return (
     <span className={styles.links}>
-      <Link to={`/ecosystem/${product.id}/`} aria-label={`Details: ${product.name}`}>Details</Link>
-      <OwnLink href={product.url}>Visit {product.visitName}</OwnLink>
-      {product.docsUrl === null ? null : <OwnLink href={product.docsUrl}>{product.visitName} documentation</OwnLink>}
+      <Link to={`/ecosystem/${product.id}/`} aria-label={fill(W['eco.detailsOf'], {name: product.name})}>{W['eco.details']}</Link>
+      <OwnLink href={product.url}>{fill(W['eco.visit'], {name: product.visitName})}</OwnLink>
+      {product.docsUrl === null ? null : <OwnLink href={product.docsUrl}>{fill(W['eco.docs'], {name: product.visitName})}</OwnLink>}
     </span>
   );
 }
 
 function ProductTable(): ReactNode {
   return (
-    <div className={styles.scroll} tabIndex={0} role="region" aria-label="Products from Zaions">
+    <div className={styles.scroll} tabIndex={0} role="region" aria-label={W['list.region']}>
       <table>
         <thead>
-          <tr><th scope="col">Product</th><th scope="col">Kind</th><th scope="col">Who it’s for</th><th scope="col">Links</th></tr>
+          <tr><th scope="col">{W['list.product']}</th><th scope="col">{W['list.kind']}</th><th scope="col">{W['list.who']}</th><th scope="col">{W['list.links']}</th></tr>
         </thead>
         <tbody>
           {ECOSYSTEM_PRODUCTS.map((product) => (
@@ -65,29 +69,27 @@ export default function Ecosystem(): ReactNode {
   const history = useHistory();
   const {pathname, search} = useLocation();
   const isBrowser = useIsBrowser();
+  const locale = useLocale();
   const asked = isBrowser ? new URLSearchParams(search).get('view') : null;
-  const view: View = VIEWS.find(([id]) => id === asked)?.[0] ?? 'grid';
+  const view: View = VIEWS.find((id) => id === asked) ?? 'grid';
   return (
     <Layout
-      title="More from Zaions, the makers of NetCage"
-      description="Who each of the other Zaions products is for, with a link to its site and its documentation: phone apps, web apps, command-line cleaners and developer packages.">
+      title={W['list.head.title']}
+      description={W['list.head.description']}>
       <Head>
-        <script type="application/ld+json">{JSON.stringify(LIST)}</script>
+        <script type="application/ld+json">{JSON.stringify(listOf(locale))}</script>
       </Head>
       <main className="container margin-vert--xl">
-        <Heading as="h1">More from Zaions</Heading>
-        <p className={styles.lead}>
-          You’re reading the NetCage documentation. Zaions makes {ECOSYSTEM_PRODUCTS.length} other things, listed here by who they’re
-          for, and most of them have documentation of their own, linked beside the product.
-        </p>
-        <div className={styles.views} role="group" aria-label="Show as">
-          {VIEWS.map(([id, label]) => (
+        <Heading as="h1">{W['eco.title']}</Heading>
+        <p className={styles.lead}>{fill(W['list.lead'], {count: ECOSYSTEM_PRODUCTS.length})}</p>
+        <div className={styles.views} role="group" aria-label={W['list.show']}>
+          {VIEWS.map((id) => (
             <button
               key={id}
               type="button"
               aria-pressed={view === id}
               onClick={() => history.replace({pathname, search: id === 'grid' ? '' : `?view=${id}`})}>
-              {label}
+              {W[`list.${id}`]}
             </button>
           ))}
         </div>

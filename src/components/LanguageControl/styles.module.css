@@ -1,0 +1,90 @@
+.header,
+.footer {
+  position: relative;
+  display: inline-flex;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-inline-size: 44px;
+  min-block-size: 44px;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  border-radius: 0.4rem;
+}
+
+.footer .button {
+  padding-inline: 0.75rem;
+  font-weight: 600;
+}
+
+.button:hover,
+.button[aria-expanded='true'] {
+  background: rgba(93, 169, 165, 0.22);
+}
+
+.button:focus-visible,
+.list a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+}
+
+/* Two columns of five: the whole list shows on a phone held sideways. Each name is in the reader's own system letters. */
+.list {
+  position: absolute;
+  z-index: var(--ifm-z-index-dropdown);
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  padding: 0.35rem;
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  text-align: start;
+  list-style: none;
+  background: var(--ifm-background-surface-color, var(--ifm-background-color));
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 0.4rem;
+  box-shadow: var(--ifm-global-shadow-md);
+}
+
+.list[hidden] {
+  display: none;
+}
+
+.header .list {
+  inset-block-start: calc(100% + 0.35rem);
+  inset-inline-end: 0;
+}
+
+.footer .list {
+  inset-block-end: calc(100% + 0.35rem);
+  inset-inline-start: 0;
+}
+
+.list a {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: space-between;
+  min-block-size: 44px;
+  padding-inline: 0.75rem;
+  color: var(--ifm-font-color-base);
+  line-height: 1.6;
+  text-decoration: none;
+  border-radius: 0.3rem;
+}
+
+.list a:hover {
+  background: var(--ifm-color-emphasis-200);
+}
+
+.list a[aria-current] {
+  color: var(--ifm-color-primary);
+  font-weight: 600;
+}

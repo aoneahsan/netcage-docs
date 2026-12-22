@@ -1,53 +1,44 @@
 /**
- * `/about-developer/`: its head, its sitemap date, and NetCage's dated history, oldest first.
+ * NetCage's dated history for `/about-developer/`, oldest first. The words of each row are `step.<n>` in
+ * `src/words/<locale>/about.json`, and those of its source `source.<source>`.
  *
  * 🔴 A row joins only with a date read from a commit, a recorded decision or the release record;
  * one nobody can date stays out. The website's page lists the same dates in its own words. Where
  * each date was read is the comment above its row.
  */
-export const ABOUT_PAGE = {
-  title: 'About the developer: Ahsan Mahmood',
-  description:
-    'Why Ahsan Mahmood built NetCage, the per-app firewall for Android, with its dated history from the first commit to the signed APK, and how it is made.',
-  /** When this page's words last changed; its `<lastmod>`. */
-  lastmod: '2026-12-21',
-} as const;
+
+/** When the page's words last changed; its `<lastmod>`. */
+export const ABOUT_LASTMOD = '2026-12-22';
 
 export interface JourneyStep {
+  readonly step: `step.${1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12}`;
   readonly date: string;
-  readonly event: string;
-  readonly source: string;
+  readonly source: 'source.app' | 'source.web' | 'source.docs' | 'source.decision' | 'source.release';
 }
-
-const APP = 'App repository';
-const WEB = 'Website repository';
-const DOCS = 'This repository';
-const DECISION = 'Recorded decision';
-const RELEASE = 'Release record';
 
 export const JOURNEY: readonly JourneyStep[] = [
   // app 66fc06c, the first commit
-  {date: '2026-08-24', event: 'The app repository starts with a specification and a build plan.', source: APP},
+  {step: 'step.1', date: '2026-08-24', source: 'source.app'},
   // app 73b85d0, Phases 1-4
-  {date: '2026-08-25', event: 'The tunnel engine works: caged apps are routed into it and refused, with profiles and schedules on top.', source: APP},
+  {step: 'step.2', date: '2026-08-25', source: 'source.app'},
   // netcage-docs 88c5e27
-  {date: '2026-08-27', event: 'First commit of this documentation site.', source: DOCS},
+  {step: 'step.3', date: '2026-08-27', source: 'source.docs'},
   // netcage-web 5fd0097 and ce957aa
-  {date: '2026-08-28', event: 'The website goes live at netcage.aoneahsan.com with its privacy policy and terms.', source: WEB},
+  {step: 'step.4', date: '2026-08-28', source: 'source.web'},
   // netcage-docs 616ce54, measured on the live site
-  {date: '2026-08-31', event: 'This site goes live at netcage-docs.aoneahsan.com.', source: DOCS},
+  {step: 'step.5', date: '2026-08-31', source: 'source.docs'},
   // app 25522cc, reset to 1.0.0 / versionCode 1
-  {date: '2026-08-31', event: 'Versions restart at 1.0.0, so no earlier test build reads as a release.', source: APP},
+  {step: 'step.6', date: '2026-08-31', source: 'source.app'},
   // the owner vision record, 2026-11-07
-  {date: '2026-11-07', event: 'Ahsan records the vision behind NetCage.', source: DECISION},
+  {step: 'step.7', date: '2026-11-07', source: 'source.decision'},
   // app e7d89cb, the signed website APK and Kotlin decision
-  {date: '2026-11-12', event: 'NetCage stays native Kotlin and is distributed as a signed APK from the website, not Google Play.', source: DECISION},
+  {step: 'step.8', date: '2026-11-12', source: 'source.decision'},
   // the website's release list, corrected 2026-12-07
-  {date: '2026-11-17', event: '1.4.0, the first public release, at the website’s download page.', source: RELEASE},
+  {step: 'step.9', date: '2026-11-17', source: 'source.release'},
   // app 28ebc6e, proven on a phone
-  {date: '2026-11-20', event: 'Wording fixes start arriving as signed files, first proven on a phone.', source: APP},
+  {step: 'step.10', date: '2026-11-20', source: 'source.app'},
   // the website's release list; app db9b82d
-  {date: '2026-11-23', event: '1.5.0: two-step sign-in and single-use recovery codes.', source: RELEASE},
+  {step: 'step.11', date: '2026-11-23', source: 'source.release'},
   // the website's release list; app 1a9941e
-  {date: '2026-12-07', event: '1.6.0: the Uncaged filter, caged-app reminders, and setup that remembers permission choices.', source: RELEASE},
+  {step: 'step.12', date: '2026-12-07', source: 'source.release'},
 ];

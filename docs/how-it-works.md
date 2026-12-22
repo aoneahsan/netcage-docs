@@ -10,7 +10,7 @@ Android does not let an ordinary app revoke another app's `INTERNET` permission 
 rules. What it *does* allow is a `VpnService` with **app-based routing**, and that is the lever
 NetCage uses.
 
-## How does the local tunnel refuse a connection?
+## How does the local tunnel refuse a connection? {/* #how-does-the-local-tunnel-refuse-a-connection */}
 
 NetCage builds a VPN tunnel that goes nowhere:
 
@@ -37,7 +37,7 @@ Because there is no server at the far end, Android's own connectivity probe repo
 has no internet access. That report is correct, and it is cosmetic — see
 [Limitations](./limitations.md).
 
-## Why must the allow-list contain an app?
+## Why must the allow-list contain an app? {/* #why-must-the-allow-list-contain-an-app */}
 
 **An empty allow-list is not "cage nothing" — it is "route the entire phone into the sinkhole".**
 
@@ -55,7 +55,7 @@ app says why.
 NetCage's own package is never added to the allow-list, and the tunnel never uses `allowBypass()`.
 :::
 
-## How does NetCage choose the caged set?
+## How does NetCage choose the caged set? {/* #how-does-netcage-choose-the-caged-set */}
 
 Which packages the tunnel should route is decided by a single pure function. The order of its
 stages is deliberate, because each one produces a different reason for an empty result, and the app
@@ -75,7 +75,7 @@ If the result is empty at any stage, the cage goes inactive. It is never handed 
 A change to your rules does not restart the service. The tunnel is re-established in place, after a
 short debounce, so a run of quick toggles produces one re-establish rather than a dozen.
 
-## What happens before the phone is unlocked?
+## What happens before the phone is unlocked? {/* #what-happens-before-the-phone-is-unlocked */}
 
 After a reboot, and before the device has been unlocked for the first time, the app's own database
 is unreadable — Android's file-based encryption has not been opened yet. NetCage still needs to
@@ -88,7 +88,7 @@ therefore cannot disagree about what is caged.
 The locked-boot path starts no network SDK. Account, backup, support, telemetry, announcements, update and
 Cage Pack connections wait until Android reports that the user has unlocked the phone.
 
-## Which engine should I use?
+## Which engine should I use? {/* #which-engine-should-i-use */}
 
 The supported mechanism is the VPN described above, and it is the default.
 

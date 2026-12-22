@@ -10,7 +10,7 @@ last_update:
 A licence or a buyout includes six months of updates from the day of payment. After that, the copy keeps
 running on the version it has until the updates are renewed.
 
-## What counts as an update
+## What counts as an update {/* #what-counts-as-an-update */}
 
 - New NetCage releases: fixes and new features, rebuilt under the buyer's name.
 - The changes Google Play asks of every app each year, such as a newer target Android version.
@@ -18,7 +18,7 @@ running on the version it has until the updates are renewed.
 
 A change made only for one buyer's copy is not an update. It is custom work, quoted on its own.
 
-## How does an update reach my customers?
+## How does an update reach my customers? {/* #how-does-an-update-reach-my-customers */}
 
 It depends on where they got the app. From a Google Play listing, Google Play delivers it. From a download page, the
 app [says a new version is out](../app-updates.md) and the customer installs the new APK over the old one.
@@ -26,7 +26,7 @@ app [says a new version is out](../app-updates.md) and the customer installs the
 Android accepts the new file only if it is signed with the same certificate as the copy on the phone. That's why we
 sign every build of a licensed copy and why its certificate stays the same for the life of the app.
 
-## Renewals
+## Renewals {/* #renewals */}
 
 Renewals come in 3, 6 and 12 month lengths. A renewal adds its months to the end date the licence already has,
 or to the renewal date if that end date has passed. Current prices are on the

@@ -10,13 +10,13 @@ last_update:
 
 Firewall No Root is the choice if you want host and domain rules, filter lists and a DNS changer beside the per-app switch, and it’s on Google Play today. NetCage is the switch and little else to manage: no lists to update and no DNS to change. When a friend wants your setup, you share a Cage Pack.
 
-## What’s different beyond the switch?
+## What’s different beyond the switch? {/* #whats-different-beyond-the-switch */}
 
 The extras point in different directions. Both give you a per-app switch on Wi-Fi and cellular without root. Firewall No Root adds host and domain rules, filter lists and a DNS changer, none of which NetCage has. NetCage adds profiles, schedules with day passes, and Cage Packs.
 
 If Firewall No Root holds Android’s VPN slot, NetCage can’t hold it as well; there is only one.
 
-## The switch is the same. What else do you want?
+## The switch is the same. What else do you want? {/* #the-switch-is-the-same-what-else-do-you-want */}
 
 These two are the closest pair in this section, so the extras decide.
 
@@ -28,7 +28,7 @@ These two are the closest pair in this section, so the extras decide.
 | To let one app out for ten minutes and have it go back by itself | NetCage |
 | To send your list of apps to somebody as a link | NetCage |
 
-## How do my rules map across?
+## How do my rules map across? {/* #how-do-my-rules-map-across */}
 
 Better than from any other app here, as long as they’re per-app rules.
 
@@ -41,7 +41,7 @@ Better than from any other app here, as long as they’re per-app rules.
 Updates change too. Google Play no longer does them for you. NetCage [tells you about a new
 version](../app-updates.md) and you install the APK over the old one.
 
-## What should you read first?
+## What should you read first? {/* #what-should-you-read-first */}
 
 Your host rules have nowhere to go; NetCage imports nothing from Firewall No Root. These pages show what it offers in their place:
 
@@ -49,7 +49,7 @@ Your host rules have nowhere to go; NetCage imports nothing from Firewall No Roo
 - [Schedules and day passes](../schedules-and-day-passes.md): what NetCage does in place of host rules.
 - [Cage Packs](../cage-packs.md): passing your setup to someone else.
 
-## What does each one state?
+## What does each one state? {/* #what-does-each-one-state */}
 
 Firewall No Root’s side was read on its Google Play page, the only page we found for it, on 20 December 2026.
 
@@ -62,7 +62,7 @@ Firewall No Root’s side was read on its Google Play page, the only page we fou
 | Shows ads | No ([play.google.com](https://play.google.com/store/apps/details?id=com.cbinnovations.firewall)) | Partly. Promotions for the developer’s own apps only, no ad network |
 | In-app purchases | Yes ([play.google.com](https://play.google.com/store/apps/details?id=com.cbinnovations.firewall)) | No |
 
-## What does Firewall No Root cost?
+## What does Firewall No Root cost? {/* #what-does-firewall-no-root-cost */}
 
 | Plan | Price | As stated | Source | Checked |
 |---|---|---|---|---|
@@ -70,7 +70,7 @@ Firewall No Root’s side was read on its Google Play page, the only page we fou
 
 NetCage sells no unlocks inside the app. [Its plans](../plans-and-family.md) are bought on the website.
 
-## Where can I check this?
+## Where can I check this? {/* #where-can-i-check-this */}
 
 - [Firewall No Root: App Firewall’s own page](https://play.google.com/store/apps/details?id=com.cbinnovations.firewall)
 - [The comparison on the NetCage website](https://netcage.aoneahsan.com/compare/firewall-no-root)

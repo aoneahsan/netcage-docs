@@ -11,20 +11,20 @@ last_update:
 Every licensed copy carries a licence key, and its website serves a licence file. Anyone can check either on
 the [verify page](https://netcage.aoneahsan.com/verify-license). Verification is run by our licensing service.
 
-## By key
+## By key {/* #by-key */}
 
 Paste the key. The answer is one of: valid, issued and still being set up, revoked, or no licence with that
 key. A valid licence shows who it is for, its platforms, its domains, when it was issued and when its updates
 run until.
 
-## By domain
+## By domain {/* #by-domain */}
 
 Enter the host the copy's website runs on, such as `app.example.com`. The service fetches the licence file from
 that host over HTTPS and checks the key it names. The answer says whether the domain is licensed, serves a
 licence the domain is not covered by, serves a file that names no valid licence, serves no file, or could not
 be reached.
 
-## What should I do with the answer?
+## What should I do with the answer? {/* #what-should-i-do-with-the-answer */}
 
 | The check says | What it means for you |
 |---|---|
@@ -37,7 +37,7 @@ be reached.
 The check is about the licence, not the file on your phone. It can't tell you whether an APK you downloaded was
 altered. For that, compare the file's SHA-256 with the value its publisher gives.
 
-## The licence file
+## The licence file {/* #the-licence-file */}
 
 A licensed copy's website serves `/.well-known/netcage-white-label-license.json`:
 
@@ -56,7 +56,7 @@ A licensed copy's website serves `/.well-known/netcage-white-label-license.json`
 The same folder serves the licence certificate as `netcage-white-label-license.pdf`. We add both files when we
 deploy the copy; the buyer does not write them.
 
-## What a check never shows
+## What a check never shows {/* #what-a-check-never-shows */}
 
 An email address, a phone number or a price. Only what is public: the client's name, the licensed domains, the
 platforms, the status and the dates.

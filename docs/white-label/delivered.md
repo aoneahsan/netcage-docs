@@ -9,7 +9,7 @@ last_update:
 
 A licence covers the platforms it was bought for. NetCage ships one: the Android app.
 
-## The Android app
+## The Android app {/* #the-android-app */}
 
 - The NetCage app for Android 8.0 and newer, with the buyer's name, icon and colours, on the buyer's own
   package name.
@@ -22,7 +22,7 @@ A licence covers the platforms it was bought for. NetCage ships one: the Android
 Google reviews every app that uses Android's VPN slot. Whether Google approves a listing is Google's decision,
 not ours.
 
-## What your customer sees first
+## What your customer sees first {/* #what-your-customer-sees-first */}
 
 The first minute of a licensed copy is the same as NetCage's, with your name in it:
 
@@ -34,7 +34,7 @@ The first minute of a licensed copy is the same as NetCage's, with your name in 
 [Install and setup](../install-and-setup.md) describes each of those screens as NetCage shows them. Read it as your
 customer would before you decide.
 
-## What Google will ask about
+## What Google will ask about {/* #what-google-will-ask-about */}
 
 A copy published on Google Play has to explain three things that a per-app firewall can't do without: the VPN slot, the
 full list of installed apps, and a service that stays running while the cage is up. NetCage's own answers are public.
@@ -44,7 +44,7 @@ each.
 NetCage itself is not on Google Play. It ships as a signed APK, so we can't point to an approval of our own as a
 precedent for yours.
 
-## What a licence leaves out
+## What a licence leaves out {/* #what-a-licence-leaves-out */}
 
 - **Source code.** It changes hands only with a buyout.
 - **Exclusivity.** Until NetCage is bought outright, it may be licensed to other buyers too.

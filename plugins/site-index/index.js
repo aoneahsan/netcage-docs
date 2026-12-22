@@ -19,7 +19,10 @@ const FRONT_MATTER = /^---\r?\n([\s\S]*?)\r?\n---/;
 
 function field(block, name) {
   const match = new RegExp(`^${name}:\\s*(.+)$`, 'm').exec(block);
-  return match ? match[1].trim().replace(/^["']|["']$/g, '') : '';
+  const value = match ? match[1].trim() : '';
+  // A quoted value may hold escapes: "…" reads like JSON, '…' doubles its quotes.
+  if (/^".*"$/.test(value)) return JSON.parse(value);
+  return /^'.*'$/.test(value) ? value.slice(1, -1).replaceAll("''", "'") : value;
 }
 
 /**
@@ -95,7 +98,7 @@ function readReleases(changelog) {
       version: dated ? dated[1].trim() : heading,
       date: dated ? dated[2] : null,
       anchor,
-      summary: (summary ?? '').replace(/\*\*/g, '').replace(/\s+/g, ' ').trim(),
+      summary: (summary ?? '').replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\s+/g, ' ').trim(),
     });
   }
   return releases;
@@ -117,7 +120,12 @@ function escapeXml(value) {
 }
 
 module.exports = function siteIndexPlugin(context, options = {}) {
-  const docsDir = path.join(context.siteDir, 'docs');
+  const {currentLocale, defaultLocale} = context.i18n;
+  const inEnglish = currentLocale === defaultLocale;
+  // A language's pages are where Docusaurus keeps them; `plugins/words-gate.mts` proves none is missing.
+  const docsDir = inEnglish
+    ? path.join(context.siteDir, 'docs')
+    : path.join(context.siteDir, 'i18n', currentLocale, 'docusaurus-plugin-content-docs', 'current');
   const exclude = options.exclude ?? [];
 
   return {
@@ -151,6 +159,8 @@ module.exports = function siteIndexPlugin(context, options = {}) {
     },
 
     async postBuild({content, outDir, siteConfig}) {
+      // One feed for the site, in English.
+      if (!inEnglish) return;
       const site = siteConfig.url.replace(/\/$/, '');
       // Docusaurus's own heading slug: lowercase, drop anything not alphanumeric/space/hyphen,
       // then spaces to hyphens. `2.0.0` -> `200`. A fragment cannot 404, so a slug that ever

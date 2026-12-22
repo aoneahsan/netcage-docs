@@ -2,13 +2,15 @@ import type { ComponentProps, ReactElement } from 'react';
 import MDXComponents from '@theme-original/MDXComponents';
 
 import NewTabHint from '@site/src/components/NewTabHint';
+import { inReadersLanguage } from '@site/src/i18n/locales';
+import { useLocale } from '@site/src/i18n/words';
 import { externalLinkPolicy } from '@site/src/lib/linkPolicy';
 
 /**
  * Anchor override for every markdown link on every docs page.
  *
  * Docusaurus maps markdown `[text](href)` to this component, so applying the outbound-link policy
- * here covers all fourteen pages at once — and covers the next link somebody writes, which a set of
+ * here covers every page at once — and covers the next link somebody writes, which a set of
  * hand-edited anchors would not. Internal links fall through to the original, keeping Docusaurus's
  * client-side routing and its build-time broken-link checking.
  *
@@ -18,6 +20,7 @@ import { externalLinkPolicy } from '@site/src/lib/linkPolicy';
 const OriginalAnchor = MDXComponents.a as (props: ComponentProps<'a'>) => ReactElement;
 
 function Anchor(props: ComponentProps<'a'>): ReactElement {
+  const locale = useLocale();
   const policy = externalLinkPolicy(props.href);
 
   if (!policy) {
@@ -29,7 +32,7 @@ function Anchor(props: ComponentProps<'a'>): ReactElement {
   // the anchor so it joins the accessible name.
   const { children, ...rest } = props;
   return (
-    <a {...rest} target={policy.target} rel={policy.rel}>
+    <a {...rest} href={props.href && inReadersLanguage(props.href, locale)} target={policy.target} rel={policy.rel}>
       {children}
       <NewTabHint />
     </a>

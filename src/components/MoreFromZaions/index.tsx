@@ -3,6 +3,8 @@ import Link from '@docusaurus/Link';
 import Heading from '@theme/Heading';
 import OwnLink from '@site/src/components/OwnLink';
 import {FEATURED_PRODUCTS} from '@site/src/data/ecosystem';
+import {fill} from '@site/src/i18n/words';
+import W from '@words/ecosystem.json';
 import {useSlides} from './useSlides';
 import styles from './styles.module.css';
 
@@ -27,19 +29,19 @@ export default function MoreFromZaions(): ReactNode {
       <div className="container">
         <div className={styles.head}>
           <div>
-            <Heading as="h2" id="more-from-zaions" className={styles.title}>More from Zaions</Heading>
-            <p className={styles.lead}>NetCage is one of the things we make at Zaions. These are the others we’d show you first.</p>
+            <Heading as="h2" id="more-from-zaions" className={styles.title}>{W['eco.title']}</Heading>
+            <p className={styles.lead}>{W['eco.lead']}</p>
           </div>
           <div className={styles.controls}>
-            <button type="button" aria-label="Previous products" aria-controls="zaions-products" onClick={() => slides.move(-1)}>
+            <button type="button" aria-label={W['eco.previous']} aria-controls="zaions-products" onClick={() => slides.move(-1)}>
               <Glyph path="M15 5l-7 7 7 7" />
             </button>
             {slides.canPlay ? (
-              <button type="button" aria-label={slides.paused ? 'Play the slides' : 'Pause the slides'} aria-controls="zaions-products" onClick={slides.toggle}>
+              <button type="button" aria-label={slides.paused ? W['eco.play'] : W['eco.pause']} aria-controls="zaions-products" onClick={slides.toggle}>
                 <Glyph path={slides.paused ? 'M8 5.5v13l10.5-6.5z' : 'M9 6v12M15 6v12'} />
               </button>
             ) : null}
-            <button type="button" aria-label="Next products" aria-controls="zaions-products" onClick={() => slides.move(1)}>
+            <button type="button" aria-label={W['eco.next']} aria-controls="zaions-products" onClick={() => slides.move(1)}>
               <Glyph path="M9 5l7 7-7 7" />
             </button>
           </div>
@@ -52,14 +54,14 @@ export default function MoreFromZaions(): ReactNode {
                 <p className={styles.name}>{product.name}</p>
                 <p>{product.line}</p>
                 <p className={styles.links}>
-                  <OwnLink href={product.url}>Visit {product.visitName}</OwnLink>
-                  <Link to={`/ecosystem/${product.id}/`} aria-label={`Details: ${product.name}`}>Details</Link>
+                  <OwnLink href={product.url}>{fill(W['eco.visit'], {name: product.visitName})}</OwnLink>
+                  <Link to={`/ecosystem/${product.id}/`} aria-label={fill(W['eco.detailsOf'], {name: product.name})}>{W['eco.details']}</Link>
                 </p>
               </div>
             </li>
           ))}
         </ul>
-        <Link className={styles.all} to="/ecosystem/">See all products from Zaions</Link>
+        <Link className={styles.all} to="/ecosystem/">{W['eco.all']}</Link>
       </div>
     </section>
   );

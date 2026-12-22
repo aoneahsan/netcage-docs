@@ -1,11 +1,16 @@
-import React from 'react';
+import type {ReactNode} from 'react';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import {usePluginData} from '@docusaurus/useGlobalData';
 import type {SiteIndex} from '../../plugins/site-index';
-import NewTabHint from '@site/src/components/NewTabHint';
+import OwnLink from '@site/src/components/OwnLink';
 import {ECOSYSTEM_PRODUCTS} from '@site/src/data/ecosystem';
-import {externalLinkPolicy} from '@site/src/lib/linkPolicy';
+import E from '@words/ecosystem.json';
+import W from '@words/lists.json';
+import S from '@words/site.json';
+
+/** Plain anchors: files emitted into the build, not routes, so Docusaurus's link checker does not know them. */
+const FILES: Readonly<Record<string, string>> = {'{sitemap}': 'sitemap.xml', '{feed}': 'feed.xml', '{llms}': 'llms.txt'};
 
 /**
  * The browsable half of the sitemap pair.
@@ -14,27 +19,17 @@ import {externalLinkPolicy} from '@site/src/lib/linkPolicy';
  * and it is the fleet standard for every frontend project. The list is built from the same
  * front-matter scan that feeds `feed.xml`, so a new page appears here without a second edit.
  */
-const NETCAGE_WEBSITE = 'https://netcage.aoneahsan.com';
-
-export default function SitemapPage(): React.ReactElement {
+export default function SitemapPage(): ReactNode {
   const {pages} = usePluginData('site-index') as SiteIndex;
-  // Same outbound policy the markdown pages get, applied by hand because this is a React page
-  // rather than MDX. Non-null: NETCAGE_WEBSITE is a different host from this site.
-  const websitePolicy = externalLinkPolicy(NETCAGE_WEBSITE)!;
-
   return (
-    <Layout
-      title="Sitemap of the NetCage documentation"
-      description="Every page on the NetCage documentation site in one list, from setup and caging guides to privacy and the comparisons, plus the sitemap.xml and the feed."
-    >
+    <Layout title={W['map.head.title']} description={W['map.head.description']}>
       <main className="container margin-vert--lg">
-        <h1>Sitemap</h1>
+        <h1>{W['map.title']}</h1>
         <p>
-          Every page on this site. Machine-readable versions:{' '}
-          {/* Plain anchors: these are files emitted into the build, not routes, so Docusaurus's
-              broken-link checker rightly does not know them. */}
-          <a href="/sitemap.xml">sitemap.xml</a>, <a href="/feed.xml">feed.xml</a>, and{' '}
-          <a href="/llms.txt">llms.txt</a> for language models.
+          {W['map.lead'].split(/(\{\w+\})/).map((piece) => {
+            const file = FILES[piece];
+            return file === undefined ? piece : <a key={file} href={`/${file}`}>{file}</a>;
+          })}
         </p>
 
         <ul>
@@ -50,7 +45,7 @@ export default function SitemapPage(): React.ReactElement {
           ))}
         </ul>
 
-        <h2>More from Zaions</h2>
+        <h2 id="more-from-zaions">{E['eco.title']}</h2>
         <ul>
           {ECOSYSTEM_PRODUCTS.map((product) => (
             <li key={product.id}>
@@ -59,30 +54,13 @@ export default function SitemapPage(): React.ReactElement {
           ))}
         </ul>
 
-        <h2>Elsewhere</h2>
+        <h2 id="elsewhere">{W['map.elsewhere']}</h2>
         <ul>
-          <li>
-            <a
-              href={NETCAGE_WEBSITE}
-              target={websitePolicy.target}
-              rel={websitePolicy.rel}
-            >
-              The NetCage website
-              <NewTabHint />
-            </a>
-          </li>
-          <li>
-            <Link to="/apps">Get NetCage</Link>
-          </li>
-          <li>
-            <Link to="/feed">Release feed</Link>
-          </li>
-          <li>
-            <Link to="/ecosystem">All products from Zaions</Link>
-          </li>
-          <li>
-            <Link to="/about-developer">About the developer</Link>
-          </li>
+          <li><OwnLink href="https://netcage.aoneahsan.com">{W['map.website']}</OwnLink></li>
+          <li><Link to="/apps">{W['apps.title']}</Link></li>
+          <li><Link to="/feed">{W['feed.title']}</Link></li>
+          <li><Link to="/ecosystem">{W['map.products']}</Link></li>
+          <li><Link to="/about-developer">{S['foot.about']}</Link></li>
         </ul>
       </main>
     </Layout>

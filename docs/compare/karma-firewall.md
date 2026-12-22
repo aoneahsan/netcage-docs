@@ -10,13 +10,13 @@ last_update:
 
 Karma Firewall suits you if you want a tiny open-source app from F-Droid that holds no internet permission of its own. NetCage is the bigger app: Wi-Fi and mobile rules, schedules, shareable Cage Packs, and a foreground service that keeps the cage up after a reboot.
 
-## How much more is there to NetCage?
+## How much more is there to NetCage? {/* #how-much-more-is-there-to-netcage */}
 
 The core idea is shared. In both you pick apps, with no IP or port rules to learn, and Karma Firewall stops there. NetCage adds rules per network, schedules, profiles and Cage Packs, plus optional online features for accounts, backup and support. That makes more to look at, and an app that can connect for its own optional features where Karma Firewall holds no internet permission.
 
 Only one app can hold Android’s VPN slot. If Karma Firewall has it, NetCage can’t run as well.
 
-## What does the smaller app do better?
+## What does the smaller app do better? {/* #what-does-the-smaller-app-do-better */}
 
 It can’t phone home. Karma Firewall holds no internet permission, so there’s nothing to take on trust. NetCage does hold
 one. It sends usage analytics and crash reports from the first launch, with no switch to turn them off, and
@@ -27,7 +27,7 @@ If that settles it, keep Karma Firewall. It’s a fair reason.
 Pick NetCage if you want to block an app on mobile data but not Wi-Fi, cage by the clock, or send your setup to a
 friend.
 
-## How long does moving take?
+## How long does moving take? {/* #how-long-does-moving-take */}
 
 A few minutes, because the idea is the same and only a list moves.
 
@@ -37,7 +37,7 @@ A few minutes, because the idea is the same and only a list moves.
 3. Turn on **Auto-start on boot** under Settings ▸ Behaviour so that the cage returns after a restart.
 4. When it works the way you want, choose **Save current selection** in Profiles. You won’t have to build the list again.
 
-## Which pages cover the extras?
+## Which pages cover the extras? {/* #which-pages-cover-the-extras */}
 
 Your Karma list doesn’t transfer, so you’d pick the apps again. Start from the part you know and work outwards:
 
@@ -45,7 +45,7 @@ Your Karma list doesn’t transfer, so you’d pick the apps again. Start from t
 - [Profiles](../profiles.md): grouping apps under one name.
 - [Account and sync](../account-and-sync.md): what NetCage itself can connect for.
 
-## What does each one state?
+## What does each one state? {/* #what-does-each-one-state */}
 
 Only two facts could be read on Karma Firewall’s F-Droid page on 20 December 2026. Root, background blocking, ads and in-app purchases aren’t mentioned there or on its own page, so those rows are missing here.
 
@@ -54,7 +54,7 @@ Only two facts could be read on Karma Firewall’s F-Droid page on 20 December 2
 | Blocks one chosen app’s internet | Yes ([f-droid.org](https://f-droid.org/en/packages/net.stargw.fok/)) | Yes |
 | Open source | Yes ([f-droid.org](https://f-droid.org/en/packages/net.stargw.fok/)) | No |
 
-## What does Karma Firewall cost?
+## What does Karma Firewall cost? {/* #what-does-karma-firewall-cost */}
 
 | Plan | Price | As stated | Source | Checked |
 |---|---|---|---|---|
@@ -62,7 +62,7 @@ Only two facts could be read on Karma Firewall’s F-Droid page on 20 December 2
 
 Both are free to use as firewalls. NetCage’s paid plans pay for [online room](../plans-and-family.md), which Karma Firewall has no need of.
 
-## Where can I check this?
+## Where can I check this? {/* #where-can-i-check-this */}
 
 - [Karma Firewall’s own page](https://www.stargw.net/android/)
 - [Karma Firewall on F-Droid](https://f-droid.org/en/packages/net.stargw.fok/)

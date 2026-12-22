@@ -1,15 +1,10 @@
 import React, {useCallback, useEffect, useRef, useState, type ReactNode} from 'react';
-import Translate from '@docusaurus/Translate';
+import W from '@words/site.json';
 
-import NewTabHint from '@site/src/components/NewTabHint';
-import {externalLinkPolicy} from '@site/src/lib/linkPolicy';
+import {Rich} from '@site/src/i18n/words';
 import {readSync, writeSync} from '@site/src/lib/storage';
 
 import styles from './styles.module.css';
-
-/** The website's binding policy pages: the bar binds a docs reader to them. */
-const PRIVACY_URL = 'https://netcage.aoneahsan.com/privacy';
-const TERMS_URL = 'https://netcage.aoneahsan.com/terms';
 
 /** When this browser first showed the bar. Marked the moment it shows, never on dismissal. */
 const SEEN_KEY = 'notice.seen';
@@ -75,62 +70,13 @@ function NoticeBar({onClose}: {readonly onClose: () => void}): ReactNode {
           if (event.key === 'Escape') onClose();
         }}>
         <p className={styles.text}>
-          <NoticeSentence />
-          <span className={styles.counts}>
-            <Translate
-              id="netcage.notice.counts"
-              description="The first-visit bar: the second line, that the docs count how they are used">
-              NetCage counts how these docs are used, to make them better.
-            </Translate>
-          </span>
+          <Rich>{W['notice.body']}</Rich>
+          <span className={styles.counts}>{W['notice.counts']}</span>
         </p>
         <button type="button" className="button button--primary button--sm" onClick={onClose}>
-          <Translate id="netcage.notice.okay" description="The first-visit bar: its one button">
-            Okay
-          </Translate>
+          {W['notice.okay']}
         </button>
       </div>
     </div>
-  );
-}
-
-/** The one sentence, with both links placed by name so a translation may order them freely. */
-function NoticeSentence(): ReactNode {
-  return (
-    <span>
-      <Translate
-        id="netcage.notice.body"
-        description="The first-visit bar: the one sentence; {privacy} and {terms} are the two links"
-        values={{
-          privacy: (
-            <OwnLink href={PRIVACY_URL}>
-              <Translate id="netcage.notice.privacyLink" description="The first-visit bar: the privacy link">
-                Privacy Policy
-              </Translate>
-            </OwnLink>
-          ),
-          terms: (
-            <OwnLink href={TERMS_URL}>
-              <Translate id="netcage.notice.termsLink" description="The first-visit bar: the terms link">
-                Terms of Service
-              </Translate>
-            </OwnLink>
-          ),
-        }}>
-        {'By using NetCage, you agree to our {privacy} and {terms}.'}
-      </Translate>
-    </span>
-  );
-}
-
-/** A link to the NetCage website: a new tab with its spoken hint, through the site's link policy. */
-function OwnLink({href, children}: {readonly href: string; readonly children: ReactNode}): ReactNode {
-  // Non-null: both URLs are on the website, a different host from this site.
-  const policy = externalLinkPolicy(href)!;
-  return (
-    <a className={styles.link} href={href} target={policy.target} rel={policy.rel}>
-      {children}
-      <NewTabHint />
-    </a>
   );
 }

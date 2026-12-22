@@ -5,266 +5,242 @@
     {
       "id": "rentparty",
       "name": "Rent Party",
-      "kind": "Web app",
+      "kind": "web-app",
       "url": "https://rentparty.aoneahsan.com",
       "docsUrl": "https://rentparty-docs.aoneahsan.com",
       "logo": "/img/ecosystem/rentparty.svg",
       "visitName": "Rent Party",
-      "mainOrder": 1,
-      "line": "Players share one phone, face CPU characters or open an online room, and the game does the banking."
+      "mainOrder": 1
     },
     {
       "id": "lifewell",
       "name": "LifeWell",
-      "kind": "Web app",
+      "kind": "web-app",
       "url": "https://lifewell.aoneahsan.com",
       "docsUrl": "https://lifewell-docs.aoneahsan.com",
       "logo": "/img/ecosystem/lifewell.svg",
       "visitName": "LifeWell",
-      "mainOrder": 2,
-      "line": "Families can grow one tree across generations, with notes and photos kept beside the person and the day."
+      "mainOrder": 2
     },
     {
       "id": "native-update",
       "name": "Native Update",
-      "kind": "Developer service",
+      "kind": "developer-service",
       "url": "https://nativeupdate.aoneahsan.com",
       "docsUrl": "https://nativeupdate-docs.aoneahsan.com",
       "logo": "/img/ecosystem/native-update.svg",
       "visitName": "Native Update",
-      "mainOrder": 3,
-      "line": "Mobile teams can send a web-bundle fix, ask for a store review or prompt a store update; Flutter and React Native have SDKs."
+      "mainOrder": 3
     },
     {
       "id": "aoneahsan-portfolio",
       "name": "Ahsan Mahmood",
-      "kind": "Website",
+      "kind": "website",
       "url": "https://aoneahsan.com",
       "docsUrl": "https://docs.aoneahsan.com",
       "logo": "/img/ecosystem/aoneahsan-portfolio.svg",
       "visitName": "aoneahsan.com",
-      "mainOrder": 4,
-      "line": "Clients anywhere can hire the developer of NetCage, and the job comes with its full repository and thirty days of bug fixes."
+      "mainOrder": 4
     },
     {
       "id": "labflow",
       "name": "LabFlow",
-      "kind": "Web app",
+      "kind": "web-app",
       "url": "https://labflow.aoneahsan.com",
       "docsUrl": "https://labflow-docs.aoneahsan.com",
       "logo": "/img/ecosystem/labflow.svg",
       "visitName": "LabFlow",
-      "mainOrder": 5,
-      "line": "Lab staff carry patients, orders, samples and results through validation, from draft to released."
+      "mainOrder": 5
     },
     {
       "id": "video-controls-plus",
       "name": "Video Controls Plus",
-      "kind": "Browser extension",
+      "kind": "browser-extension",
       "url": "https://vcpeai.aoneahsan.com",
       "docsUrl": "https://vcpeai-docs.aoneahsan.com",
       "logo": "/img/ecosystem/video-controls-plus.svg",
       "visitName": "Video Controls Plus",
-      "mainOrder": 6,
-      "line": "Viewers who take notes get timestamps, screenshots and 40+ shortcuts on top of frame-step and speed control."
+      "mainOrder": 6
     },
     {
       "id": "ztools",
       "name": "ZTools",
-      "kind": "Web app",
+      "kind": "web-app",
       "url": "https://ztools.zaions.com",
       "docsUrl": "https://ztools-docs.zaions.com",
       "logo": "/img/ecosystem/ztools.svg",
       "visitName": "ZTools",
-      "mainOrder": 7,
-      "line": "Visitors with a small job find converters, encoders and a random picker here, on the web, Google Play and the Chrome Web Store."
+      "mainOrder": 7
     },
     {
       "id": "windowsweep",
       "name": "windowsweep",
-      "kind": "Desktop app and command line",
+      "kind": "desktop-app-and-command-line",
       "url": "https://windowsweep.aoneahsan.com",
       "docsUrl": "https://windowsweep-docs.aoneahsan.com",
       "logo": "/img/ecosystem/windowsweep.svg",
       "visitName": "windowsweep",
-      "mainOrder": 8,
-      "line": "Windows users choose personal files row by row; npx windowsweep or the desktop app names each path first."
+      "mainOrder": 8
     },
     {
       "id": "achat",
       "name": "AchatAI",
-      "kind": "Web app",
+      "kind": "web-app",
       "url": "https://achat.aoneahsan.com",
       "docsUrl": "https://achat-docs.aoneahsan.com",
       "logo": "/img/ecosystem/achat.svg",
       "visitName": "AchatAI",
-      "mainOrder": 9,
-      "line": "People who keep their phone number private can still be found on AchatAI, by username, invite link or QR code."
+      "mainOrder": 9
     },
     {
       "id": "clearhire",
       "name": "ClearHire",
-      "kind": "Web app",
+      "kind": "web-app",
       "url": "https://clearhire.aoneahsan.com",
       "docsUrl": "https://clearhire-docs.aoneahsan.com",
       "logo": "/img/ecosystem/clearhire.svg",
       "visitName": "ClearHire",
-      "mainOrder": 10,
-      "line": "Job seekers can ask a past employer to confirm the title and the dates, and the answer shows beside that line."
+      "mainOrder": 10
     },
     {
       "id": "habitforge",
       "name": "HabitForge",
-      "kind": "Web app",
+      "kind": "web-app",
       "url": "https://habitforge.aoneahsan.com",
       "docsUrl": "https://habitforge-docs.aoneahsan.com",
       "logo": "/img/ecosystem/habitforge.svg",
       "visitName": "HabitForge",
-      "mainOrder": 12,
-      "line": "Friends can join a challenge or a leaderboard, and leave it, while each habit shows as a rope on the web and Android."
+      "mainOrder": 12
     },
     {
       "id": "empora",
       "name": "Empora",
-      "kind": "WordPress plugin",
+      "kind": "wordpress-plugin",
       "url": "https://empora.aoneahsan.com",
       "docsUrl": "https://empora-docs.aoneahsan.com",
       "logo": "/img/ecosystem/empora.svg",
       "visitName": "Empora",
-      "mainOrder": 13,
-      "line": "Shop owners on WooCommerce get their extra modules from a single plugin, and manage its licences from the web."
+      "mainOrder": 13
     },
     {
       "id": "trizlink",
       "name": "Trizlink",
-      "kind": "Web app",
+      "kind": "web-app",
       "url": "https://trizlink.com",
       "docsUrl": "https://docs.trizlink.com",
       "logo": "/img/ecosystem/trizlink.svg",
       "visitName": "Trizlink",
-      "mainOrder": 14,
-      "line": "Creators keep a link-in-bio page and short links whose destinations can change while the link stays the same."
+      "mainOrder": 14
     },
     {
       "id": "callvault",
       "name": "CallVault",
-      "kind": "Android app",
+      "kind": "android-app",
       "url": "https://callvault.aoneahsan.com",
       "docsUrl": "https://callvault-docs.aoneahsan.com",
       "logo": "/img/ecosystem/callvault.svg",
       "visitName": "CallVault",
-      "mainOrder": 15,
-      "line": "Android users who record calls get playback, search and notes in one library, and decide for themselves about cloud backup."
+      "mainOrder": 15
     },
     {
       "id": "pregnancypal",
       "name": "PregnancyPal",
-      "kind": "Web app",
+      "kind": "web-app",
       "url": "https://pregnancypal.aoneahsan.com",
       "docsUrl": "https://pregnancypal-docs.aoneahsan.com",
       "logo": "/img/ecosystem/pregnancypal.svg",
       "visitName": "PregnancyPal",
-      "mainOrder": 16,
-      "line": "Expectant parents on Plus or Family can take a one-page report to the doctor; week-by-week tracking covers nutrition and exercise."
+      "mainOrder": 16
     },
     {
       "id": "tilawah",
       "name": "Tilawah",
-      "kind": "Web app",
+      "kind": "web-app",
       "url": "https://tilawah.aoneahsan.com",
       "docsUrl": null,
       "logo": "/img/ecosystem/tilawah.svg",
       "visitName": "Tilawah",
-      "mainOrder": 17,
-      "line": "Students of recitation can book a live one-on-one session in their own timezone, or work through recorded Tajweed and Tafseer lessons."
+      "mainOrder": 17
     },
     {
       "id": "macleanup",
       "name": "macleanup",
-      "kind": "Desktop app and command line",
+      "kind": "desktop-app-and-command-line",
       "url": "https://macleanup.aoneahsan.com",
       "docsUrl": "https://macleanup-docs.aoneahsan.com",
       "logo": "/img/ecosystem/macleanup.svg",
       "visitName": "macleanup",
-      "mainOrder": 18,
-      "line": "Mac owners are asked before a section deletes files, by default, and a dry run only reports."
+      "mainOrder": 18
     },
     {
       "id": "linux-cleanup",
       "name": "linux-cleanup",
-      "kind": "Desktop app and command line",
+      "kind": "desktop-app-and-command-line",
       "url": "https://linux-cleanup.aoneahsan.com/",
       "docsUrl": "https://linux-cleanup-docs.aoneahsan.com/",
       "logo": "/img/ecosystem/linux-cleanup.svg",
       "visitName": "linux-cleanup",
-      "mainOrder": 19,
-      "line": "Terminal users run it with npx, everyone else takes the AppImage or .deb; scan and dry run never delete."
+      "mainOrder": 19
     },
     {
       "id": "waylock",
       "name": "Waylock",
-      "kind": "Android app",
+      "kind": "android-app",
       "url": "https://waylock.aoneahsan.com",
       "docsUrl": "https://waylock-docs.aoneahsan.com",
       "logo": "/img/ecosystem/waylock.svg",
       "visitName": "Waylock",
-      "mainOrder": 20,
-      "line": "Drivers with several stops will be able to hold one in place while the others are reordered; it is still in internal testing."
+      "mainOrder": 20
     },
     {
       "id": "capacitor-auth-manager",
       "name": "Capacitor Auth Manager",
-      "kind": "Developer package",
+      "kind": "developer-package",
       "url": "https://www.npmjs.com/package/capacitor-auth-manager",
       "docsUrl": "https://capacitor-auth-manager-docs.aoneahsan.com",
       "logo": "/img/ecosystem/capacitor-auth-manager.svg",
       "visitName": "Capacitor Auth Manager",
-      "mainOrder": null,
-      "line": "Capacitor developers write one Google sign-in call and reuse it on web, Android and iOS; version 4 enables Google only."
+      "mainOrder": null
     },
     {
       "id": "eatthis",
       "name": "Eat This",
-      "kind": "Android app",
+      "kind": "android-app",
       "url": "https://eatthis.aoneahsan.com/",
       "docsUrl": "https://eatthis-docs.aoneahsan.com/",
       "logo": "/img/ecosystem/eatthis.svg",
       "visitName": "Eat This",
-      "mainOrder": null,
-      "line": "Shoppers after a nutrient see what one serving gives, which pick is cheap and when the question belongs with a doctor."
+      "mainOrder": null
     },
     {
       "id": "slackvault",
       "name": "SlackVault",
-      "kind": "Slack archive",
+      "kind": "slack-archive",
       "url": "https://slackvault.aoneahsan.com",
       "docsUrl": "https://slackvault-docs.aoneahsan.com",
       "logo": "/img/ecosystem/slackvault.svg",
       "visitName": "SlackVault",
-      "mainOrder": null,
-      "line": "Slack teams that lose old threads can sync them every 15 minutes, read-only, into Firebase storage of their own, at no cost."
+      "mainOrder": null
     },
     {
       "id": "smsapp",
       "name": "SMS App",
-      "kind": "Android app",
+      "kind": "android-app",
       "url": "https://smsapp.aoneahsan.com",
       "docsUrl": "https://smsapp-docs.aoneahsan.com",
       "logo": "/img/ecosystem/smsapp.svg",
       "visitName": "SMS App",
-      "mainOrder": null,
-      "line": "Senders in Pakistan build a job from contacts, a CSV or typed numbers, and nothing goes out until they release it."
+      "mainOrder": null
     },
     {
       "id": "strata-storage",
       "name": "Strata Storage",
-      "kind": "Developer package",
+      "kind": "developer-package",
       "url": "https://stratastorage.aoneahsan.com",
       "docsUrl": "https://stratastorage-docs.aoneahsan.com",
       "logo": "/img/ecosystem/strata-storage.svg",
       "visitName": "Strata Storage",
-      "mainOrder": null,
-      "line": "App developers reach every storage layer, web or native, through one API with zero dependencies."
+      "mainOrder": null
     }
   ]
 }

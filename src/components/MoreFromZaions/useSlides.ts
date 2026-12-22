@@ -40,10 +40,13 @@ export function useSlides(rowRef: RefObject<HTMLUListElement | null>): Slides {
       const row = rowRef.current;
       if (row === null) return;
       const end = row.scrollWidth - row.clientWidth;
-      let next = row.scrollLeft + direction * row.clientWidth;
-      if (direction === 1 && row.scrollLeft >= end - 2) next = 0;
-      if (direction === -1 && row.scrollLeft <= 2) next = end;
-      row.scrollTo({left: Math.min(Math.max(next, 0), end), behavior: motionOk() ? 'smooth' : 'instant'});
+      // A right-to-left row starts at 0 and scrolls to negative positions.
+      const at = Math.abs(row.scrollLeft);
+      const sign = getComputedStyle(row).direction === 'rtl' ? -1 : 1;
+      let next = at + direction * row.clientWidth;
+      if (direction === 1 && at >= end - 2) next = 0;
+      if (direction === -1 && at <= 2) next = end;
+      row.scrollTo({left: sign * Math.min(Math.max(next, 0), end), behavior: motionOk() ? 'smooth' : 'instant'});
     },
     [rowRef],
   );

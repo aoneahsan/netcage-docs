@@ -10,13 +10,13 @@ last_update:
 
 PCAPdroid is the tool for seeing packets: captures, TLS decryption and PCAP exports, with app blocking as a paid extra on top. NetCage is for people who don’t want to inspect anything. It reads only the header it needs to send a refusal and never records your traffic.
 
-## What does NetCage look at, compared with PCAPdroid?
+## What does NetCage look at, compared with PCAPdroid? {/* #what-does-netcage-look-at-compared-with-pcapdroid */}
 
 Almost nothing. It reads only the header fields it needs to address a refusal, in memory, and has no capture, no log and no export of traffic. If you open PCAPdroid to understand what an app is doing, NetCage won’t tell you.
 
 There’s one VPN slot on Android. With PCAPdroid in it, NetCage stays off.
 
-## Are you investigating or finished?
+## Are you investigating or finished? {/* #are-you-investigating-or-finished */}
 
 PCAPdroid answers “what is this app sending, and where?”. It captures packets, decrypts TLS and exports PCAP files, and
 its paid firewall can block by app, domain or IP address. Developers, testers and the curious should stay with it.
@@ -24,7 +24,7 @@ its paid firewall can block by app, domain or IP address. Developers, testers an
 NetCage answers nothing. It’s for after the investigation, when you’ve seen enough and want the app cut off without
 another tool to look after.
 
-## Can I use both, one after the other?
+## Can I use both, one after the other? {/* #can-i-use-both-one-after-the-other */}
 
 Yes, and that’s the sensible way round. Both simulate a VPN, so they take turns.
 
@@ -38,7 +38,7 @@ That third step also spoils one experiment: you can’t watch a caged app being 
 NetCage’s [explanation of the tunnel](../how-it-works.md#how-does-the-local-tunnel-refuse-a-connection) says what the
 app receives instead: a TCP reset or an ICMP port-unreachable reply.
 
-## Which pages matter to a PCAPdroid user?
+## Which pages matter to a PCAPdroid user? {/* #which-pages-matter-to-a-pcapdroid-user */}
 
 No capture settings carry over; NetCage imports nothing from PCAPdroid. You’ll want the precise answers first:
 
@@ -46,7 +46,7 @@ No capture settings carry over; NetCage imports nothing from PCAPdroid. You’ll
 - [Limitations](../limitations.md): the system networking and shared user ID cases.
 - [Caging apps](../caging-apps.md): the switch itself.
 
-## What does each one state?
+## What does each one state? {/* #what-does-each-one-state */}
 
 PCAPdroid’s column was read on GitHub, F-Droid and Google Play on 20 December 2026. The first row says “Partly” because its app blocking is a paid feature.
 
@@ -59,7 +59,7 @@ PCAPdroid’s column was read on GitHub, F-Droid and Google Play on 20 December 
 | Shows ads | No ([play.google.com](https://play.google.com/store/apps/details?id=com.emanuelef.remote_capture)) | Partly. Promotions for the developer’s own apps only, no ad network |
 | In-app purchases | Yes ([play.google.com](https://play.google.com/store/apps/details?id=com.emanuelef.remote_capture)) | No |
 
-## What does PCAPdroid cost?
+## What does PCAPdroid cost? {/* #what-does-pcapdroid-cost */}
 
 | Plan | Price | As stated | Source | Checked |
 |---|---|---|---|---|
@@ -67,7 +67,7 @@ PCAPdroid’s column was read on GitHub, F-Droid and Google Play on 20 December 
 
 In NetCage the order is reversed: blocking is the free part, and [the paid part](../plans-and-family.md) is online storage.
 
-## Where can I check this?
+## Where can I check this? {/* #where-can-i-check-this */}
 
 - [PCAPdroid’s own page](https://github.com/emanuele-f/PCAPdroid)
 - [PCAPdroid on F-Droid](https://f-droid.org/en/packages/com.emanuelef.remote_capture/)

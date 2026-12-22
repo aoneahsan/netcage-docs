@@ -6,6 +6,8 @@
 import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {ENGLISH, inReadersLanguage, LOCALE_META, LOCALES, localPath, type Locale} from '../src/i18n/locales.ts';
+import {writtenLocales} from '../src/i18n/read-words.mts';
 
 const SITE = 'https://netcage-docs.aoneahsan.com';
 const APP = 'https://netcage.aoneahsan.com';
@@ -50,8 +52,10 @@ function jsonLd(html: string): Node[] | null {
   }
 }
 
-function headProblems(html: string, file: string): string[] {
+function headProblems(html: string, file: string, locale: Locale, written: readonly Locale[]): string[] {
   const problems: string[] = [];
+  const opening = /<html[^>]*>/.exec(html)?.[0] ?? '';
+  if (attribute(opening, 'lang') !== locale || attribute(opening, 'dir') !== LOCALE_META[locale].dir) problems.push(`the page says ${opening}, not ${locale}`);
   const titles = [...html.matchAll(/<title[^>]*>([^<]*)<\/title>/g)];
   if (titles.length !== 1) problems.push(`${titles.length} titles`);
   const title = decode(titles[0]?.[1] ?? '');
@@ -59,8 +63,12 @@ function headProblems(html: string, file: string): string[] {
   const descriptions = [...html.matchAll(/<meta[^>]+name=["']?description["'\s][^>]*>/g)];
   if (descriptions.length !== 1) problems.push(`${descriptions.length} meta descriptions`);
   const canonicals = [...html.matchAll(/<link[^>]+rel=["']?canonical["'\s][^>]*>/g)].map(([tag]) => attribute(tag, 'href'));
-  const own = `${SITE}/${file.replace(/index\.html$/, '')}`;
+  const route = `/${file.replace(/index\.html$/, '')}`;
+  const own = `${SITE}${localPath(locale, route)}`;
   if (canonicals.length !== 1 || canonicals[0] !== own) problems.push(`canonical is ${canonicals.join(', ') || 'missing'}, not ${own}`);
+  const others = [...html.matchAll(/<link[^>]+rel=["']?alternate["'\s][^>]*>/g)].map(([tag]) => [attribute(tag, 'hreflang'), attribute(tag, 'href')]).filter(([lang]) => lang !== '').map((pair) => pair.join(' ')).sort().join();
+  const want = [...written.map((code) => `${code} ${SITE}${localPath(code, route)}`), `x-default ${SITE}${route}`].sort().join();
+  if (others !== want) problems.push('its links to the other languages are not every language and x-default');
   if (/<meta[^>]+name=["']?(?:robots|googlebot)["'\s][^>]*noindex/i.test(html)) problems.push('noindex on a public page');
   return problems;
 }
@@ -105,18 +113,20 @@ function bandProblems(html: string, file: string, products: readonly Product[]):
   return problems;
 }
 
-function homeProblems(html: string, version: string): string[] {
+function homeProblems(html: string, version: string, locale: Locale): string[] {
   const main = mainOf(html);
   const problems: string[] = [];
-  const words = articleText(html).split(' ').length;
-  if (words < 500) problems.push(`${words} words, under 500`);
-  for (const heading of ['Start here', 'Popular guides']) if (!new RegExp(`<h2[^>]*>${heading}`).test(main)) problems.push(`no “${heading}”`);
+  if (locale === ENGLISH) {
+    const words = articleText(html).split(' ').length;
+    if (words < 500) problems.push(`${words} words, under 500`);
+  }
+  for (const heading of locale === ENGLISH ? ['Start here', 'Popular guides'] : []) if (!new RegExp(`<h2[^>]*>${heading}`).test(main)) problems.push(`no “${heading}”`);
   const questions = jsonLd(html)?.find((node) => node['@type'] === 'FAQPage')?.mainEntity?.length ?? 0;
   if (questions < 4 || questions > 6) problems.push(`${questions} questions, not 4 to 6`);
   if (!visibleText(main).includes(`NetCage ${version}`)) problems.push(`does not name the current version, ${version}`);
   if (!/<time datetime="?\d{4}-\d{2}-\d{2}/i.test(main)) problems.push('no visible date');
   const hrefs = anchors(main).map((link) => link.href.replace(/\/$/, ''));
-  for (const href of [APP, `${APP}/pricing`, `${APP}/download`]) if (!hrefs.includes(href)) problems.push(`no link to ${href}`);
+  for (const href of [APP, `${APP}/pricing`, `${APP}/download`].map((link) => inReadersLanguage(link, locale))) if (!hrefs.includes(href)) problems.push(`no link to ${href}`);
   if (!/yandex-verification["']?[^>]+bfb02722189028cf/.test(html)) problems.push('no Yandex ownership tag');
   return problems;
 }
@@ -147,24 +157,32 @@ function repeated(pages: ReadonlyMap<string, string>, label: string, read: (html
   });
 }
 
-function sitemapProblems(xml: string, all: ReadonlyMap<string, string>, pages: ReadonlyMap<string, string>): string[] {
+/** Addresses that the text of fewer than two pages links to, and pages the sitemap leaves out. */
+function linkProblems(locs: ReadonlySet<string>, pages: ReadonlyMap<string, string>, locale: Locale): string[] {
   const inbound = new Map<string, Set<string>>();
   for (const [file, html] of pages) {
     // `/sitemap/` links everything, which says nothing about where a page belongs.
     if (file === 'sitemap/index.html') continue;
     for (const {href} of anchors(mainOf(html))) {
       const to = href.replace(SITE, '').replace(/[?#].*$/, '');
-      if (to.startsWith('/') && served(to) !== file) inbound.set(to, (inbound.get(to) ?? new Set<string>()).add(file));
+      inbound.set(to, (inbound.get(to) ?? new Set<string>()).add(file));
     }
   }
+  return [...pages.keys()].flatMap((file) => {
+    const route = localPath(locale, `/${file.replace(/index\.html$/, '')}`);
+    if (!locs.has(`${SITE}${route}`)) return [`${route}: not in sitemap.xml`];
+    const from = [...(inbound.get(route) ?? [])].filter((page) => page !== file).length;
+    return file !== 'index.html' && from < 2 ? [`sitemap.xml: ${route} is linked from the text of fewer than 2 pages`] : [];
+  });
+}
+
+function sitemapProblems(xml: string, all: ReadonlyMap<string, string>): string[] {
   const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, loc = '']) => loc);
-  const problems = [...pages.keys()].filter((file) => !locs.includes(`${SITE}/${file.replace(/index\.html$/, '')}`)).map((file) => `${file}: not in sitemap.xml`);
+  const problems: string[] = [];
   if ((xml.match(/<lastmod>/g) ?? []).length !== locs.length) problems.push('sitemap.xml: an address without a lastmod');
   for (const loc of locs) {
-    const route = loc.replace(SITE, '');
-    const html = all.get(served(route));
+    const html = all.get(served(loc.replace(SITE, '')));
     if (!loc.startsWith(`${SITE}/`) || !loc.endsWith('/') || html === undefined || isRedirect(html)) problems.push(`sitemap.xml: ${loc} does not answer with a page`);
-    else if (route !== '/' && (inbound.get(route)?.size ?? 0) < 2) problems.push(`sitemap.xml: ${loc} is linked from the text of fewer than 2 pages`);
   }
   return problems;
 }
@@ -172,6 +190,8 @@ function sitemapProblems(xml: string, all: ReadonlyMap<string, string>, pages: R
 /** What the contract reads: every built file that matters, by its path in the output. */
 export interface Site {
   readonly html: ReadonlyMap<string, string>;
+  /** The languages the site is built in, English first. */
+  readonly locales: readonly Locale[];
   readonly sitemap: string;
   readonly feed: string;
   readonly llms: string;
@@ -183,16 +203,31 @@ export interface Site {
 /** Every problem in the built site; empty when it passes. */
 export function siteProblems(site: Site): string[] {
   const problems: string[] = [];
-  const pages = new Map([...site.html].filter(([file, html]) => !NOT_INDEXED.has(file) && !isRedirect(html)));
-  for (const [file, html] of pages) {
-    const found = [...headProblems(html, file), ...graphProblems(html, site.version), ...bandProblems(html, file, site.products)];
-    if (file === 'index.html') found.push(...homeProblems(html, site.version));
-    if (/<(?:noscript|template)\b|<(?!svg)[a-z]+[^>]*\shidden(?:[\s=>])/.test(mainOf(html).replace(/=("|')[\s\S]*?\1/g, '=x'))) found.push('words hidden from readers');
-    problems.push(...found.map((problem) => `${file}: ${problem}`));
+  const locs = new Set([...site.sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, loc = '']) => loc));
+  const folders = site.locales.filter((locale) => locale !== ENGLISH);
+  /** One language's pages, by their path inside its folder. */
+  const pagesIn = (locale: Locale): Map<string, string> => new Map([...site.html].flatMap(([file, html]) => {
+    const folder = folders.find((code) => file.startsWith(`${code}/`)) ?? ENGLISH;
+    const own = folder === ENGLISH ? file : file.slice(folder.length + 1);
+    return folder === locale && !NOT_INDEXED.has(own) && !isRedirect(html) ? [[own, html] as const] : [];
+  }));
+  const pages = pagesIn(ENGLISH);
+  for (const locale of site.locales) {
+    const own = locale === ENGLISH ? pages : pagesIn(locale);
+    const at = (file: string): string => (locale === ENGLISH ? file : `${locale}/${file}`);
+    problems.push(...[...pages.keys()].filter((file) => !own.has(file)).map((file) => `${at(file)}: not built`));
+    for (const [file, html] of own) {
+      const found = [...headProblems(html, file, locale, site.locales), ...graphProblems(html, site.version), ...bandProblems(html, file, site.products)];
+      if (file === 'index.html') found.push(...homeProblems(html, site.version, locale));
+      if (/<(?:noscript|template)\b|<(?!svg)[a-z]+[^>]*\shidden(?:[\s=>])/.test(mainOf(html).replace(/=("|')[\s\S]*?\1/g, '=x'))) found.push('words hidden from readers');
+      if (locale !== ENGLISH && anchors(html).some(({href}) => inReadersLanguage(href, locale) !== href)) found.push('a link to the website in English');
+      problems.push(...found.map((problem) => `${at(file)}: ${problem}`));
+    }
+    problems.push(...repeated(own, 'title', (html) => /<title[^>]*>([^<]*)/.exec(html)?.[1] ?? '').map(at));
+    problems.push(...repeated(own, 'description', (html) => attribute(/<meta[^>]+name=["']?description["'\s][^>]*>/.exec(html)?.[0] ?? '', 'content')).map(at));
+    problems.push(...linkProblems(locs, own, locale));
   }
-  problems.push(...repeated(pages, 'title', (html) => /<title[^>]*>([^<]*)/.exec(html)?.[1] ?? ''));
-  problems.push(...repeated(pages, 'description', (html) => attribute(/<meta[^>]+name=["']?description["'\s][^>]*>/.exec(html)?.[0] ?? '', 'content')));
-  problems.push(...overlapProblems(pages), ...sitemapProblems(site.sitemap, site.html, pages));
+  problems.push(...overlapProblems(pages), ...sitemapProblems(site.sitemap, site.html));
   for (const [from, to] of Object.entries(site.removed)) {
     const stub = site.html.get(served(from)) ?? '';
     if (!isRedirect(stub) || !stub.includes(`url=${to}"`)) problems.push(`${from} does not forward to ${to}`);
@@ -214,6 +249,7 @@ export function readSite(root: string): Site {
   const read = (file: string): string => (existsSync(file) ? readFileSync(file, 'utf8') : '');
   const files = readdirSync(build, {recursive: true, encoding: 'utf8'}).map((file) => file.split(path.sep).join('/')).filter((file) => file.endsWith('.html'));
   return {
+    locales: writtenLocales(root, LOCALES).filter((locale) => locale === ENGLISH || existsSync(path.join(build, locale))),
     html: new Map(files.map((file) => [file, read(path.join(build, file))])),
     sitemap: read(path.join(build, 'sitemap.xml')),
     feed: read(path.join(build, 'feed.xml')),
@@ -231,5 +267,5 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     process.stderr.write(`seo-contract: ${problems.length} problem(s)\n${problems.slice(0, 80).join('\n')}\n`);
     process.exit(1);
   }
-  process.stdout.write(`seo-contract: ${site.html.size} files pass\n`);
+  process.stdout.write(`seo-contract: ${site.html.size} files pass, in ${site.locales.length} language(s)\n`);
 }

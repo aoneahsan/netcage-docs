@@ -14,7 +14,7 @@ business offers it; we keep its updates coming.
 Prices are not repeated in these docs. The [white-label pricing page](https://netcage.aoneahsan.com/white-label/pricing)
 reads them live from our licensing service.
 
-## Two ways to buy
+## Two ways to buy {/* #two-ways-to-buy */}
 
 | | White-label licence | Source buyout |
 |---|---|---|
@@ -33,13 +33,13 @@ It is still owed after the buyer sells NetCage on; the
 Licences, renewals and buyouts are paid by bank transfer to our Wise account. The licence is issued once we
 have confirmed the transfer.
 
-## What NetCage ships
+## What NetCage ships {/* #what-netcage-ships */}
 
 NetCage is an Android app, and only an Android app. A licence therefore covers one platform and there is no
 bundle discount to apply. There is no iPhone version today; if a buyer wants one, it is built on request once
 the buyer provides or funds an Apple developer account.
 
-## Who is this for?
+## Who is this for? {/* #who-is-this-for */}
 
 A business that already has Android customers and a reason to hand them a per-app firewall: a phone repair shop, a
 company that sets up staff phones, a seller of handsets. NetCage has a narrow job and a licensed copy has the same one.
@@ -47,18 +47,18 @@ It takes a chosen app off Wi-Fi, mobile data or both. If your customers expect a
 service, this isn't the product to put your name on, and [Limitations](../limitations.md) shows why before you pay
 anything.
 
-## Does a licensed copy replace NetCage on a phone?
+## Does a licensed copy replace NetCage on a phone? {/* #does-a-licensed-copy-replace-netcage-on-a-phone */}
 
 No. It has a package name of its own, so Android treats it as a different app. Someone with both installed would find
 two firewalls asking for [one VPN slot](../limitations.md#why-can-only-one-vpn-run), and starting either one stops the
 other.
 
-## Changes made only for you
+## Changes made only for you {/* #changes-made-only-for-you */}
 
 A licence covers NetCage as it ships. A change for one buyer's copy, or a product of the buyer's own, is
 custom work, quoted before anything starts. Ask on the [custom work page](https://netcage.aoneahsan.com/white-label/custom-work).
 
-## In this section
+## In this section {/* #in-this-section */}
 
 - [What a licensed copy includes](./delivered.md)
 - [Setting up a licensed copy](./setup.md)

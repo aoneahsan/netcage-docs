@@ -6,7 +6,8 @@
  */
 export interface Plan {
   readonly name: string;
-  readonly people: string;
+  /** How many people one plan covers: fewest and most. */
+  readonly people: readonly [number, number];
   /** US dollars a month; for Family, for each person. */
   readonly monthly: number;
   /** US dollars a year; for Family, for each person. */
@@ -14,14 +15,16 @@ export interface Plan {
   readonly perPerson: boolean;
   readonly backupVersions: number;
   readonly customIcons: number;
-  readonly publishedPacks: string;
+  /** `null` when there is no limit. */
+  readonly publishedPacks: number | null;
   readonly questionsPerDay: number;
 }
 
+/** The day the pricing page was read. */
 export const PLANS_READ_ON = '2026-12-20';
 
 export const PLANS: readonly Plan[] = [
-  {name: 'Free', people: '1', monthly: 0, yearly: 0, perPerson: false, backupVersions: 30, customIcons: 30, publishedPacks: '30', questionsPerDay: 10},
-  {name: 'Plus', people: '1', monthly: 9.99, yearly: 99.9, perPerson: false, backupVersions: 365, customIcons: 300, publishedPacks: 'No limit', questionsPerDay: 40},
-  {name: 'Family', people: '3 to 5', monthly: 8.99, yearly: 89.9, perPerson: true, backupVersions: 500, customIcons: 500, publishedPacks: 'No limit', questionsPerDay: 50},
+  {name: 'Free', people: [1, 1], monthly: 0, yearly: 0, perPerson: false, backupVersions: 30, customIcons: 30, publishedPacks: 30, questionsPerDay: 10},
+  {name: 'Plus', people: [1, 1], monthly: 9.99, yearly: 99.9, perPerson: false, backupVersions: 365, customIcons: 300, publishedPacks: null, questionsPerDay: 40},
+  {name: 'Family', people: [3, 5], monthly: 8.99, yearly: 89.9, perPerson: true, backupVersions: 500, customIcons: 500, publishedPacks: null, questionsPerDay: 50},
 ];
