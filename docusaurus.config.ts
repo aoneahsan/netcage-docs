@@ -2,6 +2,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 import type {Config} from '@docusaurus/types';
 import {themes as prismThemes} from 'prism-react-renderer';
 import lazyHighlighter from './plugins/lazy-highlighter';
+import reactApart from './plugins/react-apart';
 import ecosystem from './src/data/ecosystem.json';
 import {APPS_LASTMOD, OTHER_PLATFORMS} from './src/data/platforms';
 import {ABOUT_LASTMOD} from './src/data/about';
@@ -193,7 +194,7 @@ const config: Config = {
   // Read by src/clientModules/telemetry.ts in the browser. Build-time values only.
   customFields: {googleAnalyticsId, amplitudeApiKey, clarityProjectId},
 
-  clientModules: ['./src/clientModules/telemetry.ts'],
+  clientModules: ['./src/clientModules/telemetry.ts', './src/clientModules/quietPrefetch.ts'],
 
   plugins: [
     // The words and the script fonts of the language being built.
@@ -208,6 +209,7 @@ const config: Config = {
     IN_ENGLISH && './plugins/removed-paths',
     // The code highlighter loads with a page's first code block, not on every page.
     lazyHighlighter,
+    reactApart,
     // GitHub Pages sends no headers of our choosing, so each built page carries its own
     // Content-Security-Policy <meta>, with its inline scripts hashed after the build.
     './plugins/security-meta',
