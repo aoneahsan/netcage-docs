@@ -80,6 +80,7 @@ cuántos códigos de recuperación y dispositivos recordados quedan, y cuándo s
 | Anthropic | La pregunta que escribes en Pregunta a NetCage, o las transcripciones de una solicitud hecha con Hablar | Al preguntar o enviar una grabación |
 | OpenAI | Lo mismo, cuando Anthropic no puede responder | Al preguntar o hablar con la sesión iniciada |
 | Groq | La grabación de una solicitud hecha con Hablar, para ponerla por escrito | Al enviar una grabación en el sitio web |
+| La empresa que hace tu navegador | Tu voz, si el navegador ofrece reconocimiento de voz: Google en Chrome, Apple en Safari, Microsoft en Edge | Al decir una solicitud en el sitio web |
 | OneSignal | Suscripción push, sesiones, interacciones con las notificaciones, metadatos del dispositivo y de la app, país y dirección IP | **Avisos** |
 
 Las estadísticas de uso y los informes de fallos están activados desde la primera apertura, sin interruptor para apagarlos, y

@@ -45,6 +45,7 @@ NetCage écrit à l’adresse de votre compte, par le service d’e-mail du dév
 | Anthropic | La question que vous écrivez dans Demander à NetCage, ou la transcription d’une demande Parler | Poser une question ou envoyer un enregistrement |
 | OpenAI | La même chose, quand Anthropic ne peut pas répondre | Poser une question ou parler avec un compte connecté |
 | Groq | L’enregistrement d’une demande Parler, pour la mettre par écrit | L’envoi d’un enregistrement sur le site |
+| L’éditeur de votre navigateur | Votre voix, si le navigateur propose la reconnaissance vocale : Google dans Chrome, Apple dans Safari, Microsoft dans Edge | Une demande dictée sur le site |
 | OneSignal | L’abonnement aux notifications, les sessions, les interactions avec les notifications, des informations sur l’appareil et l’appli, le pays et l’adresse IP | **Annonces** |
 
 La mesure d’utilisation et les rapports de plantage sont actifs dès le premier lancement, sans interrupteur pour les couper, et NetCage le dit une fois. Les annonces sont désactivées au départ. NetCage n’envoie à ces prestataires ni l’identifiant de votre compte Supabase, ni votre nom, ni votre adresse e-mail, et ne fait aucun appel de connexion ou d’alias à OneSignal.

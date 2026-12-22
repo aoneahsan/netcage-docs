@@ -11,7 +11,7 @@ last_update:
 
 <head>
   <script type="application/ld+json">
-    {JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which version do these pages describe?","acceptedAnswer":{"@type":"Answer","text":"NetCage 1.6.0, released on 7 December 2026. The changelog lists what each version added, so you can tell whether a screen described here is on your phone yet."}},{"@type":"Question","name":"Is NetCage on Google Play?","acceptedAnswer":{"@type":"Answer","text":"Not yet. It's a signed APK from the NetCage website. Android may ask you to allow installs from the browser or file manager you used, and NetCage tells you itself when a new version is out."}},{"@type":"Question","name":"The cage was off this morning. Where do I look?","acceptedAnswer":{"@type":"Answer","text":"Check three things: whether another VPN took the slot, whether battery settings stopped NetCage in the background, and whether every app you chose is released or on a day pass. The event log in Settings says which one it was."}},{"@type":"Question","name":"Where are my rules kept?","acceptedAnswer":{"@type":"Answer","text":"On the phone. Without an account they go nowhere else. You can export them to a file, or sign in with Google and keep versioned backups. Importing a file replaces your setup; it doesn't merge the two."}},{"@type":"Question","name":"Can I try it on one app and undo everything?","acceptedAnswer":{"@type":"Answer","text":"Yes. Releasing the app gives it its normal connection back straight away, and nothing inside the app was changed. If you uninstall NetCage, every app is online again."}},{"@type":"Question","name":"What if my question isn't answered here?","acceptedAnswer":{"@type":"Answer","text":"Ask NetCage, on the Help screen, searches these pages for you. If they don't cover it, write to us from Settings ▸ About ▸ Get help, or use the contact page on the website. A person on the team answers."}}]})}
+    {JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which version do these pages describe?","acceptedAnswer":{"@type":"Answer","text":"NetCage 1.6.0, released on 7 December 2026. The changelog lists what each version added, so you can tell whether a screen described here is on your phone yet."}},{"@type":"Question","name":"Is NetCage on Google Play?","acceptedAnswer":{"@type":"Answer","text":"No. It's a signed APK from the NetCage website. Android may ask you to allow installs from the browser or file manager you used, and NetCage tells you itself when a new version is out."}},{"@type":"Question","name":"The cage was off this morning. Where do I look?","acceptedAnswer":{"@type":"Answer","text":"Check three things: whether another VPN took the slot, whether battery settings stopped NetCage in the background, and whether every app you chose is released or on a day pass. The event log in Settings says which one it was."}},{"@type":"Question","name":"Where are my rules kept?","acceptedAnswer":{"@type":"Answer","text":"On the phone. Without an account they go nowhere else. You can export them to a file, or sign in with Google and keep versioned backups. Importing a file replaces your setup; it doesn't merge the two."}},{"@type":"Question","name":"Can I try it on one app and undo everything?","acceptedAnswer":{"@type":"Answer","text":"Yes. Releasing the app gives it its normal connection back straight away, and nothing inside the app was changed. If you uninstall NetCage, every app is online again."}},{"@type":"Question","name":"What if my question isn't answered here?","acceptedAnswer":{"@type":"Answer","text":"Ask NetCage, on the Help screen, searches these pages for you. If they don't cover it, write to us from Settings ▸ About ▸ Get help, or use the contact page on the website. A person on the team answers."}}]})}
   </script>
 </head>
 
@@ -241,7 +241,7 @@ what you'd lose and when staying put is the better call. Remember that only one 
   [TrackerControl](./compare/trackercontrol.md).
 - Filters that work inside apps, which NetCage doesn't do: [Blokada](./compare/blokada.md) and
   [AdGuard](./compare/adguard-android.md).
-- Apps that watch traffic rather than stop it: [GlassWire](./compare/glasswire.md) and
+- Apps built mainly to watch traffic, with blocking second: [GlassWire](./compare/glasswire.md) and
   [PCAPdroid](./compare/pcapdroid.md).
 - A root firewall: [AFWall+](./compare/afwall-plus.md), which leaves the VPN slot free.
 
@@ -301,7 +301,7 @@ screen described here is on your phone yet.
 
 ### Is NetCage on Google Play? {/* #is-netcage-on-google-play */}
 
-Not yet. It's a signed APK from the NetCage website. Android may ask you to allow installs from the browser or file
+No. It's a signed APK from the NetCage website. Android may ask you to allow installs from the browser or file
 manager you used, and NetCage tells you itself when a new version is out.
 
 ### The cage was off this morning. Where do I look? {/* #the-cage-was-off-this-morning-where-do-i-look */}

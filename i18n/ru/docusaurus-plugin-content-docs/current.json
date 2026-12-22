@@ -1,0 +1,14 @@
+{
+  "version.label": {
+    "message": "Следующая",
+    "description": "Unused: these docs have one version"
+  },
+  "sidebar.docsSidebar.category.Coming from another firewall": {
+    "message": "Переход с другого файрвола",
+    "description": "The sidebar section over the comparisons"
+  },
+  "sidebar.docsSidebar.category.White-label & licensing": {
+    "message": "White label и лицензии",
+    "description": "The sidebar section over the licence pages"
+  }
+}

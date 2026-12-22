@@ -80,6 +80,7 @@ remain and when a code was last typed or a support reset made, never a code, key
 | Anthropic | The question you type into Ask NetCage, or the transcripts of a Speak request | Asking, or sending a recording |
 | OpenAI | The same, when Anthropic can't answer | Asking or speaking while signed in |
 | Groq | The recording of a Speak request, to write it down | Sending a recording on the website |
+| Your browser's maker | Your speech, where the browser offers speech recognition: Google in Chrome, Apple in Safari, Microsoft in Edge | Speaking a request on the website |
 | OneSignal | Push subscription, sessions, notification interactions, device/app metadata, country and IP address | **Announcements** |
 
 Usage analytics and crash reporting are on from the first launch, with no switch to turn them off, and

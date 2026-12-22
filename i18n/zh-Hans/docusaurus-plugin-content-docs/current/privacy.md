@@ -45,6 +45,7 @@ NetCage 只会收到属于你断网的 Android UID 的应用发出的数据包�
 | Anthropic | 你在“向 NetCage 提问”中输入的问题，或“语音”请求的文字稿 | 提问，或发送录音 |
 | OpenAI | 与上面相同，仅在 Anthropic 无法回答时 | 登录后提问或使用“语音” |
 | Groq | “语音”请求的录音，用来转成文字 | 在网站上发送录音 |
+| 你所用浏览器的开发商 | 你说的话，前提是浏览器提供语音识别：Chrome 是 Google，Safari 是 Apple，Edge 是 Microsoft | 在网站上口述请求 |
 | OneSignal | 推送订阅、会话、通知交互、设备和应用元数据、国家和 IP 地址 | **公告** |
 
 使用情况统计和崩溃报告从首次启动起就开启，没有关闭它们的开关，NetCage 会告诉你一次。公告默认关闭。NetCage 不会把你的 Supabase 账号 ID、姓名或邮箱地址发送给这些服务商，也不会调用 OneSignal 的登录或别名接口。
