@@ -173,7 +173,7 @@
 /* The rest of a page's controls under a thumb: the way back in the breadcrumbs, "On this page", and the buttons on a
    code block. */
 @media (max-width: 996px), (pointer: coarse) {
-  .breadcrumbs__link,
+  a.breadcrumbs__link,
   main nav[aria-label='Breadcrumbs'] a {
     display: inline-flex;
     align-items: center;

@@ -73,7 +73,7 @@ remain and when a code was last typed or a support reset made, never a code, key
 | The developer's own file storage | The custom-icon image you selected | Sign-in and a custom icon |
 | Google Analytics for Firebase | Bounded screen and feature events, app/install identifiers, advertising ID, and approximate region | First launch; no switch |
 | Amplitude | Bounded events, sessions and a random identifier for this app installation; no advertising ID, App Set ID, IP address or location fields | First launch; no switch |
-| Microsoft Clarity | Interaction data from Setup, Help and Other apps by developer; sensitive and unknown routes stay masked and paused | Opening a replay-safe screen; no switch |
+| Microsoft Clarity | Interaction data from Setup, Help and More from Zaions (Other apps by developer before 1.7.0); sensitive and unknown routes stay masked and paused | Opening a replay-safe screen; no switch |
 | Sentry | Exception type, stack frames, bounded tags, device, OS and app version; no event message, exception value, breadcrumb or request data | First launch; no switch |
 | Native Update, the developer's own update service | A random ID for this installation, the app and word-file versions, the platform, the package name and a signing-certificate fingerprint | Opening NetCage 1.5.0 or later; no switch |
 | Polar | Checkout for Plus and Family: your account ID and email address from NetCage; your name, billing country and payment details on its own pages | Choosing a paid plan |

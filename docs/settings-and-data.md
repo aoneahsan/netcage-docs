@@ -103,4 +103,4 @@ deleted or already absent; a storage failure preserves the account and lets you 
 ## Where do I find the version and public links?
 
 The version, links to the website and this documentation, the privacy policy and terms, a way to
-rate the app, and **Other apps by developer**.
+rate the app, and **More from Zaions**.
