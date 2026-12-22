@@ -1,21 +1,17 @@
 import {useEffect, useRef, useState, type KeyboardEvent, type ReactNode} from 'react';
-import {useLocation} from '@docusaurus/router';
+import {matchPath, useLocation} from '@docusaurus/router';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
-import useRouteContext from '@docusaurus/useRouteContext';
+import routes from '@generated/routes';
 import W from '@words/site.json';
 import {isLocale, LOCALE_META} from '@site/src/i18n/locales';
 import {useLocale} from '@site/src/i18n/words';
 import styles from './styles.module.css';
 
-/** Whether the address is a page. The 404 is the one route Docusaurus gives no context, and the hook says so by throwing. */
-function useIsPage(): boolean {
-  try {
-    useRouteContext();
-    return true;
-  } catch {
-    return false;
-  }
-}
+/** Whether an address is a page. The docs sit at the site's root, so their own route also takes every unknown address. */
+const isPage = (pathname: string, list: typeof routes = routes): boolean =>
+  list.some(({path, routes: inside}) =>
+    inside ? isPage(pathname, inside as typeof routes) : path !== '*' && matchPath(pathname, {path, exact: true}) !== null,
+  );
 
 /**
  * The language switch, as on the NetCage website: a globe in the header at every width, and a button naming the
@@ -32,7 +28,7 @@ export default function LanguageControl({place}: {readonly place: 'header' | 'fo
   const header = place === 'header';
   const listId = `languages-${place}`;
   // From an address that is no page, each language leads to its own home.
-  const page = useIsPage() ? `${pathname.slice(siteConfig.baseUrl.length)}${search}${hash}` : '';
+  const page = isPage(pathname) ? `${pathname.slice(siteConfig.baseUrl.length)}${search}${hash}` : '';
 
   useEffect(() => {
     if (!open) return undefined;
