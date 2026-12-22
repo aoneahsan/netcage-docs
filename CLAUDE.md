@@ -2,7 +2,7 @@
 
 > Mirror: `AGENTS.md` — keep byte-identical except this header block.
 
-**Last Updated:** 2026-12-22
+**Last Updated:** 2026-12-23
 
 <!-- fleet:node-26-13-1 v1 --> Node 26.13.1 LTS (.nvmrc), packages latest — 2026-11-16
 
@@ -84,6 +84,8 @@ longer forwards, and a private path. A new page must be linked from two pages be
 - **Tag pages are off.** Front-matter `tags` stay for the site index; `plugins/removed-paths` forwards the old
   `/tags/…` addresses. Drop a page later → add its address to `removed-paths.json`.
 - **`last_update.date`** in front matter changes only when that page's words change.
+- **The "Last updated" line** (`src/theme/LastUpdated`) is ejected so the browser never loads `Intl` for it: the build writes
+  the twelve month forms (`shortDates` in `docusaurus.config.ts`). After a theme update, re-diff it against the theme's own file.
 
 ## Three mechanisms that do not defend themselves
 

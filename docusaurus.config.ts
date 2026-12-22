@@ -22,6 +22,20 @@ const say = nodeWords(__dirname, LOCALE);
 /** A NetCage website page, in the language being built. */
 const appLink = (href: string): string => inReadersLanguage(href, LOCALE);
 
+/** Each month of the "Last updated" line as this language writes it, `{day} Dec {year}`: `src/theme/LastUpdated` fills it. */
+const SHORT_DATE = new Intl.DateTimeFormat(LOCALE, {
+  calendar: 'gregory',
+  day: 'numeric',
+  month: 'short',
+  year: 'numeric',
+  timeZone: 'UTC',
+});
+const shortDates = Array.from({length: 12}, (_, month) =>
+  SHORT_DATE.formatToParts(Date.UTC(2026, month, 1))
+    .map(({type, value}) => (type === 'day' || type === 'year' ? `{${type}}` : value))
+    .join(''),
+);
+
 /**
  * The one product description, taken from the approved overview copy (`docs/index.md`). The
  * JSON-LD and the site-wide default meta description both read it, so an answer engine never sees
@@ -192,7 +206,7 @@ const config: Config = {
   ],
 
   // Read by src/clientModules/telemetry.ts in the browser. Build-time values only.
-  customFields: {googleAnalyticsId, amplitudeApiKey, clarityProjectId},
+  customFields: {googleAnalyticsId, amplitudeApiKey, clarityProjectId, shortDates},
 
   clientModules: ['./src/clientModules/telemetry.ts', './src/clientModules/quietPrefetch.ts'],
 
