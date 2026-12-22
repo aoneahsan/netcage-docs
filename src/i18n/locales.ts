@@ -39,9 +39,13 @@ const WEBSITE = 'https://netcage.aoneahsan.com';
 /** Website addresses that have one form in every language (`UNPREFIXED` there), and the APK's. */
 const ONE_FORM = /^\/(?:account|admin|checkout|p|download|downloads)(?:\/|$)|\.\w+$/;
 
-/** A website page in the reader's language: `/pricing` is `/ar/pricing` in Arabic. Any other link is returned as it is. */
+/**
+ * A website page in the reader's language: `/pricing` is `/ar/pricing` in Arabic. Any other link is returned as it is, one
+ * that already names a language included.
+ */
 export function inReadersLanguage(href: string, locale: Locale): string {
   if (locale === ENGLISH || !(href === WEBSITE || href.startsWith(`${WEBSITE}/`))) return href;
   const path = href.slice(WEBSITE.length).replace(/^\/(?=$|[?#])/, '');
-  return ONE_FORM.test(path.replace(/[?#].*$/, '')) ? href : `${WEBSITE}/${locale}${path}`;
+  const page = path.replace(/[?#].*$/, '');
+  return ONE_FORM.test(page) || isLocale(page.split('/')[1]) ? href : `${WEBSITE}/${locale}${path}`;
 }

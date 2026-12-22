@@ -60,6 +60,8 @@ function headProblems(html: string, file: string, locale: Locale, written: reado
   if (titles.length !== 1) problems.push(`${titles.length} titles`);
   const title = decode(titles[0]?.[1] ?? '');
   if (title.length > 70) problems.push(`the title has ${title.length} characters, over 70`);
+  const spoken = [...html.matchAll(/<meta[^>]+property=["']?og:locale["'\s][^>]*>/g)].map(([tag]) => attribute(tag, 'content')).join();
+  if (spoken !== locale.replace('-', '_')) problems.push(`og:locale is ${spoken || 'missing'}, not ${locale}`);
   const descriptions = [...html.matchAll(/<meta[^>]+name=["']?description["'\s][^>]*>/g)];
   if (descriptions.length !== 1) problems.push(`${descriptions.length} meta descriptions`);
   const canonicals = [...html.matchAll(/<link[^>]+rel=["']?canonical["'\s][^>]*>/g)].map(([tag]) => attribute(tag, 'href'));
@@ -176,10 +178,24 @@ function linkProblems(locs: ReadonlySet<string>, pages: ReadonlyMap<string, stri
   });
 }
 
-function sitemapProblems(xml: string, all: ReadonlyMap<string, string>): string[] {
+/** The page's title and its description, as a search result shows them. */
+const shownInSearch = (html: string): string[] => [
+  decode(/<title[^>]*>([^<]*)/.exec(html)?.[1] ?? ''),
+  decode(attribute(/<meta[^>]+name=["']?description["'\s][^>]*>/.exec(html)?.[0] ?? '', 'content')),
+];
+
+function sitemapProblems(xml: string, all: ReadonlyMap<string, string>, written: readonly Locale[]): string[] {
   const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, loc = '']) => loc);
   const problems: string[] = [];
   if ((xml.match(/<lastmod>/g) ?? []).length !== locs.length) problems.push('sitemap.xml: an address without a lastmod');
+  for (const [, entry = ''] of xml.matchAll(/<url>([\s\S]*?)<\/url>/g)) {
+    const loc = /<loc>([^<]+)/.exec(entry)?.[1] ?? '';
+    const [, folder = ''] = loc.replace(SITE, '').split('/');
+    const route = loc.replace(SITE, '').slice(written.some((code) => code !== ENGLISH && code === folder) ? folder.length + 1 : 0);
+    const others = [...entry.matchAll(/<xhtml:link[^>]*>/g)].map(([tag]) => `${attribute(tag, 'hreflang')} ${attribute(tag, 'href')}`).sort().join();
+    const want = [...written.map((code) => `${code} ${SITE}${localPath(code, route)}`), `x-default ${SITE}${route}`].sort().join();
+    if (others !== want) problems.push(`sitemap.xml: ${loc} does not name every language and x-default`);
+  }
   for (const loc of locs) {
     const html = all.get(served(loc.replace(SITE, '')));
     if (!loc.startsWith(`${SITE}/`) || !loc.endsWith('/') || html === undefined || isRedirect(html)) problems.push(`sitemap.xml: ${loc} does not answer with a page`);
@@ -221,13 +237,14 @@ export function siteProblems(site: Site): string[] {
       if (file === 'index.html') found.push(...homeProblems(html, site.version, locale));
       if (/<(?:noscript|template)\b|<(?!svg)[a-z]+[^>]*\shidden(?:[\s=>])/.test(mainOf(html).replace(/=("|')[\s\S]*?\1/g, '=x'))) found.push('words hidden from readers');
       if (locale !== ENGLISH && anchors(html).some(({href}) => inReadersLanguage(href, locale) !== href)) found.push('a link to the website in English');
+      if (locale !== ENGLISH && shownInSearch(html).some((words, i) => words === shownInSearch(pages.get(file) ?? '')[i])) found.push('its title or description is still English');
       problems.push(...found.map((problem) => `${at(file)}: ${problem}`));
     }
     problems.push(...repeated(own, 'title', (html) => /<title[^>]*>([^<]*)/.exec(html)?.[1] ?? '').map(at));
     problems.push(...repeated(own, 'description', (html) => attribute(/<meta[^>]+name=["']?description["'\s][^>]*>/.exec(html)?.[0] ?? '', 'content')).map(at));
     problems.push(...linkProblems(locs, own, locale));
   }
-  problems.push(...overlapProblems(pages), ...sitemapProblems(site.sitemap, site.html));
+  problems.push(...overlapProblems(pages), ...sitemapProblems(site.sitemap, site.html, site.locales));
   for (const [from, to] of Object.entries(site.removed)) {
     const stub = site.html.get(served(from)) ?? '';
     if (!isRedirect(stub) || !stub.includes(`url=${to}"`)) problems.push(`${from} does not forward to ${to}`);
