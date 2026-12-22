@@ -1,6 +1,6 @@
 # Packages — NetCage docs
 
-Last Updated: 2026-12-22
+Last Updated: 2026-12-23
 
 Node 26.13.1 LTS (`.nvmrc`, `engines.node >=26.13.1`), Yarn 4.18.1 (`packageManager`), node-modules linker,
 `npmMinimalAgeGate: 0`. Upgraded with `npx -y npm-check-updates -u`, latest stable. This file is excluded from the
@@ -10,7 +10,7 @@ published site (`docusaurus.config.ts` → docs `exclude`).
 |---|---|---|---|
 | `@docusaurus/core`, `faster`, `plugin-content-docs`, `preset-classic`, `theme-common` | 3.10.2 | runtime | Site generator, Rspack build, docs plugin and theme |
 | `@easyops-cn/docusaurus-search-local` | ^0.55.3 | runtime | Offline search |
-| `@amplitude/analytics-browser`, `@microsoft/clarity` | ^2.52.0 / ^1.0.2 | runtime | Analytics, on only when the build-time ids are set |
+| `@amplitude/analytics-browser`, `@microsoft/clarity` | ^2.55.2 / ^1.0.2 | runtime | Analytics, on only when the build-time ids are set |
 | `@mdx-js/react` | ^3.1.1 | runtime | MDX rendering |
 | `@fontsource-variable/noto-sans`, `-arabic`, `-devanagari`, `-jp`, `-sc`, `noto-nastaliq-urdu` | ^5.3.1 / ^5.3.2 | runtime | Self-hosted script fonts, each loaded only by the languages written in it (`plugins/languages.ts`) |
 | `clsx` | ^2.1.1 | runtime | Class names |
@@ -18,9 +18,9 @@ published site (`docusaurus.config.ts` → docs `exclude`).
 | `react`, `react-dom` | ^19.3.1 | runtime | UI runtime |
 | `strata-storage` | 4.0.1 | runtime | The only storage layer |
 | `@docusaurus/module-type-aliases`, `@docusaurus/types` | 3.10.2 | dev | Types for `@site/*`, `@theme/*` and the config |
-| `@types/react` | ^19.3.3 | dev | React types |
+| `@types/react` | ^19.3.4 | dev | React types |
 | `@types/react-dom` | ^19.3.0 | dev | React DOM types, for `flushSync` in the navbar menu |
-| `typescript` | ~7.0.2 | dev | `yarn typecheck`; no typescript-eslint or Capacitor here, so the fleet's 6.0 pin does not apply |
+| `typescript` | ~7.1.2 | dev | `yarn typecheck`; no typescript-eslint or Capacitor here, so the fleet's 6.0 pin does not apply |
 
 ## Notes
 
@@ -31,6 +31,9 @@ published site (`docusaurus.config.ts` → docs `exclude`).
   its options without `baseUrl`; relative `paths` still resolve.
 
 ## History
+
+- 2026-12-23: TypeScript 7.1, Amplitude 2.55 and React types. `yarn dedupe` again removed a second copy of `@types/react`
+  that failed `yarn typecheck`.
 
 - 2026-12-22: Ten languages. Added the six Noto fonts. The word splitters come with `@easyops-cn/docusaurus-search-local`
   (`lunr-languages`); which one each language uses is in `src/i18n/locales.ts`.

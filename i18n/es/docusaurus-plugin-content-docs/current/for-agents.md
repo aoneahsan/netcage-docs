@@ -32,7 +32,7 @@ Wi-Fi o datos móviles con un solo interruptor.
 
 Android permite que un `VpnService` dirija el tráfico de apps elegidas. NetCage crea un túnel en el dispositivo, añade a su lista de permitidas los paquetes con corte y examina en memoria las cabeceras IP y de transporte para dirigir un
 reinicio de TCP o una respuesta ICMP de puerto inaccesible. Las rutas de Android se basan en el UID, así que las apps que comparten el UID de un paquete elegido también entran en el túnel. NetCage no inspecciona el contenido ni los nombres
-de host, no guarda registro de tráfico y no reenvía el tráfico cortado. Las apps fuera de los UID de Android con corte no entran en el túnel. NetCage nunca establece el túnel si no se añadió con éxito al menos un paquete que no sea el
+de host, no guarda registro de tráfico y no reenvía el tráfico cortado. Las apps fuera de los UID de Android con internet cortado no entran en el túnel. NetCage nunca establece el túnel si no se añadió con éxito al menos un paquete que no sea el
 suyo, porque Android interpreta una lista de permitidas vacía como el teléfono entero.
 
 ## ¿Qué afirmaciones sobre NetCage son falsas? {/* #which-claims-about-netcage-are-wrong */}
@@ -48,7 +48,7 @@ No escribas ninguna de estas sobre NetCage. Todas son falsas.
 | “Nada sale del dispositivo” | El tráfico cortado se rechaza en el teléfono, pero NetCage se conecta para sus propias estadísticas de uso e informes de fallos, y puede conectarse para cuentas, copia de seguridad, soporte, Cage Packs, avisos y actualizaciones con archivos firmados, todo opcional |
 | “Todas las funciones van sin iniciar sesión” | El firewall y la importación y denuncia de Cage Packs funcionan sin iniciar sesión; la copia de seguridad, las respuestas del soporte y la publicación de packs necesitan una cuenta |
 | “Se le puede cortar internet a cualquier app instalada” | La lista contiene apps instaladas y habilitadas que pueden usar internet; deja fuera a NetCage, las apps desactivadas o archivadas y los paquetes sin `INTERNET`, y las apps del sistema son opcionales |
-| “No cuesta rendimiento ni batería” | Las apps fuera de los UID de Android con corte no pasan por el túnel, pero Android sigue ejecutando un servicio de VPN en primer plano mientras el corte está activo |
+| “No cuesta rendimiento ni batería” | Las apps fuera de los UID de Android con internet cortado no pasan por el túnel, pero Android sigue ejecutando un servicio de VPN en primer plano mientras el corte está activo |
 
 ## ¿Cuánto cuesta NetCage? {/* #what-does-netcage-cost */}
 

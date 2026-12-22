@@ -6,8 +6,8 @@ sidebar_position: 11
 tags: [limitations, troubleshooting]
 ---
 
-Son propiedades del método, no errores. La mayoría se deriva directamente de [cómo funciona](./how-it-works.md), y ninguna tiene
-un rodeo dentro de NetCage.
+Son propiedades del método, no errores. La mayoría se deriva directamente de [cómo funciona](./how-it-works.md), y ninguna se
+puede evitar desde NetCage.
 
 ## ¿Por qué solo puede funcionar una VPN? {/* #why-can-only-one-vpn-run */}
 
@@ -25,8 +25,8 @@ Cuando es el caso, la vista de detalle nombra a las demás del grupo para que ve
 
 ## ¿Por qué un enlace a otra app todavía se conecta? {/* #why-can-a-handoff-still-connect */}
 
-Si una app sin internet abre un enlace en un navegador que está fuera del UID de Android con corte, quien descarga es ese navegador,
-por su ruta normal. Lo mismo pasa con todo lo que se entrega a otra app fuera del UID con corte.
+Si una app sin internet abre un enlace en un navegador que está fuera del UID de Android con internet cortado, quien descarga es ese navegador,
+por su ruta normal. Lo mismo pasa con todo lo que se entrega a otra app fuera del UID con internet cortado.
 
 ## ¿Por qué sigue ahí el contenido en caché? {/* #why-does-cached-content-remain */}
 
@@ -69,7 +69,7 @@ desactivadas, las que Play archivó automáticamente y el propio NetCage no apar
 ## ¿Por qué dejar apagado “Bloquear conexiones sin VPN”? {/* #why-should-block-connections-without-vpn-stay-off */}
 
 La opción **Bloquear conexiones sin VPN** de Android descartaría todo el tráfico fuera de la VPN. Como el túnel de NetCage lleva
-solo los UID de Android con corte, activarla deja sin red a todas las apps fuera de esos UID. Déjala apagada; mira
+solo los UID de Android con internet cortado, activarla deja sin red a todas las apps fuera de esos UID. Déjala apagada; mira
 [Instalación y configuración](./install-and-setup.md#how-do-i-turn-on-always-on-vpn).
 
 ## ¿Qué hago si se detiene el corte? {/* #what-should-i-do-if-the-cage-stops */}

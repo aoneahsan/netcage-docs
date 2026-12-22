@@ -240,20 +240,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@amplitude/analytics-browser@npm:^2.52.0":
-  version: 2.52.0
-  resolution: "@amplitude/analytics-browser@npm:2.52.0"
+"@amplitude/analytics-browser@npm:^2.55.2":
+  version: 2.55.2
+  resolution: "@amplitude/analytics-browser@npm:2.55.2"
   dependencies:
-    "@amplitude/analytics-core": "npm:2.65.0"
-    "@amplitude/plugin-autocapture-browser": "npm:1.31.8"
-    "@amplitude/plugin-engaged-time-tracking-browser": "npm:1.1.0"
-    "@amplitude/plugin-event-property-attribution-browser": "npm:0.2.31"
-    "@amplitude/plugin-network-capture-browser": "npm:1.11.6"
-    "@amplitude/plugin-page-url-enrichment-browser": "npm:0.8.0"
-    "@amplitude/plugin-page-view-tracking-browser": "npm:2.13.0"
-    "@amplitude/plugin-web-vitals-browser": "npm:1.2.14"
+    "@amplitude/analytics-core": "npm:2.68.1"
+    "@amplitude/plugin-autocapture-browser": "npm:1.34.2"
+    "@amplitude/plugin-engaged-time-tracking-browser": "npm:1.1.4"
+    "@amplitude/plugin-event-property-attribution-browser": "npm:0.2.35"
+    "@amplitude/plugin-network-capture-browser": "npm:1.11.10"
+    "@amplitude/plugin-page-url-enrichment-browser": "npm:0.8.4"
+    "@amplitude/plugin-page-view-tracking-browser": "npm:2.13.4"
+    "@amplitude/plugin-web-vitals-browser": "npm:1.2.18"
     tslib: "npm:^2.4.1"
-  checksum: 10c0/713b9df073db316fa85232368a24821158e971d3af64428d72291f7a42c6442b564773453349b97a5ff460b960442bcc978366324af282c8fba1464b5a8cf856
+  checksum: 10c0/1ed08e4bab85ee2dbe68f6b39f65d93cca9fe94b3716184e30d8242e1bbf972182920e7dc1a8cee7ebb4e8cc2a4942dcc2790f1bdfc3d182f751e0775e5aa016
   languageName: node
   linkType: hard
 
@@ -264,97 +264,97 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@amplitude/analytics-core@npm:2.65.0":
-  version: 2.65.0
-  resolution: "@amplitude/analytics-core@npm:2.65.0"
+"@amplitude/analytics-core@npm:2.68.1":
+  version: 2.68.1
+  resolution: "@amplitude/analytics-core@npm:2.68.1"
   dependencies:
     "@amplitude/analytics-connector": "npm:^1.7.0"
     "@types/zen-observable": "npm:0.8.3"
     safe-json-stringify: "npm:1.2.0"
     tslib: "npm:^2.4.1"
     zen-observable: "npm:0.10.0"
-  checksum: 10c0/65dc6339cbcdf535eda3b9fa7445ccea8d8c0fd51ece839f5096f689ca0c1b102cacabe18dee1ee7318a9a67fa5a04cdf85c9e3dd846e24a42262777fe5246c7
+  checksum: 10c0/aeef48975887fb7eb5b1c060c903b02b33387819312e22cab4f17f640772d26b4e4cc01d9c737ea77abf8e427ee66772ca8e3062488fbed28da5cdcd56ef3308
   languageName: node
   linkType: hard
 
-"@amplitude/element-selector@npm:0.3.3":
-  version: 0.3.3
-  resolution: "@amplitude/element-selector@npm:0.3.3"
+"@amplitude/element-selector@npm:0.3.4":
+  version: 0.3.4
+  resolution: "@amplitude/element-selector@npm:0.3.4"
   dependencies:
     tslib: "npm:^2.4.1"
-  checksum: 10c0/61d2c045bb7a60e38dd8cd1ab6c736c3f4a2cf6f683087696c59464077c4b159f41595f846d7756a07b0c98d794c62a62fbe2a93a35eaa99dcaf888b8ed09e9c
+  checksum: 10c0/cd1d608a58ceffcfed45d58ad8ab66ff97f466519f943a0cc0f447d6eacbff9df5b9138f253de8623a563594c4296d335f94e9113f441c15ed5a3033b562d5ca
   languageName: node
   linkType: hard
 
-"@amplitude/plugin-autocapture-browser@npm:1.31.8":
-  version: 1.31.8
-  resolution: "@amplitude/plugin-autocapture-browser@npm:1.31.8"
+"@amplitude/plugin-autocapture-browser@npm:1.34.2":
+  version: 1.34.2
+  resolution: "@amplitude/plugin-autocapture-browser@npm:1.34.2"
   dependencies:
-    "@amplitude/analytics-core": "npm:2.65.0"
-    "@amplitude/element-selector": "npm:0.3.3"
+    "@amplitude/analytics-core": "npm:2.68.1"
+    "@amplitude/element-selector": "npm:0.3.4"
     tslib: "npm:^2.4.1"
-  checksum: 10c0/8b635d6bd7abe88fc1166c48e99f5855f44843b9648ceced918db598ec755526616084dd88190a071eff680ce23c1876f1bfefc322e1396819b848d45cd3834a
+  checksum: 10c0/27a6acffd9329da5326499b45601227975d81c8d8e3c17085289539fac5b7789dad0ea0612fc7c4458ac396f048f262a16845d15ff2a36a0e93db17c6ebaa9e9
   languageName: node
   linkType: hard
 
-"@amplitude/plugin-engaged-time-tracking-browser@npm:1.1.0":
-  version: 1.1.0
-  resolution: "@amplitude/plugin-engaged-time-tracking-browser@npm:1.1.0"
+"@amplitude/plugin-engaged-time-tracking-browser@npm:1.1.4":
+  version: 1.1.4
+  resolution: "@amplitude/plugin-engaged-time-tracking-browser@npm:1.1.4"
   dependencies:
-    "@amplitude/analytics-core": "npm:2.65.0"
+    "@amplitude/analytics-core": "npm:2.68.1"
     tslib: "npm:^2.4.1"
-  checksum: 10c0/97f6d324436ab2b027f6613b7b40b6893204a1bddf3532edf4d2261edc2a06548c3aa42a3216ce71f44d5c4125532121419549b8bd6b987df463ad74c5bccab2
+  checksum: 10c0/d9c44a17c18e8e81d3ce67af6591b8c545ad8ce0bf11f5320fb46fd3365d09f073a67ca20da3366cf19e020cb7790514d8072d87b5baf807dc5bee352bdb26c3
   languageName: node
   linkType: hard
 
-"@amplitude/plugin-event-property-attribution-browser@npm:0.2.31":
-  version: 0.2.31
-  resolution: "@amplitude/plugin-event-property-attribution-browser@npm:0.2.31"
+"@amplitude/plugin-event-property-attribution-browser@npm:0.2.35":
+  version: 0.2.35
+  resolution: "@amplitude/plugin-event-property-attribution-browser@npm:0.2.35"
   dependencies:
-    "@amplitude/analytics-core": "npm:2.65.0"
+    "@amplitude/analytics-core": "npm:2.68.1"
     tslib: "npm:^2.4.1"
-  checksum: 10c0/53dfd46e9e0e1cbfce8d79c3d5c5ad7704654b871f1ec0bd7c0c11d960ab23fa1a1aafffd19f69914da358dc0d84a3291f023d221d887035ccacedff07f41541
+  checksum: 10c0/f889289ee21805455e2f10162209e6d5440464eb310c011a2241bdefd7c5b1ebe49b5fe535fb790b4d429e544cda8c52fb4bdba36af781f898d783bc283a6611
   languageName: node
   linkType: hard
 
-"@amplitude/plugin-network-capture-browser@npm:1.11.6":
-  version: 1.11.6
-  resolution: "@amplitude/plugin-network-capture-browser@npm:1.11.6"
+"@amplitude/plugin-network-capture-browser@npm:1.11.10":
+  version: 1.11.10
+  resolution: "@amplitude/plugin-network-capture-browser@npm:1.11.10"
   dependencies:
-    "@amplitude/analytics-core": "npm:2.65.0"
+    "@amplitude/analytics-core": "npm:2.68.1"
     tslib: "npm:^2.4.1"
-  checksum: 10c0/b531d57d0211c630b7fb1bed82eadaeba331852cf0d25b25ee9dc2baf3ab7db0c9729f786f390bd3e490a2bbdb01b4595fc709a5b239bdac327a9cd38ac90388
+  checksum: 10c0/e5f856b1af5e78680ace45ae7bc60a02ab891645c58046e1f711fe058c8fb871ad0b01e8ab37bd85d1970690d57991c053cb4a1d20a98e31caadd5bedcbe6216
   languageName: node
   linkType: hard
 
-"@amplitude/plugin-page-url-enrichment-browser@npm:0.8.0":
-  version: 0.8.0
-  resolution: "@amplitude/plugin-page-url-enrichment-browser@npm:0.8.0"
+"@amplitude/plugin-page-url-enrichment-browser@npm:0.8.4":
+  version: 0.8.4
+  resolution: "@amplitude/plugin-page-url-enrichment-browser@npm:0.8.4"
   dependencies:
-    "@amplitude/analytics-core": "npm:2.65.0"
+    "@amplitude/analytics-core": "npm:2.68.1"
     tslib: "npm:^2.4.1"
-  checksum: 10c0/6bf50a212196739f125f5d18137fc80825342613b9baba5ca65e2f5e8568591d06d4e28107a93b16b144ee24df4203c611245e29de4b373687b754deababea9a
+  checksum: 10c0/8082a2b7f158d11afcd1ac53ee29232007257b38b42261649ae6c52a47dca23298e25377c27758a65f0f1e0de4b8b213a66c1b37dd33f82a7b5d1815fcae3c86
   languageName: node
   linkType: hard
 
-"@amplitude/plugin-page-view-tracking-browser@npm:2.13.0":
-  version: 2.13.0
-  resolution: "@amplitude/plugin-page-view-tracking-browser@npm:2.13.0"
+"@amplitude/plugin-page-view-tracking-browser@npm:2.13.4":
+  version: 2.13.4
+  resolution: "@amplitude/plugin-page-view-tracking-browser@npm:2.13.4"
   dependencies:
-    "@amplitude/analytics-core": "npm:2.65.0"
+    "@amplitude/analytics-core": "npm:2.68.1"
     tslib: "npm:^2.4.1"
-  checksum: 10c0/d18a823a3494950846ea0312c3b73504bda64d711f61c19316f3d5d80f81446de90e3c9a7f411feac354b348b610adcda361f414150a677bdcbea13d809db048
+  checksum: 10c0/18dc2cb6ee330b48fd903a62c4ea93154e43647835e288d1345b7e65f6d66a91d29f9c1edad78ec880357e5e90df606affdb82616cdbd3d6ef2f1e5273f938fb
   languageName: node
   linkType: hard
 
-"@amplitude/plugin-web-vitals-browser@npm:1.2.14":
-  version: 1.2.14
-  resolution: "@amplitude/plugin-web-vitals-browser@npm:1.2.14"
+"@amplitude/plugin-web-vitals-browser@npm:1.2.18":
+  version: 1.2.18
+  resolution: "@amplitude/plugin-web-vitals-browser@npm:1.2.18"
   dependencies:
-    "@amplitude/analytics-core": "npm:2.65.0"
+    "@amplitude/analytics-core": "npm:2.68.1"
     tslib: "npm:^2.4.1"
     web-vitals: "npm:6.2.1"
-  checksum: 10c0/b18d7697a3e8aeea72cbbe3beece5895d5d85295e331cd3f37e783928e7cd683e35c2b7c607270186c65cc5c867e4d51092eb377cd5036424aac73dc29743b40
+  checksum: 10c0/2509d558eb2b8f8cd7c62f15210d1a0a4441e9c8dbdac99d0792b2bf185fa3b30d62da2d86434d8839629fe59147e5993c1470e120a80801838b7ebb1689183d
   languageName: node
   linkType: hard
 
@@ -4803,12 +4803,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/react@npm:*, @types/react@npm:^19.3.3":
-  version: 19.3.3
-  resolution: "@types/react@npm:19.3.3"
+"@types/react@npm:*, @types/react@npm:^19.3.4":
+  version: 19.3.4
+  resolution: "@types/react@npm:19.3.4"
   dependencies:
     csstype: "npm:^3.2.2"
-  checksum: 10c0/b435951e715578f769df747431bcdd95e07b93238008365622b76d46e3ec76235c869d3007b2ea9063c30f05c35dc3baa2d9833bf09c3faf1e548f0e028f79ec
+  checksum: 10c0/e064123fbae0fc1440a97737f1a54f344aae2d324f53822845c55fb2f11b5adfd55a93125200c70febbd14ee3018baf308c9c417e3a2c7179cfe9aad47a8173c
   languageName: node
   linkType: hard
 
@@ -4932,142 +4932,149 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@typescript/typescript-aix-ppc64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-aix-ppc64@npm:7.0.2"
+"@typescript/typescript-aix-ppc64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-aix-ppc64@npm:7.1.2"
   conditions: os=aix & cpu=ppc64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-darwin-arm64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-darwin-arm64@npm:7.0.2"
+"@typescript/typescript-android-arm64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-android-arm64@npm:7.1.2"
+  conditions: os=android & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"@typescript/typescript-darwin-arm64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-darwin-arm64@npm:7.1.2"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-darwin-x64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-darwin-x64@npm:7.0.2"
+"@typescript/typescript-darwin-x64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-darwin-x64@npm:7.1.2"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-freebsd-arm64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-freebsd-arm64@npm:7.0.2"
+"@typescript/typescript-freebsd-arm64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-freebsd-arm64@npm:7.1.2"
   conditions: os=freebsd & cpu=arm64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-freebsd-x64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-freebsd-x64@npm:7.0.2"
+"@typescript/typescript-freebsd-x64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-freebsd-x64@npm:7.1.2"
   conditions: os=freebsd & cpu=x64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-linux-arm64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-linux-arm64@npm:7.0.2"
+"@typescript/typescript-linux-arm64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-linux-arm64@npm:7.1.2"
   conditions: os=linux & cpu=arm64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-linux-arm@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-linux-arm@npm:7.0.2"
+"@typescript/typescript-linux-arm@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-linux-arm@npm:7.1.2"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
 
-"@typescript/typescript-linux-loong64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-linux-loong64@npm:7.0.2"
+"@typescript/typescript-linux-loong64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-linux-loong64@npm:7.1.2"
   conditions: os=linux & cpu=loong64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-linux-mips64el@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-linux-mips64el@npm:7.0.2"
+"@typescript/typescript-linux-mips64el@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-linux-mips64el@npm:7.1.2"
   conditions: os=linux & cpu=mips64el
   languageName: node
   linkType: hard
 
-"@typescript/typescript-linux-ppc64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-linux-ppc64@npm:7.0.2"
+"@typescript/typescript-linux-ppc64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-linux-ppc64@npm:7.1.2"
   conditions: os=linux & cpu=ppc64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-linux-riscv64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-linux-riscv64@npm:7.0.2"
+"@typescript/typescript-linux-riscv64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-linux-riscv64@npm:7.1.2"
   conditions: os=linux & cpu=riscv64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-linux-s390x@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-linux-s390x@npm:7.0.2"
+"@typescript/typescript-linux-s390x@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-linux-s390x@npm:7.1.2"
   conditions: os=linux & cpu=s390x
   languageName: node
   linkType: hard
 
-"@typescript/typescript-linux-x64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-linux-x64@npm:7.0.2"
+"@typescript/typescript-linux-x64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-linux-x64@npm:7.1.2"
   conditions: os=linux & cpu=x64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-netbsd-arm64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-netbsd-arm64@npm:7.0.2"
+"@typescript/typescript-netbsd-arm64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-netbsd-arm64@npm:7.1.2"
   conditions: os=netbsd & cpu=arm64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-netbsd-x64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-netbsd-x64@npm:7.0.2"
+"@typescript/typescript-netbsd-x64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-netbsd-x64@npm:7.1.2"
   conditions: os=netbsd & cpu=x64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-openbsd-arm64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-openbsd-arm64@npm:7.0.2"
+"@typescript/typescript-openbsd-arm64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-openbsd-arm64@npm:7.1.2"
   conditions: os=openbsd & cpu=arm64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-openbsd-x64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-openbsd-x64@npm:7.0.2"
+"@typescript/typescript-openbsd-x64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-openbsd-x64@npm:7.1.2"
   conditions: os=openbsd & cpu=x64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-sunos-x64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-sunos-x64@npm:7.0.2"
+"@typescript/typescript-sunos-x64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-sunos-x64@npm:7.1.2"
   conditions: os=sunos & cpu=x64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-win32-arm64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-win32-arm64@npm:7.0.2"
+"@typescript/typescript-win32-arm64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-win32-arm64@npm:7.1.2"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@typescript/typescript-win32-x64@npm:7.0.2":
-  version: 7.0.2
-  resolution: "@typescript/typescript-win32-x64@npm:7.0.2"
+"@typescript/typescript-win32-x64@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@typescript/typescript-win32-x64@npm:7.1.2"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -10218,7 +10225,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "netcage-docs@workspace:."
   dependencies:
-    "@amplitude/analytics-browser": "npm:^2.52.0"
+    "@amplitude/analytics-browser": "npm:^2.55.2"
     "@docusaurus/core": "npm:3.10.2"
     "@docusaurus/faster": "npm:3.10.2"
     "@docusaurus/module-type-aliases": "npm:3.10.2"
@@ -10235,14 +10242,14 @@ __metadata:
     "@fontsource-variable/noto-sans-sc": "npm:^5.3.2"
     "@mdx-js/react": "npm:^3.1.1"
     "@microsoft/clarity": "npm:^1.0.2"
-    "@types/react": "npm:^19.3.3"
+    "@types/react": "npm:^19.3.4"
     "@types/react-dom": "npm:^19.3.0"
     clsx: "npm:^2.1.1"
     prism-react-renderer: "npm:^2.4.1"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     strata-storage: "npm:4.0.1"
-    typescript: "npm:~7.0.2"
+    typescript: "npm:~7.1.2"
   languageName: unknown
   linkType: soft
 
@@ -13257,32 +13264,35 @@ __metadata:
   languageName: node
   linkType: hard
 
-"typescript@npm:~7.0.2":
-  version: 7.0.2
-  resolution: "typescript@npm:7.0.2"
+"typescript@npm:~7.1.2":
+  version: 7.1.2
+  resolution: "typescript@npm:7.1.2"
   dependencies:
-    "@typescript/typescript-aix-ppc64": "npm:7.0.2"
-    "@typescript/typescript-darwin-arm64": "npm:7.0.2"
-    "@typescript/typescript-darwin-x64": "npm:7.0.2"
-    "@typescript/typescript-freebsd-arm64": "npm:7.0.2"
-    "@typescript/typescript-freebsd-x64": "npm:7.0.2"
-    "@typescript/typescript-linux-arm": "npm:7.0.2"
-    "@typescript/typescript-linux-arm64": "npm:7.0.2"
-    "@typescript/typescript-linux-loong64": "npm:7.0.2"
-    "@typescript/typescript-linux-mips64el": "npm:7.0.2"
-    "@typescript/typescript-linux-ppc64": "npm:7.0.2"
-    "@typescript/typescript-linux-riscv64": "npm:7.0.2"
-    "@typescript/typescript-linux-s390x": "npm:7.0.2"
-    "@typescript/typescript-linux-x64": "npm:7.0.2"
-    "@typescript/typescript-netbsd-arm64": "npm:7.0.2"
-    "@typescript/typescript-netbsd-x64": "npm:7.0.2"
-    "@typescript/typescript-openbsd-arm64": "npm:7.0.2"
-    "@typescript/typescript-openbsd-x64": "npm:7.0.2"
-    "@typescript/typescript-sunos-x64": "npm:7.0.2"
-    "@typescript/typescript-win32-arm64": "npm:7.0.2"
-    "@typescript/typescript-win32-x64": "npm:7.0.2"
+    "@typescript/typescript-aix-ppc64": "npm:7.1.2"
+    "@typescript/typescript-android-arm64": "npm:7.1.2"
+    "@typescript/typescript-darwin-arm64": "npm:7.1.2"
+    "@typescript/typescript-darwin-x64": "npm:7.1.2"
+    "@typescript/typescript-freebsd-arm64": "npm:7.1.2"
+    "@typescript/typescript-freebsd-x64": "npm:7.1.2"
+    "@typescript/typescript-linux-arm": "npm:7.1.2"
+    "@typescript/typescript-linux-arm64": "npm:7.1.2"
+    "@typescript/typescript-linux-loong64": "npm:7.1.2"
+    "@typescript/typescript-linux-mips64el": "npm:7.1.2"
+    "@typescript/typescript-linux-ppc64": "npm:7.1.2"
+    "@typescript/typescript-linux-riscv64": "npm:7.1.2"
+    "@typescript/typescript-linux-s390x": "npm:7.1.2"
+    "@typescript/typescript-linux-x64": "npm:7.1.2"
+    "@typescript/typescript-netbsd-arm64": "npm:7.1.2"
+    "@typescript/typescript-netbsd-x64": "npm:7.1.2"
+    "@typescript/typescript-openbsd-arm64": "npm:7.1.2"
+    "@typescript/typescript-openbsd-x64": "npm:7.1.2"
+    "@typescript/typescript-sunos-x64": "npm:7.1.2"
+    "@typescript/typescript-win32-arm64": "npm:7.1.2"
+    "@typescript/typescript-win32-x64": "npm:7.1.2"
   dependenciesMeta:
     "@typescript/typescript-aix-ppc64":
+      optional: true
+    "@typescript/typescript-android-arm64":
       optional: true
     "@typescript/typescript-darwin-arm64":
       optional: true
@@ -13324,36 +13334,39 @@ __metadata:
       optional: true
   bin:
     tsc: bin/tsc
-  checksum: 10c0/3dcee51ec8c332492325bcdbf7df48b66668751f127e622ae7d41b6c716eb19184424a45e14f7750f50f340232388b69e6287859155f06a5ce2df76f12cb31cf
+  checksum: 10c0/88662f8805c9869218d3b006a4ff760383cb91ffc66f47acd36353582ccea1449b0ee43a814a3299f5af84e6ae3edb2bf09efb1553777780e739daa563e3f33e
   languageName: node
   linkType: hard
 
-"typescript@patch:typescript@npm%3A~7.0.2#optional!builtin<compat/typescript>":
-  version: 7.0.2
-  resolution: "typescript@patch:typescript@npm%3A7.0.2#optional!builtin<compat/typescript>::version=7.0.2&hash=3bafbf"
+"typescript@patch:typescript@npm%3A~7.1.2#optional!builtin<compat/typescript>":
+  version: 7.1.2
+  resolution: "typescript@patch:typescript@npm%3A7.1.2#optional!builtin<compat/typescript>::version=7.1.2&hash=3bafbf"
   dependencies:
-    "@typescript/typescript-aix-ppc64": "npm:7.0.2"
-    "@typescript/typescript-darwin-arm64": "npm:7.0.2"
-    "@typescript/typescript-darwin-x64": "npm:7.0.2"
-    "@typescript/typescript-freebsd-arm64": "npm:7.0.2"
-    "@typescript/typescript-freebsd-x64": "npm:7.0.2"
-    "@typescript/typescript-linux-arm": "npm:7.0.2"
-    "@typescript/typescript-linux-arm64": "npm:7.0.2"
-    "@typescript/typescript-linux-loong64": "npm:7.0.2"
-    "@typescript/typescript-linux-mips64el": "npm:7.0.2"
-    "@typescript/typescript-linux-ppc64": "npm:7.0.2"
-    "@typescript/typescript-linux-riscv64": "npm:7.0.2"
-    "@typescript/typescript-linux-s390x": "npm:7.0.2"
-    "@typescript/typescript-linux-x64": "npm:7.0.2"
-    "@typescript/typescript-netbsd-arm64": "npm:7.0.2"
-    "@typescript/typescript-netbsd-x64": "npm:7.0.2"
-    "@typescript/typescript-openbsd-arm64": "npm:7.0.2"
-    "@typescript/typescript-openbsd-x64": "npm:7.0.2"
-    "@typescript/typescript-sunos-x64": "npm:7.0.2"
-    "@typescript/typescript-win32-arm64": "npm:7.0.2"
-    "@typescript/typescript-win32-x64": "npm:7.0.2"
+    "@typescript/typescript-aix-ppc64": "npm:7.1.2"
+    "@typescript/typescript-android-arm64": "npm:7.1.2"
+    "@typescript/typescript-darwin-arm64": "npm:7.1.2"
+    "@typescript/typescript-darwin-x64": "npm:7.1.2"
+    "@typescript/typescript-freebsd-arm64": "npm:7.1.2"
+    "@typescript/typescript-freebsd-x64": "npm:7.1.2"
+    "@typescript/typescript-linux-arm": "npm:7.1.2"
+    "@typescript/typescript-linux-arm64": "npm:7.1.2"
+    "@typescript/typescript-linux-loong64": "npm:7.1.2"
+    "@typescript/typescript-linux-mips64el": "npm:7.1.2"
+    "@typescript/typescript-linux-ppc64": "npm:7.1.2"
+    "@typescript/typescript-linux-riscv64": "npm:7.1.2"
+    "@typescript/typescript-linux-s390x": "npm:7.1.2"
+    "@typescript/typescript-linux-x64": "npm:7.1.2"
+    "@typescript/typescript-netbsd-arm64": "npm:7.1.2"
+    "@typescript/typescript-netbsd-x64": "npm:7.1.2"
+    "@typescript/typescript-openbsd-arm64": "npm:7.1.2"
+    "@typescript/typescript-openbsd-x64": "npm:7.1.2"
+    "@typescript/typescript-sunos-x64": "npm:7.1.2"
+    "@typescript/typescript-win32-arm64": "npm:7.1.2"
+    "@typescript/typescript-win32-x64": "npm:7.1.2"
   dependenciesMeta:
     "@typescript/typescript-aix-ppc64":
+      optional: true
+    "@typescript/typescript-android-arm64":
       optional: true
     "@typescript/typescript-darwin-arm64":
       optional: true
@@ -13395,7 +13408,7 @@ __metadata:
       optional: true
   bin:
     tsc: bin/tsc
-  checksum: 10c0/6b3cdc369cd829d46e00734ea64233ee84419c2825ad8fe408915adde77abced4b7a2401f7eed517d54a7a4f5d1c1869753cb99018df1c2159c761d9f33483a6
+  checksum: 10c0/d76d6b12e9bedfcf47cd52c54362ecb3d11974aeca65cc03b7b58326df3b909990585a9d39625b840b550d21af0811f84ab0ed70e800682c8dd0a93b7affa664
   languageName: node
   linkType: hard
 

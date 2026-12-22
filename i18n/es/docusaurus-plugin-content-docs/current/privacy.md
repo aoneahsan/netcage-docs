@@ -14,7 +14,7 @@ La versión vinculante es la política de privacidad de
 NetCage solo recibe paquetes de las apps que pertenecen a los UID de Android a los que les cortas internet. Para devolver un
 rechazo, examina en memoria la dirección y el puerto de destino en las cabeceras IP y de transporte. No inspecciona el contenido
 de los paquetes, no resuelve nombres de host y no guarda registro de DNS, URL ni tráfico. Las apps fuera de un UID de Android con
-corte no entran en el túnel de NetCage.
+internet cortado no entran en el túnel de NetCage.
 
 ## ¿Salen de este teléfono los nombres de los paquetes? {/* #do-package-names-leave-this-phone */}
 
@@ -75,7 +75,7 @@ cuántos códigos de recuperación y dispositivos recordados quedan, y cuándo s
 | Amplitude | Eventos acotados, sesiones y un identificador aleatorio de esta instalación de la app; sin ID de publicidad, App Set ID, dirección IP ni campos de ubicación | Primera apertura; sin interruptor |
 | Microsoft Clarity | Datos de interacción de Configuración, Ayuda y Más de Zaions (Other apps by developer antes de la 1.7.0); las rutas sensibles y desconocidas quedan enmascaradas y en pausa | Al abrir una pantalla apta para la reproducción; sin interruptor |
 | Sentry | Tipo de excepción, marcos de la pila, etiquetas acotadas, dispositivo, sistema operativo y versión de la app; sin mensaje del evento, valor de la excepción, rastro de acciones ni datos de solicitudes | Primera apertura; sin interruptor |
-| Native Update, el servicio de actualización del propio desarrollador | Un ID aleatorio de esta instalación, las versiones de la app y de los archivos de texto, la plataforma, el nombre del paquete y una huella del certificado de firma | Al abrir NetCage 1.5.0 o posterior; sin interruptor |
+| Native Update, el servicio de actualización del propio desarrollador | Un ID aleatorio de esta instalación, las versiones de la app y de los archivos de texto, la plataforma, el nombre del paquete y una huella del certificado de firma; desde la 1.7.0, el informe de actualización descrito más abajo | Al abrir NetCage 1.5.0 o posterior; sin interruptor |
 | Polar | El pago de Plus y Family: el ID de tu cuenta y tu correo electrónico desde NetCage; tu nombre, país de facturación y datos de pago en sus propias páginas | Al elegir un plan de pago |
 | Anthropic | La pregunta que escribes en Pregunta a NetCage, o las transcripciones de una solicitud hecha con Hablar | Al preguntar o enviar una grabación |
 | OpenAI | Lo mismo, cuando Anthropic no puede responder | Al preguntar o hablar con la sesión iniciada |
@@ -91,6 +91,8 @@ Desde la 1.5.0, NetCage le pregunta a Native Update si hay archivos de texto má
 comprobación no lleva datos de la cuenta, nombres de apps ni cortes. Los archivos más nuevos se descargan del almacenamiento del
 propio desarrollador y solo se usan, a partir del siguiente inicio, si su firma corresponde a la clave de NetCage. Cambian
 únicamente palabras; las funciones y los permisos nuevos siguen necesitando un APK nuevo.
+
+Desde la versión 1.7.0, NetCage también pregunta a Native Update cuál es la versión más antigua que todavía admite, con un segundo ID aleatorio. Un teléfono que se queda en una versión anterior envía un informe: su versión de la app, el modelo del teléfono, la versión de Android, el tipo de red y un registro de sus intentos de actualización, para que el equipo vea por qué no se actualizó. Cuando ya se ha actualizado, envía un mensaje más.
 
 Polar se encarga del pago de Plus y Family en el sitio web y es el vendedor registrado. Para abrir tu pago, NetCage le envía a Polar
 el ID de tu cuenta y tu correo electrónico con el plan, el periodo y las plazas que elegiste. Polar recoge tu nombre, país de

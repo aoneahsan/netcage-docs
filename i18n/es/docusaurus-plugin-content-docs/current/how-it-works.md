@@ -28,7 +28,7 @@ El tráfico de una app sin internet termina, por lo tanto, en el dispositivo, y 
 se agote su propio tiempo. Esa es la diferencia entre una app que dice “sin internet” y una que se queda dando vueltas. No se
 ralentiza, ni se desvía, ni se filtra: se rechaza.
 
-Las apps fuera de un UID de Android con corte no entran en el túnel de NetCage, así que NetCage no procesa su tráfico. La app no
+Las apps fuera de un UID de Android con internet cortado no entran en el túnel de NetCage, así que NetCage no procesa su tráfico. La app no
 promete un costo exacto de cero para el teléfono en conjunto: Android sigue ejecutando el servicio de VPN en primer plano
 mientras al menos una app necesite el túnel.
 

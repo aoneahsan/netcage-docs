@@ -75,7 +75,7 @@ remain and when a code was last typed or a support reset made, never a code, key
 | Amplitude | Bounded events, sessions and a random identifier for this app installation; no advertising ID, App Set ID, IP address or location fields | First launch; no switch |
 | Microsoft Clarity | Interaction data from Setup, Help and More from Zaions (Other apps by developer before 1.7.0); sensitive and unknown routes stay masked and paused | Opening a replay-safe screen; no switch |
 | Sentry | Exception type, stack frames, bounded tags, device, OS and app version; no event message, exception value, breadcrumb or request data | First launch; no switch |
-| Native Update, the developer’s own update service | A random ID for this installation, the app and word-file versions, the platform, the package name and a signing-certificate fingerprint | Opening NetCage 1.5.0 or later; no switch |
+| Native Update, the developer’s own update service | A random ID for this installation, the app and word-file versions, the platform, the package name and a signing-certificate fingerprint; from 1.7.0, the update report described below | Opening NetCage 1.5.0 or later; no switch |
 | Polar | Checkout for Plus and Family: your account ID and email address from NetCage; your name, billing country and payment details on its own pages | Choosing a paid plan |
 | Anthropic | The question you type into Ask NetCage, or the transcripts of a Speak request | Asking, or sending a recording |
 | OpenAI | The same, when Anthropic can’t answer | Asking or speaking while signed in |
@@ -91,6 +91,11 @@ From 1.5.0, NetCage asks Native Update for newer word files each time you open o
 carries no account details, app names or cages. Newer files download from the developer’s own file storage
 and are used from the next start only if their signature matches NetCage’s key. They change words only;
 new features and permissions still need a new APK.
+
+From version 1.7.0, NetCage also asks Native Update for the oldest version it still supports, using a
+second random ID. A phone that stays on an older version sends one report: its app version, phone model,
+Android version, network type and a log of its update attempts, so the team can see why it did not
+update. It sends one more message once it has updated.
 
 Polar runs checkout for Plus and Family on the website and is the seller of record. To open your checkout,
 NetCage sends Polar your account ID and email address with the plan, period and seats you chose. Polar

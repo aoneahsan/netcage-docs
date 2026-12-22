@@ -28,7 +28,7 @@ Arriba hay una tarjeta que dice **Empieza con un toque** — *NetCage necesita e
 
 > NetCage usa el espacio de VPN de Android
 >
-> Solo las apps de un UID de Android con corte entran en el túnel de NetCage; las apps fuera de esos UID se conectan. NetCage
+> Solo las apps de un UID de Android con internet cortado entran en el túnel de NetCage; las apps fuera de esos UID se conectan. NetCage
 > examina campos de las cabeceras IP y de transporte para dirigir un rechazo local, sin inspeccionar el contenido ni los
 > nombres de host. Ese tráfico no se registra ni se reenvía. Sin el consentimiento de VPN de Android, el corte no puede
 > empezar.
@@ -56,7 +56,7 @@ La pantalla los enumera en este orden. Los pasos que no corresponden a tu versi�
 
 ### ¿Por qué NetCage necesita permiso de VPN? {/* #why-does-netcage-need-vpn-permission */}
 
-Solo las apps de un UID de Android con corte entran en el túnel de NetCage; las apps fuera de esos UID se conectan. NetCage
+Solo las apps de un UID de Android con internet cortado entran en el túnel de NetCage; las apps fuera de esos UID se conectan. NetCage
 examina campos de las cabeceras IP y de transporte para dirigir un rechazo local, sin inspeccionar el contenido ni los nombres
 de host. Ese tráfico no se registra ni se reenvía. Sin el consentimiento de VPN de Android, el corte no puede empezar.
 
