@@ -1,0 +1,42 @@
+{
+  "theme.SearchBar.label": {
+    "message": "検索",
+    "description": "The search box: its name and the words inside it while it is empty"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "一致するページはありません",
+    "description": "The search box's list when nothing matches"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "すべての結果を見る",
+    "description": "The last line of the search box's list: opens the search page"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "「{context}」の中の結果をすべて見る",
+    "description": "The same line, for one section"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "「{context}」以外の結果をすべて見る",
+    "description": "The same line, for everything outside one section"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "「{query}」の検索結果",
+    "description": "The search page's heading once something was searched for"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "ドキュメントを検索",
+    "description": "The search page's heading before a search"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "すべて",
+    "description": "The search page: no section chosen"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "{count} ページ見つかりました",
+    "description": "The search page: how many. One form for each plural category of the language, in CLDR order, separated by |"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "一致するページはありませんでした",
+    "description": "The search page when nothing matches"
+  }
+}

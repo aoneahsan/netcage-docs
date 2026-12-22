@@ -226,4 +226,4 @@ NetCage ставится не из магазина, поэтому и обно�
 
 ---
 
-NetCage делает [Ahsan Mahmood](https://aoneahsan.com) в [Zaions](https://zaions.com), а его историю рассказывает [страница проекта NetCage](https://aoneahsan.com/projects/com.aoneahsan.netcage). Зачем он его сделал, с датами, — на странице [О разработчике](/about-developer). Мы делаем и [другие продукты](/ecosystem). Все страницы перечислены в [карте сайта](/sitemap). Эта страница последний раз менялась <time dateTime="2026-12-21">21 декабря 2026 года</time>.
+NetCage делает [Ahsan Mahmood](https://aoneahsan.com) в [Zaions](https://zaions.com), а его историю рассказывает [страница проекта NetCage](https://aoneahsan.com/projects/com.aoneahsan.netcage). Зачем он его сделал, с датами, — на странице [О разработчике](/about-developer). Мы делаем и [другие продукты](/ecosystem). Все страницы перечислены в [карте сайта](/sitemap). Эта страница последний раз менялась <time dateTime="2026-12-22">22 декабря 2026 года</time>.

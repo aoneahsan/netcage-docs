@@ -309,4 +309,4 @@ Android عليه. ولا حاجة إلى ذكر التطبيقات التي حظ
 
 صنع NetCage المطوّر [Ahsan Mahmood](https://aoneahsan.com) في [Zaions](https://zaions.com)، وتروي
 [صفحة مشروع NetCage](https://aoneahsan.com/projects/com.aoneahsan.netcage) تاريخه. ولماذا بناه، بالتواريخ، في صفحة [عن المطوّر](/about-developer). ونصنع [أشياء أخرى أيضًا](/ecosystem). وكل صفحة هنا
-موجودة في [خريطة الموقع](/sitemap). آخر تعديل على هذه الصفحة كان في <time dateTime="2026-12-21">21 ديسمبر 2026</time>.
+موجودة في [خريطة الموقع](/sitemap). آخر تعديل على هذه الصفحة كان في <time dateTime="2026-12-22">22 ديسمبر 2026</time>.

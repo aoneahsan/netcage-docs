@@ -1,0 +1,14 @@
+{
+  "version.label": {
+    "message": "次",
+    "description": "Unused: these docs have one version"
+  },
+  "sidebar.docsSidebar.category.Coming from another firewall": {
+    "message": "ほかのファイアウォールから移る",
+    "description": "The sidebar section over the comparisons"
+  },
+  "sidebar.docsSidebar.category.White-label & licensing": {
+    "message": "ホワイトラベルとライセンス",
+    "description": "The sidebar section over the licence pages"
+  }
+}

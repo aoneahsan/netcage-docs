@@ -341,4 +341,4 @@ NetCage es obra de [Ahsan Mahmood](https://aoneahsan.com) en [Zaions](https://za
 [la página del proyecto NetCage](https://aoneahsan.com/projects/com.aoneahsan.netcage) cuenta su historia. Por qué lo hizo, con
 fechas, está en [Acerca del desarrollador](/about-developer). También hacemos [otras cosas](/ecosystem). Todas las páginas de
 aquí están en el [mapa del sitio](/sitemap). Esta página cambió por última vez el
-<time dateTime="2026-12-21">21 de diciembre de 2026</time>.
+<time dateTime="2026-12-22">22 de diciembre de 2026</time>.

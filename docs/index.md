@@ -328,4 +328,4 @@ Ask NetCage, on the Help screen, searches these pages for you. If they don't cov
 
 NetCage is made by [Ahsan Mahmood](https://aoneahsan.com) at [Zaions](https://zaions.com), and
 [the NetCage project page](https://aoneahsan.com/projects/com.aoneahsan.netcage) tells its history. Why he built it, with dates, is on [About the developer](/about-developer). We make [other things too](/ecosystem). Every page here is
-on the [sitemap](/sitemap). This page last changed on <time dateTime="2026-12-21">21 December 2026</time>.
+on the [sitemap](/sitemap). This page last changed on <time dateTime="2026-12-22">22 December 2026</time>.

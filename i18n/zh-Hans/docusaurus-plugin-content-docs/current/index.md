@@ -226,4 +226,4 @@ NetCage 不是从商店安装的，所以没有商店替你更新。应用会替
 
 ---
 
-NetCage 由 [Zaions](https://zaions.com) 的 [Ahsan Mahmood](https://aoneahsan.com) 开发，[NetCage 项目页面](https://aoneahsan.com/projects/com.aoneahsan.netcage)讲述了它的历史。他为什么做它、每一步在什么时候，见[关于开发者](/about-developer)。我们也做[别的产品](/ecosystem)。这里的每个页面都列在[网站地图](/sitemap)上。本页上次更改于 <time dateTime="2026-12-21">2026 年 12 月 21 日</time>。
+NetCage 由 [Zaions](https://zaions.com) 的 [Ahsan Mahmood](https://aoneahsan.com) 开发，[NetCage 项目页面](https://aoneahsan.com/projects/com.aoneahsan.netcage)讲述了它的历史。他为什么做它、每一步在什么时候，见[关于开发者](/about-developer)。我们也做[别的产品](/ecosystem)。这里的每个页面都列在[网站地图](/sitemap)上。本页上次更改于 <time dateTime="2026-12-22">2026 年 12 月 22 日</time>。

@@ -226,4 +226,4 @@ Demander à NetCage, sur l’écran Aide, cherche dans ces pages pour vous. Si e
 
 ---
 
-NetCage est créé par [Ahsan Mahmood](https://aoneahsan.com) chez [Zaions](https://zaions.com), et [la page du projet NetCage](https://aoneahsan.com/projects/com.aoneahsan.netcage) raconte son histoire. Pourquoi il l’a créé, dates à l’appui, se lit sur [À propos du développeur](/about-developer). Nous faisons [d’autres choses aussi](/ecosystem). Toutes les pages d’ici sont dans le [plan du site](/sitemap). Cette page a changé pour la dernière fois le <time dateTime="2026-12-21">21 décembre 2026</time>.
+NetCage est créé par [Ahsan Mahmood](https://aoneahsan.com) chez [Zaions](https://zaions.com), et [la page du projet NetCage](https://aoneahsan.com/projects/com.aoneahsan.netcage) raconte son histoire. Pourquoi il l’a créé, dates à l’appui, se lit sur [À propos du développeur](/about-developer). Nous faisons [d’autres choses aussi](/ecosystem). Toutes les pages d’ici sont dans le [plan du site](/sitemap). Cette page a changé pour la dernière fois le <time dateTime="2026-12-22">22 décembre 2026</time>.

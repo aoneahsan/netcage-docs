@@ -226,4 +226,4 @@ O Pergunte ao NetCage, na tela Ajuda, procura nestas páginas para você. Se ela
 
 ---
 
-O NetCage é feito por [Ahsan Mahmood](https://aoneahsan.com) na [Zaions](https://zaions.com), e [a página do projeto NetCage](https://aoneahsan.com/projects/com.aoneahsan.netcage) conta a história dele. Por que ele foi feito, com datas, está em [Sobre o desenvolvedor](/about-developer). Também fazemos [outras coisas](/ecosystem). Todas as páginas daqui estão no [mapa do site](/sitemap). Esta página mudou pela última vez em <time dateTime="2026-12-21">21 de dezembro de 2026</time>.
+O NetCage é feito por [Ahsan Mahmood](https://aoneahsan.com) na [Zaions](https://zaions.com), e [a página do projeto NetCage](https://aoneahsan.com/projects/com.aoneahsan.netcage) conta a história dele. Por que ele foi feito, com datas, está em [Sobre o desenvolvedor](/about-developer). Também fazemos [outras coisas](/ecosystem). Todas as páginas daqui estão no [mapa do site](/sitemap). Esta página mudou pela última vez em <time dateTime="2026-12-22">22 de dezembro de 2026</time>.
