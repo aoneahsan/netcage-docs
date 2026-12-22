@@ -70,7 +70,6 @@
    one of these two files and check the other. */
 .markdown table {
   display: table;
-  width: 100%;
 }
 
 .markdown > div:has(> table),
@@ -100,7 +99,24 @@
   white-space: normal;
 }
 
-/* A slightly calmer measure than the default: these are pages people read, not skim. */
+/* The longest line of reading text, in the text's own size: under 80 characters. Tables and code keep the full width. */
+:root {
+  --measure: 32em;
+}
+:root:lang(ar) {
+  --measure: 28em;
+}
+:root:lang(ur) {
+  --measure: 27em;
+}
+main :is(p, dd, blockquote),
+main li:not(:has(pre, table)) {
+  max-inline-size: var(--measure);
+}
+.markdown td {
+  max-inline-size: var(--measure);
+}
+/* These are pages people read, not skim. */
 .markdown {
   --ifm-h2-vertical-rhythm-top: 2.4;
   line-height: 1.7;
@@ -154,6 +170,17 @@
    through the theme's padding variable (26 px of line plus 9 px above and below). */
 :root {
   --ifm-navbar-item-padding-vertical: 0.5625rem;
+}
+/* "Get NetCage" opens a list: the theme pads the box round the link, not the link, which stayed 22 px high. */
+.navbar__item.dropdown {
+  padding-block: 0;
+}
+.navbar__item.dropdown > .navbar__link {
+  display: inline-block;
+  padding-block: var(--ifm-navbar-item-padding-vertical);
+}
+.navbar__item.dropdown > .dropdown__menu {
+  top: 100%;
 }
 
 .navbar__brand,
@@ -225,6 +252,25 @@
   button[class*='tocCollapsibleButton'],
   div[class*='buttonGroup'] button {
     min-block-size: 44px;
+  }
+  /* The footer's links, "Edit this page", the contents list, an open menu, a list of nothing but links, and every button. */
+  .footer__link-item,
+  .theme-edit-this-page,
+  .table-of-contents__link,
+  .dropdown__link,
+  main li > a:only-child,
+  .markdown td > a:only-child,
+  .button {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 44px;
+    min-inline-size: 44px;
+  }
+  .button {
+    justify-content: center;
+  }
+  .dropdown__link {
+    display: flex;
   }
 
   div[class*='buttonGroup'] button {
