@@ -1,0 +1,42 @@
+{
+  "theme.SearchBar.label": {
+    "message": "Buscar",
+    "description": "The search box: its name and the words inside it while it is empty"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Nenhum resultado",
+    "description": "The search box's list when nothing matches"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Ver todos os resultados",
+    "description": "The last line of the search box's list: opens the search page"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "Ver todos os resultados em “{context}”",
+    "description": "The same line, for one section"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "Ver todos os resultados fora de “{context}”",
+    "description": "The same line, for everything outside one section"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Resultados da busca por “{query}”",
+    "description": "The search page's heading once something was searched for"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Buscar na documentação",
+    "description": "The search page's heading before a search"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "Em tudo",
+    "description": "The search page: no section chosen"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "{count} página encontrada|{count} de páginas encontradas|{count} páginas encontradas",
+    "description": "The search page: how many. One form for each plural category of the language, in CLDR order, separated by |"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "Nenhuma página encontrada",
+    "description": "The search page when nothing matches"
+  }
+}

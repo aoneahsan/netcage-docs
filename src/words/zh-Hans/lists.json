@@ -2,7 +2,7 @@
   "apps.head.title": "获取 NetCage：Android APK、网站和使用文档",
   "apps.head.description": "在哪里获取 NetCage 的 Android 应用、网站和使用文档，以及它们各有什么用。应用是签名的 APK；NetCage 不在 Google Play 上。",
   "apps.title": "获取 NetCage",
-  "apps.lead": "NetCage Android 版是一个签名的 APK，放在它自己的网站上。它目前还不在 Google Play 上，所以更新也从网站获取。",
+  "apps.lead": "NetCage Android 版是一个签名的 APK，放在它自己的网站上。它不在 Google Play 上，所以更新也从网站获取。",
   "apps.apk.title": "Android 应用",
   "apps.apk.text": "防火墙本身，适用于 Android 8.0 及以上版本。不需要 Root，也不需要账号。打开文件之前，先把它的 SHA-256 与网站上的值核对。",
   "apps.apk.cta": "下载 Android 版",

@@ -2,7 +2,7 @@
   "apps.head.title": "Get NetCage: Android APK, website and docs",
   "apps.head.description": "Where to get the NetCage Android app, its website and its documentation, with what each one is for. The app is a signed APK; NetCage is not on Google Play.",
   "apps.title": "Get NetCage",
-  "apps.lead": "NetCage for Android is a signed APK on its own website. It isn’t on Google Play yet, so the website is also where its updates come from.",
+  "apps.lead": "NetCage for Android is a signed APK on its own website. It isn’t on Google Play, so the website is also where its updates come from.",
   "apps.apk.title": "The Android app",
   "apps.apk.text": "The firewall itself, for Android 8.0 or newer. It needs no root and no account. Compare the file’s SHA-256 with the one on the website before you open it.",
   "apps.apk.cta": "Download for Android",
