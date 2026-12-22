@@ -14,6 +14,9 @@ an account.
 Open **Settings ▸ Account** and choose **Continue with Google**. Google supplies the name and email address
 for authentication; Supabase stores the account identifier, contact row and versioned configuration.
 
+The account also keeps the language you picked, from version 1.7.0. Another phone and the website open in it, and
+NetCage's emails to you are written in it.
+
 To add an authenticator code after Google sign-in, read [Two-step sign-in](./two-step-sign-in.md).
 
 If account features are unavailable in the build, caging still works. Use the public
