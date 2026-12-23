@@ -217,9 +217,9 @@ landed on 2026-11-06 (all rights reserved), and the analytics wiring on 2026-09-
 
 | Context budget | Value |
 |---|---|
-| Last optimized | 2026-11-16 |
-| Next routine optimization eligible | 2026-12-16 |
-| Guide bytes | 14,744 B |
+| Last optimized | 2026-12-23 |
+| Next routine optimization eligible | 2027-01-22 |
+| Guide bytes | 17,276 B |
 | Covered subtree | `netcage-docs/` repo root |
 | Method | Already inside cap; the superseded 10-day cadence line replaced by this row, its verification prose kept inline. No content moved |
 | Fleet record | the workspace context-budget tracker (see the `netcage-root` umbrella guide) |
