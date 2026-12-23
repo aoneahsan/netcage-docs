@@ -26,7 +26,7 @@ Gardez une sauvegarde. Android rejette un remplacement dont le certificat de sig
 
 ## Pourquoi Android refuse-t-il la nouvelle version ? {/* #why-does-android-refuse-the-new-version */}
 
-La raison habituelle est le certificat de signature. Android n’installe un APK par-dessus un autre que si les deux ont été signés avec la même clé. NetCage 1.6.0 utilise le même certificat que la 1.5.0 : cette mise à jour passe donc directement. Une copie venue d’ailleurs que du site de NetCage peut ne pas correspondre, et Android a raison de la refuser.
+La raison habituelle est le certificat de signature. Android n’installe un APK par-dessus un autre que si les deux ont été signés avec la même clé. NetCage 1.7.0 utilise le même certificat que la 1.6.0 : cette mise à jour passe donc directement. Une copie venue d’ailleurs que du site de NetCage peut ne pas correspondre, et Android a raison de la refuser.
 
 ## Quels changements arrivent sans nouvel APK ? {/* #which-changes-arrive-without-a-new-apk */}
 

@@ -41,4 +41,6 @@ export const JOURNEY: readonly JourneyStep[] = [
   {step: 'step.11', date: '2026-11-23', source: 'source.release'},
   // the website's release list; app 1a9941e
   {step: 'step.12', date: '2026-12-07', source: 'source.release'},
+  // the website's release list; app 69a9298
+  {step: 'step.13', date: '@@DATE@@', source: 'source.release'},
 ];
