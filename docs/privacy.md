@@ -133,6 +133,14 @@ and duplicate reports. The first valid report makes the pack unavailable for new
 developer reviews it. Blocking a publisher is local: the opaque publisher ID stays on this phone until
 you unblock it.
 
+## What do caged-app reminders use? {/* #what-do-caged-app-reminders-use */}
+
+Reminders are off until you turn on Remind me when I open a caged app in Settings and allow Accessibility access in Android’s settings. Android then tells NetCage the package name of each app you open, and NetCage checks it against the cages saved on this phone. It does not read what is on the screen. It keeps no record of the apps you open and sends none of this anywhere. Turn Accessibility access off and the checks stop.
+
+## What does NetCage keep about Family and invitations? {/* #what-does-netcage-keep-about-family */}
+
+When a Family owner invites someone, NetCage stores the address they type and a hash of the invitation link, and emails that address through the developer’s own email service. The email names the owner by their Google name, or by their email address if there is none. Accepting or cancelling an invitation deletes its record. An unanswered one ends within 7 days, and the next daily cleanup deletes it. The owner sees each member’s email address, and each member sees the owner’s name or address. Nobody on the plan sees anyone else’s cages, backups or support messages. Your referral link carries a random code, not your name. When someone creates an account through it, NetCage records that link between the two accounts to count your reward. You see how many people joined, not who they are.
+
 ## Which permissions define the boundary? {/* #which-permissions-define-the-boundary */}
 
 `QUERY_ALL_PACKAGES` fills the picker with enabled, currently installed apps capable of internet access,

@@ -128,6 +128,14 @@ de la instalación. El servicio de denuncias guarda un hash de ese token, deriva
 duplicadas. La primera denuncia válida impide nuevas importaciones del pack mientras el desarrollador lo revisa. Bloquear a quien publica
 es algo local: el ID opaco del publicador se queda en este teléfono hasta que lo desbloquees.
 
+## ¿Qué usan los recordatorios de apps sin internet? {/* #what-do-caged-app-reminders-use */}
+
+Los recordatorios están desactivados hasta que activas «Recordármelo al abrir una app sin internet» en Ajustes y permites el acceso de Accesibilidad en los ajustes de Android. A partir de ahí, Android le dice a NetCage el nombre de paquete de cada app que abres, y NetCage lo compara con los cortes guardados en este teléfono. No lee lo que hay en la pantalla. No guarda registro de las apps que abres ni envía nada de esto a ninguna parte. Si quitas el acceso de Accesibilidad, las comprobaciones se detienen.
+
+## ¿Qué guarda NetCage sobre Family y las invitaciones? {/* #what-does-netcage-keep-about-family */}
+
+Cuando quien tiene un plan Family invita a alguien, NetCage guarda la dirección que escribe y un hash del enlace de invitación, y envía un correo a esa dirección a través de el servicio de correo propio del desarrollador. El correo identifica a quien invita por su nombre de Google o, si no lo tiene, por su dirección de correo. Al aceptar o cancelar una invitación, su registro se elimina. La que queda sin respuesta caduca en un máximo de 7 días y la siguiente limpieza diaria la elimina. Quien tiene el plan ve el correo de cada miembro, y cada miembro ve el nombre o la dirección de quien tiene el plan. Nadie del plan ve los cortes, las copias ni los mensajes de soporte de los demás. Tu enlace de recomendación lleva un código aleatorio, no tu nombre. Cuando alguien crea una cuenta con él, NetCage registra ese vínculo entre las dos cuentas para contar tu recompensa. Ves cuántas personas se unieron, no quiénes son.
+
 ## ¿Qué permisos definen el límite? {/* #which-permissions-define-the-boundary */}
 
 `QUERY_ALL_PACKAGES` llena la lista con las apps instaladas y habilitadas que pueden acceder a internet, incluidos los paquetes que

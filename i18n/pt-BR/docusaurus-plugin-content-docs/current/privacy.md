@@ -70,6 +70,14 @@ Este site não tem contas, login nem formulário de contato, e o que você digit
 
 Denunciar um Cage Pack não precisa de conta. O NetCage envia o código do pack, um motivo, detalhes opcionais e um token de instalação aleatório. O serviço de denúncias guarda um hash desse token, derivado por HMAC, para limitar o volume e as denúncias repetidas. A primeira denúncia válida torna o pack indisponível para novas importações enquanto o desenvolvedor o analisa. Bloquear um autor é local: o ID opaco do autor fica neste celular até você o desbloquear.
 
+## O que os lembretes de apps sem internet usam? {/* #what-do-caged-app-reminders-use */}
+
+Os lembretes ficam desativados até você ativar “Lembrar quando eu abrir um app sem internet” nas Configurações e permitir o acesso de Acessibilidade nas configurações do Android. A partir daí, o Android informa ao NetCage o nome do pacote de cada app que você abre, e o NetCage o compara com os bloqueios salvos neste celular. Ele não lê o que está na tela. Não guarda registro dos apps que você abre nem envia nada disso a lugar nenhum. Desative o acesso de Acessibilidade e as verificações param.
+
+## O que o NetCage guarda sobre o Family e os convites? {/* #what-does-netcage-keep-about-family */}
+
+Quando o titular de um plano Family convida alguém, o NetCage guarda o endereço digitado e um hash do link do convite, e envia um e-mail a esse endereço por meio do serviço de e-mail do próprio desenvolvedor. O e-mail identifica o titular pelo nome no Google ou, se não houver, pelo endereço de e-mail. Aceitar ou cancelar um convite exclui o registro dele. Um convite sem resposta expira em até 7 dias, e a limpeza diária seguinte o exclui. O titular vê o e-mail de cada membro, e cada membro vê o nome ou o endereço do titular. Ninguém no plano vê os bloqueios, os backups ou as mensagens de suporte dos outros. Seu link de indicação leva um código aleatório, não seu nome. Quando alguém cria uma conta por ele, o NetCage registra essa ligação entre as duas contas para contar sua recompensa. Você vê quantas pessoas entraram, não quem são.
+
 ## Que permissões definem o limite? {/* #which-permissions-define-the-boundary */}
 
 `QUERY_ALL_PACKAGES` preenche a lista com apps ativados e instalados capazes de usar a internet, incluindo pacotes de segundo plano e sem ícone. `FOREGROUND_SERVICE_SYSTEM_EXEMPTED` é o tipo de serviço de primeiro plano previsto e declarado para o serviço VPN configurado; o app não declara `FOREGROUND_SERVICE_SPECIAL_USE`. O acesso ao uso é opcional e serve para os totais de dados no aparelho. O NetCage não tem permissão de câmera, microfone, localização, contatos, SMS, registro de chamadas, número de telefone, mídia nem armazenamento.
