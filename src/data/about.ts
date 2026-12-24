@@ -11,7 +11,7 @@
 export const ABOUT_LASTMOD = '2026-12-24';
 
 export interface JourneyStep {
-  readonly step: `step.${1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16}`;
+  readonly step: `step.${1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17}`;
   readonly date: string;
   readonly source: 'source.app' | 'source.web' | 'source.docs' | 'source.decision' | 'source.release';
 }
@@ -49,4 +49,6 @@ export const JOURNEY: readonly JourneyStep[] = [
   {step: 'step.15', date: '@@DATE_1_9_0@@', source: 'source.release'},
   // the website's release list; app 1.10.0
   {step: 'step.16', date: '@@DATE_1_10_0@@', source: 'source.release'},
+  // the website's release list; app 1.11.0
+  {step: 'step.17', date: '@@DATE_1_11_0@@', source: 'source.release'},
 ];

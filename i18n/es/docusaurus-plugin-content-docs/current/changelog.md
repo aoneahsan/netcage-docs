@@ -6,7 +6,13 @@ sidebar_position: 13
 tags: [changelog, releases]
 ---
 
-De la más reciente a la más antigua. La versión 1.10.0, versionCode 10, es la actual y está disponible como APK firmado en el [sitio web de NetCage](https://netcage.aoneahsan.com/download). Usa el mismo certificado de firma que la 1.9.0. Las candidatas para tienda 1.0.0/código 1 y 1.2.0/código 2 se compilaron y se reemplazaron antes de subirse, así que los dos códigos están gastados. Las compilaciones anteriores instaladas a mano siguen registradas con los números que usaban entonces.
+De la más reciente a la más antigua. La versión 1.11.0, versionCode 11, es la actual y está disponible como APK firmado en el [sitio web de NetCage](https://netcage.aoneahsan.com/download). Usa el mismo certificado de firma que la 1.10.0. Las candidatas para tienda 1.0.0/código 1 y 1.2.0/código 2 se compilaron y se reemplazaron antes de subirse, así que los dos códigos están gastados. Las compilaciones anteriores instaladas a mano siguen registradas con los números que usaban entonces.
+
+## 1.11.0 — @@DATE_1_11_0@@ {/* #1110--@@DATE_1_11_0@@ */}
+
+- Desactiva o quita apps que venían con tu teléfono. NetCage solo toca las que hemos comprobado.
+- Recupera cualquiera de ellas después desde la misma página.
+- Guía: [Apps preinstaladas](./preinstalled-apps.md).
 
 ## 1.10.0 — @@DATE_1_10_0@@ {/* #1100--@@DATE_1_10_0@@ */}
 

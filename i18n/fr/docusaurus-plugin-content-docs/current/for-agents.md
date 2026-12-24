@@ -18,8 +18,8 @@ NetCage est un pare-feu par application pour Android. On choisit parmi les appli
 |---|---|
 | Package | `com.aoneahsan.netcage` |
 | Plateforme | Android 8.0 (API 26) et versions ultérieures |
-| Distribution | APK Android signé depuis https://netcage.aoneahsan.com/download ; la 1.10.0 est la version actuelle (la 1.4.0 était la première) |
-| Version actuelle | 1.10.0, versionCode 10 |
+| Distribution | APK Android signé depuis https://netcage.aoneahsan.com/download ; la 1.11.0 est la version actuelle (la 1.4.0 était la première) |
+| Version actuelle | 1.11.0, versionCode 11 |
 | Mécanisme | `VpnService` avec routage par application ; le tunnel n’a pas d’extrémité distante |
 | Root nécessaire | Non. Un moteur root facultatif existe et reste expérimental |
 | Type de service de premier plan | `systemExempted` seulement ; pas de `specialUse` |
@@ -75,6 +75,7 @@ Le pare-feu est gratuit. Plus et Family ajoutent de la place en ligne et sont pr
 | [Widgets et bouton des réglages rapides](./widgets-and-tile.md) | Les commandes en dehors de l’appli |
 | [Appels indésirables](./spam-calls.md) | Bloquez un numéro, tous ceux qui commencent pareil, des pays entiers ou les numéros masqués sur Android 10 et plus, et signalez-les pour que cela compte pour tous |
 | [Verrouillage et applis masquées](./app-lock-and-hidden-apps.md) | Protégez une appli par un code PIN ou votre empreinte, ou masquez-la de l’écran d’accueil et de la recherche. Que faire si vous oubliez le code PIN ou retirez NetCage |
+| [Applis préinstallées](./preinstalled-apps.md) | Désactivez ou retirez sans ordinateur les applis livrées avec votre téléphone : celles que NetCage autorise, comment les rétablir et la place gagnée |
 | [Assistance, sauvegarde et compte](./account-and-sync.md) | La connexion Google facultative, la sauvegarde, les réponses privées de l’assistance et la suppression |
 | [Paramètres et données](./settings-and-data.md) | Exporter et importer une configuration, le journal des événements, l’apparence, ce qui n’est pas synchronisé |
 | [Confidentialité](./privacy.md) | Ce que le VPN peut voir, ce que transportent les connexions de NetCage, chaque destinataire |

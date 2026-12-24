@@ -37,6 +37,7 @@
   "step.14": "La 1.8.0 mantiene tus apps sin internet en la lista con el interruptor general apagado y pregunta antes de borrar algo.",
   "step.15": "La 1.9.0 para las llamadas spam antes de que suene el teléfono y permite denunciar un número para que cuente para todos.",
   "step.16": "La 1.10.0 bloquea una app con un PIN o una huella, o la oculta del teléfono hasta que haga falta.",
+  "step.17": "La 1.11.0 desactiva o quita sin ordenador las apps que venían con el teléfono, y puede recuperarlas.",
   "about.made": "Cómo está hecho",
   "about.made.1": "**La app.** Kotlin y Jetpack Compose, para Android 8.0 y versiones posteriores, sobre el espacio de VPN de Android. No necesita root; el motor root es opcional y lleva la etiqueta de experimental.",
   "about.made.2": "**Las cuentas.** Opcionales, y solo con Google. El corte funciona sin iniciar sesión y sin conexión; [Soporte, copia de seguridad y cuenta](/account-and-sync) explica lo que añade una cuenta.",

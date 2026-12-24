@@ -37,6 +37,7 @@
   "step.14": "A 1.8.0 mantém seus apps sem internet na lista com a chave geral desligada e pergunta antes de limpar qualquer coisa.",
   "step.15": "A 1.9.0 para chamadas de spam antes de o celular tocar e permite denunciar um número para que conte para todos.",
   "step.16": "A 1.10.0 bloqueia um app com PIN ou digital, ou o oculta do celular até você querer de volta.",
+  "step.17": "A 1.11.0 desativa ou remove sem computador os apps que vieram com o celular, e pode trazê-los de volta.",
   "about.made": "Como ele é feito",
   "about.made.1": "**O app.** Kotlin e Jetpack Compose, para Android 8.0 e mais recentes, sobre a vaga de VPN do Android. Não precisa de root; o mecanismo root é opcional e indicado como experimental.",
   "about.made.2": "**Contas.** Opcionais, e só com login do Google. O bloqueio funciona sem login e offline; [Suporte, backup e conta](/account-and-sync) trata do que uma conta acrescenta.",
