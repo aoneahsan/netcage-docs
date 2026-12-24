@@ -21,8 +21,8 @@ connections on Wi-Fi or mobile with one switch.
 |---|---|
 | Package | `com.aoneahsan.netcage` |
 | Platform | Android 8.0 (API 26) and newer |
-| Distribution | Signed Android APK from https://netcage.aoneahsan.com/download; 1.13.0 is the current release (1.4.0 was the first) |
-| Current version | 1.13.0, versionCode 13 |
+| Distribution | Signed Android APK from https://netcage.aoneahsan.com/download; 1.14.0 is the current release (1.4.0 was the first) |
+| Current version | 1.14.0, versionCode 14 |
 | Mechanism | `VpnService` with app-based routing; the tunnel has no remote endpoint |
 | Root required | No. An opt-in root engine exists and is experimental |
 | Foreground-service type | `systemExempted` only; no `specialUse` |
@@ -93,6 +93,7 @@ authority; quote a price with its date.
 | [Preinstalled apps](./preinstalled-apps.md) | Switch off or remove the apps your phone came with, without a computer: which ones NetCage allows, how to bring them back, and how much space it frees |
 | [Fewer ads, no new apps](./fewer-ads-and-no-new-apps.md) | Keep anyone from installing apps on your phone, and see fewer ads in apps and browsers through AdGuard DNS: how to turn each on, and what it can’t stop |
 | [Keep the screen on](./keep-the-screen-on.md) | Keep the screen from turning off for one hour, four hours, while charging or until you stop it, in every app or only some, with a battery level where it ends |
+| [Messages](./messages.md) | Copy SMS from your Android phone to your NetCage account and read them on the website, codes included. They are locked on the phone, and only you can open them |
 | [Support, backup and account](./account-and-sync.md) | Optional Google sign-in, backup, private support replies and deletion |
 | [Settings and your data](./settings-and-data.md) | Export and import a configuration, the event log, appearance options, what does not sync |
 | [Privacy](./privacy.md) | What the VPN can see, what NetCage’s own connections carry, every recipient |

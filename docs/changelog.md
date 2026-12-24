@@ -6,9 +6,15 @@ sidebar_position: 13
 tags: [changelog, releases]
 ---
 
-Latest first. Version 1.13.0, versionCode 13, is the current release, available as a signed APK from the [NetCage website](https://netcage.aoneahsan.com/download). It uses the same signing certificate as 1.12.0. The 1.0.0/code 1 and 1.2.0/code 2 store candidates were built and superseded before
+Latest first. Version 1.14.0, versionCode 14, is the current release, available as a signed APK from the [NetCage website](https://netcage.aoneahsan.com/download). It uses the same signing certificate as 1.13.0. The 1.0.0/code 1 and 1.2.0/code 2 store candidates were built and superseded before
 upload, so both codes are spent. Earlier sideloaded builds remain recorded under the numbers they used at
 the time.
+
+## 1.14.0 — @@DATE_1_14_0@@ {/* #1140--@@DATE_1_14_0@@ */}
+
+- Copy your SMS to your NetCage account and read them on the website, codes included. You need NetCage Messages, a separate app.
+- Each message is locked on your phone first. Only you can open it.
+- Guide: [Messages](./messages.md).
 
 ## 1.13.0 — @@DATE_1_13_0@@ {/* #1130--@@DATE_1_13_0@@ */}
 

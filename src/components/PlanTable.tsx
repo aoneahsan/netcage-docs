@@ -15,6 +15,7 @@ const ROWS: ReadonlyArray<readonly [label: string, cell: (plan: Plan) => string]
   [W['plans.backups'], (plan) => String(plan.backupVersions)],
   [W['plans.icons'], (plan) => String(plan.customIcons)],
   [W['plans.packs'], (plan) => (plan.publishedPacks === null ? W['plans.noLimit'] : String(plan.publishedPacks))],
+  [W['plans.messages'], (plan) => String(plan.messages)],
   [W['plans.questions'], (plan) => String(plan.questionsPerDay)],
   [W['plans.month'], (plan) => money(plan.monthly, plan)],
   [W['plans.year'], (plan) => money(plan.yearly, plan)],

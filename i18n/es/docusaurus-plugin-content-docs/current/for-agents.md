@@ -19,8 +19,8 @@ Wi-Fi o datos móviles con un solo interruptor.
 |---|---|
 | Paquete | `com.aoneahsan.netcage` |
 | Plataforma | Android 8.0 (API 26) o posterior |
-| Distribución | APK firmado para Android desde https://netcage.aoneahsan.com/download; la 1.13.0 es la versión actual (la 1.4.0 fue la primera) |
-| Versión actual | 1.13.0, versionCode 13 |
+| Distribución | APK firmado para Android desde https://netcage.aoneahsan.com/download; la 1.14.0 es la versión actual (la 1.4.0 fue la primera) |
+| Versión actual | 1.14.0, versionCode 14 |
 | Mecanismo | `VpnService` con rutas por app; el túnel no tiene ningún extremo remoto |
 | Necesita root | No. Existe un motor root opcional y es experimental |
 | Tipo de servicio en primer plano | Solo `systemExempted`; sin `specialUse` |
@@ -84,6 +84,7 @@ El firewall es gratuito. Plus y Family añaden espacio en línea y figuran, con 
 | [Apps preinstaladas](./preinstalled-apps.md) | Desactiva o quita sin ordenador las apps que venían con tu teléfono: cuáles permite NetCage, cómo recuperarlas y cuánto espacio liberan |
 | [Menos anuncios, sin apps nuevas](./fewer-ads-and-no-new-apps.md) | Impide que alguien instale apps en tu teléfono y ve menos anuncios en apps y navegadores con AdGuard DNS: cómo activar cada cosa y qué no puede parar |
 | [Pantalla encendida](./keep-the-screen-on.md) | Evita que la pantalla se apague durante una o cuatro horas, mientras carga o hasta que lo pares, en todas las apps o solo en algunas, con un nivel de batería límite |
+| [Mensajes](./messages.md) | Copia los SMS de tu teléfono Android a tu cuenta de NetCage y léelos en la web, códigos incluidos. Se cierran en el teléfono y solo tú puedes abrirlos |
 | [Soporte, copia de seguridad y cuenta](./account-and-sync.md) | El inicio de sesión opcional con Google, la copia de seguridad, las respuestas privadas del soporte y la eliminación |
 | [Ajustes y tus datos](./settings-and-data.md) | Exportar e importar una configuración, el registro de eventos, la apariencia y lo que no se sincroniza |
 | [Privacidad](./privacy.md) | Qué puede ver la VPN, qué llevan las conexiones propias de NetCage y cada destinatario |

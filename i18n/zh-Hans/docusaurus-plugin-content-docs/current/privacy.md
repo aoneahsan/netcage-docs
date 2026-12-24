@@ -90,9 +90,13 @@ Family 套餐的所有者邀请他人时，NetCage 会保存所填写的邮箱�
 
 AdGuard 能看到。打开“少看广告”后，这部手机查询的每个网站和服务，都由 Android 向 AdGuard DNS 询问地址，AdGuard 按自己的隐私政策处理这些名称。NetCage 不会收到它们。在 NetCage 或 Android 的“专用 DNS”设置中关闭后，查询就恢复平常的方式。“不装新应用”只在这部手机上运行：NetCage 会察觉商店或安装程序打开、有应用装入，但不会发送这些信息。
 
+## 我复制到账号的短信会怎样？ {/* #what-happens-to-sms-i-copy-to-my-account */}
+
+只有当你安装另一个应用 NetCage Messages、允许它读取短信，并在 NetCage 中打开复制后，才会复制短信。通讯录和电话权限是可选的，用来显示发件人和 SIM 卡。NetCage Messages 没有联网权限，只能把短信交给同一部手机上的 NetCage。NetCage 会先在手机上用 AES-256-GCM 给每条短信加锁，连同发件人和类别，然后才发送。你的短信密码和恢复密钥绝不会传给我们，所以我们读不了短信；两样都丢失时，我们也无法替你打开。数据库保存加锁后的内容、它的长度、短信的发送时间和你的账号。达到套餐的短信数量后，会先删除最早的。你可以随时删除一条或全部；删除账号会删除所有短信。手机上的短信保持原样。
+
 ## 哪些权限划定了边界？ {/* #which-permissions-define-the-boundary */}
 
-`QUERY_ALL_PACKAGES` 用来在选择列表中填入已启用、已安装且能联网的应用，包括后台软件包和没有桌面图标的软件包。`FOREGROUND_SERVICE_SYSTEM_EXEMPTED` 是为所配置的 VPN 服务声明的、符合条件的前台服务类型；发布的版本没有声明 `FOREGROUND_SERVICE_SPECIAL_USE`。使用情况访问权限是可选的，用于在设备上统计流量总量。NetCage 没有相机、麦克风、位置、通讯录、短信、通话记录、电话号码、媒体或存储权限。
+`QUERY_ALL_PACKAGES` 用来在选择列表中填入已启用、已安装且能联网的应用，包括后台软件包和没有桌面图标的软件包。`FOREGROUND_SERVICE_SYSTEM_EXEMPTED` 是为所配置的 VPN 服务声明的、符合条件的前台服务类型；发布的版本没有声明 `FOREGROUND_SERVICE_SPECIAL_USE`。使用情况访问权限是可选的，用于在设备上统计流量总量。NetCage 没有相机、麦克风、位置、通讯录、短信、通话记录、电话号码、媒体或存储权限。如果你安装 NetCage Messages，这个单独的应用会请求短信权限，NetCage 会先在手机上给短信加锁，再复制到你的账号。
 
 Android 在[软件包可见性指南](https://developer.android.com/training/package-visibility)中说明了选择列表的边界，在 [`systemExempted` 参考](https://developer.android.com/develop/background-work/services/fgs/service-types#system-exempted)中说明了这种 VPN 服务类型。
 
@@ -104,7 +108,7 @@ Android 在[软件包可见性指南](https://developer.android.com/training/pac
 
 ## NetCage 不收集什么？ {/* #what-does-netcage-not-collect */}
 
-NetCage 不收集精确位置、财务信息、健康或健身数据、通讯录、日历条目、音频、视频、你的消息账号中的短信或邮件内容、文件和文档，以及网页浏览历史。它没有获取这些数据类型的权限。“语音”在网站上，不在应用里，只在**开始说话**和**停止**之间录音。
+NetCage 不收集精确位置、财务信息、健康或健身数据、通讯录、日历条目、音频、视频、你的消息账号中的短信或邮件内容、文件和文档，以及网页浏览历史。它没有获取这些数据类型的权限。“语音”在网站上，不在应用里，只在**开始说话**和**停止**之间录音。如果你安装 NetCage Messages，这个单独的应用会请求短信权限，NetCage 会先在手机上给短信加锁，再复制到你的账号。
 
 大致地区则不同：Google Analytics for Firebase 可以根据经遮盖的 IP 地址推断它，Microsoft Clarity 可能会收到国家或地区。自定义图标也是你通过 Android 系统选择器选出的照片。导出和导入使用这部手机上的系统文件选择器；NetCage 不会上传所选的备份文件。
 

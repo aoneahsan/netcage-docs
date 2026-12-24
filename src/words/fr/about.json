@@ -40,6 +40,7 @@
   "step.17": "La 1.11.0 désactive ou retire sans ordinateur les applis livrées avec le téléphone, et peut les rétablir.",
   "step.18": "La 1.12.0 refuse les nouvelles applis tant que le code PIN ne les autorise pas, et montre moins de publicités grâce à AdGuard DNS.",
   "step.19": "La 1.13.0 garde l’écran allumé aussi longtemps que vous le voulez, avec un bloc dans les réglages rapides.",
+  "step.20": "La 1.14.0 copie les SMS sur votre compte, verrouillés d’abord sur le téléphone : vous seul pouvez les lire sur un ordinateur.",
   "about.made": "Comment il est fait",
   "about.made.1": "**L’appli.** Kotlin et Jetpack Compose, pour Android 8.0 et versions ultérieures, sur l’emplacement VPN d’Android. Sans root ; le moteur root est facultatif et indiqué comme expérimental.",
   "about.made.2": "**Les comptes.** Facultatifs, avec la connexion Google seulement. Le blocage fonctionne sans compte et hors ligne ; [Assistance, sauvegarde et compte](/account-and-sync) dit ce qu’ajoute un compte.",

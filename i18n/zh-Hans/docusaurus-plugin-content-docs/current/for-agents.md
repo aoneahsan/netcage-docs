@@ -18,8 +18,8 @@ NetCage 是一款按应用控制的 Android 防火墙。用户从已启用、已
 |---|---|
 | 软件包 | `com.aoneahsan.netcage` |
 | 平台 | Android 8.0（API 26）及以上版本 |
-| 发布方式 | 从 https://netcage.aoneahsan.com/download 获取的签名 Android APK；当前版本是 1.13.0（首个版本是 1.4.0） |
-| 当前版本 | 1.13.0，versionCode 13 |
+| 发布方式 | 从 https://netcage.aoneahsan.com/download 获取的签名 Android APK；当前版本是 1.14.0（首个版本是 1.4.0） |
+| 当前版本 | 1.14.0，versionCode 14 |
 | 机制 | 按应用路由的 `VpnService`；隧道没有远程端点 |
 | 是否需要 Root | 不需要。另有一个要用户自己开启的 Root 引擎，属于实验性功能 |
 | 前台服务类型 | 只有 `systemExempted`；没有 `specialUse` |
@@ -78,6 +78,7 @@ Android 允许 `VpnService` 引导选定的应用。NetCage 在设备上建立�
 | [自带应用](./preinstalled-apps.md) | 不用电脑就能停用或移除手机自带的应用：NetCage 允许处理哪些、怎样找回，以及能腾出多少空间 |
 | [少看广告，不装新应用](./fewer-ads-and-no-new-apps.md) | 不让任何人在你的手机上安装应用，并通过 AdGuard DNS 在应用和浏览器中少看广告：怎样分别打开，以及它们拦不住什么 |
 | [屏幕保持亮着](./keep-the-screen-on.md) | 让屏幕在一小时、四小时、充电期间或直到你关闭前都不熄灭，可用于所有应用或只用于部分应用，并可设定停止时的电量 |
+| [短信](./messages.md) | 把 Android 手机的短信复制到你的 NetCage 账号，在网站上阅读，包括验证码。短信在手机上就已锁好，只有你能打开 |
 | [支持、备份和账号](./account-and-sync.md) | 可选的 Google 登录、备份、私密的支持回复和删除 |
 | [设置和你的数据](./settings-and-data.md) | 导出和导入配置、事件记录、外观选项、哪些设置不会同步 |
 | [隐私](./privacy.md) | VPN 能看到什么、NetCage 自己的连接带有什么、每一个接收方 |

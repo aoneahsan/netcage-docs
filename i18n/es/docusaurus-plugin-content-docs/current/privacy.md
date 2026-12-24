@@ -148,13 +148,17 @@ Tu PIN se guarda en este teléfono como un hash con sal. Android comprueba tu hu
 
 AdGuard. Al activar Menos anuncios, Android le pregunta a AdGuard DNS la dirección de cada web y servicio que busca este teléfono, y AdGuard trata esos nombres según su propia política de privacidad. NetCage no los recibe. Desactívalo en NetCage, o en el ajuste DNS privado de Android, y las búsquedas vuelven a la forma habitual. Sin apps nuevas funciona solo en este teléfono: NetCage nota que se abre una tienda o un instalador y que llega una app, y no envía nada de eso.
 
+## ¿Qué pasa con los SMS que copio a mi cuenta? {/* #what-happens-to-sms-i-copy-to-my-account */}
+
+No se copia nada si no instalas NetCage Messages, una app aparte, le permites leer SMS y activas la copia en NetCage. Los permisos de contactos y teléfono son opcionales; sirven para nombrar al remitente y la SIM. NetCage Messages no tiene permiso de internet, así que solo puede entregar los mensajes a NetCage en el mismo teléfono. NetCage bloquea allí cada mensaje, con su remitente y su tipo, mediante AES-256-GCM antes de enviarlo. Tu contraseña de mensajes y tu clave de recuperación nunca nos llegan, así que no podemos leer un mensaje ni abrir los tuyos si pierdes las dos. La base de datos guarda el texto bloqueado, su longitud, la hora en que se envió el mensaje y tu cuenta. Al llegar al número de mensajes de tu plan, se eliminan primero los más antiguos. Puedes eliminar uno o todos cuando quieras, y al eliminar tu cuenta se eliminan todos. Los SMS de tu teléfono se quedan como están.
+
 ## ¿Qué permisos definen el límite? {/* #which-permissions-define-the-boundary */}
 
 `QUERY_ALL_PACKAGES` llena la lista con las apps instaladas y habilitadas que pueden acceder a internet, incluidos los paquetes que
 trabajan en segundo plano y los que no tienen icono. `FOREGROUND_SERVICE_SYSTEM_EXEMPTED` es el tipo de servicio en primer plano que
 corresponde y que se declara para el servicio de VPN configurado; la versión publicada no declara `FOREGROUND_SERVICE_SPECIAL_USE`. El
 acceso a los datos de uso es opcional y permite ver los totales de datos en el teléfono. NetCage no tiene permiso de cámara, micrófono,
-ubicación, contactos, SMS, registro de llamadas, número de teléfono, multimedia ni almacenamiento.
+ubicación, contactos, SMS, registro de llamadas, número de teléfono, multimedia ni almacenamiento. Si añades NetCage Messages, esa app aparte pide permiso para los SMS, y NetCage los copia a tu cuenta, cerrados antes en el teléfono.
 
 Android documenta el límite de la lista en su
 [guía de visibilidad de paquetes](https://developer.android.com/training/package-visibility) y el tipo de VPN en su
@@ -178,7 +182,7 @@ las elimine a mano; NetCage no promete ningún plazo fijo de eliminación en el 
 NetCage no recopila la ubicación precisa, información financiera, datos de salud o de actividad física, contactos, eventos del calendario,
 audio, video, SMS ni el contenido de los correos de tus cuentas de mensajería, archivos y documentos, ni el historial de navegación. No
 tiene ningún permiso para esos tipos de datos. Hablar está en el sitio web, no en la app, y solo graba entre **Empezar a hablar** y
-**Detener**.
+**Detener**. Si añades NetCage Messages, esa app aparte pide permiso para los SMS, y NetCage los copia a tu cuenta, cerrados antes en el teléfono.
 
 La región aproximada es distinta: Google Analytics for Firebase puede deducirla de una dirección IP enmascarada, y Microsoft Clarity puede
 recibir el país o la región. Un icono personalizado es también una foto que eliges con el selector del sistema Android. Exportar e importar

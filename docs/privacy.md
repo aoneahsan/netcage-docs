@@ -153,13 +153,17 @@ Your PIN is kept on this phone as a salted hash. Android checks your fingerprint
 
 AdGuard does. When you turn Fewer ads on, Android asks AdGuard DNS for the address of every site and service this phone looks up, and AdGuard handles those names under its own privacy policy. NetCage does not receive them. Turn it off in NetCage, or in Android’s Private DNS setting, and lookups go the usual way again. No new apps works on this phone alone: NetCage notices a store or installer opening and an app arriving, and sends none of it.
 
+## What happens to SMS I copy to my account? {/* #what-happens-to-sms-i-copy-to-my-account */}
+
+Nothing is copied unless you install NetCage Messages, a separate app, let it read SMS and turn copying on in NetCage. Contacts and phone access are optional; they name the sender and the SIM. NetCage Messages has no internet permission, so it can only hand messages to NetCage on the same phone. NetCage locks each message there, sender and kind included, with AES-256-GCM before it leaves. Your messages password and recovery key never reach us, so we can’t read a message, or open your messages if you lose both. The database stores the locked text, its length, the time the message was sent and your account. Once your plan’s number of messages is reached, the oldest are deleted first. You can delete one message or all of them at any time, and deleting your account deletes them all. The SMS on your phone stay as they are.
+
 ## Which permissions define the boundary? {/* #which-permissions-define-the-boundary */}
 
 `QUERY_ALL_PACKAGES` fills the picker with enabled, currently installed apps capable of internet access,
 including background and non-launcher packages. `FOREGROUND_SERVICE_SYSTEM_EXEMPTED` is the eligible
 foreground-service type declared for the configured VPN service; the release does not declare
 `FOREGROUND_SERVICE_SPECIAL_USE`. Usage Access is optional and powers on-device data totals. NetCage holds
-no camera, microphone, location, contacts, SMS, call-log, phone-number, media or storage permission.
+no camera, microphone, location, contacts, SMS, call-log, phone-number, media or storage permission. If you add NetCage Messages, that separate app asks for SMS, and NetCage copies them to your account, locked on the phone first.
 
 Android documents the picker boundary in its
 [package-visibility guidance](https://developer.android.com/training/package-visibility) and the VPN type
@@ -184,7 +188,7 @@ deletes them manually; NetCage promises no fixed mailbox deletion period.
 NetCage does not collect precise location, financial information, health or fitness data, contacts,
 calendar entries, audio, video, SMS or email content from your messaging accounts, files and documents,
 or web browsing history. It holds no permission for those data types. Speak is on the website,
-not in the app, and records only between **Start speaking** and **Stop**.
+not in the app, and records only between **Start speaking** and **Stop**. If you add NetCage Messages, that separate app asks for SMS, and NetCage copies them to your account, locked on the phone first.
 
 Approximate region is different: Google Analytics for Firebase can derive it from a masked IP address,
 and Microsoft Clarity can receive country or region. A custom icon is

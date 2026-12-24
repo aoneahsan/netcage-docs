@@ -90,9 +90,13 @@ Seu PIN fica neste celular como um hash com sal. O Android confere sua impressã
 
 O AdGuard. Quando você ativa Menos anúncios, o Android pergunta ao AdGuard DNS o endereço de cada site e serviço que este celular procura, e o AdGuard trata esses nomes conforme a própria política de privacidade. O NetCage não os recebe. Desative no NetCage, ou na configuração DNS particular do Android, e a busca volta ao caminho normal. Sem apps novos funciona só neste celular: o NetCage percebe quando uma loja ou um instalador abre e quando um app chega, e não envia nada disso.
 
+## O que acontece com os SMS que copio para minha conta? {/* #what-happens-to-sms-i-copy-to-my-account */}
+
+Nada é copiado a menos que você instale o NetCage Messages, um app separado, permita que ele leia SMS e ative a cópia no NetCage. Os acessos a contatos e telefone são opcionais; servem para mostrar o nome do remetente e o chip. O NetCage Messages não tem permissão de internet, então só pode entregar as mensagens ao NetCage no mesmo celular. O NetCage tranca cada mensagem ali, com remetente e tipo, usando AES-256-GCM antes de enviá-la. Sua senha das mensagens e sua chave de recuperação nunca chegam até nós, então não podemos ler uma mensagem nem abrir as suas se você perder as duas. O banco de dados guarda o texto trancado, o tamanho dele, a hora em que a mensagem foi enviada e sua conta. Quando o número de mensagens do seu plano é atingido, as mais antigas são excluídas primeiro. Você pode excluir uma mensagem ou todas quando quiser, e excluir a conta exclui todas. Os SMS do seu celular ficam como estão.
+
 ## Que permissões definem o limite? {/* #which-permissions-define-the-boundary */}
 
-`QUERY_ALL_PACKAGES` preenche a lista com apps ativados e instalados capazes de usar a internet, incluindo pacotes de segundo plano e sem ícone. `FOREGROUND_SERVICE_SYSTEM_EXEMPTED` é o tipo de serviço de primeiro plano previsto e declarado para o serviço VPN configurado; o app não declara `FOREGROUND_SERVICE_SPECIAL_USE`. O acesso ao uso é opcional e serve para os totais de dados no aparelho. O NetCage não tem permissão de câmera, microfone, localização, contatos, SMS, registro de chamadas, número de telefone, mídia nem armazenamento.
+`QUERY_ALL_PACKAGES` preenche a lista com apps ativados e instalados capazes de usar a internet, incluindo pacotes de segundo plano e sem ícone. `FOREGROUND_SERVICE_SYSTEM_EXEMPTED` é o tipo de serviço de primeiro plano previsto e declarado para o serviço VPN configurado; o app não declara `FOREGROUND_SERVICE_SPECIAL_USE`. O acesso ao uso é opcional e serve para os totais de dados no aparelho. O NetCage não tem permissão de câmera, microfone, localização, contatos, SMS, registro de chamadas, número de telefone, mídia nem armazenamento. Se você adicionar o NetCage Messages, esse app separado pede acesso aos SMS, e o NetCage os copia para a sua conta, trancados antes no celular.
 
 O Android descreve o limite da lista nas [orientações sobre visibilidade de pacotes](https://developer.android.com/training/package-visibility) e o tipo do serviço VPN na [referência de `systemExempted`](https://developer.android.com/develop/background-work/services/fgs/service-types#system-exempted).
 
@@ -104,7 +108,7 @@ Os dados de análise dos provedores seguem os prazos de retenção de cada um. A
 
 ## O que o NetCage não coleta? {/* #what-does-netcage-not-collect */}
 
-O NetCage não coleta localização precisa, dados financeiros, dados de saúde ou condicionamento físico, contatos, eventos de agenda, áudio, vídeo, conteúdo de SMS ou de e-mails das suas contas de mensagens, arquivos e documentos nem histórico de navegação. Ele não tem permissão para esses tipos de dados. O Falar fica no site, não no app, e só grava entre **Começar a falar** e **Parar**.
+O NetCage não coleta localização precisa, dados financeiros, dados de saúde ou condicionamento físico, contatos, eventos de agenda, áudio, vídeo, conteúdo de SMS ou de e-mails das suas contas de mensagens, arquivos e documentos nem histórico de navegação. Ele não tem permissão para esses tipos de dados. O Falar fica no site, não no app, e só grava entre **Começar a falar** e **Parar**. Se você adicionar o NetCage Messages, esse app separado pede acesso aos SMS, e o NetCage os copia para a sua conta, trancados antes no celular.
 
 A região aproximada é um caso à parte: o Google Analytics for Firebase pode deduzi-la de um endereço IP mascarado, e o Microsoft Clarity pode receber o país ou a região. Um ícone personalizado também é uma foto que você escolhe no seletor do Android. A exportação e a importação usam o seletor de documentos do sistema neste celular; o NetCage não envia o arquivo de backup escolhido.
 

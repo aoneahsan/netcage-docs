@@ -31,6 +31,7 @@
   "plans.backups": "保存するバックアップのバージョン",
   "plans.icons": "保存するカスタムアイコン",
   "plans.packs": "公開できる Cage Pack",
+  "plans.messages": "保存するメッセージ",
   "plans.questions": "「NetCage に質問」の 1 日の件数",
   "plans.month": "月額",
   "plans.year": "年額",
