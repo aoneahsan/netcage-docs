@@ -274,7 +274,7 @@ among them.
 
 ### Which version do these pages describe?
 
-NetCage 1.6.0, released on 7 December 2026. The changelog lists what each version added, so you can tell whether a
+NetCage 1.7.0, released on 24 December 2026. The changelog lists what each version added, so you can tell whether a
 screen described here is on your phone yet.
 
 ### Is NetCage on Google Play?
@@ -322,7 +322,7 @@ Android grants internet access to any app that declares it, at install, and most
 
 ## How NetCage got here
 
-Each row is dated from a commit in the app, website or documentation repository, a recorded decision, or the release record. Steps nobody can date are left out. Version details are in the changelog . Date What happened Dated by 24 August 2026 The app repository starts with a specification and a build plan. App repository 25 August 2026 The tunnel engine works: caged apps are routed into it and refused, with profiles and schedules on top. App repository 27 August 2026 First commit of this documentation site. This repository 28 August 2026 The website goes live at netcage.aoneahsan.com with its privacy policy and terms. Website repository 31 August 2026 This site goes live at netcage-docs.aoneahsan.com. This repository 31 August 2026 Versions restart at 1.0.0, so no earlier test build reads as a release. App repository 7 November 2026 Ahsan records the vision behind NetCage. Recorded decision 12 November 2026 NetCage stays native Kotlin and is distributed as a signed APK from the website, not Google Play. Recorded decision 17 November 2026 1.4.0, the first public release, at the website’s download page. Release record 20 November 2026 Wording fixes start arriving as signed files, first proven on a phone. App repository 23 November 2026 1.5.0: two-step sign-in and single-use recovery codes. Release record 7 December 2026 1.6.0: the Uncaged filter, caged-app reminders, and setup that remembers permission choices. Release record
+Each row is dated from a commit in the app, website or documentation repository, a recorded decision, or the release record. Steps nobody can date are left out. Version details are in the changelog . Date What happened Dated by 24 August 2026 The app repository starts with a specification and a build plan. App repository 25 August 2026 The tunnel engine works: caged apps are routed into it and refused, with profiles and schedules on top. App repository 27 August 2026 First commit of this documentation site. This repository 28 August 2026 The website goes live at netcage.aoneahsan.com with its privacy policy and terms. Website repository 31 August 2026 This site goes live at netcage-docs.aoneahsan.com. This repository 31 August 2026 Versions restart at 1.0.0, so no earlier test build reads as a release. App repository 7 November 2026 Ahsan records the vision behind NetCage. Recorded decision 12 November 2026 NetCage stays native Kotlin and is distributed as a signed APK from the website, not Google Play. Recorded decision 17 November 2026 1.4.0, the first public release, at the website’s download page. Release record 20 November 2026 Wording fixes start arriving as signed files, first proven on a phone. App repository 23 November 2026 1.5.0: two-step sign-in and single-use recovery codes. Release record 7 December 2026 1.6.0: the Uncaged filter, caged-app reminders, and setup that remembers permission choices. Release record 24 December 2026 1.7.0: ten languages, a tour of each main page, and backup that starts for a new account. Release record
 
 ## How it’s made
 
@@ -464,7 +464,7 @@ Keep a backup. Android will reject a replacement whose signing certificate diffe
 ## Why does Android refuse the new version?
 
 The usual reason is the signing certificate. Android installs an APK over another only if both were signed by the same
-key. NetCage 1.6.0 uses the same certificate as 1.5.0, so that update goes straight over. A copy from somewhere other
+key. NetCage 1.7.0 uses the same certificate as 1.6.0, so that update goes straight over. A copy from somewhere other
 than the NetCage website may not match, and Android is right to refuse it.
 
 ## Which changes arrive without a new APK?
@@ -774,9 +774,21 @@ Last updated on 22 Dec 2026
 
 Source: https://netcage-docs.aoneahsan.com/changelog/
 
-Latest first. Version 1.6.0, versionCode 6, is the current release, available as a signed APK from the NetCage website (opens in a new tab) . It uses the same signing certificate as 1.5.0. The 1.0.0/code 1 and 1.2.0/code 2 store candidates were built and superseded before
+Latest first. Version 1.7.0, versionCode 7, is the current release, available as a signed APK from the NetCage website (opens in a new tab) . It uses the same signing certificate as 1.6.0. The 1.0.0/code 1 and 1.2.0/code 2 store candidates were built and superseded before
 upload, so both codes are spent. Earlier sideloaded builds remain recorded under the numbers they used at
 the time.
+
+## 1.7.0 — 2026-12-24
+
+- NetCage now speaks ten languages. Choose yours in Settings.
+
+- Pages can show you around now: tap the route icon at the top of the app list, an app’s page, Profiles, Schedules, Settings or Help.
+
+- A link to an app’s page opens every time, even for a system app you’ve hidden from the list.
+
+- Backup now starts for an account that has never had one, and dates in your account read correctly on older Android versions.
+
+- Leaving a Family plan asks you first.
 
 ## 1.6.0 — 2026-12-07
 
@@ -898,7 +910,7 @@ correctly.
 The first working build: per-app caging over the sinkhole VpnService , profiles, schedules, day
 passes, the Quick Settings tile and home-screen widgets.
 Edit this page (opens in a new tab)
-Last updated on 22 Dec 2026
+Last updated on 23 Dec 2026
 
 ---
 
@@ -2555,7 +2567,7 @@ NetCage is a per-app firewall for Android. A user chooses from enabled, currentl
 use the internet, including background and non-launcher packages, then refuses a selected app’s
 connections on Wi-Fi or mobile with one switch.
 
-Fact Value Package com.aoneahsan.netcage Platform Android 8.0 (API 26) and newer Distribution Signed Android APK from https://netcage.aoneahsan.com/download (opens in a new tab) ; 1.6.0 is the current release (1.4.0 was the first) Current version 1.6.0, versionCode 6 Mechanism VpnService with app-based routing; the tunnel has no remote endpoint Root required No. An opt-in root engine exists and is experimental Foreground-service type systemExempted only; no specialUse Account required No for the firewall, Cage Pack import or reporting; yes for backup, in-app support and publishing a Cage Pack Product site https://netcage.aoneahsan.com Documentation https://netcage-docs.aoneahsan.com
+Fact Value Package com.aoneahsan.netcage Platform Android 8.0 (API 26) and newer Distribution Signed Android APK from https://netcage.aoneahsan.com/download (opens in a new tab) ; 1.7.0 is the current release (1.4.0 was the first) Current version 1.7.0, versionCode 7 Mechanism VpnService with app-based routing; the tunnel has no remote endpoint Root required No. An opt-in root engine exists and is experimental Foreground-service type systemExempted only; no specialUse Account required No for the firewall, Cage Pack import or reporting; yes for backup, in-app support and publishing a Cage Pack Product site https://netcage.aoneahsan.com Documentation https://netcage-docs.aoneahsan.com
 
 ## How does NetCage work?
 

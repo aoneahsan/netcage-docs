@@ -7,6 +7,13 @@
     <description>Release notes for NetCage, the per-app Android firewall.</description>
     <language>en</language>
     <item>
+      <title>NetCage 1.7.0</title>
+      <link>https://netcage-docs.aoneahsan.com/changelog/#170--2026-12-24</link>
+      <guid isPermaLink="false">netcage-1.7.0</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>- NetCage now speaks ten languages. Choose yours in Settings. - Pages can show you around now: tap the route icon at the top of the app list, an app’s page, Profiles, Schedules, Settings or Help. - A link to an app’s page opens every time, even for a system app you’ve hidden from the list. - Backup now starts for an account that has never had one, and dates in your account read correctly on older Android versions. - Leaving a Family plan asks you first.</description>
+    </item>
+    <item>
       <title>NetCage 1.6.0</title>
       <link>https://netcage-docs.aoneahsan.com/changelog/#160--2026-12-07</link>
       <guid isPermaLink="false">netcage-1.6.0</guid>
