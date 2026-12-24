@@ -18,8 +18,8 @@ NetCage は、Android 向けの、アプリごとのファイアウォールで�
 |---|---|
 | パッケージ | `com.aoneahsan.netcage` |
 | プラットフォーム | Android 8.0（API 26）以降 |
-| 配布 | https://netcage.aoneahsan.com/download の署名済み Android APK。現在のリリースは 1.8.0（最初は 1.4.0） |
-| 現在のバージョン | 1.8.0、versionCode 8 |
+| 配布 | https://netcage.aoneahsan.com/download の署名済み Android APK。現在のリリースは 1.9.0（最初は 1.4.0） |
+| 現在のバージョン | 1.9.0、versionCode 9 |
 | 仕組み | アプリ単位の経路指定を使う `VpnService`。トンネルに遠隔の接続先はない |
 | root 化の必要 | なし。自分で選んだときだけ使う root エンジンがあり、試験運用版 |
 | フォアグラウンドサービスの種類 | `systemExempted` のみ。`specialUse` はなし |
@@ -73,6 +73,7 @@ NetCage について、次のことを書かないでください。どれも事
 | [Cage Pack](./cage-packs.md) | 共有プロファイルの公開、インポート、報告、ブロック |
 | [スケジュールと一時許可](./schedules-and-day-passes.md) | 繰り返しの時間帯、夜をまたぐ場合と夏時間の扱い、一時許可、全体の一時停止 |
 | [ウィジェットとクイック設定のタイル](./widgets-and-tile.md) | アプリの外で操作できる場所 |
+| [迷惑電話](./spam-calls.md) | Android 10 以降で、1 つの番号、同じ数字で始まる番号、国ごと、非通知の着信をブロックできます。迷惑電話の報告は、全員のために集計されます |
 | [サポート、バックアップ、アカウント](./account-and-sync.md) | 任意の Google ログイン、バックアップ、サポートの非公開の返信、削除 |
 | [設定とデータ](./settings-and-data.md) | 設定のエクスポートとインポート、イベントログ、外観、同期されないもの |
 | [プライバシー](./privacy.md) | VPN から見えるもの、NetCage 自身の接続で送られるもの、すべての受信者 |

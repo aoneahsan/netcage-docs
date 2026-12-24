@@ -141,6 +141,10 @@ Reminders are off until you turn on Remind me when I open a caged app in Setting
 
 When a Family owner invites someone, NetCage stores the address they type and a hash of the invitation link, and emails that address through the developer’s own email service. The email names the owner by their Google name, or by their email address if there is none. Accepting or cancelling an invitation deletes its record. An unanswered one ends within 7 days, and the next daily cleanup deletes it. The owner sees each member’s email address, and each member sees the owner’s name or address. Nobody on the plan sees anyone else’s cages, backups or support messages. Your referral link carries a random code, not your name. When someone creates an account through it, NetCage records that link between the two accounts to count your reward. You see how many people joined, not who they are.
 
+## What does call blocking use? {/* #what-does-call-blocking-use */}
+
+NetCage decides on your phone whether a call rings, from lists kept there. It sends the caller’s number nowhere, and it has no contacts or call-log permission. The list of blocked calls stays on this phone. If you use account backup, it includes your call settings and the numbers you block or allow, with the names you gave them. The app downloads community lists by country, without saying who called you. Reporting a number needs an account: NetCage stores the number or its first digits, your answer, your reason, your note and the dates with it. Reports are added up, and only the result is published, never a report or a total. The NetCage team can read reports to review them. You can withdraw a report in NetCage, and deleting your account deletes them all.
+
 ## Which permissions define the boundary? {/* #which-permissions-define-the-boundary */}
 
 `QUERY_ALL_PACKAGES` fills the picker with enabled, currently installed apps capable of internet access,

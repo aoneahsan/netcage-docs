@@ -136,6 +136,10 @@ Los recordatorios están desactivados hasta que activas «Recordármelo al abrir
 
 Cuando quien tiene un plan Family invita a alguien, NetCage guarda la dirección que escribe y un hash del enlace de invitación, y envía un correo a esa dirección a través de el servicio de correo propio del desarrollador. El correo identifica a quien invita por su nombre de Google o, si no lo tiene, por su dirección de correo. Al aceptar o cancelar una invitación, su registro se elimina. La que queda sin respuesta caduca en un máximo de 7 días y la siguiente limpieza diaria la elimina. Quien tiene el plan ve el correo de cada miembro, y cada miembro ve el nombre o la dirección de quien tiene el plan. Nadie del plan ve los cortes, las copias ni los mensajes de soporte de los demás. Tu enlace de recomendación lleva un código aleatorio, no tu nombre. Cuando alguien crea una cuenta con él, NetCage registra ese vínculo entre las dos cuentas para contar tu recompensa. Ves cuántas personas se unieron, no quiénes son.
 
+## ¿Qué usa el bloqueo de llamadas? {/* #what-does-call-blocking-use */}
+
+NetCage decide en tu teléfono si una llamada suena, con listas guardadas allí. No envía el número de quien llama a ninguna parte y no tiene permiso de contactos ni de registro de llamadas. La lista de llamadas bloqueadas se queda en este teléfono. Si usas la copia de seguridad de la cuenta, incluye tus ajustes de llamadas y los números que bloqueas o permites, con los nombres que les pusiste. La app descarga listas de la comunidad por país, sin decir quién te llamó. Para denunciar un número hace falta una cuenta: NetCage guarda con ella el número o sus primeras cifras, tu respuesta, el motivo, tu nota y las fechas. Las denuncias se suman y solo se publica el resultado, nunca una denuncia ni un total. El equipo de NetCage puede leer las denuncias para revisarlas. Puedes retirar una denuncia en NetCage, y al eliminar tu cuenta se eliminan todas.
+
 ## ¿Qué permisos definen el límite? {/* #which-permissions-define-the-boundary */}
 
 `QUERY_ALL_PACKAGES` llena la lista con las apps instaladas y habilitadas que pueden acceder a internet, incluidos los paquetes que

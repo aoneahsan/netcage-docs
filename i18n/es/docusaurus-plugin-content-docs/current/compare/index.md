@@ -37,6 +37,6 @@ Cada página dice a quién le conviene quedarse donde está, qué deja de funcio
 
 ## ¿Qué conviene saber antes de NetCage? {/* #what-should-i-know-about-netcage-first */}
 
-Hace una sola cosa: rechaza en este teléfono las conexiones de la app que elijas y deja en paz a las demás. No es un bloqueador de anuncios ni un filtro de contenido. [Limitaciones](../limitations.md) enumera lo que eso te cuesta, y [Cómo funciona](../how-it-works.md) explica el túnel.
+Su firewall hace una sola cosa: rechaza en este teléfono las conexiones de la app que elijas y deja en paz a las demás. No es un bloqueador de anuncios ni un filtro de contenido. [Limitaciones](../limitations.md) enumera lo que eso te cuesta, y [Cómo funciona](../how-it-works.md) explica el túnel.
 
 La misma comparación está en [el sitio web de NetCage](https://netcage.aoneahsan.com/compare).

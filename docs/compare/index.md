@@ -37,6 +37,6 @@ Each page says who should stay where they are, what stops working when you switc
 
 ## What should I know about NetCage first? {/* #what-should-i-know-about-netcage-first */}
 
-It does one thing: it refuses a chosen app’s connections on this phone and leaves other apps alone. It isn’t an ad blocker or a content filter. [Limitations](../limitations.md) lists what that costs you, and [How it works](../how-it-works.md) explains the tunnel.
+Its firewall does one thing: it refuses a chosen app’s connections on this phone and leaves other apps alone. It isn’t an ad blocker or a content filter. [Limitations](../limitations.md) lists what that costs you, and [How it works](../how-it-works.md) explains the tunnel.
 
 The same comparison is on [the NetCage website](https://netcage.aoneahsan.com/compare).

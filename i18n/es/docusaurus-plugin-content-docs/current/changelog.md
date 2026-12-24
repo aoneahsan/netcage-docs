@@ -6,7 +6,13 @@ sidebar_position: 13
 tags: [changelog, releases]
 ---
 
-De la más reciente a la más antigua. La versión 1.8.0, versionCode 8, es la actual y está disponible como APK firmado en el [sitio web de NetCage](https://netcage.aoneahsan.com/download). Usa el mismo certificado de firma que la 1.7.0. Las candidatas para tienda 1.0.0/código 1 y 1.2.0/código 2 se compilaron y se reemplazaron antes de subirse, así que los dos códigos están gastados. Las compilaciones anteriores instaladas a mano siguen registradas con los números que usaban entonces.
+De la más reciente a la más antigua. La versión 1.9.0, versionCode 9, es la actual y está disponible como APK firmado en el [sitio web de NetCage](https://netcage.aoneahsan.com/download). Usa el mismo certificado de firma que la 1.8.0. Las candidatas para tienda 1.0.0/código 1 y 1.2.0/código 2 se compilaron y se reemplazaron antes de subirse, así que los dos códigos están gastados. Las compilaciones anteriores instaladas a mano siguen registradas con los números que usaban entonces.
+
+## 1.9.0 — @@DATE_1_9_0@@ {/* #190--@@DATE_1_9_0@@ */}
+
+- Bloquea llamadas spam: un número, todos los que empiezan igual o países enteros. Tus contactos guardados siempre suenan.
+- Denuncia un número spam y, si bastante gente coincide, puede bloquearse para todos.
+- Guía: [Llamadas spam](./spam-calls.md).
 
 ## 1.8.0 — @@DATE@@ {/* #180--@@DATE@@ */}
 

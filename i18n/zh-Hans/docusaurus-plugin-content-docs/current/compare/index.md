@@ -37,6 +37,6 @@ last_update:
 
 ## 关于 NetCage，应该先知道什么？ {/* #what-should-i-know-about-netcage-first */}
 
-它只做一件事：在这部手机上拒绝选中应用的连接，不碰其他应用。它不是广告拦截工具，也不是内容过滤工具。[限制](../limitations.md)列出了你要为此付出什么，[工作原理](../how-it-works.md)解释了隧道。
+它的防火墙只做一件事：在这部手机上拒绝选中应用的连接，不碰其他应用。它不是广告拦截工具，也不是内容过滤工具。[限制](../limitations.md)列出了你要为此付出什么，[工作原理](../how-it-works.md)解释了隧道。
 
 同样的对比也在 [NetCage 网站](https://netcage.aoneahsan.com/compare)上。

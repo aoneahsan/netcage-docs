@@ -37,6 +37,6 @@ Chaque page dit qui a intérêt à rester, ce qui cesse de fonctionner au change
 
 ## Que faut-il d’abord savoir sur NetCage ? {/* #what-should-i-know-about-netcage-first */}
 
-Il fait une seule chose : refuser les connexions d’une appli choisie sur ce téléphone et laisser les autres tranquilles. Ce n’est ni un bloqueur de publicité ni un filtre de contenu. [Limites](../limitations.md) dit ce que cela vous coûte, et [Comment ça marche](../how-it-works.md) explique le tunnel.
+Son pare-feu fait une seule chose : refuser les connexions d’une appli choisie sur ce téléphone et laisser les autres tranquilles. Ce n’est ni un bloqueur de publicité ni un filtre de contenu. [Limites](../limitations.md) dit ce que cela vous coûte, et [Comment ça marche](../how-it-works.md) explique le tunnel.
 
 La même comparaison se trouve sur [le site de NetCage](https://netcage.aoneahsan.com/compare).

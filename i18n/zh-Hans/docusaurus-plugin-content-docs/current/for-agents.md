@@ -18,8 +18,8 @@ NetCage 是一款按应用控制的 Android 防火墙。用户从已启用、已
 |---|---|
 | 软件包 | `com.aoneahsan.netcage` |
 | 平台 | Android 8.0（API 26）及以上版本 |
-| 发布方式 | 从 https://netcage.aoneahsan.com/download 获取的签名 Android APK；当前版本是 1.8.0（首个版本是 1.4.0） |
-| 当前版本 | 1.8.0，versionCode 8 |
+| 发布方式 | 从 https://netcage.aoneahsan.com/download 获取的签名 Android APK；当前版本是 1.9.0（首个版本是 1.4.0） |
+| 当前版本 | 1.9.0，versionCode 9 |
 | 机制 | 按应用路由的 `VpnService`；隧道没有远程端点 |
 | 是否需要 Root | 不需要。另有一个要用户自己开启的 Root 引擎，属于实验性功能 |
 | 前台服务类型 | 只有 `systemExempted`；没有 `specialUse` |
@@ -73,6 +73,7 @@ Android 允许 `VpnService` 引导选定的应用。NetCage 在设备上建立�
 | [Cage Pack](./cage-packs.md) | 发布、导入、举报和屏蔽分享的配置方案 |
 | [时间表和临时放行](./schedules-and-day-passes.md) | 定期重复的时间段、跨夜和夏令时的处理、临时放行、全局暂停 |
 | [小部件和快捷设置开关](./widgets-and-tile.md) | 应用以外的控制方式 |
+| [骚扰电话](./spam-calls.md) | 在 Android 10 及更高版本上拦截单个号码、开头相同的所有号码、整个国家和地区或隐藏号码的来电，并举报骚扰电话，让举报对所有人生效 |
 | [支持、备份和账号](./account-and-sync.md) | 可选的 Google 登录、备份、私密的支持回复和删除 |
 | [设置和你的数据](./settings-and-data.md) | 导出和导入配置、事件记录、外观选项、哪些设置不会同步 |
 | [隐私](./privacy.md) | VPN 能看到什么、NetCage 自己的连接带有什么、每一个接收方 |

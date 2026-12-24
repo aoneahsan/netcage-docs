@@ -37,6 +37,6 @@ Cada página diz quem deve ficar, o que deixa de funcionar na troca e como refaz
 
 ## O que devo saber primeiro sobre o NetCage? {/* #what-should-i-know-about-netcage-first */}
 
-Ele tem uma só função: recusar neste celular as conexões de um app escolhido e deixar os outros em paz. Ele não é um bloqueador de anúncios nem um filtro de conteúdo. [Limitações](../limitations.md) diz o que isso custa a você, e [Como funciona](../how-it-works.md) explica o túnel.
+O firewall dele tem uma só função: recusar neste celular as conexões de um app escolhido e deixar os outros em paz. Ele não é um bloqueador de anúncios nem um filtro de conteúdo. [Limitações](../limitations.md) diz o que isso custa a você, e [Como funciona](../how-it-works.md) explica o túnel.
 
 A mesma comparação está no [site do NetCage](https://netcage.aoneahsan.com/compare).
