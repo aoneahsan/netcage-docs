@@ -6,7 +6,13 @@ sidebar_position: 13
 tags: [changelog, releases]
 ---
 
-De la más reciente a la más antigua. La versión 1.12.0, versionCode 12, es la actual y está disponible como APK firmado en el [sitio web de NetCage](https://netcage.aoneahsan.com/download). Usa el mismo certificado de firma que la 1.11.0. Las candidatas para tienda 1.0.0/código 1 y 1.2.0/código 2 se compilaron y se reemplazaron antes de subirse, así que los dos códigos están gastados. Las compilaciones anteriores instaladas a mano siguen registradas con los números que usaban entonces.
+De la más reciente a la más antigua. La versión 1.13.0, versionCode 13, es la actual y está disponible como APK firmado en el [sitio web de NetCage](https://netcage.aoneahsan.com/download). Usa el mismo certificado de firma que la 1.12.0. Las candidatas para tienda 1.0.0/código 1 y 1.2.0/código 2 se compilaron y se reemplazaron antes de subirse, así que los dos códigos están gastados. Las compilaciones anteriores instaladas a mano siguen registradas con los números que usaban entonces.
+
+## 1.13.0 — @@DATE_1_13_0@@ {/* #1130--@@DATE_1_13_0@@ */}
+
+- Mantén la pantalla encendida una hora, cuatro, mientras se carga o hasta que lo desactives.
+- Añade su mosaico a los ajustes rápidos.
+- Guía: [Pantalla encendida](./keep-the-screen-on.md).
 
 ## 1.12.0 — @@DATE_1_12_0@@ {/* #1120--@@DATE_1_12_0@@ */}
 

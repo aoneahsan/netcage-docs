@@ -39,6 +39,7 @@
   "step.16": "1.10.0 locks an app behind a PIN or a fingerprint, or hides it from the phone until it’s wanted back.",
   "step.17": "1.11.0 switches off or removes apps the phone came with, without a computer, and can bring them back.",
   "step.18": "1.12.0 keeps new apps off the phone until the PIN allows them, and shows fewer ads through AdGuard DNS.",
+  "step.19": "1.13.0 keeps the screen on for as long as you choose, with a tile in quick settings.",
   "about.made": "How it’s made",
   "about.made.1": "**The app.** Kotlin and Jetpack Compose, for Android 8.0 and newer, built on Android’s VPN slot. No root needed; the root engine is opt-in and labelled experimental.",
   "about.made.2": "**Accounts.** Optional, and Google sign-in only. Caging works signed out and offline; [Support, backup and account](/account-and-sync) covers what an account adds.",

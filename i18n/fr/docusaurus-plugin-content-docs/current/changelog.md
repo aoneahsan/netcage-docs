@@ -6,7 +6,13 @@ sidebar_position: 13
 tags: [changelog, releases]
 ---
 
-La plus récente d’abord. La version 1.12.0, versionCode 12, est la version actuelle, disponible en APK signé sur le [site de NetCage](https://netcage.aoneahsan.com/download). Elle utilise le même certificat de signature que la 1.11.0. Les versions candidates 1.0.0/code 1 et 1.2.0/code 2, destinées à la boutique, ont été compilées puis remplacées avant tout envoi : ces deux codes sont donc consommés. Les versions antérieures, installées à la main, restent notées sous les numéros qu’elles portaient alors.
+La plus récente d’abord. La version 1.13.0, versionCode 13, est la version actuelle, disponible en APK signé sur le [site de NetCage](https://netcage.aoneahsan.com/download). Elle utilise le même certificat de signature que la 1.12.0. Les versions candidates 1.0.0/code 1 et 1.2.0/code 2, destinées à la boutique, ont été compilées puis remplacées avant tout envoi : ces deux codes sont donc consommés. Les versions antérieures, installées à la main, restent notées sous les numéros qu’elles portaient alors.
+
+## 1.13.0 — @@DATE_1_13_0@@ {/* #1130--@@DATE_1_13_0@@ */}
+
+- Gardez l’écran allumé une heure, quatre heures, pendant la charge ou jusqu’à ce que vous le désactiviez.
+- Ajoutez sa tuile à vos réglages rapides.
+- Guide : [Écran allumé](./keep-the-screen-on.md).
 
 ## 1.12.0 — @@DATE_1_12_0@@ {/* #1120--@@DATE_1_12_0@@ */}
 

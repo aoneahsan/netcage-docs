@@ -18,8 +18,8 @@ NetCage est un pare-feu par application pour Android. On choisit parmi les appli
 |---|---|
 | Package | `com.aoneahsan.netcage` |
 | Plateforme | Android 8.0 (API 26) et versions ultérieures |
-| Distribution | APK Android signé depuis https://netcage.aoneahsan.com/download ; la 1.12.0 est la version actuelle (la 1.4.0 était la première) |
-| Version actuelle | 1.12.0, versionCode 12 |
+| Distribution | APK Android signé depuis https://netcage.aoneahsan.com/download ; la 1.13.0 est la version actuelle (la 1.4.0 était la première) |
+| Version actuelle | 1.13.0, versionCode 13 |
 | Mécanisme | `VpnService` avec routage par application ; le tunnel n’a pas d’extrémité distante |
 | Root nécessaire | Non. Un moteur root facultatif existe et reste expérimental |
 | Type de service de premier plan | `systemExempted` seulement ; pas de `specialUse` |
@@ -77,6 +77,7 @@ Le pare-feu est gratuit. Plus et Family ajoutent de la place en ligne et sont pr
 | [Verrouillage et applis masquées](./app-lock-and-hidden-apps.md) | Protégez une appli par un code PIN ou votre empreinte, ou masquez-la de l’écran d’accueil et de la recherche. Que faire si vous oubliez le code PIN ou retirez NetCage |
 | [Applis préinstallées](./preinstalled-apps.md) | Désactivez ou retirez sans ordinateur les applis livrées avec votre téléphone : celles que NetCage autorise, comment les rétablir et la place gagnée |
 | [Moins de pub, pas de nouvelles applis](./fewer-ads-and-no-new-apps.md) | Empêchez quiconque d’installer des applis sur votre téléphone et voyez moins de publicités grâce à AdGuard DNS : comment activer chacun, et ses limites |
+| [Écran allumé](./keep-the-screen-on.md) | Empêchez l’écran de s’éteindre pendant une heure, quatre heures, en charge ou jusqu’à l’arrêt, partout ou dans certaines applis, avec un seuil de batterie |
 | [Assistance, sauvegarde et compte](./account-and-sync.md) | La connexion Google facultative, la sauvegarde, les réponses privées de l’assistance et la suppression |
 | [Paramètres et données](./settings-and-data.md) | Exporter et importer une configuration, le journal des événements, l’apparence, ce qui n’est pas synchronisé |
 | [Confidentialité](./privacy.md) | Ce que le VPN peut voir, ce que transportent les connexions de NetCage, chaque destinataire |
