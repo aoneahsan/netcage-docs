@@ -8,10 +8,10 @@
  */
 
 /** When the page's words last changed; its `<lastmod>`. */
-export const ABOUT_LASTMOD = '2026-12-22';
+export const ABOUT_LASTMOD = '2026-12-24';
 
 export interface JourneyStep {
-  readonly step: `step.${1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12}`;
+  readonly step: `step.${1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13}`;
   readonly date: string;
   readonly source: 'source.app' | 'source.web' | 'source.docs' | 'source.decision' | 'source.release';
 }
@@ -42,5 +42,5 @@ export const JOURNEY: readonly JourneyStep[] = [
   // the website's release list; app 1a9941e
   {step: 'step.12', date: '2026-12-07', source: 'source.release'},
   // the website's release list; app 69a9298
-  {step: 'step.13', date: '@@DATE@@', source: 'source.release'},
+  {step: 'step.13', date: '2026-12-24', source: 'source.release'},
 ];

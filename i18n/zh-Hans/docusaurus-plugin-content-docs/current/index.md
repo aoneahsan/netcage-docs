@@ -11,7 +11,7 @@ last_update:
 
 <head>
   <script type="application/ld+json">
-    {JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"这些页面讲的是哪个版本？","acceptedAnswer":{"@type":"Answer","text":"@@DATE_LONG@@发布的 NetCage 1.7.0。更新日志列出了每个版本新增的内容，你可以据此判断这里讲到的界面是否已经在你的手机上。"}},{"@type":"Question","name":"NetCage 在 Google Play 上吗？","acceptedAnswer":{"@type":"Answer","text":"不在。它是从 NetCage 网站下载的签名 APK。Android 可能会请你允许所用的浏览器或文件管理器安装应用；有新版本时，NetCage 会自己告诉你。"}},{"@type":"Question","name":"今天早上防火墙是关着的，该看哪里？","acceptedAnswer":{"@type":"Answer","text":"检查三件事：是不是另一个 VPN 占用了通道，是不是电池设置在后台停止了 NetCage，以及你选的应用是不是都已恢复联网或正在临时放行。“设置”里的事件记录会告诉你是哪一种。"}},{"@type":"Question","name":"我的规则保存在哪里？","acceptedAnswer":{"@type":"Answer","text":"在手机上。没有账号时，它们不会去别的地方。你可以把它们导出为文件，也可以用 Google 登录，保留多个版本的备份。导入文件会替换你的配置，不会把两份合并。"}},{"@type":"Question","name":"可以先拿一个应用试试，再全部还原吗？","acceptedAnswer":{"@type":"Answer","text":"可以。恢复这个应用联网后，它立刻就能照常连接，应用里面什么都没有改动。如果你卸载 NetCage，所有应用都会重新在线。"}},{"@type":"Question","name":"这里没有我要的答案怎么办？","acceptedAnswer":{"@type":"Answer","text":"“帮助”界面上的“向 NetCage 提问”会替你在这些页面里查找。如果这里没有讲到，请从“设置 › 关于 › 获取帮助”写信给我们，或使用网站上的联系页面。团队里会有真人回答。"}}]})}
+    {JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"这些页面讲的是哪个版本？","acceptedAnswer":{"@type":"Answer","text":"2026 年 12 月 24 日发布的 NetCage 1.7.0。更新日志列出了每个版本新增的内容，你可以据此判断这里讲到的界面是否已经在你的手机上。"}},{"@type":"Question","name":"NetCage 在 Google Play 上吗？","acceptedAnswer":{"@type":"Answer","text":"不在。它是从 NetCage 网站下载的签名 APK。Android 可能会请你允许所用的浏览器或文件管理器安装应用；有新版本时，NetCage 会自己告诉你。"}},{"@type":"Question","name":"今天早上防火墙是关着的，该看哪里？","acceptedAnswer":{"@type":"Answer","text":"检查三件事：是不是另一个 VPN 占用了通道，是不是电池设置在后台停止了 NetCage，以及你选的应用是不是都已恢复联网或正在临时放行。“设置”里的事件记录会告诉你是哪一种。"}},{"@type":"Question","name":"我的规则保存在哪里？","acceptedAnswer":{"@type":"Answer","text":"在手机上。没有账号时，它们不会去别的地方。你可以把它们导出为文件，也可以用 Google 登录，保留多个版本的备份。导入文件会替换你的配置，不会把两份合并。"}},{"@type":"Question","name":"可以先拿一个应用试试，再全部还原吗？","acceptedAnswer":{"@type":"Answer","text":"可以。恢复这个应用联网后，它立刻就能照常连接，应用里面什么都没有改动。如果你卸载 NetCage，所有应用都会重新在线。"}},{"@type":"Question","name":"这里没有我要的答案怎么办？","acceptedAnswer":{"@type":"Answer","text":"“帮助”界面上的“向 NetCage 提问”会替你在这些页面里查找。如果这里没有讲到，请从“设置 › 关于 › 获取帮助”写信给我们，或使用网站上的联系页面。团队里会有真人回答。"}}]})}
   </script>
 </head>
 
@@ -202,7 +202,7 @@ NetCage 不是从商店安装的，所以没有商店替你更新。应用会替
 
 ### 这些页面讲的是哪个版本？ {/* #which-version-do-these-pages-describe */}
 
-@@DATE_LONG@@发布的 NetCage 1.7.0。更新日志列出了每个版本新增的内容，你可以据此判断这里讲到的界面是否已经在你的手机上。
+2026 年 12 月 24 日发布的 NetCage 1.7.0。更新日志列出了每个版本新增的内容，你可以据此判断这里讲到的界面是否已经在你的手机上。
 
 ### NetCage 在 Google Play 上吗？ {/* #is-netcage-on-google-play */}
 

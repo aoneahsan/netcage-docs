@@ -8,7 +8,7 @@ tags: [changelog, releases]
 
 La plus récente d’abord. La version 1.7.0, versionCode 7, est la version actuelle, disponible en APK signé sur le [site de NetCage](https://netcage.aoneahsan.com/download). Elle utilise le même certificat de signature que la 1.6.0. Les versions candidates 1.0.0/code 1 et 1.2.0/code 2, destinées à la boutique, ont été compilées puis remplacées avant tout envoi : ces deux codes sont donc consommés. Les versions antérieures, installées à la main, restent notées sous les numéros qu’elles portaient alors.
 
-## 1.7.0 — @@DATE@@ {/* #170--@@DATE@@ */}
+## 1.7.0 — 2026-12-24 {/* #170--2026-12-24 */}
 
 - NetCage parle maintenant dix langues. Choisissez la vôtre dans Paramètres.
 - Les pages peuvent maintenant se présenter : touchez l’icône d’itinéraire en haut de la liste des applis, de la page d’une appli, de Profils, Horaires, Paramètres ou Aide.

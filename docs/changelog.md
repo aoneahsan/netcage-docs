@@ -10,7 +10,7 @@ Latest first. Version 1.7.0, versionCode 7, is the current release, available as
 upload, so both codes are spent. Earlier sideloaded builds remain recorded under the numbers they used at
 the time.
 
-## 1.7.0 — @@DATE@@ {/* #170--@@DATE@@ */}
+## 1.7.0 — 2026-12-24 {/* #170--2026-12-24 */}
 
 - NetCage now speaks ten languages. Choose yours in Settings.
 - Pages can show you around now: tap the route icon at the top of the app list, an app’s page, Profiles, Schedules, Settings or Help.
