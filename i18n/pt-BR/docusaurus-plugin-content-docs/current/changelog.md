@@ -6,7 +6,13 @@ sidebar_position: 13
 tags: [changelog, releases]
 ---
 
-Da mais nova para a mais antiga. A versão 1.9.0, versionCode 9, é a atual, disponível como APK assinado no [site do NetCage](https://netcage.aoneahsan.com/download). Ela usa o mesmo certificado de assinatura da 1.8.0. As candidatas 1.0.0/código 1 e 1.2.0/código 2, destinadas à loja, foram compiladas e substituídas antes do envio, então esses dois códigos estão gastos. As versões anteriores, instaladas à mão, continuam registradas com os números que tinham na época.
+Da mais nova para a mais antiga. A versão 1.10.0, versionCode 10, é a atual, disponível como APK assinado no [site do NetCage](https://netcage.aoneahsan.com/download). Ela usa o mesmo certificado de assinatura da 1.9.0. As candidatas 1.0.0/código 1 e 1.2.0/código 2, destinadas à loja, foram compiladas e substituídas antes do envio, então esses dois códigos estão gastos. As versões anteriores, instaladas à mão, continuam registradas com os números que tinham na época.
+
+## 1.10.0 — @@DATE_1_10_0@@ {/* #1100--@@DATE_1_10_0@@ */}
+
+- Bloqueie qualquer app com um PIN ou sua impressão digital.
+- Oculte um app da tela inicial, da lista de apps e da busca, e traga-o de volta quando quiser.
+- Guia: [Bloqueio de apps e apps ocultos](./app-lock-and-hidden-apps.md).
 
 ## 1.9.0 — @@DATE_1_9_0@@ {/* #190--@@DATE_1_9_0@@ */}
 

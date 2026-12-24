@@ -6,7 +6,13 @@ sidebar_position: 13
 tags: [changelog, releases]
 ---
 
-La plus récente d’abord. La version 1.9.0, versionCode 9, est la version actuelle, disponible en APK signé sur le [site de NetCage](https://netcage.aoneahsan.com/download). Elle utilise le même certificat de signature que la 1.8.0. Les versions candidates 1.0.0/code 1 et 1.2.0/code 2, destinées à la boutique, ont été compilées puis remplacées avant tout envoi : ces deux codes sont donc consommés. Les versions antérieures, installées à la main, restent notées sous les numéros qu’elles portaient alors.
+La plus récente d’abord. La version 1.10.0, versionCode 10, est la version actuelle, disponible en APK signé sur le [site de NetCage](https://netcage.aoneahsan.com/download). Elle utilise le même certificat de signature que la 1.9.0. Les versions candidates 1.0.0/code 1 et 1.2.0/code 2, destinées à la boutique, ont été compilées puis remplacées avant tout envoi : ces deux codes sont donc consommés. Les versions antérieures, installées à la main, restent notées sous les numéros qu’elles portaient alors.
+
+## 1.10.0 — @@DATE_1_10_0@@ {/* #1100--@@DATE_1_10_0@@ */}
+
+- Verrouillez une appli avec un code PIN ou votre empreinte.
+- Masquez une appli de l’écran d’accueil, de la liste des applis et de la recherche, et retrouvez-la quand vous voulez.
+- Guide : [Verrouillage et applis masquées](./app-lock-and-hidden-apps.md).
 
 ## 1.9.0 — @@DATE_1_9_0@@ {/* #190--@@DATE_1_9_0@@ */}
 

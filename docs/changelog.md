@@ -6,9 +6,15 @@ sidebar_position: 13
 tags: [changelog, releases]
 ---
 
-Latest first. Version 1.9.0, versionCode 9, is the current release, available as a signed APK from the [NetCage website](https://netcage.aoneahsan.com/download). It uses the same signing certificate as 1.8.0. The 1.0.0/code 1 and 1.2.0/code 2 store candidates were built and superseded before
+Latest first. Version 1.10.0, versionCode 10, is the current release, available as a signed APK from the [NetCage website](https://netcage.aoneahsan.com/download). It uses the same signing certificate as 1.9.0. The 1.0.0/code 1 and 1.2.0/code 2 store candidates were built and superseded before
 upload, so both codes are spent. Earlier sideloaded builds remain recorded under the numbers they used at
 the time.
+
+## 1.10.0 — @@DATE_1_10_0@@ {/* #1100--@@DATE_1_10_0@@ */}
+
+- Lock any app with a PIN or your fingerprint.
+- Hide an app from your home screen, app list and search, and bring it back whenever you like.
+- Guide: [App lock and hidden apps](./app-lock-and-hidden-apps.md).
 
 ## 1.9.0 — @@DATE_1_9_0@@ {/* #190--@@DATE_1_9_0@@ */}
 

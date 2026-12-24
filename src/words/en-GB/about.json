@@ -36,6 +36,7 @@
   "step.13": "1.7.0: ten languages, a tour of each main page, and backup that starts for a new account.",
   "step.14": "1.8.0 keeps your caged apps in the list with the main switch off, and asks before it clears anything.",
   "step.15": "1.9.0 stops spam calls before the phone rings, and lets people report a number so it counts for everyone.",
+  "step.16": "1.10.0 locks an app behind a PIN or a fingerprint, or hides it from the phone until it’s wanted back.",
   "about.made": "How it’s made",
   "about.made.1": "**The app.** Kotlin and Jetpack Compose, for Android 8.0 and newer, built on Android’s VPN slot. No root needed; the root engine is opt-in and labelled experimental.",
   "about.made.2": "**Accounts.** Optional, and Google sign-in only. Caging works signed out and offline; [Support, backup and account](/account-and-sync) covers what an account adds.",

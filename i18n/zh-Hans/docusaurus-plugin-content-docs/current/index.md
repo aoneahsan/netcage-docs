@@ -11,7 +11,7 @@ last_update:
 
 <head>
   <script type="application/ld+json">
-    {JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"这些页面讲的是哪个版本？","acceptedAnswer":{"@type":"Answer","text":"@@DATE_LONG_1_9_0@@发布的 NetCage 1.9.0。更新日志列出了每个版本新增的内容，你可以据此判断这里讲到的界面是否已经在你的手机上。"}},{"@type":"Question","name":"NetCage 在 Google Play 上吗？","acceptedAnswer":{"@type":"Answer","text":"不在。它是从 NetCage 网站下载的签名 APK。Android 可能会请你允许所用的浏览器或文件管理器安装应用；有新版本时，NetCage 会自己告诉你。"}},{"@type":"Question","name":"今天早上防火墙是关着的，该看哪里？","acceptedAnswer":{"@type":"Answer","text":"检查三件事：是不是另一个 VPN 占用了通道，是不是电池设置在后台停止了 NetCage，以及你选的应用是不是都已恢复联网或正在临时放行。“设置”里的事件记录会告诉你是哪一种。"}},{"@type":"Question","name":"我的规则保存在哪里？","acceptedAnswer":{"@type":"Answer","text":"在手机上。没有账号时，它们不会去别的地方。你可以把它们导出为文件，也可以用 Google 登录，保留多个版本的备份。导入文件会替换你的配置，不会把两份合并。"}},{"@type":"Question","name":"可以先拿一个应用试试，再全部还原吗？","acceptedAnswer":{"@type":"Answer","text":"可以。恢复这个应用联网后，它立刻就能照常连接，应用里面什么都没有改动。如果你卸载 NetCage，所有应用都会重新在线。"}},{"@type":"Question","name":"这里没有我要的答案怎么办？","acceptedAnswer":{"@type":"Answer","text":"“帮助”界面上的“向 NetCage 提问”会替你在这些页面里查找。如果这里没有讲到，请从“设置 › 关于 › 获取帮助”写信给我们，或使用网站上的联系页面。团队里会有真人回答。"}}]})}
+    {JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"这些页面讲的是哪个版本？","acceptedAnswer":{"@type":"Answer","text":"@@DATE_LONG_1_10_0@@发布的 NetCage 1.10.0。更新日志列出了每个版本新增的内容，你可以据此判断这里讲到的界面是否已经在你的手机上。"}},{"@type":"Question","name":"NetCage 在 Google Play 上吗？","acceptedAnswer":{"@type":"Answer","text":"不在。它是从 NetCage 网站下载的签名 APK。Android 可能会请你允许所用的浏览器或文件管理器安装应用；有新版本时，NetCage 会自己告诉你。"}},{"@type":"Question","name":"今天早上防火墙是关着的，该看哪里？","acceptedAnswer":{"@type":"Answer","text":"检查三件事：是不是另一个 VPN 占用了通道，是不是电池设置在后台停止了 NetCage，以及你选的应用是不是都已恢复联网或正在临时放行。“设置”里的事件记录会告诉你是哪一种。"}},{"@type":"Question","name":"我的规则保存在哪里？","acceptedAnswer":{"@type":"Answer","text":"在手机上。没有账号时，它们不会去别的地方。你可以把它们导出为文件，也可以用 Google 登录，保留多个版本的备份。导入文件会替换你的配置，不会把两份合并。"}},{"@type":"Question","name":"可以先拿一个应用试试，再全部还原吗？","acceptedAnswer":{"@type":"Answer","text":"可以。恢复这个应用联网后，它立刻就能照常连接，应用里面什么都没有改动。如果你卸载 NetCage，所有应用都会重新在线。"}},{"@type":"Question","name":"这里没有我要的答案怎么办？","acceptedAnswer":{"@type":"Answer","text":"“帮助”界面上的“向 NetCage 提问”会替你在这些页面里查找。如果这里没有讲到，请从“设置 › 关于 › 获取帮助”写信给我们，或使用网站上的联系页面。团队里会有真人回答。"}}]})}
   </script>
 </head>
 
@@ -56,6 +56,7 @@ NetCage 要的很少，而且每一样你都可以收回。
 - [把一组应用存成配置方案](./profiles.md)：工作、出行或学习，一次启用。
 - [从通知栏开关防火墙](./widgets-and-tile.md)：快捷设置开关和主屏幕小部件。
 - [骚扰电话](./spam-calls.md)：在 Android 10 及更高版本上拦截单个号码、开头相同的所有号码、整个国家和地区或隐藏号码的来电，并举报骚扰电话，让举报对所有人生效。
+- [应用锁与隐藏应用](./app-lock-and-hidden-apps.md)：给任意应用加上 PIN 码或指纹，或让它从主屏幕、应用列表和搜索中消失，以及忘记 PIN 码或移除 NetCage 时该怎么办。
 - [把你的配置发给别人](./cage-packs.md)：Cage Pack 送到时是未启用的，对方可以先看看再用。
 - [换新手机](./account-and-sync.md#how-does-backup-work)：用 Google 登录后可以选用备份，也可以自己带一个文件过去。
 - [安装更新](./app-updates.md)：没有商店替你更新，所以这里讲怎样做，以及 Android 为什么可能拒绝某个文件。
@@ -203,7 +204,7 @@ NetCage 不是从商店安装的，所以没有商店替你更新。应用会替
 
 ### 这些页面讲的是哪个版本？ {/* #which-version-do-these-pages-describe */}
 
-@@DATE_LONG_1_9_0@@发布的 NetCage 1.9.0。更新日志列出了每个版本新增的内容，你可以据此判断这里讲到的界面是否已经在你的手机上。
+@@DATE_LONG_1_10_0@@发布的 NetCage 1.10.0。更新日志列出了每个版本新增的内容，你可以据此判断这里讲到的界面是否已经在你的手机上。
 
 ### NetCage 在 Google Play 上吗？ {/* #is-netcage-on-google-play */}
 

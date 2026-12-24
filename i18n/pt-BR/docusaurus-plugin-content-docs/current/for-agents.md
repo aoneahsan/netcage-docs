@@ -18,8 +18,8 @@ O NetCage é um firewall por aplicativo para Android. Quem o usa escolhe, entre 
 |---|---|
 | Pacote | `com.aoneahsan.netcage` |
 | Plataforma | Android 8.0 (API 26) e mais recentes |
-| Distribuição | APK assinado para Android em https://netcage.aoneahsan.com/download; a 1.9.0 é a versão atual (a 1.4.0 foi a primeira) |
-| Versão atual | 1.9.0, versionCode 9 |
+| Distribuição | APK assinado para Android em https://netcage.aoneahsan.com/download; a 1.10.0 é a versão atual (a 1.4.0 foi a primeira) |
+| Versão atual | 1.10.0, versionCode 10 |
 | Mecanismo | `VpnService` com roteamento por app; o túnel não tem ponta remota |
 | Precisa de root | Não. Existe um mecanismo root opcional, que continua experimental |
 | Tipo de serviço de primeiro plano | Só `systemExempted`; sem `specialUse` |
@@ -74,6 +74,7 @@ O firewall é grátis. Plus e Family acrescentam espaço online e estão descrit
 | [Horários e passes temporários](./schedules-and-day-passes.md) | Períodos recorrentes, a virada da noite e o horário de verão, os passes temporários, a pausa geral |
 | [Widgets e o botão das Configurações rápidas](./widgets-and-tile.md) | Os controles fora do app |
 | [Chamadas de spam](./spam-calls.md) | Bloqueie um número, todos os que começam igual, países inteiros ou números ocultos no Android 10 e mais novos, e denuncie o spam para que conte para todos |
+| [Bloqueio de apps e apps ocultos](./app-lock-and-hidden-apps.md) | Ponha um PIN ou sua digital em qualquer app, ou oculte-o da tela inicial, da lista de apps e da busca. O que fazer se esquecer o PIN ou remover o NetCage |
 | [Suporte, backup e conta](./account-and-sync.md) | O login opcional do Google, o backup, as respostas privadas do suporte e a exclusão |
 | [Configurações e dados](./settings-and-data.md) | Exportar e importar uma configuração, o registro de eventos, a aparência, o que não é sincronizado |
 | [Privacidade](./privacy.md) | O que a VPN pode ver, o que as conexões do próprio NetCage levam, cada provedor |

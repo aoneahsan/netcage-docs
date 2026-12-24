@@ -19,8 +19,8 @@ Wi-Fi o datos móviles con un solo interruptor.
 |---|---|
 | Paquete | `com.aoneahsan.netcage` |
 | Plataforma | Android 8.0 (API 26) o posterior |
-| Distribución | APK firmado para Android desde https://netcage.aoneahsan.com/download; la 1.9.0 es la versión actual (la 1.4.0 fue la primera) |
-| Versión actual | 1.9.0, versionCode 9 |
+| Distribución | APK firmado para Android desde https://netcage.aoneahsan.com/download; la 1.10.0 es la versión actual (la 1.4.0 fue la primera) |
+| Versión actual | 1.10.0, versionCode 10 |
 | Mecanismo | `VpnService` con rutas por app; el túnel no tiene ningún extremo remoto |
 | Necesita root | No. Existe un motor root opcional y es experimental |
 | Tipo de servicio en primer plano | Solo `systemExempted`; sin `specialUse` |
@@ -80,6 +80,7 @@ El firewall es gratuito. Plus y Family añaden espacio en línea y figuran, con 
 | [Horarios y pases temporales](./schedules-and-day-passes.md) | Franjas que se repiten, la noche y el cambio de hora, los pases temporales, la pausa general |
 | [Widgets y el botón de Ajustes rápidos](./widgets-and-tile.md) | Los controles fuera de la app |
 | [Llamadas spam](./spam-calls.md) | Bloquea un número, todos los que empiezan igual, países enteros o números ocultos en Android 10 y posteriores, y denuncia el spam para que cuente para todos |
+| [Bloqueo de apps y apps ocultas](./app-lock-and-hidden-apps.md) | Pon un PIN o tu huella en cualquier app, u ocúltala de la pantalla de inicio, la lista de apps y la búsqueda. Qué hacer si olvidas el PIN o quitas NetCage |
 | [Soporte, copia de seguridad y cuenta](./account-and-sync.md) | El inicio de sesión opcional con Google, la copia de seguridad, las respuestas privadas del soporte y la eliminación |
 | [Ajustes y tus datos](./settings-and-data.md) | Exportar e importar una configuración, el registro de eventos, la apariencia y lo que no se sincroniza |
 | [Privacidad](./privacy.md) | Qué puede ver la VPN, qué llevan las conexiones propias de NetCage y cada destinatario |

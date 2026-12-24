@@ -140,6 +140,10 @@ Cuando quien tiene un plan Family invita a alguien, NetCage guarda la dirección
 
 NetCage decide en tu teléfono si una llamada suena, con listas guardadas allí. No envía el número de quien llama a ninguna parte y no tiene permiso de contactos ni de registro de llamadas. La lista de llamadas bloqueadas se queda en este teléfono. Si usas la copia de seguridad de la cuenta, incluye tus ajustes de llamadas y los números que bloqueas o permites, con los nombres que les pusiste. La app descarga listas de la comunidad por país, sin decir quién te llamó. Para denunciar un número hace falta una cuenta: NetCage guarda con ella el número o sus primeras cifras, tu respuesta, el motivo, tu nota y las fechas. Las denuncias se suman y solo se publica el resultado, nunca una denuncia ni un total. El equipo de NetCage puede leer las denuncias para revisarlas. Puedes retirar una denuncia en NetCage, y al eliminar tu cuenta se eliminan todas.
 
+## ¿Qué usan el bloqueo de apps, ocultar apps y el acceso de Accesibilidad? {/* #what-do-app-lock-hiding-and-accessibility-access-use */}
+
+Tu PIN se guarda en este teléfono como un hash con sal. Android comprueba tu huella y solo le dice a NetCage si coincide. Qué apps están bloqueadas u ocultas se queda en este teléfono y no forma parte de tu copia de seguridad. El acceso de Accesibilidad le dice a NetCage qué app o ventana está delante, para las funciones que indican que lo necesitan. NetCage no puede leer la pantalla con él, no guarda ningún registro y no envía nada. La conexión con el teléfono usa la depuración inalámbrica de Android. Su clave se queda en este teléfono, solo ejecuta las acciones que eliges en NetCage y puedes desconectarla cuando quieras.
+
 ## ¿Qué permisos definen el límite? {/* #which-permissions-define-the-boundary */}
 
 `QUERY_ALL_PACKAGES` llena la lista con las apps instaladas y habilitadas que pueden acceder a internet, incluidos los paquetes que

@@ -145,6 +145,10 @@ When a Family owner invites someone, NetCage stores the address they type and a 
 
 NetCage decides on your phone whether a call rings, from lists kept there. It sends the caller’s number nowhere, and it has no contacts or call-log permission. The list of blocked calls stays on this phone. If you use account backup, it includes your call settings and the numbers you block or allow, with the names you gave them. The app downloads community lists by country, without saying who called you. Reporting a number needs an account: NetCage stores the number or its first digits, your answer, your reason, your note and the dates with it. Reports are added up, and only the result is published, never a report or a total. The NetCage team can read reports to review them. You can withdraw a report in NetCage, and deleting your account deletes them all.
 
+## What do app lock, hiding and Accessibility access use? {/* #what-do-app-lock-hiding-and-accessibility-access-use */}
+
+Your PIN is kept on this phone as a salted hash. Android checks your fingerprint and tells NetCage only whether it matched. Which apps are locked or hidden stays on this phone and is not part of your backup. Accessibility access tells NetCage which app or window is in front, for the features that say they need it. NetCage can’t read the screen with it, keeps no record and sends nothing. The Phone connection uses Android’s Wireless debugging. Its key stays on this phone, it runs only the actions you choose in NetCage, and you can disconnect it at any time.
+
 ## Which permissions define the boundary? {/* #which-permissions-define-the-boundary */}
 
 `QUERY_ALL_PACKAGES` fills the picker with enabled, currently installed apps capable of internet access,

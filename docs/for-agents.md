@@ -21,8 +21,8 @@ connections on Wi-Fi or mobile with one switch.
 |---|---|
 | Package | `com.aoneahsan.netcage` |
 | Platform | Android 8.0 (API 26) and newer |
-| Distribution | Signed Android APK from https://netcage.aoneahsan.com/download; 1.9.0 is the current release (1.4.0 was the first) |
-| Current version | 1.9.0, versionCode 9 |
+| Distribution | Signed Android APK from https://netcage.aoneahsan.com/download; 1.10.0 is the current release (1.4.0 was the first) |
+| Current version | 1.10.0, versionCode 10 |
 | Mechanism | `VpnService` with app-based routing; the tunnel has no remote endpoint |
 | Root required | No. An opt-in root engine exists and is experimental |
 | Foreground-service type | `systemExempted` only; no `specialUse` |
@@ -89,6 +89,7 @@ authority; quote a price with its date.
 | [Schedules and day passes](./schedules-and-day-passes.md) | Recurring windows, overnight and DST handling, day passes, the global pause |
 | [Widgets and the Quick Settings tile](./widgets-and-tile.md) | Control surfaces outside the app |
 | [Spam calls](./spam-calls.md) | Block a number, every number that starts the same way, whole countries or hidden callers on Android 10 and newer, and report spam so it counts for everyone |
+| [App lock and hidden apps](./app-lock-and-hidden-apps.md) | Put a PIN or fingerprint on any app, or hide it from the home screen, app list and search, and what to do if you forget the PIN or remove NetCage |
 | [Support, backup and account](./account-and-sync.md) | Optional Google sign-in, backup, private support replies and deletion |
 | [Settings and your data](./settings-and-data.md) | Export and import a configuration, the event log, appearance options, what does not sync |
 | [Privacy](./privacy.md) | What the VPN can see, what NetCage’s own connections carry, every recipient |
