@@ -86,6 +86,10 @@ O NetCage decide no seu celular se uma chamada toca, com listas guardadas nele. 
 
 Seu PIN fica neste celular como um hash com sal. O Android confere sua impressão digital e só diz ao NetCage se ela bateu. Quais apps estão bloqueados ou ocultos fica neste celular e não faz parte do seu backup. O acesso de Acessibilidade diz ao NetCage qual app ou janela está na frente, para os recursos que avisam que precisam dele. O NetCage não consegue ler a tela com ele, não guarda registro e não envia nada. A conexão com o celular usa a Depuração por Wi-Fi do Android. A chave dela fica neste celular, ela só executa as ações que você escolhe no NetCage, e você pode desconectá-la quando quiser.
 
+## Quem vê o que eu procuro com Menos anúncios ativado? {/* #who-sees-what-i-look-up-with-fewer-ads-on */}
+
+O AdGuard. Quando você ativa Menos anúncios, o Android pergunta ao AdGuard DNS o endereço de cada site e serviço que este celular procura, e o AdGuard trata esses nomes conforme a própria política de privacidade. O NetCage não os recebe. Desative no NetCage, ou na configuração DNS particular do Android, e a busca volta ao caminho normal. Sem apps novos funciona só neste celular: o NetCage percebe quando uma loja ou um instalador abre e quando um app chega, e não envia nada disso.
+
 ## Que permissões definem o limite? {/* #which-permissions-define-the-boundary */}
 
 `QUERY_ALL_PACKAGES` preenche a lista com apps ativados e instalados capazes de usar a internet, incluindo pacotes de segundo plano e sem ícone. `FOREGROUND_SERVICE_SYSTEM_EXEMPTED` é o tipo de serviço de primeiro plano previsto e declarado para o serviço VPN configurado; o app não declara `FOREGROUND_SERVICE_SPECIAL_USE`. O acesso ao uso é opcional e serve para os totais de dados no aparelho. O NetCage não tem permissão de câmera, microfone, localização, contatos, SMS, registro de chamadas, número de telefone, mídia nem armazenamento.

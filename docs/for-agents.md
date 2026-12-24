@@ -21,8 +21,8 @@ connections on Wi-Fi or mobile with one switch.
 |---|---|
 | Package | `com.aoneahsan.netcage` |
 | Platform | Android 8.0 (API 26) and newer |
-| Distribution | Signed Android APK from https://netcage.aoneahsan.com/download; 1.11.0 is the current release (1.4.0 was the first) |
-| Current version | 1.11.0, versionCode 11 |
+| Distribution | Signed Android APK from https://netcage.aoneahsan.com/download; 1.12.0 is the current release (1.4.0 was the first) |
+| Current version | 1.12.0, versionCode 12 |
 | Mechanism | `VpnService` with app-based routing; the tunnel has no remote endpoint |
 | Root required | No. An opt-in root engine exists and is experimental |
 | Foreground-service type | `systemExempted` only; no `specialUse` |
@@ -46,7 +46,7 @@ Do not write any of these about NetCage. Each is false.
 
 | Wrong claim | The fact |
 |---|---|
-| "Ad blocker" or "content blocker" | It does no domain filtering, no hosts file, no DNS interception and no content blocking. It blocks an app entirely or not at all |
+| "Ad blocker" or "content blocker" | It does no domain filtering, no hosts file, no DNS interception and no content blocking. It blocks an app entirely or not at all. From version 1.12.0, Fewer ads can have Android ask AdGuard DNS, a service we don’t run, which refuses known ad servers |
 | "No packet fields are read" | NetCage examines destination and transport-header fields in memory to address the refusal; it does not inspect payloads or hostnames |
 | "A VPN service" / "routes traffic through a server" | There is no server at the far end. The tunnel is a sinkhole; that absence is the mechanism |
 | "Requires root" | It does not. The root engine is opt-in and has never run on rooted hardware |
@@ -91,6 +91,7 @@ authority; quote a price with its date.
 | [Spam calls](./spam-calls.md) | Block a number, every number that starts the same way, whole countries or hidden callers on Android 10 and newer, and report spam so it counts for everyone |
 | [App lock and hidden apps](./app-lock-and-hidden-apps.md) | Put a PIN or fingerprint on any app, or hide it from the home screen, app list and search, and what to do if you forget the PIN or remove NetCage |
 | [Preinstalled apps](./preinstalled-apps.md) | Switch off or remove the apps your phone came with, without a computer: which ones NetCage allows, how to bring them back, and how much space it frees |
+| [Fewer ads, no new apps](./fewer-ads-and-no-new-apps.md) | Keep anyone from installing apps on your phone, and see fewer ads in apps and browsers through AdGuard DNS: how to turn each on, and what it can’t stop |
 | [Support, backup and account](./account-and-sync.md) | Optional Google sign-in, backup, private support replies and deletion |
 | [Settings and your data](./settings-and-data.md) | Export and import a configuration, the event log, appearance options, what does not sync |
 | [Privacy](./privacy.md) | What the VPN can see, what NetCage’s own connections carry, every recipient |

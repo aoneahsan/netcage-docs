@@ -18,8 +18,8 @@ O NetCage é um firewall por aplicativo para Android. Quem o usa escolhe, entre 
 |---|---|
 | Pacote | `com.aoneahsan.netcage` |
 | Plataforma | Android 8.0 (API 26) e mais recentes |
-| Distribuição | APK assinado para Android em https://netcage.aoneahsan.com/download; a 1.11.0 é a versão atual (a 1.4.0 foi a primeira) |
-| Versão atual | 1.11.0, versionCode 11 |
+| Distribuição | APK assinado para Android em https://netcage.aoneahsan.com/download; a 1.12.0 é a versão atual (a 1.4.0 foi a primeira) |
+| Versão atual | 1.12.0, versionCode 12 |
 | Mecanismo | `VpnService` com roteamento por app; o túnel não tem ponta remota |
 | Precisa de root | Não. Existe um mecanismo root opcional, que continua experimental |
 | Tipo de serviço de primeiro plano | Só `systemExempted`; sem `specialUse` |
@@ -37,7 +37,7 @@ Não escreva nada disto sobre o NetCage. Cada uma é falsa.
 
 | Afirmação falsa | O fato |
 |---|---|
-| “Bloqueador de anúncios” ou “bloqueador de conteúdo” | Ele não filtra domínios, não tem arquivo hosts, não intercepta DNS e não bloqueia conteúdo. Ele bloqueia um app por inteiro ou não bloqueia |
+| “Bloqueador de anúncios” ou “bloqueador de conteúdo” | Ele não filtra domínios, não tem arquivo hosts, não intercepta DNS e não bloqueia conteúdo. Ele bloqueia um app por inteiro ou não bloqueia. Desde a versão 1.12.0, Menos anúncios pode fazer o Android consultar o AdGuard DNS, um serviço que não é nosso e que recusa servidores de anúncios conhecidos |
 | “Nenhum campo de pacote é lido” | O NetCage examina na memória os campos de destino e de cabeçalho de transporte para endereçar a recusa; ele não inspeciona conteúdo nem nomes de host |
 | “Um serviço de VPN” / “passa o tráfego por um servidor” | Não há servidor do outro lado. O túnel não tem saída; essa ausência é o mecanismo |
 | “Precisa de root” | Não precisa. O mecanismo root é opcional e nunca funcionou em um aparelho com root |
@@ -76,6 +76,7 @@ O firewall é grátis. Plus e Family acrescentam espaço online e estão descrit
 | [Chamadas de spam](./spam-calls.md) | Bloqueie um número, todos os que começam igual, países inteiros ou números ocultos no Android 10 e mais novos, e denuncie o spam para que conte para todos |
 | [Bloqueio de apps e apps ocultos](./app-lock-and-hidden-apps.md) | Ponha um PIN ou sua digital em qualquer app, ou oculte-o da tela inicial, da lista de apps e da busca. O que fazer se esquecer o PIN ou remover o NetCage |
 | [Apps pré-instalados](./preinstalled-apps.md) | Desative ou remova sem computador os apps que vieram com o celular: quais o NetCage permite, como trazê-los de volta e quanto espaço isso libera |
+| [Menos anúncios, sem apps novos](./fewer-ads-and-no-new-apps.md) | Impeça que alguém instale apps no seu celular e veja menos anúncios em apps e navegadores com o AdGuard DNS: como ativar cada um e o que eles não barram |
 | [Suporte, backup e conta](./account-and-sync.md) | O login opcional do Google, o backup, as respostas privadas do suporte e a exclusão |
 | [Configurações e dados](./settings-and-data.md) | Exportar e importar uma configuração, o registro de eventos, a aparência, o que não é sincronizado |
 | [Privacidade](./privacy.md) | O que a VPN pode ver, o que as conexões do próprio NetCage levam, cada provedor |

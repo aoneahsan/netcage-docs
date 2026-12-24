@@ -29,6 +29,7 @@ foreground VPN service while a cage is active, so NetCage does not promise an ex
 
 - **Not an ad blocker.** It does no domain filtering, no hosts file, no DNS interception, and no
   content blocking of any kind. It blocks an app, entirely or not at all.
+  From version 1.12.0, Fewer ads can have Android ask AdGuard DNS, a service NetCage doesn’t run.
 - **Not a packet-content inspector.** Refusing a caged app's connection needs destination and
   transport-header fields. Packet payloads and hostnames are not inspected, and no DNS, URL or traffic
   log is kept.
@@ -47,6 +48,7 @@ foreground VPN service while a cage is active, so NetCage does not promise an ex
 - [Spam calls](https://netcage-docs.aoneahsan.com/spam-calls/)
 - [App lock and hidden apps](https://netcage-docs.aoneahsan.com/app-lock-and-hidden-apps/)
 - [Preinstalled apps](https://netcage-docs.aoneahsan.com/preinstalled-apps/)
+- [Fewer ads, no new apps](https://netcage-docs.aoneahsan.com/fewer-ads-and-no-new-apps/)
 - [Support, backup and account](https://netcage-docs.aoneahsan.com/account-and-sync/)
 - [Two-step sign-in](https://netcage-docs.aoneahsan.com/two-step-sign-in/)
 - [Settings and your data](https://netcage-docs.aoneahsan.com/settings-and-data/)

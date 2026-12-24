@@ -86,6 +86,10 @@ Family 套餐的所有者邀请他人时，NetCage 会保存所填写的邮箱�
 
 你的 PIN 码以加盐哈希的形式保存在这部手机上。指纹由 Android 核对，只告诉 NetCage 是否匹配。哪些应用被锁定或隐藏只留在这部手机上，不会进入备份。无障碍权限会告诉 NetCage 当前在前台的是哪个应用或窗口，供注明需要它的功能使用。NetCage 无法借此读取屏幕内容，不留记录，也不发送任何信息。手机连接使用 Android 的无线调试。它的密钥只留在这部手机上，只执行你在 NetCage 中选择的操作，你可以随时断开。
 
+## 打开“少看广告”后，谁能看到我查询的网站？ {/* #who-sees-what-i-look-up-with-fewer-ads-on */}
+
+AdGuard 能看到。打开“少看广告”后，这部手机查询的每个网站和服务，都由 Android 向 AdGuard DNS 询问地址，AdGuard 按自己的隐私政策处理这些名称。NetCage 不会收到它们。在 NetCage 或 Android 的“专用 DNS”设置中关闭后，查询就恢复平常的方式。“不装新应用”只在这部手机上运行：NetCage 会察觉商店或安装程序打开、有应用装入，但不会发送这些信息。
+
 ## 哪些权限划定了边界？ {/* #which-permissions-define-the-boundary */}
 
 `QUERY_ALL_PACKAGES` 用来在选择列表中填入已启用、已安装且能联网的应用，包括后台软件包和没有桌面图标的软件包。`FOREGROUND_SERVICE_SYSTEM_EXEMPTED` 是为所配置的 VPN 服务声明的、符合条件的前台服务类型；发布的版本没有声明 `FOREGROUND_SERVICE_SPECIAL_USE`。使用情况访问权限是可选的，用于在设备上统计流量总量。NetCage 没有相机、麦克风、位置、通讯录、短信、通话记录、电话号码、媒体或存储权限。

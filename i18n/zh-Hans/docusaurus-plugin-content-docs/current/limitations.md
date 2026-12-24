@@ -34,7 +34,7 @@ Android 会探测 VPN 网络，并可能报告这一点。它说得没错：隧�
 
 ## DNS 会怎样？ {/* #what-happens-to-dns */}
 
-NetCage 不设置任何 DNS 服务器。已断网的应用可能会沿用默认网络的解析服务器，但它的 DNS 数据包会进入同一条隧道，并在本机收到拒绝答复。NetCage 不读取、也不记录应用请求的主机名。
+NetCage 不设置任何 DNS 服务器。已断网的应用可能会沿用默认网络的解析服务器，但它的 DNS 数据包会进入同一条隧道，并在本机收到拒绝答复。NetCage 不读取、也不记录应用请求的主机名。从 1.12.0 版起，**少看广告**可以让 Android 向 AdGuard DNS 查询，由这个并非我们运营的服务拒绝已知的广告服务器。
 
 ## 为什么按网络设定的规则跟随默认网络？ {/* #why-do-transport-rules-follow-the-default-network */}
 

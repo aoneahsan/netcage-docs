@@ -41,7 +41,7 @@ lado. Es solo un aviso y no hay nada roto.
 ## ¿Qué pasa con el DNS? {/* #what-happens-to-dns */}
 
 NetCage no configura ningún servidor DNS. Una app sin internet puede heredar el servidor de nombres de la red predeterminada, pero
-su paquete de DNS entra en el mismo túnel y recibe un rechazo local. NetCage no lee ni registra el nombre de host que pidió la app.
+su paquete de DNS entra en el mismo túnel y recibe un rechazo local. NetCage no lee ni registra el nombre de host que pidió la app. Desde la versión 1.12.0, **Menos anuncios** puede hacer que Android pregunte a AdGuard DNS, un servicio que no gestionamos nosotros y que rechaza los servidores de anuncios conocidos.
 
 ## ¿Por qué las reglas siguen la red predeterminada? {/* #why-do-transport-rules-follow-the-default-network */}
 

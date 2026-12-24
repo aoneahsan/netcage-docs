@@ -34,7 +34,7 @@ Android teste les réseaux VPN et peut l’indiquer. C’est exact : le tunnel
 
 ## Que devient le DNS ? {/* #what-happens-to-dns */}
 
-NetCage ne définit aucun serveur DNS. Une appli bloquée peut hériter du résolveur du réseau par défaut, mais son paquet DNS entre dans le même tunnel et reçoit un refus local. NetCage ne lit ni ne journalise le nom d’hôte demandé par l’appli.
+NetCage ne définit aucun serveur DNS. Une appli bloquée peut hériter du résolveur du réseau par défaut, mais son paquet DNS entre dans le même tunnel et reçoit un refus local. NetCage ne lit ni ne journalise le nom d’hôte demandé par l’appli. Depuis la version 1.12.0, **Moins de publicités** peut faire interroger AdGuard DNS par Android, un service que nous ne gérons pas et qui refuse les serveurs publicitaires connus.
 
 ## Pourquoi les règles de réseau suivent-elles le réseau par défaut ? {/* #why-do-transport-rules-follow-the-default-network */}
 

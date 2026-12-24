@@ -38,6 +38,7 @@
   "step.15": "La 1.9.0 arrête les appels indésirables avant que le téléphone sonne et permet de signaler un numéro pour que cela compte pour tous.",
   "step.16": "La 1.10.0 verrouille une appli par un code PIN ou une empreinte, ou la masque du téléphone jusqu’à ce qu’on en ait besoin.",
   "step.17": "La 1.11.0 désactive ou retire sans ordinateur les applis livrées avec le téléphone, et peut les rétablir.",
+  "step.18": "La 1.12.0 refuse les nouvelles applis tant que le code PIN ne les autorise pas, et montre moins de publicités grâce à AdGuard DNS.",
   "about.made": "Comment il est fait",
   "about.made.1": "**L’appli.** Kotlin et Jetpack Compose, pour Android 8.0 et versions ultérieures, sur l’emplacement VPN d’Android. Sans root ; le moteur root est facultatif et indiqué comme expérimental.",
   "about.made.2": "**Les comptes.** Facultatifs, avec la connexion Google seulement. Le blocage fonctionne sans compte et hors ligne ; [Assistance, sauvegarde et compte](/account-and-sync) dit ce qu’ajoute un compte.",

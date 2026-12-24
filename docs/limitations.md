@@ -43,7 +43,7 @@ internet, because there is nothing at the far end. The notice is cosmetic and no
 
 NetCage sets no DNS server. A caged app may inherit the default network’s resolver, but its DNS packet
 enters the same tunnel and receives a local refusal. NetCage does not read or log the hostname the app
-requested.
+requested. From version 1.12.0, **Fewer ads** can have Android ask AdGuard DNS, a service we don’t run, which refuses known ad servers.
 
 ## Why do transport rules follow the default network? {/* #why-do-transport-rules-follow-the-default-network */}
 

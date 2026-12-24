@@ -6,9 +6,15 @@ sidebar_position: 13
 tags: [changelog, releases]
 ---
 
-Latest first. Version 1.11.0, versionCode 11, is the current release, available as a signed APK from the [NetCage website](https://netcage.aoneahsan.com/download). It uses the same signing certificate as 1.10.0. The 1.0.0/code 1 and 1.2.0/code 2 store candidates were built and superseded before
+Latest first. Version 1.12.0, versionCode 12, is the current release, available as a signed APK from the [NetCage website](https://netcage.aoneahsan.com/download). It uses the same signing certificate as 1.11.0. The 1.0.0/code 1 and 1.2.0/code 2 store candidates were built and superseded before
 upload, so both codes are spent. Earlier sideloaded builds remain recorded under the numbers they used at
 the time.
+
+## 1.12.0 — @@DATE_1_12_0@@ {/* #1120--@@DATE_1_12_0@@ */}
+
+- Stop new apps from being installed until you turn it off with your PIN.
+- See fewer ads in apps and on websites, through AdGuard DNS.
+- Guide: [Fewer ads, no new apps](./fewer-ads-and-no-new-apps.md).
 
 ## 1.11.0 — @@DATE_1_11_0@@ {/* #1110--@@DATE_1_11_0@@ */}
 

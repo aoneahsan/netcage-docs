@@ -149,6 +149,10 @@ NetCage decides on your phone whether a call rings, from lists kept there. It se
 
 Your PIN is kept on this phone as a salted hash. Android checks your fingerprint and tells NetCage only whether it matched. Which apps are locked or hidden stays on this phone and is not part of your backup. Accessibility access tells NetCage which app or window is in front, for the features that say they need it. NetCage can’t read the screen with it, keeps no record and sends nothing. The Phone connection uses Android’s Wireless debugging. Its key stays on this phone, it runs only the actions you choose in NetCage, and you can disconnect it at any time.
 
+## Who sees what I look up with Fewer ads on? {/* #who-sees-what-i-look-up-with-fewer-ads-on */}
+
+AdGuard does. When you turn Fewer ads on, Android asks AdGuard DNS for the address of every site and service this phone looks up, and AdGuard handles those names under its own privacy policy. NetCage does not receive them. Turn it off in NetCage, or in Android’s Private DNS setting, and lookups go the usual way again. No new apps works on this phone alone: NetCage notices a store or installer opening and an app arriving, and sends none of it.
+
 ## Which permissions define the boundary? {/* #which-permissions-define-the-boundary */}
 
 `QUERY_ALL_PACKAGES` fills the picker with enabled, currently installed apps capable of internet access,

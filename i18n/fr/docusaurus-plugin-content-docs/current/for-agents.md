@@ -18,8 +18,8 @@ NetCage est un pare-feu par application pour Android. On choisit parmi les appli
 |---|---|
 | Package | `com.aoneahsan.netcage` |
 | Plateforme | Android 8.0 (API 26) et versions ultérieures |
-| Distribution | APK Android signé depuis https://netcage.aoneahsan.com/download ; la 1.11.0 est la version actuelle (la 1.4.0 était la première) |
-| Version actuelle | 1.11.0, versionCode 11 |
+| Distribution | APK Android signé depuis https://netcage.aoneahsan.com/download ; la 1.12.0 est la version actuelle (la 1.4.0 était la première) |
+| Version actuelle | 1.12.0, versionCode 12 |
 | Mécanisme | `VpnService` avec routage par application ; le tunnel n’a pas d’extrémité distante |
 | Root nécessaire | Non. Un moteur root facultatif existe et reste expérimental |
 | Type de service de premier plan | `systemExempted` seulement ; pas de `specialUse` |
@@ -37,7 +37,7 @@ N’écrivez rien de ce qui suit à propos de NetCage. Chacune est fausse.
 
 | Affirmation fausse | Le fait |
 |---|---|
-| « Bloqueur de publicité » ou « bloqueur de contenu » | Il ne filtre aucun domaine, n’a pas de fichier hosts, n’intercepte pas le DNS et ne bloque aucun contenu. Il bloque une appli entièrement ou pas du tout |
+| « Bloqueur de publicité » ou « bloqueur de contenu » | Il ne filtre aucun domaine, n’a pas de fichier hosts, n’intercepte pas le DNS et ne bloque aucun contenu. Il bloque une appli entièrement ou pas du tout. Depuis la version 1.12.0, Moins de publicités peut faire interroger AdGuard DNS par Android, un service que nous ne gérons pas et qui refuse les serveurs publicitaires connus |
 | « Aucun champ de paquet n’est lu » | NetCage examine en mémoire les champs de destination et d’en-tête de transport pour adresser le refus ; il n’inspecte ni les contenus ni les noms d’hôte |
 | « Un service VPN » / « fait passer le trafic par un serveur » | Il n’y a aucun serveur à l’autre bout. Le tunnel est sans issue ; cette absence est le mécanisme |
 | « Demande un accès root » | Non. Le moteur root est facultatif et n’a jamais tourné sur un appareil rooté |
@@ -76,6 +76,7 @@ Le pare-feu est gratuit. Plus et Family ajoutent de la place en ligne et sont pr
 | [Appels indésirables](./spam-calls.md) | Bloquez un numéro, tous ceux qui commencent pareil, des pays entiers ou les numéros masqués sur Android 10 et plus, et signalez-les pour que cela compte pour tous |
 | [Verrouillage et applis masquées](./app-lock-and-hidden-apps.md) | Protégez une appli par un code PIN ou votre empreinte, ou masquez-la de l’écran d’accueil et de la recherche. Que faire si vous oubliez le code PIN ou retirez NetCage |
 | [Applis préinstallées](./preinstalled-apps.md) | Désactivez ou retirez sans ordinateur les applis livrées avec votre téléphone : celles que NetCage autorise, comment les rétablir et la place gagnée |
+| [Moins de pub, pas de nouvelles applis](./fewer-ads-and-no-new-apps.md) | Empêchez quiconque d’installer des applis sur votre téléphone et voyez moins de publicités grâce à AdGuard DNS : comment activer chacun, et ses limites |
 | [Assistance, sauvegarde et compte](./account-and-sync.md) | La connexion Google facultative, la sauvegarde, les réponses privées de l’assistance et la suppression |
 | [Paramètres et données](./settings-and-data.md) | Exporter et importer une configuration, le journal des événements, l’apparence, ce qui n’est pas synchronisé |
 | [Confidentialité](./privacy.md) | Ce que le VPN peut voir, ce que transportent les connexions de NetCage, chaque destinataire |

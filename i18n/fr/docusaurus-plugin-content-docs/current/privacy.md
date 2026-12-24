@@ -86,6 +86,10 @@ NetCage décide sur votre téléphone si un appel sonne, d’après des listes q
 
 Votre code PIN est gardé sur ce téléphone sous forme de hachage salé. Android vérifie votre empreinte et dit seulement à NetCage si elle correspond. La liste des applis verrouillées ou masquées reste sur ce téléphone et ne fait pas partie de votre sauvegarde. L’accès Accessibilité indique à NetCage quelle appli ou fenêtre est au premier plan, pour les fonctions qui précisent en avoir besoin. NetCage ne peut pas lire l’écran avec, n’en garde aucune trace et n’envoie rien. La connexion au téléphone utilise le débogage sans fil d’Android. Sa clé reste sur ce téléphone, elle n’exécute que les actions que vous choisissez dans NetCage, et vous pouvez la couper à tout moment.
 
+## Qui voit ce que je recherche quand Moins de publicités est activé ? {/* #who-sees-what-i-look-up-with-fewer-ads-on */}
+
+AdGuard. Quand vous activez Moins de publicités, Android demande à AdGuard DNS l’adresse de chaque site et service que ce téléphone recherche, et AdGuard traite ces noms selon sa propre politique de confidentialité. NetCage ne les reçoit pas. Désactivez-le dans NetCage, ou dans le réglage DNS privé d’Android, et les recherches reprennent la voie habituelle. Pas de nouvelles applis fonctionne uniquement sur ce téléphone : NetCage remarque l’ouverture d’une boutique ou d’un installateur et l’arrivée d’une appli, et n’en envoie rien.
+
 ## Quelles autorisations fixent la limite ? {/* #which-permissions-define-the-boundary */}
 
 `QUERY_ALL_PACKAGES` remplit la liste avec les applis activées et installées capables d’accéder à Internet, y compris les packages d’arrière-plan et sans icône de lancement. `FOREGROUND_SERVICE_SYSTEM_EXEMPTED` est le type de service de premier plan prévu et déclaré pour le service VPN configuré ; l’appli ne déclare pas `FOREGROUND_SERVICE_SPECIAL_USE`. L’accès aux données d’utilisation est facultatif et sert aux totaux de données affichés sur l’appareil. NetCage n’a aucune autorisation d’appareil photo, de micro, de localisation, de contacts, de SMS, de journal d’appels, de numéro de téléphone, de médias ou de stockage.

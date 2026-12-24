@@ -144,6 +144,10 @@ NetCage decide en tu teléfono si una llamada suena, con listas guardadas allí.
 
 Tu PIN se guarda en este teléfono como un hash con sal. Android comprueba tu huella y solo le dice a NetCage si coincide. Qué apps están bloqueadas u ocultas se queda en este teléfono y no forma parte de tu copia de seguridad. El acceso de Accesibilidad le dice a NetCage qué app o ventana está delante, para las funciones que indican que lo necesitan. NetCage no puede leer la pantalla con él, no guarda ningún registro y no envía nada. La conexión con el teléfono usa la depuración inalámbrica de Android. Su clave se queda en este teléfono, solo ejecuta las acciones que eliges en NetCage y puedes desconectarla cuando quieras.
 
+## ¿Quién ve lo que busco con Menos anuncios activado? {/* #who-sees-what-i-look-up-with-fewer-ads-on */}
+
+AdGuard. Al activar Menos anuncios, Android le pregunta a AdGuard DNS la dirección de cada web y servicio que busca este teléfono, y AdGuard trata esos nombres según su propia política de privacidad. NetCage no los recibe. Desactívalo en NetCage, o en el ajuste DNS privado de Android, y las búsquedas vuelven a la forma habitual. Sin apps nuevas funciona solo en este teléfono: NetCage nota que se abre una tienda o un instalador y que llega una app, y no envía nada de eso.
+
 ## ¿Qué permisos definen el límite? {/* #which-permissions-define-the-boundary */}
 
 `QUERY_ALL_PACKAGES` llena la lista con las apps instaladas y habilitadas que pueden acceder a internet, incluidos los paquetes que

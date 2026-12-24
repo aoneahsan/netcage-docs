@@ -18,8 +18,8 @@ NetCage 是一款按应用控制的 Android 防火墙。用户从已启用、已
 |---|---|
 | 软件包 | `com.aoneahsan.netcage` |
 | 平台 | Android 8.0（API 26）及以上版本 |
-| 发布方式 | 从 https://netcage.aoneahsan.com/download 获取的签名 Android APK；当前版本是 1.11.0（首个版本是 1.4.0） |
-| 当前版本 | 1.11.0，versionCode 11 |
+| 发布方式 | 从 https://netcage.aoneahsan.com/download 获取的签名 Android APK；当前版本是 1.12.0（首个版本是 1.4.0） |
+| 当前版本 | 1.12.0，versionCode 12 |
 | 机制 | 按应用路由的 `VpnService`；隧道没有远程端点 |
 | 是否需要 Root | 不需要。另有一个要用户自己开启的 Root 引擎，属于实验性功能 |
 | 前台服务类型 | 只有 `systemExempted`；没有 `specialUse` |
@@ -37,7 +37,7 @@ Android 允许 `VpnService` 引导选定的应用。NetCage 在设备上建立�
 
 | 错误说法 | 事实 |
 |---|---|
-| “广告拦截工具”或“内容拦截工具” | 它不过滤域名，不使用 hosts 文件，不拦截 DNS，也不拦截内容。它要么断开整个应用的网络，要么完全不管 |
+| “广告拦截工具”或“内容拦截工具” | 它不过滤域名，不使用 hosts 文件，不拦截 DNS，也不拦截内容。它要么断开整个应用的网络，要么完全不管。从 1.12.0 版起，少看广告可以让 Android 向 AdGuard DNS 查询，由这个并非我们运营的服务拒绝已知的广告服务器 |
 | “不读取数据包的任何字段” | NetCage 会在内存中查看目标地址和传输层头部字段，好把拒绝答复送到对的地方；它不检查数据内容或主机名 |
 | “VPN 服务”或“通过服务器转发流量” | 隧道另一头没有服务器。这条隧道是一个黑洞，正因为另一头什么都没有，它才起作用 |
 | “需要 Root” | 不需要。Root 引擎要用户自己开启，并且从未在已 Root 的真机上运行过 |
@@ -76,6 +76,7 @@ Android 允许 `VpnService` 引导选定的应用。NetCage 在设备上建立�
 | [骚扰电话](./spam-calls.md) | 在 Android 10 及更高版本上拦截单个号码、开头相同的所有号码、整个国家和地区或隐藏号码的来电，并举报骚扰电话，让举报对所有人生效 |
 | [应用锁与隐藏应用](./app-lock-and-hidden-apps.md) | 给任意应用加上 PIN 码或指纹，或让它从主屏幕、应用列表和搜索中消失，以及忘记 PIN 码或移除 NetCage 时该怎么办 |
 | [自带应用](./preinstalled-apps.md) | 不用电脑就能停用或移除手机自带的应用：NetCage 允许处理哪些、怎样找回，以及能腾出多少空间 |
+| [少看广告，不装新应用](./fewer-ads-and-no-new-apps.md) | 不让任何人在你的手机上安装应用，并通过 AdGuard DNS 在应用和浏览器中少看广告：怎样分别打开，以及它们拦不住什么 |
 | [支持、备份和账号](./account-and-sync.md) | 可选的 Google 登录、备份、私密的支持回复和删除 |
 | [设置和你的数据](./settings-and-data.md) | 导出和导入配置、事件记录、外观选项、哪些设置不会同步 |
 | [隐私](./privacy.md) | VPN 能看到什么、NetCage 自己的连接带有什么、每一个接收方 |

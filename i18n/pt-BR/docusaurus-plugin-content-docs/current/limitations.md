@@ -34,7 +34,7 @@ O Android testa as redes VPN e pode informar isso. Está correto: o túnel realm
 
 ## O que acontece com o DNS? {/* #what-happens-to-dns */}
 
-O NetCage não define nenhum servidor DNS. Um app bloqueado pode herdar o resolvedor da rede padrão, mas o pacote DNS dele entra no mesmo túnel e recebe uma recusa local. O NetCage não lê nem registra o nome de host que o app pediu.
+O NetCage não define nenhum servidor DNS. Um app bloqueado pode herdar o resolvedor da rede padrão, mas o pacote DNS dele entra no mesmo túnel e recebe uma recusa local. O NetCage não lê nem registra o nome de host que o app pediu. Desde a versão 1.12.0, **Menos anúncios** pode fazer o Android consultar o AdGuard DNS, um serviço que não é nosso e que recusa servidores de anúncios conhecidos.
 
 ## Por que as regras de rede seguem a rede padrão? {/* #why-do-transport-rules-follow-the-default-network */}
 
