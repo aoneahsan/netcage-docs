@@ -33,6 +33,7 @@
   "step.10": "As correções de texto começam a chegar como arquivos assinados, comprovadas primeiro em um celular.",
   "step.11": "1.5.0: login em duas etapas e códigos de recuperação de uso único.",
   "step.12": "1.6.0: o filtro Com internet, os lembretes de apps sem internet e uma configuração que lembra as escolhas de permissão.",
+  "step.13": "1.7.0: dez idiomas, um tour por cada página principal e backup que começa em uma conta nova.",
   "about.made": "Como ele é feito",
   "about.made.1": "**O app.** Kotlin e Jetpack Compose, para Android 8.0 e mais recentes, sobre a vaga de VPN do Android. Não precisa de root; o mecanismo root é opcional e indicado como experimental.",
   "about.made.2": "**Contas.** Opcionais, e só com login do Google. O bloqueio funciona sem login e offline; [Suporte, backup e conta](/account-and-sync) trata do que uma conta acrescenta.",

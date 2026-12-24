@@ -28,8 +28,8 @@ Guarda una copia de seguridad. Android rechaza un reemplazo cuyo certificado de 
 
 ## ¿Por qué Android rechaza la versión nueva? {/* #why-does-android-refuse-the-new-version */}
 
-Casi siempre es por el certificado de firma. Android instala un APK sobre otro solo si los dos se firmaron con la misma clave. NetCage 1.6.0 usa el mismo
-certificado que la 1.5.0, así que esa actualización se instala encima sin problema. Una copia que no venga del sitio web de NetCage puede no coincidir, y Android
+Casi siempre es por el certificado de firma. Android instala un APK sobre otro solo si los dos se firmaron con la misma clave. NetCage 1.7.0 usa el mismo
+certificado que la 1.6.0, así que esa actualización se instala encima sin problema. Una copia que no venga del sitio web de NetCage puede no coincidir, y Android
 hace bien en rechazarla.
 
 ## ¿Qué cambios llegan sin un APK nuevo? {/* #which-changes-arrive-without-a-new-apk */}

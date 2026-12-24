@@ -16,7 +16,7 @@ const SOFTWARE_ID = `${APP}/#software`;
 export const PROJECT_PAGE_URL = 'https://aoneahsan.com/projects/com.aoneahsan.netcage';
 
 /** The release these docs describe. `plugins/seo-contract.mts` holds it to the newest dated changelog heading. */
-const CURRENT_VERSION = '1.6.0';
+const CURRENT_VERSION = '1.7.0';
 
 const offers = PLANS.map((plan) => ({
   '@type': 'Offer',

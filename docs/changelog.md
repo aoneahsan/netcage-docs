@@ -6,9 +6,17 @@ sidebar_position: 13
 tags: [changelog, releases]
 ---
 
-Latest first. Version 1.6.0, versionCode 6, is the current release, available as a signed APK from the [NetCage website](https://netcage.aoneahsan.com/download). It uses the same signing certificate as 1.5.0. The 1.0.0/code 1 and 1.2.0/code 2 store candidates were built and superseded before
+Latest first. Version 1.7.0, versionCode 7, is the current release, available as a signed APK from the [NetCage website](https://netcage.aoneahsan.com/download). It uses the same signing certificate as 1.6.0. The 1.0.0/code 1 and 1.2.0/code 2 store candidates were built and superseded before
 upload, so both codes are spent. Earlier sideloaded builds remain recorded under the numbers they used at
 the time.
+
+## 1.7.0 — @@DATE@@ {/* #170--@@DATE@@ */}
+
+- NetCage now speaks ten languages. Choose yours in Settings.
+- Pages can show you around now: tap the route icon at the top of the app list, an app’s page, Profiles, Schedules, Settings or Help.
+- A link to an app’s page opens every time, even for a system app you’ve hidden from the list.
+- Backup now starts for an account that has never had one, and dates in your account read correctly on older Android versions.
+- Leaving a Family plan asks you first.
 
 ## 1.6.0 — 2026-12-07 {/* #160--2026-12-07 */}
 

@@ -33,6 +33,7 @@
   "step.10": "Wording fixes start arriving as signed files, first proven on a phone.",
   "step.11": "1.5.0: two-step sign-in and single-use recovery codes.",
   "step.12": "1.6.0: the Uncaged filter, caged-app reminders, and setup that remembers permission choices.",
+  "step.13": "1.7.0: ten languages, a tour of each main page, and backup that starts for a new account.",
   "about.made": "How it’s made",
   "about.made.1": "**The app.** Kotlin and Jetpack Compose, for Android 8.0 and newer, built on Android’s VPN slot. No root needed; the root engine is opt-in and labelled experimental.",
   "about.made.2": "**Accounts.** Optional, and Google sign-in only. Caging works signed out and offline; [Support, backup and account](/account-and-sync) covers what an account adds.",

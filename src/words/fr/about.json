@@ -33,6 +33,7 @@
   "step.10": "Les corrections de texte commencent à arriver sous forme de fichiers signés, avec une première preuve sur un téléphone.",
   "step.11": "1.5.0 : connexion en deux étapes et codes de secours qui servent chacun une fois.",
   "step.12": "1.6.0 : le filtre Internet autorisé, les rappels d’applis bloquées et une configuration qui retient les choix d’autorisations.",
+  "step.13": "1.7.0 : dix langues, une visite de chaque page principale et une sauvegarde qui démarre pour un nouveau compte.",
   "about.made": "Comment il est fait",
   "about.made.1": "**L’appli.** Kotlin et Jetpack Compose, pour Android 8.0 et versions ultérieures, sur l’emplacement VPN d’Android. Sans root ; le moteur root est facultatif et indiqué comme expérimental.",
   "about.made.2": "**Les comptes.** Facultatifs, avec la connexion Google seulement. Le blocage fonctionne sans compte et hors ligne ; [Assistance, sauvegarde et compte](/account-and-sync) dit ce qu’ajoute un compte.",

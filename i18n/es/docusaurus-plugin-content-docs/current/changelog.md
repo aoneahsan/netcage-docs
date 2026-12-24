@@ -6,7 +6,15 @@ sidebar_position: 13
 tags: [changelog, releases]
 ---
 
-De la más reciente a la más antigua. La versión 1.6.0, versionCode 6, es la actual y está disponible como APK firmado en el [sitio web de NetCage](https://netcage.aoneahsan.com/download). Usa el mismo certificado de firma que la 1.5.0. Las candidatas para tienda 1.0.0/código 1 y 1.2.0/código 2 se compilaron y se reemplazaron antes de subirse, así que los dos códigos están gastados. Las compilaciones anteriores instaladas a mano siguen registradas con los números que usaban entonces.
+De la más reciente a la más antigua. La versión 1.7.0, versionCode 7, es la actual y está disponible como APK firmado en el [sitio web de NetCage](https://netcage.aoneahsan.com/download). Usa el mismo certificado de firma que la 1.6.0. Las candidatas para tienda 1.0.0/código 1 y 1.2.0/código 2 se compilaron y se reemplazaron antes de subirse, así que los dos códigos están gastados. Las compilaciones anteriores instaladas a mano siguen registradas con los números que usaban entonces.
+
+## 1.7.0 — @@DATE@@ {/* #170--@@DATE@@ */}
+
+- NetCage ya habla diez idiomas. Elige el tuyo en Ajustes.
+- Ahora las páginas pueden enseñarte cómo funcionan: toca el icono de ruta en la parte superior de la lista de apps, la página de una app, Perfiles, Horarios, Ajustes o Ayuda.
+- Un enlace a la página de una app se abre siempre, incluso si es una app del sistema que ocultaste de la lista.
+- La copia de seguridad ya empieza en una cuenta que nunca tuvo una, y las fechas de tu cuenta se leen bien en versiones anteriores de Android.
+- Salir de un plan Family te pregunta antes.
 
 ## 1.6.0 — 2026-12-07 {/* #160--2026-12-07 */}
 

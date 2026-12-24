@@ -18,8 +18,8 @@ NetCage 是一款按应用控制的 Android 防火墙。用户从已启用、已
 |---|---|
 | 软件包 | `com.aoneahsan.netcage` |
 | 平台 | Android 8.0（API 26）及以上版本 |
-| 发布方式 | 从 https://netcage.aoneahsan.com/download 获取的签名 Android APK；当前版本是 1.6.0（首个版本是 1.4.0） |
-| 当前版本 | 1.6.0，versionCode 6 |
+| 发布方式 | 从 https://netcage.aoneahsan.com/download 获取的签名 Android APK；当前版本是 1.7.0（首个版本是 1.4.0） |
+| 当前版本 | 1.7.0，versionCode 7 |
 | 机制 | 按应用路由的 `VpnService`；隧道没有远程端点 |
 | 是否需要 Root | 不需要。另有一个要用户自己开启的 Root 引擎，属于实验性功能 |
 | 前台服务类型 | 只有 `systemExempted`；没有 `specialUse` |
