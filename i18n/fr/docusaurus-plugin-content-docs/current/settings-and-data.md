@@ -48,7 +48,7 @@ Rend Internet à toutes les applis d’un coup. Cela efface les **règles**, pas
 
 Une trace locale, en mots simples, de ce que le moteur a fait : Internet bloqué, Internet autorisé, accès temporaire accordé, horaire commencé ou terminé, rétablissement au démarrage, appli désinstallée, erreurs du moteur. Il répond à la question « pourquoi cette appli a-t-elle retrouvé Internet ? » sans devinette.
 
-Le journal n’existe que sur l’appareil. Il n’est jamais synchronisé ni envoyé : ni vers un compte, ni vers les rapports de plantage, ni ailleurs. **Effacer le journal des événements** le vide.
+Le journal n’existe que sur l’appareil. Il n’est jamais synchronisé ni envoyé : ni vers un compte, ni vers les rapports de plantage, ni ailleurs. **Effacer le journal des événements** le vide. Depuis la version 1.8.0, l’appli demande d’abord confirmation.
 
 ### Comment faire revenir des applis masquées ou supprimer des règles d’applis absentes ? {/* #how-do-i-restore-hidden-apps-or-remove-missing-app-rules */}
 

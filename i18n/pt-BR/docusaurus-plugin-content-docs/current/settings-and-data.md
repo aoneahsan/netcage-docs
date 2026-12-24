@@ -48,7 +48,7 @@ Libera todos os apps de uma vez. Isso apaga as **regras**, não seus perfis nem 
 
 Um registro local, em linguagem simples, do que o mecanismo fez: apps bloqueados, liberados, passe temporário dado, horário iniciado ou encerrado, restauração na inicialização, app desinstalado, erros do mecanismo. Ele responde a “por que aquele app voltou a ter internet?” sem adivinhação.
 
-O registro fica só no aparelho. Ele nunca é sincronizado nem enviado: nem para uma conta, nem para os relatórios de falhas, nem para nada. **Limpar registro de eventos** o esvazia.
+O registro fica só no aparelho. Ele nunca é sincronizado nem enviado: nem para uma conta, nem para os relatórios de falhas, nem para nada. **Limpar registro de eventos** o esvazia. A partir da versão 1.8.0, ele pergunta antes.
 
 ### Como trago apps ocultos de volta ou removo regras de apps ausentes? {/* #how-do-i-restore-hidden-apps-or-remove-missing-app-rules */}
 

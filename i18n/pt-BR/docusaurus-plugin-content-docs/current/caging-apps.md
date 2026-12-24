@@ -40,7 +40,7 @@ Os **filtros** ficam acima da lista. Um filtro só é oferecido quando a lista t
 | Rede | Só Wi-Fi · Só dados móveis |
 | Categoria | Navegadores · Jogos · Social · Mídia · Compras · Finanças · Notícias · Mapas · Produtividade |
 
-**Sem internet** quer dizer *bloqueado de fato neste momento*, à mão ou por um horário.
+**Sem internet** quer dizer *bloqueado de fato neste momento*, à mão ou por um horário. A partir da versão 1.8.0, isso continua valendo com a chave geral desligada, e suas escolhas não somem da lista.
 
 **Ordenar por** fica no menu (⋮) no alto à direita: Nome, Sem internet primeiro, Instalados recentemente, Dados usados (7 dias), Bloqueados recentemente. A ordem por uso só é oferecida quando o acesso ao uso foi concedido; veja [Instalação e configuração](./install-and-setup.md#how-do-i-show-on-device-data-totals).
 

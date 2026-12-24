@@ -19,8 +19,8 @@ Wi-Fi o datos móviles con un solo interruptor.
 |---|---|
 | Paquete | `com.aoneahsan.netcage` |
 | Plataforma | Android 8.0 (API 26) o posterior |
-| Distribución | APK firmado para Android desde https://netcage.aoneahsan.com/download; la 1.7.0 es la versión actual (la 1.4.0 fue la primera) |
-| Versión actual | 1.7.0, versionCode 7 |
+| Distribución | APK firmado para Android desde https://netcage.aoneahsan.com/download; la 1.8.0 es la versión actual (la 1.4.0 fue la primera) |
+| Versión actual | 1.8.0, versionCode 8 |
 | Mecanismo | `VpnService` con rutas por app; el túnel no tiene ningún extremo remoto |
 | Necesita root | No. Existe un motor root opcional y es experimental |
 | Tipo de servicio en primer plano | Solo `systemExempted`; sin `specialUse` |

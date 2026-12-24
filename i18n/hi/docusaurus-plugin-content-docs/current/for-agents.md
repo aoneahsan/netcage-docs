@@ -18,8 +18,8 @@ NetCage Android के लिए हर ऐप का अलग फ़ायर�
 |---|---|
 | पैकेज | `com.aoneahsan.netcage` |
 | प्लेटफ़ॉर्म | Android 8.0 (API 26) और उससे नए |
-| कहाँ से मिलता है | https://netcage.aoneahsan.com/download से साइन किया हुआ Android APK; मौजूदा रिलीज़ 1.7.0 है (पहली 1.4.0 थी) |
-| मौजूदा वर्शन | 1.7.0, versionCode 7 |
+| कहाँ से मिलता है | https://netcage.aoneahsan.com/download से साइन किया हुआ Android APK; मौजूदा रिलीज़ 1.8.0 है (पहली 1.4.0 थी) |
+| मौजूदा वर्शन | 1.8.0, versionCode 8 |
 | तरीका | हर ऐप के अलग रास्ते वाली `VpnService`; टनल का कोई बाहरी सिरा नहीं है |
 | रूट ज़रूरी है | नहीं। एक वैकल्पिक रूट इंजन है, जो प्रायोगिक है |
 | फ़ोरग्राउंड सर्विस का प्रकार | सिर्फ़ `systemExempted`; `specialUse` नहीं |

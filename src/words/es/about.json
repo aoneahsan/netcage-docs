@@ -34,6 +34,7 @@
   "step.11": "La 1.5.0: inicio de sesión en dos pasos y códigos de recuperación de un solo uso.",
   "step.12": "La 1.6.0: el filtro Con internet, los recordatorios de apps sin internet y una configuración que recuerda lo que decidiste sobre los permisos.",
   "step.13": "1.7.0: diez idiomas, un recorrido por cada página principal y copias que empiezan en una cuenta nueva.",
+  "step.14": "La 1.8.0 mantiene tus apps sin internet en la lista con el interruptor general apagado y pregunta antes de borrar algo.",
   "about.made": "Cómo está hecho",
   "about.made.1": "**La app.** Kotlin y Jetpack Compose, para Android 8.0 y versiones posteriores, sobre el espacio de VPN de Android. No necesita root; el motor root es opcional y lleva la etiqueta de experimental.",
   "about.made.2": "**Las cuentas.** Opcionales, y solo con Google. El corte funciona sin iniciar sesión y sin conexión; [Soporte, copia de seguridad y cuenta](/account-and-sync) explica lo que añade una cuenta.",

@@ -68,7 +68,7 @@ schedule opened or closed, boot restore, app uninstalled, engine errors. It answ
 app get internet back?" without guesswork.
 
 The log is on the device only. It is never synced and never uploaded — not to an account, not to
-crash reporting, not to anything. **Clear event log** empties it.
+crash reporting, not to anything. **Clear event log** empties it. From version 1.8.0 it asks first.
 
 ### How do I restore hidden apps or remove missing-app rules? {/* #how-do-i-restore-hidden-apps-or-remove-missing-app-rules */}
 

@@ -6,9 +6,15 @@ sidebar_position: 13
 tags: [changelog, releases]
 ---
 
-Latest first. Version 1.7.0, versionCode 7, is the current release, available as a signed APK from the [NetCage website](https://netcage.aoneahsan.com/download). It uses the same signing certificate as 1.6.0. The 1.0.0/code 1 and 1.2.0/code 2 store candidates were built and superseded before
+Latest first. Version 1.8.0, versionCode 8, is the current release, available as a signed APK from the [NetCage website](https://netcage.aoneahsan.com/download). It uses the same signing certificate as 1.7.0. The 1.0.0/code 1 and 1.2.0/code 2 store candidates were built and superseded before
 upload, so both codes are spent. Earlier sideloaded builds remain recorded under the numbers they used at
 the time.
+
+## 1.8.0 — @@DATE@@ {/* #180--@@DATE@@ */}
+
+- Your caged apps stay listed as caged when you turn the main switch off, so you can see that nothing was lost.
+- Clear all cages and Clear event log ask before they do it, and say when it’s done.
+- Opening the same link to an app’s page twice works. In 1.7.0 the second one kept loading.
 
 ## 1.7.0 — 2026-12-24 {/* #170--2026-12-24 */}
 

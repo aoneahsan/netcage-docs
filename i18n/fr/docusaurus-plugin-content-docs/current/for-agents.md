@@ -18,8 +18,8 @@ NetCage est un pare-feu par application pour Android. On choisit parmi les appli
 |---|---|
 | Package | `com.aoneahsan.netcage` |
 | Plateforme | Android 8.0 (API 26) et versions ultérieures |
-| Distribution | APK Android signé depuis https://netcage.aoneahsan.com/download ; la 1.7.0 est la version actuelle (la 1.4.0 était la première) |
-| Version actuelle | 1.7.0, versionCode 7 |
+| Distribution | APK Android signé depuis https://netcage.aoneahsan.com/download ; la 1.8.0 est la version actuelle (la 1.4.0 était la première) |
+| Version actuelle | 1.8.0, versionCode 8 |
 | Mécanisme | `VpnService` avec routage par application ; le tunnel n’a pas d’extrémité distante |
 | Root nécessaire | Non. Un moteur root facultatif existe et reste expérimental |
 | Type de service de premier plan | `systemExempted` seulement ; pas de `specialUse` |

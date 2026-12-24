@@ -52,6 +52,7 @@ something it would match, so you never tap a chip that returns nothing:
 | Category | Browsers · Games · Social · Media · Shopping · Finance · News · Maps · Productivity |
 
 **Caged** means *effectively blocked right now* — by hand or by a schedule.
+From version 1.8.0 that stays so while the master switch is off, so your choices never drop out of the list.
 
 **Sort by** is in the overflow menu (⋮) at the top right: Name, Caged first, Recently installed,
 Data used (7 days), Recently caged. The usage sort is offered only when Usage Access has been

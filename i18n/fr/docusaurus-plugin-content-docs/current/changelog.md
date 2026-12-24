@@ -6,7 +6,13 @@ sidebar_position: 13
 tags: [changelog, releases]
 ---
 
-La plus récente d’abord. La version 1.7.0, versionCode 7, est la version actuelle, disponible en APK signé sur le [site de NetCage](https://netcage.aoneahsan.com/download). Elle utilise le même certificat de signature que la 1.6.0. Les versions candidates 1.0.0/code 1 et 1.2.0/code 2, destinées à la boutique, ont été compilées puis remplacées avant tout envoi : ces deux codes sont donc consommés. Les versions antérieures, installées à la main, restent notées sous les numéros qu’elles portaient alors.
+La plus récente d’abord. La version 1.8.0, versionCode 8, est la version actuelle, disponible en APK signé sur le [site de NetCage](https://netcage.aoneahsan.com/download). Elle utilise le même certificat de signature que la 1.7.0. Les versions candidates 1.0.0/code 1 et 1.2.0/code 2, destinées à la boutique, ont été compilées puis remplacées avant tout envoi : ces deux codes sont donc consommés. Les versions antérieures, installées à la main, restent notées sous les numéros qu’elles portaient alors.
+
+## 1.8.0 — @@DATE@@ {/* #180--@@DATE@@ */}
+
+- Vos applis bloquées restent affichées comme bloquées quand vous coupez l’interrupteur général : vous voyez que rien n’est perdu.
+- « Supprimer tous les blocages » et « Effacer le journal des événements » demandent confirmation, puis vous disent que c’est fait.
+- Ouvrir deux fois le même lien vers la page d’une appli fonctionne. Dans la 1.7.0, le second restait en chargement.
 
 ## 1.7.0 — 2026-12-24 {/* #170--2026-12-24 */}
 

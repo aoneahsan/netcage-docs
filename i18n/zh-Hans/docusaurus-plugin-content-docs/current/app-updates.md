@@ -26,7 +26,7 @@ last_update:
 
 ## Android 为什么拒绝新版本？ {/* #why-does-android-refuse-the-new-version */}
 
-通常是因为签名证书。只有两个 APK 由同一个密钥签名，Android 才会用一个覆盖另一个。NetCage 1.7.0 与 1.6.0 使用同一份证书，所以可以直接覆盖更新。不是从 NetCage 网站得到的副本可能不匹配，Android 拒绝它是对的。
+通常是因为签名证书。只有两个 APK 由同一个密钥签名，Android 才会用一个覆盖另一个。NetCage 1.8.0 与 1.7.0 使用同一份证书，所以可以直接覆盖更新。不是从 NetCage 网站得到的副本可能不匹配，Android 拒绝它是对的。
 
 ## 哪些更改不需要新的 APK？ {/* #which-changes-arrive-without-a-new-apk */}
 

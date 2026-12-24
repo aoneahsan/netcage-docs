@@ -6,7 +6,13 @@ sidebar_position: 13
 tags: [changelog, releases]
 ---
 
-De la más reciente a la más antigua. La versión 1.7.0, versionCode 7, es la actual y está disponible como APK firmado en el [sitio web de NetCage](https://netcage.aoneahsan.com/download). Usa el mismo certificado de firma que la 1.6.0. Las candidatas para tienda 1.0.0/código 1 y 1.2.0/código 2 se compilaron y se reemplazaron antes de subirse, así que los dos códigos están gastados. Las compilaciones anteriores instaladas a mano siguen registradas con los números que usaban entonces.
+De la más reciente a la más antigua. La versión 1.8.0, versionCode 8, es la actual y está disponible como APK firmado en el [sitio web de NetCage](https://netcage.aoneahsan.com/download). Usa el mismo certificado de firma que la 1.7.0. Las candidatas para tienda 1.0.0/código 1 y 1.2.0/código 2 se compilaron y se reemplazaron antes de subirse, así que los dos códigos están gastados. Las compilaciones anteriores instaladas a mano siguen registradas con los números que usaban entonces.
+
+## 1.8.0 — @@DATE@@ {/* #180--@@DATE@@ */}
+
+- Tus apps sin internet siguen apareciendo así cuando apagas el interruptor general, y ves que no se perdió nada.
+- “Quitar todos los cortes” y “Vaciar el registro de eventos” preguntan antes y te avisan al terminar.
+- Abrir dos veces el mismo enlace a la página de una app funciona. En la 1.7.0, el segundo se quedaba cargando.
 
 ## 1.7.0 — 2026-12-24 {/* #170--2026-12-24 */}
 

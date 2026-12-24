@@ -51,7 +51,7 @@ uno que no devuelve nada:
 | Red | Solo en Wi-Fi · Solo en datos |
 | Categoría | Navegadores · Juegos · Redes sociales · Multimedia · Compras · Finanzas · Noticias · Mapas · Productividad |
 
-**Sin internet** quiere decir *bloqueada de verdad en este momento*, a mano o por un horario.
+**Sin internet** quiere decir *bloqueada de verdad en este momento*, a mano o por un horario. Desde la versión 1.8.0 sigue siendo así con el interruptor general apagado, y lo que elegiste no desaparece de la lista.
 
 **Ordenar por** está en el menú de más opciones (⋮), arriba a la derecha: Nombre, Sin internet primero, Instaladas hace poco,
 Datos usados (7 días), Cortes más recientes. El orden por datos solo se ofrece cuando se permitió el acceso a los datos de uso;

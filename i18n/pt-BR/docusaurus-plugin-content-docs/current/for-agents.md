@@ -18,8 +18,8 @@ O NetCage é um firewall por aplicativo para Android. Quem o usa escolhe, entre 
 |---|---|
 | Pacote | `com.aoneahsan.netcage` |
 | Plataforma | Android 8.0 (API 26) e mais recentes |
-| Distribuição | APK assinado para Android em https://netcage.aoneahsan.com/download; a 1.7.0 é a versão atual (a 1.4.0 foi a primeira) |
-| Versão atual | 1.7.0, versionCode 7 |
+| Distribuição | APK assinado para Android em https://netcage.aoneahsan.com/download; a 1.8.0 é a versão atual (a 1.4.0 foi a primeira) |
+| Versão atual | 1.8.0, versionCode 8 |
 | Mecanismo | `VpnService` com roteamento por app; o túnel não tem ponta remota |
 | Precisa de root | Não. Existe um mecanismo root opcional, que continua experimental |
 | Tipo de serviço de primeiro plano | Só `systemExempted`; sem `specialUse` |

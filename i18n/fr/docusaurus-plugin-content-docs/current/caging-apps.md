@@ -40,7 +40,7 @@ Couper l’interrupteur général laisse vos sélections exactement comme elles 
 | Réseau | Wi-Fi seulement · Mobile seulement |
 | Catégorie | Navigateurs · Jeux · Réseaux sociaux · Médias · Achats · Finance · Actualités · Cartes · Productivité |
 
-**Internet bloqué** signifie *réellement bloqué en ce moment*, à la main ou par un horaire.
+**Internet bloqué** signifie *réellement bloqué en ce moment*, à la main ou par un horaire. Depuis la version 1.8.0, cela reste vrai quand l’interrupteur général est coupé : vos choix ne disparaissent pas de la liste.
 
 **Trier par** se trouve dans le menu (⋮) en haut à droite : le nom, les applis bloquées d’abord, les applis installées récemment, les données utilisées sur 7 jours, les applis bloquées récemment. Le tri par données n’est proposé que si l’accès aux données d’utilisation est accordé ; voir [Installation et configuration](./install-and-setup.md#how-do-i-show-on-device-data-totals).
 

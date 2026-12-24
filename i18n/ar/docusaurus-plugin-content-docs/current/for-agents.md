@@ -20,8 +20,8 @@ last_update:
 |---|---|
 | الحزمة | `com.aoneahsan.netcage` |
 | المنصة | نظام Android 8.0 (API 26) والأحدث |
-| التوزيع | ملف APK موقّع لنظام Android، والإصدار الحالي هو 1.7.0 (وكان 1.4.0 الأول). التنزيل من https://netcage.aoneahsan.com/download |
-| الإصدار الحالي | 1.7.0، versionCode 7 |
+| التوزيع | ملف APK موقّع لنظام Android، والإصدار الحالي هو 1.8.0 (وكان 1.4.0 الأول). التنزيل من https://netcage.aoneahsan.com/download |
+| الإصدار الحالي | 1.8.0، versionCode 8 |
 | الآلية | خدمة `VpnService` مع توجيه بحسب التطبيق، ولا طرف بعيدًا للنفق |
 | الحاجة إلى الروت | لا. يوجد محرّك روت اختياري وهو تجريبي |
 | نوع الخدمة العاملة في الواجهة | النوع `systemExempted` فقط، من دون `specialUse` |

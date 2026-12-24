@@ -57,7 +57,7 @@ la lista otra vez desde cero.
 Es un registro local, en lenguaje sencillo, de lo que hizo el motor: apps sin internet, apps con internet, pases temporales, horarios que empiezan o terminan, recuperación al encender, apps
 desinstaladas, errores del motor. Responde “¿por qué esa app volvió a tener internet?” sin adivinar.
 
-El registro está solo en el dispositivo. Nunca se sincroniza y nunca se envía: ni a una cuenta, ni a los informes de fallos, ni a ningún otro lugar. **Vaciar el registro de eventos** lo borra.
+El registro está solo en el dispositivo. Nunca se sincroniza y nunca se envía: ni a una cuenta, ni a los informes de fallos, ni a ningún otro lugar. **Vaciar el registro de eventos** lo borra. Desde la versión 1.8.0 pregunta antes.
 
 ### ¿Cómo recupero apps ocultas o quito reglas de apps que faltan? {/* #how-do-i-restore-hidden-apps-or-remove-missing-app-rules */}
 

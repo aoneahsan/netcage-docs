@@ -26,7 +26,7 @@ Tenha um backup. O Android recusa um substituto cujo certificado de assinatura s
 
 ## Por que o Android recusa a versão nova? {/* #why-does-android-refuse-the-new-version */}
 
-O motivo de sempre é o certificado de assinatura. O Android só instala um APK por cima de outro se os dois foram assinados com a mesma chave. O NetCage 1.7.0 usa o mesmo certificado da 1.6.0, então essa atualização entra direto por cima. Uma cópia vinda de outro lugar que não o site do NetCage pode não corresponder, e o Android faz bem em recusá-la.
+O motivo de sempre é o certificado de assinatura. O Android só instala um APK por cima de outro se os dois foram assinados com a mesma chave. O NetCage 1.8.0 usa o mesmo certificado da 1.7.0, então essa atualização entra direto por cima. Uma cópia vinda de outro lugar que não o site do NetCage pode não corresponder, e o Android faz bem em recusá-la.
 
 ## Que mudanças chegam sem um APK novo? {/* #which-changes-arrive-without-a-new-apk */}
 

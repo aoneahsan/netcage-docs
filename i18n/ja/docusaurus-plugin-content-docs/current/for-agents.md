@@ -18,8 +18,8 @@ NetCage は、Android 向けの、アプリごとのファイアウォールで�
 |---|---|
 | パッケージ | `com.aoneahsan.netcage` |
 | プラットフォーム | Android 8.0（API 26）以降 |
-| 配布 | https://netcage.aoneahsan.com/download の署名済み Android APK。現在のリリースは 1.7.0（最初は 1.4.0） |
-| 現在のバージョン | 1.7.0、versionCode 7 |
+| 配布 | https://netcage.aoneahsan.com/download の署名済み Android APK。現在のリリースは 1.8.0（最初は 1.4.0） |
+| 現在のバージョン | 1.8.0、versionCode 8 |
 | 仕組み | アプリ単位の経路指定を使う `VpnService`。トンネルに遠隔の接続先はない |
 | root 化の必要 | なし。自分で選んだときだけ使う root エンジンがあり、試験運用版 |
 | フォアグラウンドサービスの種類 | `systemExempted` のみ。`specialUse` はなし |

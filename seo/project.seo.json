@@ -67,7 +67,7 @@
     }
   ],
   "releaseDate": "2026-11-17",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "themeColor": "#204e4c",
   "author": {
     "name": "Ahsan Mahmood",
@@ -156,7 +156,7 @@
     },
     {
       "label": "Current version",
-      "value": "1.7.0, released 2026-12-24",
+      "value": "1.8.0, released @@DATE@@",
       "source": "/feed",
       "checkedOn": "2026-12-21"
     },

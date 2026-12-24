@@ -32,7 +32,7 @@ Keep a backup. Android will reject a replacement whose signing certificate diffe
 ## Why does Android refuse the new version? {/* #why-does-android-refuse-the-new-version */}
 
 The usual reason is the signing certificate. Android installs an APK over another only if both were signed by the same
-key. NetCage 1.7.0 uses the same certificate as 1.6.0, so that update goes straight over. A copy from somewhere other
+key. NetCage 1.8.0 uses the same certificate as 1.7.0, so that update goes straight over. A copy from somewhere other
 than the NetCage website may not match, and Android is right to refuse it.
 
 ## Which changes arrive without a new APK? {/* #which-changes-arrive-without-a-new-apk */}
