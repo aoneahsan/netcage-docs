@@ -14,6 +14,7 @@ the time.
 
 - Block spam calls: a number, everything that starts the same way, or whole countries. Saved contacts always ring.
 - Report a spam number, and it can be blocked for everyone once enough people agree.
+- Needs Android 10 or newer.
 - Guide: [Spam calls](./spam-calls.md).
 
 ## 1.8.0 — @@DATE@@ {/* #180--@@DATE@@ */}
