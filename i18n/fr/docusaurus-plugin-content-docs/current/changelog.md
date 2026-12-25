@@ -46,6 +46,7 @@ La plus récente d’abord. La version 1.14.0, versionCode 14, est la version ac
 
 ## 1.8.0 — @@DATE@@ {/* #180--@@DATE@@ */}
 
+- Le blocage revient de lui-même après un redémarrage et à la fin d’un accès temporaire. Dans la 1.7.0, il pouvait rester coupé jusqu’à ce que vous le réactiviez.
 - Vos applis bloquées restent affichées comme bloquées quand vous coupez l’interrupteur général : vous voyez que rien n’est perdu.
 - « Supprimer tous les blocages » et « Effacer le journal des événements » demandent confirmation, puis vous disent que c’est fait.
 - Ouvrir deux fois le même lien vers la page d’une appli fonctionne. Dans la 1.7.0, le second restait en chargement.
