@@ -7,7 +7,7 @@ tags: [preinstalled-apps, bloatware, storage]
 ---
 
 NetCage can switch off or remove apps your phone came with, without root and without a computer. It offers only the ones we’ve
-checked.
+checked. It needs Android 12 or newer.
 
 ## How do I remove one? {/* #how-do-i-remove-one */}
 
