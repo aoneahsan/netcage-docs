@@ -34,6 +34,7 @@ Da mais nova para a mais antiga. A versão 1.12.0, versionCode 12, é a atual, d
 
 ## 1.8.0 — @@DATE@@ {/* #180--@@DATE@@ */}
 
+- O bloqueio volta sozinho depois de uma reinicialização e quando um passe temporário termina. Na 1.7.0, ele podia ficar desligado até você ligar de novo.
 - Seus apps sem internet continuam aparecendo assim quando você desliga a chave geral, e dá para ver que nada se perdeu.
 - “Remover todos os bloqueios” e “Limpar registro de eventos” perguntam antes e avisam quando terminam.
 - Abrir duas vezes o mesmo link para a página de um app funciona. Na 1.7.0, o segundo ficava carregando.
