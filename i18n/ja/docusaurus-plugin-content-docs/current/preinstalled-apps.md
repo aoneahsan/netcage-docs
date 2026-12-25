@@ -6,7 +6,7 @@ sidebar_position: 6.8
 tags: [preinstalled-apps, bloatware, storage]
 ---
 
-NetCage は、最初から入っていたアプリを、root もパソコンもなしでオフにしたり削除したりできます。対象は、私たちが確認したアプリだけです。
+NetCage は、最初から入っていたアプリを、root もパソコンもなしでオフにしたり削除したりできます。対象は、私たちが確認したアプリだけです。Android 12 以降が必要です。
 
 ## アプリを削除するには？ {/* #how-do-i-remove-one */}
 

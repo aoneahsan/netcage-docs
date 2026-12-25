@@ -6,7 +6,7 @@ sidebar_position: 6.8
 tags: [preinstalled-apps, bloatware, storage]
 ---
 
-NetCage puede desactivar o quitar apps que venían con tu teléfono, sin root y sin ordenador. Solo ofrece las que hemos comprobado.
+NetCage puede desactivar o quitar apps que venían con tu teléfono, sin root y sin ordenador. Solo ofrece las que hemos comprobado. Necesita Android 12 o posterior.
 
 ## ¿Cómo quito una? {/* #how-do-i-remove-one */}
 
