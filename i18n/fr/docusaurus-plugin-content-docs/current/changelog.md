@@ -12,12 +12,14 @@ La plus récente d’abord. La version 1.10.0, versionCode 10, est la version ac
 
 - Verrouillez une appli avec un code PIN ou votre empreinte.
 - Masquez une appli de l’écran d’accueil, de la liste des applis et de la recherche, et retrouvez-la quand vous voulez.
+- Masquer une appli nécessite Android 12 ou une version ultérieure.
 - Guide : [Verrouillage et applis masquées](./app-lock-and-hidden-apps.md).
 
 ## 1.9.0 — @@DATE_1_9_0@@ {/* #190--@@DATE_1_9_0@@ */}
 
 - Bloquez les appels indésirables : un numéro, tous ceux qui commencent pareil ou des pays entiers. Vos contacts enregistrés sonnent toujours.
 - Signalez un numéro indésirable : si assez de personnes sont d’accord, il peut être bloqué pour tous.
+- Nécessite Android 10 ou une version ultérieure.
 - Guide : [Appels indésirables](./spam-calls.md).
 
 ## 1.8.0 — @@DATE@@ {/* #180--@@DATE@@ */}

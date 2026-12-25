@@ -12,12 +12,14 @@ De la más reciente a la más antigua. La versión 1.10.0, versionCode 10, es la
 
 - Bloquea cualquier app con un PIN o tu huella.
 - Oculta una app de la pantalla de inicio, la lista de apps y la búsqueda, y recupérala cuando quieras.
+- Para ocultar apps hace falta Android 12 o posterior.
 - Guía: [Bloqueo de apps y apps ocultas](./app-lock-and-hidden-apps.md).
 
 ## 1.9.0 — @@DATE_1_9_0@@ {/* #190--@@DATE_1_9_0@@ */}
 
 - Bloquea llamadas spam: un número, todos los que empiezan igual o países enteros. Tus contactos guardados siempre suenan.
 - Denuncia un número spam y, si bastante gente coincide, puede bloquearse para todos.
+- Necesita Android 10 o posterior.
 - Guía: [Llamadas spam](./spam-calls.md).
 
 ## 1.8.0 — @@DATE@@ {/* #180--@@DATE@@ */}
