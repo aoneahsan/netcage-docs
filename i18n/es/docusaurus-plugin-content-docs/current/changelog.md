@@ -22,6 +22,7 @@ De la más reciente a la más antigua. La versión 1.10.0, versionCode 10, es la
 
 ## 1.8.0 — @@DATE@@ {/* #180--@@DATE@@ */}
 
+- El corte vuelve por sí solo después de un reinicio y al terminar un pase temporal. En la 1.7.0 podía quedarse apagado hasta que lo encendieras de nuevo.
 - Tus apps sin internet siguen apareciendo así cuando apagas el interruptor general, y ves que no se perdió nada.
 - “Quitar todos los cortes” y “Vaciar el registro de eventos” preguntan antes y te avisan al terminar.
 - Abrir dos veces el mismo enlace a la página de una app funciona. En la 1.7.0, el segundo se quedaba cargando.
