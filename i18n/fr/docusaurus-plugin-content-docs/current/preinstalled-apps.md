@@ -6,7 +6,7 @@ sidebar_position: 6.8
 tags: [preinstalled-apps, bloatware, storage]
 ---
 
-NetCage peut désactiver ou retirer des applis livrées avec votre téléphone, sans root et sans ordinateur. Il ne propose que celles que nous avons vérifiées.
+NetCage peut désactiver ou retirer des applis livrées avec votre téléphone, sans root et sans ordinateur. Il ne propose que celles que nous avons vérifiées. Nécessite Android 12 ou une version ultérieure.
 
 ## Comment en retirer une ? {/* #how-do-i-remove-one */}
 
