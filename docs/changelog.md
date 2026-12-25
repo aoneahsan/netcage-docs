@@ -14,12 +14,14 @@ the time.
 
 - Lock any app with a PIN or your fingerprint.
 - Hide an app from your home screen, app list and search, and bring it back whenever you like.
+- Hiding needs Android 12 or newer.
 - Guide: [App lock and hidden apps](./app-lock-and-hidden-apps.md).
 
 ## 1.9.0 — @@DATE_1_9_0@@ {/* #190--@@DATE_1_9_0@@ */}
 
 - Block spam calls: a number, everything that starts the same way, or whole countries. Saved contacts always ring.
 - Report a spam number, and it can be blocked for everyone once enough people agree.
+- Needs Android 10 or newer.
 - Guide: [Spam calls](./spam-calls.md).
 
 ## 1.8.0 — @@DATE@@ {/* #180--@@DATE@@ */}
