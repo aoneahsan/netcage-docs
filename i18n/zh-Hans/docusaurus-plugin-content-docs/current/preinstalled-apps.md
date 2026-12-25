@@ -6,7 +6,7 @@ sidebar_position: 6.8
 tags: [preinstalled-apps, bloatware, storage]
 ---
 
-NetCage 可以停用或移除手机自带的应用，不需要 root，也不需要电脑。它只提供我们检查过的应用。
+NetCage 可以停用或移除手机自带的应用，不需要 root，也不需要电脑。它只提供我们检查过的应用。需要 Android 12 或更高版本。
 
 ## 怎样移除一个应用？ {/* #how-do-i-remove-one */}
 

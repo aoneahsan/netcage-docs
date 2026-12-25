@@ -18,24 +18,28 @@ Da mais nova para a mais antiga. A versão 1.13.0, versionCode 13, é a atual, d
 
 - Impeça a instalação de apps novos até você desativar com o seu PIN.
 - Veja menos anúncios em apps e sites, pelo AdGuard DNS.
+- Ver menos anúncios exige Android 9 ou mais recente.
 - Guia: [Menos anúncios, sem apps novos](./fewer-ads-and-no-new-apps.md).
 
 ## 1.11.0 — @@DATE_1_11_0@@ {/* #1110--@@DATE_1_11_0@@ */}
 
 - Desative ou remova apps que vieram com o celular. O NetCage só mexe nos que nós verificamos.
 - Traga qualquer um deles de volta depois, na mesma página.
+- Precisa do Android 12 ou mais recente.
 - Guia: [Apps pré-instalados](./preinstalled-apps.md).
 
 ## 1.10.0 — @@DATE_1_10_0@@ {/* #1100--@@DATE_1_10_0@@ */}
 
 - Bloqueie qualquer app com um PIN ou sua impressão digital.
 - Oculte um app da tela inicial, da lista de apps e da busca, e traga-o de volta quando quiser.
+- Ocultar apps exige Android 12 ou mais recente.
 - Guia: [Bloqueio de apps e apps ocultos](./app-lock-and-hidden-apps.md).
 
 ## 1.9.0 — @@DATE_1_9_0@@ {/* #190--@@DATE_1_9_0@@ */}
 
 - Bloqueie chamadas de spam: um número, todos os que começam igual ou países inteiros. Contatos salvos sempre tocam.
 - Denuncie um número de spam: se bastante gente concordar, ele pode ser bloqueado para todos.
+- Precisa do Android 10 ou mais recente.
 - Guia: [Chamadas de spam](./spam-calls.md).
 
 ## 1.8.0 — @@DATE@@ {/* #180--@@DATE@@ */}
