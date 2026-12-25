@@ -12,6 +12,7 @@ the time.
 
 ## 1.8.0 — @@DATE@@ {/* #180--@@DATE@@ */}
 
+- Cages come back by themselves after a restart and after a day pass. In 1.7.0 the cage could stay off until you turned it on again.
 - Your caged apps stay listed as caged when you turn the main switch off, so you can see that nothing was lost.
 - Clear all cages and Clear event log ask before they do it, and say when it’s done.
 - Opening the same link to an app’s page twice works. In 1.7.0 the second one kept loading.
