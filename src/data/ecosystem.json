@@ -26,8 +26,8 @@
       "id": "native-update",
       "name": "Native Update",
       "kind": "developer-service",
-      "url": "https://nativeupdate.aoneahsan.com",
-      "docsUrl": "https://nativeupdate-docs.aoneahsan.com",
+      "url": "https://nativeupdate.com",
+      "docsUrl": "https://docs.nativeupdate.com",
       "logo": "/img/ecosystem/native-update.svg",
       "visitName": "Native Update",
       "mainOrder": 3
@@ -116,8 +116,8 @@
       "id": "empora",
       "name": "Empora",
       "kind": "wordpress-plugin",
-      "url": "https://empora.aoneahsan.com",
-      "docsUrl": "https://empora-docs.aoneahsan.com",
+      "url": "https://emporacommerce.com",
+      "docsUrl": "https://docs.emporacommerce.com",
       "logo": "/img/ecosystem/empora.svg",
       "visitName": "Empora",
       "mainOrder": 13
