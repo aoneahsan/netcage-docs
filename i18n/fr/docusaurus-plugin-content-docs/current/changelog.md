@@ -12,6 +12,7 @@ La plus récente d’abord. La version 1.9.0, versionCode 9, est la version actu
 
 - Bloquez les appels indésirables : un numéro, tous ceux qui commencent pareil ou des pays entiers. Vos contacts enregistrés sonnent toujours.
 - Signalez un numéro indésirable : si assez de personnes sont d’accord, il peut être bloqué pour tous.
+- Nécessite Android 10 ou une version ultérieure.
 - Guide : [Appels indésirables](./spam-calls.md).
 
 ## 1.8.0 — @@DATE@@ {/* #180--@@DATE@@ */}

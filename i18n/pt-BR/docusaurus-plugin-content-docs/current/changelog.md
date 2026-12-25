@@ -12,6 +12,7 @@ Da mais nova para a mais antiga. A versão 1.9.0, versionCode 9, é a atual, dis
 
 - Bloqueie chamadas de spam: um número, todos os que começam igual ou países inteiros. Contatos salvos sempre tocam.
 - Denuncie um número de spam: se bastante gente concordar, ele pode ser bloqueado para todos.
+- Precisa do Android 10 ou mais recente.
 - Guia: [Chamadas de spam](./spam-calls.md).
 
 ## 1.8.0 — @@DATE@@ {/* #180--@@DATE@@ */}
