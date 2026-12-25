@@ -2086,7 +2086,7 @@ Your licence, your account and the update check go to Empora. Orders, customers 
 
 ## Where do you get it?
 
-From empora.aoneahsan.com. The plugin isn’t listed on WordPress.org yet, so be wary of a copy offered anywhere else, as you would with an APK.
+From emporacommerce.com. The plugin isn’t listed on WordPress.org yet, so be wary of a copy offered anywhere else, as you would with an APK.
 Checked on its own site, 22 December 2026 .
 
 ---
