@@ -1,6 +1,6 @@
 # Packages — NetCage docs
 
-Last Updated: 2026-12-23
+Last Updated: 2026-12-31
 
 Node 26.13.1 LTS (`.nvmrc`, `engines.node >=26.13.1`), Yarn 4.18.1 (`packageManager`), node-modules linker,
 `npmMinimalAgeGate: 0`. Upgraded with `npx -y npm-check-updates -u`, latest stable. This file is excluded from the
@@ -21,6 +21,13 @@ published site (`docusaurus.config.ts` → docs `exclude`).
 | `@types/react` | ^19.3.4 | dev | React types |
 | `@types/react-dom` | ^19.3.0 | dev | React DOM types, for `flushSync` in the navbar menu |
 | `typescript` | ~7.1.2 | dev | `yarn typecheck`; no typescript-eslint or Capacitor here, so the fleet's 6.0 pin does not apply |
+
+## 2026-12-31: every package at its latest
+
+- **`package.json`:** 10 updated; majors: `@fontsource-variable/noto-nastaliq-urdu` ^5.3.1 → ^6.0.1, `@fontsource-variable/noto-sans` ^5.3.1 → ^6.0.2, `@fontsource-variable/noto-sans-arabic` ^5.3.1 → ^6.0.1, `@fontsource-variable/noto-sans-devanagari` ^5.3.2 → ^6.0.1, `@fontsource-variable/noto-sans-jp` ^5.3.2 → ^6.0.2, `@fontsource-variable/noto-sans-sc` ^5.3.2 → ^6.0.2, `strata-storage` 4.0.1 → 5.0.1.
+- Node 26.15.1; indirect packages refreshed inside their ranges.
+- `rtlcss` stays at 4.5: 4.6 silently drops the right-to-left layout in Docusaurus 3.10.
+- This section replaces older notes below that say otherwise.
 
 ## Notes
 
