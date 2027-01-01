@@ -25,9 +25,8 @@ After Google sign-in, **Check your authenticator** asks for the current code. Fi
 a five-minute wait.
 
 In the Android app you can tick **Remember this device for 7 days**. It starts unticked. A remembered
-device skips the code for up to seven days but never opens administration; on the website, **Remember
-this browser for 30 days** does the same, except in Safari and on an iPhone or iPad, which ask for a code
-after every Google sign-in.
+device skips the code for up to seven days; on the website, **Remember this browser for 30 days** does
+the same, except in Safari and on an iPhone or iPad, which ask for a code after every Google sign-in.
 
 ## What can I see under Security? {/* #what-can-i-see-under-security */}
 
