@@ -3245,7 +3245,7 @@ account and its cloud records; a custom-icon storage failure preserves them and 
 failure. Your phone’s cages stay unchanged. Clear the app’s data or uninstall it to remove device-only
 records. Use the contact page for a question or complaint.
 Edit this page (opens in a new tab)
-Last updated on 23 Dec 2026
+Last updated on 31 Dec 2026
 
 ---
 
@@ -3569,9 +3569,8 @@ After Google sign-in, Check your authenticator asks for the current code. Five w
 a five-minute wait.
 
 In the Android app you can tick Remember this device for 7 days . It starts unticked. A remembered
-device skips the code for up to seven days but never opens administration; on the website, Remember
-this browser for 30 days does the same, except in Safari and on an iPhone or iPad, which ask for a code
-after every Google sign-in.
+device skips the code for up to seven days; on the website, Remember this browser for 30 days does
+the same, except in Safari and on an iPhone or iPad, which ask for a code after every Google sign-in.
 
 ## What can I see under Security?
 
@@ -3598,7 +3597,7 @@ The setup key sits with Supabase Auth so it can check your codes. NetCage keeps 
 recovery codes and a log of when codes were tried or used. The privacy
 page lists every record and how long it stays.
 Edit this page (opens in a new tab)
-Last updated on 22 Dec 2026
+Last updated on 1 Jan 2027
 
 ---
 
