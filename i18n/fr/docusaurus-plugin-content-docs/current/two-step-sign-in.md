@@ -18,7 +18,7 @@ NetCage montre alors dix codes de secours. Vous ne les voyez qu’une fois. Copi
 
 Après la connexion Google, **Vérifiez avec votre application d’authentification** demande le code du moment. Cinq codes faux de suite déclenchent une attente de cinq minutes.
 
-Dans l’appli Android, vous pouvez cocher **Mémoriser cet appareil pendant 7 jours**. La case n’est pas cochée au départ. Un appareil mémorisé saute le code pendant sept jours au plus, mais n’ouvre jamais l’administration ; le site ne mémorise aucun navigateur et demande donc un code après chaque connexion Google.
+Dans l’appli Android, vous pouvez cocher **Mémoriser cet appareil pendant 7 jours**. La case n’est pas cochée au départ. Un appareil mémorisé saute le code pendant sept jours au plus ; sur le site, **Mémoriser ce navigateur pendant 30 jours** fait de même, sauf dans Safari et sur un iPhone ou un iPad, où un code est demandé après chaque connexion Google.
 
 ## Que puis-je voir sous Sécurité ? {/* #what-can-i-see-under-security */}
 

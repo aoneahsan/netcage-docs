@@ -50,12 +50,12 @@ codes, each remembered or forgotten device and each authenticator replacement or
 log. Five wrong codes in a row start a five-minute wait, and NetCage keeps that count and the time the wait
 ends.
 
-In the Android app, **Remember this device for 7 days** starts unticked. Tick it and the app keeps a random
-token, encrypted with a key that stays in Android’s keystore, while NetCage’s server keeps a hash of that
-token, the app and system names Recent sign-ins shows, and the dates it starts and ends. Signing out, or
-**Forget this one** or **Forget all** in Security, ends it sooner. **Sign out everywhere else** ends your
-other sign-ins and leaves remembered devices as they are. The website does not remember browsers, so it asks
-for a code after every Google sign-in.
+In the Android app, **Remember this device for 7 days** starts unticked. Tick it and the app keeps a
+random token, encrypted with a key that stays in Android’s keystore, while NetCage’s server keeps a hash
+of that token, the app and system names Recent sign-ins shows, and the dates it starts and ends. Signing
+out, or **Forget this one** or **Forget all** in Security, ends it sooner. **Sign out everywhere else**
+ends your other sign-ins and leaves remembered devices as they are. On the website, **Remember this
+browser for 30 days** works the same way, with the token in a cookie.
 
 NetCage emails your account’s address through the developer’s own email service when two-step sign-in is
 turned on, when a recovery code is used and when NetCage support turns it off. Two-step sign-in stays on. To

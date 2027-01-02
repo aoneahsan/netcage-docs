@@ -4,7 +4,7 @@
 
 **Last Updated:** 2026-12-23
 
-<!-- fleet:node-26-13-1 v1 --> Node 26.13.1 LTS (.nvmrc), packages latest — 2026-11-16
+<!-- fleet:node-26-15-1 v1 --> Node 26.15.1 LTS (.nvmrc), packages latest — 2026-12-31
 
 ## Upcoming release documentation — 2026-09-11
 

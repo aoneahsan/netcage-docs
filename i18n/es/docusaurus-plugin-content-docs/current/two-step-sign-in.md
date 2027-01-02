@@ -22,7 +22,7 @@ sirve una vez.
 Después de iniciar sesión con Google, **Mira tu app de autenticación** pide el código actual. Cinco códigos incorrectos seguidos inician una espera de cinco minutos.
 
 En la app para Android puedes marcar **Recordar este dispositivo durante 7 días**. Viene sin marcar. Un dispositivo recordado se salta el código durante un máximo de siete
-días, pero nunca abre la administración; el sitio web no recuerda ningún navegador, así que pide un código después de cada inicio de sesión con Google.
+días; en el sitio web, **Recordar este navegador durante 30 días** hace lo mismo, salvo en Safari y en un iPhone o iPad, donde se pide un código después de cada inicio de sesión con Google.
 
 ## ¿Qué puedo ver en Seguridad? {/* #what-can-i-see-under-security */}
 

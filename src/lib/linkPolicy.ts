@@ -17,7 +17,15 @@
 export const SITE_HOST = 'netcage-docs.aoneahsan.com';
 
 /** Hosts wholly owned by the developer: each apex and every subdomain under it. */
-const OWN_HOST_SUFFIXES = ['aoneahsan.com', 'zaions.com', 'trizlink.com'] as const;
+const OWN_HOST_SUFFIXES = [
+  'aoneahsan.com',
+  'zaions.com',
+  'trizlink.com',
+  'lifewellapp.com',
+  'playrentparty.com',
+  'nativeupdate.com',
+  'emporacommerce.com',
+] as const;
 
 /**
  * Shared hosts where only certain paths are his. Each entry is `host` plus the path prefix that
