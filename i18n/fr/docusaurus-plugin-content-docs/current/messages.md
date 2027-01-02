@@ -17,9 +17,15 @@ NetCage peut copier vos SMS sur votre compte, pour les lire et copier un code su
 
 Les nouveaux SMS sont copiés à partir de là. Sous **Paramètres des messages**, vous pouvez ajouter les anciens.
 
+NetCage copie uniquement les SMS. Les discussions RCS de Google Messages ne sont pas copiées.
+
 ## Pourquoi une deuxième appli ? {/* #why-is-there-a-second-app */}
 
 Pour que NetCage lui-même ne demande jamais à lire vos SMS, et que personne n’ait à l’autoriser sans le vouloir. NetCage Messages n’a pas l’autorisation d’accéder à Internet. Elle ne peut que remettre les messages à NetCage sur le même téléphone.
+
+## Pourquoi Android affiche-t-il un avertissement à l’installation ? {/* #why-does-android-warn-about-the-install */}
+
+Play Protect vérifie les applis téléchargées sur des sites web qui peuvent lire les SMS. S’il bloque NetCage Messages, son message vous dit ce que vous pouvez faire.
 
 ## Où puis-je les lire ? {/* #where-do-i-read-them */}
 
@@ -36,6 +42,10 @@ Utilisez la clé de secours. Si vous avez perdu les deux, les copies ne peuvent 
 ## Combien de messages sont gardés ? {/* #how-many-messages-are-kept */}
 
 Votre forfait fixe le nombre, indiqué dans [Forfaits](./plans-and-family.md). Quand votre compte est plein, chaque nouveau message remplace le plus ancien. Vous pouvez supprimer une copie ou toutes à tout moment.
+
+## Pourquoi mes SMS arrivent-ils en retard ? {/* #why-do-my-sms-arrive-late */}
+
+Certains téléphones arrêtent des applis pour économiser la batterie, et les SMS arrivent alors en retard sur votre compte. Laissez NetCage et NetCage Messages fonctionner sans restriction.
 
 ## Pourquoi un code arrive-t-il en retard ? {/* #why-is-a-code-late */}
 

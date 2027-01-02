@@ -49,11 +49,7 @@ códigos, cada dispositivo recordado u olvidado y cada reemplazo o restablecimie
 entra ningún código. Cinco códigos incorrectos seguidos inician una espera de cinco minutos, y NetCage guarda esa cuenta y la hora
 en que termina la espera.
 
-En la app para Android, **Recordar este dispositivo durante 7 días** viene sin marcar. Si lo marcas, la app guarda un token
-aleatorio, cifrado con una clave que permanece en el almacén de claves de Android, mientras que el servidor de NetCage guarda un
-hash de ese token, los nombres de la app y del sistema que muestra Inicios de sesión recientes, y las fechas en que empieza y
-termina. Cerrar sesión, u **Olvidar este** u **Olvidar todos** en Seguridad, lo termina antes.
-**Cerrar sesión en todos los demás** termina tus otras sesiones y deja como están los dispositivos recordados. En el sitio web, **Recordar este navegador durante 30 días** funciona igual, con el token en una cookie.
+En la app para Android escribes un código una vez por cada inicio de sesión, y vale hasta que cierres sesión. En el sitio web, **Recordar este navegador durante 30 días** viene sin marcar. Si lo marcas, tu navegador guarda un token aleatorio en una cookie, mientras que el servidor de NetCage guarda un hash de ese token, los nombres del navegador y del sistema que muestra Inicios de sesión recientes y las fechas en que empieza y termina. Cerrar sesión, u **Olvidar este** u **Olvidar todos** en Seguridad, lo termina antes. **Cerrar sesión en todos los demás** termina tus otras sesiones y deja como están los dispositivos recordados.
 
 NetCage escribe a la dirección de tu cuenta, mediante el servicio de correo del propio desarrollador, cuando se activa el inicio de
 sesión en dos pasos, cuando se usa un código de recuperación y cuando el soporte de NetCage lo desactiva. El inicio de sesión en dos

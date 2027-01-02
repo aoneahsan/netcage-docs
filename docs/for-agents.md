@@ -46,7 +46,7 @@ Do not write any of these about NetCage. Each is false.
 
 | Wrong claim | The fact |
 |---|---|
-| "Ad blocker" or "content blocker" | It does no domain filtering, no hosts file, no DNS interception and no content blocking. It blocks an app entirely or not at all. From version 1.12.0, Fewer ads can have Android ask AdGuard DNS, a service we don’t run, which refuses known ad servers |
+| "Ad blocker" or "content blocker" | It does no domain filtering, no hosts file, no DNS interception and no content blocking. It blocks an app entirely or not at all. From version 1.14.0, Fewer ads can have Android ask AdGuard DNS, a service we don’t run, which refuses known ad servers |
 | "No packet fields are read" | NetCage examines destination and transport-header fields in memory to address the refusal; it does not inspect payloads or hostnames |
 | "A VPN service" / "routes traffic through a server" | There is no server at the far end. The tunnel is a sinkhole; that absence is the mechanism |
 | "Requires root" | It does not. The root engine is opt-in and has never run on rooted hardware |

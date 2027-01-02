@@ -8,10 +8,10 @@
  */
 
 /** When the page's words last changed; its `<lastmod>`. */
-export const ABOUT_LASTMOD = '2026-12-24';
+export const ABOUT_LASTMOD = '2027-01-02';
 
 export interface JourneyStep {
-  readonly step: `step.${1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20}`;
+  readonly step: `step.${1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14}`;
   readonly date: string;
   readonly source: 'source.app' | 'source.web' | 'source.docs' | 'source.decision' | 'source.release';
 }
@@ -43,18 +43,6 @@ export const JOURNEY: readonly JourneyStep[] = [
   {step: 'step.12', date: '2026-12-07', source: 'source.release'},
   // the website's release list; app 69a9298
   {step: 'step.13', date: '2026-12-24', source: 'source.release'},
-  // the website's release list; app 1.8.0
-  {step: 'step.14', date: '@@DATE@@', source: 'source.release'},
-  // the website's release list; app 1.9.0
-  {step: 'step.15', date: '@@DATE_1_9_0@@', source: 'source.release'},
-  // the website's release list; app 1.10.0
-  {step: 'step.16', date: '@@DATE_1_10_0@@', source: 'source.release'},
-  // the website's release list; app 1.11.0
-  {step: 'step.17', date: '@@DATE_1_11_0@@', source: 'source.release'},
-  // the website's release list; app 1.12.0
-  {step: 'step.18', date: '@@DATE_1_12_0@@', source: 'source.release'},
-  // the website's release list; app 1.13.0
-  {step: 'step.19', date: '@@DATE_1_13_0@@', source: 'source.release'},
   // the website's release list; app 1.14.0
-  {step: 'step.20', date: '@@DATE_1_14_0@@', source: 'source.release'},
+  {step: 'step.14', date: '2027-01-02', source: 'source.release'},
 ];

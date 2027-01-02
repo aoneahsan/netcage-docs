@@ -17,9 +17,15 @@ NetCage は SMS をアカウントにコピーし、パソコンで読んだり�
 
 それ以降に届いた SMS がコピーされます。**メッセージの設定**で、以前の SMS も取り込めます。
 
+NetCage がコピーするのは SMS だけです。Google メッセージの RCS チャットはコピーされません。
+
 ## 別のアプリがあるのはなぜですか？ {/* #why-is-there-a-second-app */}
 
 NetCage 自体が SMS の読み取りを求めることがなく、この機能が要らない人は許可しなくて済むようにするためです。NetCage Messages にはインターネットの権限がありません。同じスマートフォンの NetCage にメッセージを渡すことしかできません。
+
+## インストール時に Android の警告が出るのはなぜですか？ {/* #why-does-android-warn-about-the-install */}
+
+Play プロテクトは、ウェブサイトから入手した SMS を読めるアプリを確認します。NetCage Messages がブロックされた場合は、表示されるメッセージでできることを確認してください。
 
 ## どこで読めますか？ {/* #where-do-i-read-them */}
 
@@ -36,6 +42,10 @@ NetCage、またはウェブサイトの[アカウント](https://netcage.aoneah
 ## 何通まで保存されますか？ {/* #how-many-messages-are-kept */}
 
 件数はプランで決まり、[プラン](./plans-and-family.md)に書いてあります。アカウントがいっぱいになると、新しいメッセージが一番古いものと入れ替わります。コピーは、1 通だけでも全部でも、いつでも削除できます。
+
+## SMS が遅れて届くのはなぜですか？ {/* #why-do-my-sms-arrive-late */}
+
+バッテリー節約のためにアプリを止めるスマートフォンがあり、その場合 SMS がアカウントに届くのが遅れます。NetCage と NetCage Messages を制限なしで動くようにしてください。
 
 ## 認証コードが遅れるのはなぜですか？ {/* #why-is-a-code-late */}
 

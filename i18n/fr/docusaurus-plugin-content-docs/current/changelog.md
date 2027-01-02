@@ -6,54 +6,54 @@ sidebar_position: 13
 tags: [changelog, releases]
 ---
 
-La plus récente d’abord. La version 1.14.0, versionCode 14, est la version actuelle, disponible en APK signé sur le [site de NetCage](https://netcage.aoneahsan.com/download). Elle utilise le même certificat de signature que la 1.13.0. Les versions candidates 1.0.0/code 1 et 1.2.0/code 2, destinées à la boutique, ont été compilées puis remplacées avant tout envoi : ces deux codes sont donc consommés. Les versions antérieures, installées à la main, restent notées sous les numéros qu’elles portaient alors.
+La plus récente d’abord. La version 1.14.0, versionCode 14, est la version actuelle, disponible en APK signé sur le [site de NetCage](https://netcage.aoneahsan.com/download). Elle utilise le même certificat de signature que la 1.7.0. Les versions candidates 1.0.0/code 1 et 1.2.0/code 2, destinées à la boutique, ont été compilées puis remplacées avant tout envoi : ces deux codes sont donc consommés. Les versions antérieures, installées à la main, restent notées sous les numéros qu’elles portaient alors.
 
-## 1.14.0 — @@DATE_1_14_0@@ {/* #1140--@@DATE_1_14_0@@ */}
+## 1.14.0 — 2027-01-02 {/* #1140--2027-01-02 */}
+
+- Le blocage revient de lui-même après un redémarrage et à la fin d’un accès temporaire. Dans la 1.7.0, il pouvait rester coupé jusqu’à ce que vous le réactiviez.
+- Vos applis bloquées restent affichées comme bloquées quand vous coupez l’interrupteur général : vous voyez que rien n’est perdu.
+- « Supprimer tous les blocages » et « Effacer le journal des événements » demandent confirmation, puis vous disent que c’est fait.
+- Ouvrir deux fois le même lien vers la page d’une appli fonctionne. Dans la 1.7.0, le second restait en chargement.
+
+### Messages {/* #1140-messages */}
 
 - Copiez vos SMS sur votre compte NetCage et lisez-les sur le site, codes compris. Il vous faut NetCage Messages, une appli à part.
 - Chaque message est d’abord verrouillé sur votre téléphone. Vous seul pouvez l’ouvrir.
 - Guide : [Messages](./messages.md).
 
-## 1.13.0 — @@DATE_1_13_0@@ {/* #1130--@@DATE_1_13_0@@ */}
-
-- Gardez l’écran allumé une heure, quatre heures, pendant la charge ou jusqu’à ce que vous le désactiviez.
-- Ajoutez sa tuile à vos réglages rapides.
-- Guide : [Écran allumé](./keep-the-screen-on.md).
-
-## 1.12.0 — @@DATE_1_12_0@@ {/* #1120--@@DATE_1_12_0@@ */}
-
-- Empêchez l’installation de nouvelles applis jusqu’à ce que vous le désactiviez avec votre code PIN.
-- Voyez moins de publicités dans les applis et sur les sites, grâce à AdGuard DNS.
-- Voir moins de publicités nécessite Android 9 ou une version ultérieure.
-- Guide : [Moins de pub, pas de nouvelles applis](./fewer-ads-and-no-new-apps.md).
-
-## 1.11.0 — @@DATE_1_11_0@@ {/* #1110--@@DATE_1_11_0@@ */}
-
-- Désactivez ou retirez des applis livrées avec votre téléphone. NetCage ne touche qu’à celles que nous avons vérifiées.
-- Retrouvez n’importe laquelle plus tard, depuis la même page.
-- Nécessite Android 12 ou une version ultérieure.
-- Guide : [Applis préinstallées](./preinstalled-apps.md).
-
-## 1.10.0 — @@DATE_1_10_0@@ {/* #1100--@@DATE_1_10_0@@ */}
-
-- Verrouillez une appli avec un code PIN ou votre empreinte.
-- Masquez une appli de l’écran d’accueil, de la liste des applis et de la recherche, et retrouvez-la quand vous voulez.
-- Masquer une appli nécessite Android 12 ou une version ultérieure.
-- Guide : [Verrouillage et applis masquées](./app-lock-and-hidden-apps.md).
-
-## 1.9.0 — @@DATE_1_9_0@@ {/* #190--@@DATE_1_9_0@@ */}
+### Appels indésirables {/* #1140-spam-calls */}
 
 - Bloquez les appels indésirables : un numéro, tous ceux qui commencent pareil ou des pays entiers. Vos contacts enregistrés sonnent toujours.
 - Signalez un numéro indésirable : si assez de personnes sont d’accord, il peut être bloqué pour tous.
 - Nécessite Android 10 ou une version ultérieure.
 - Guide : [Appels indésirables](./spam-calls.md).
 
-## 1.8.0 — @@DATE@@ {/* #180--@@DATE@@ */}
+### Verrouillage et applis masquées {/* #1140-app-lock-and-hidden-apps */}
 
-- Le blocage revient de lui-même après un redémarrage et à la fin d’un accès temporaire. Dans la 1.7.0, il pouvait rester coupé jusqu’à ce que vous le réactiviez.
-- Vos applis bloquées restent affichées comme bloquées quand vous coupez l’interrupteur général : vous voyez que rien n’est perdu.
-- « Supprimer tous les blocages » et « Effacer le journal des événements » demandent confirmation, puis vous disent que c’est fait.
-- Ouvrir deux fois le même lien vers la page d’une appli fonctionne. Dans la 1.7.0, le second restait en chargement.
+- Verrouillez une appli avec un code PIN ou votre empreinte.
+- Masquez une appli de l’écran d’accueil, de la liste des applis et de la recherche, et retrouvez-la quand vous voulez.
+- Masquer une appli nécessite Android 12 ou une version ultérieure.
+- Guide : [Verrouillage et applis masquées](./app-lock-and-hidden-apps.md).
+
+### Applis préinstallées {/* #1140-preinstalled-apps */}
+
+- Désactivez ou retirez des applis livrées avec votre téléphone. NetCage ne touche qu’à celles que nous avons vérifiées.
+- Retrouvez n’importe laquelle plus tard, depuis la même page.
+- Nécessite Android 12 ou une version ultérieure.
+- Guide : [Applis préinstallées](./preinstalled-apps.md).
+
+### Moins de pub, pas de nouvelles applis {/* #1140-fewer-ads-and-no-new-apps */}
+
+- Empêchez l’installation de nouvelles applis jusqu’à ce que vous le désactiviez avec votre code PIN.
+- Voyez moins de publicités dans les applis et sur les sites, grâce à AdGuard DNS.
+- Voir moins de publicités nécessite Android 9 ou une version ultérieure.
+- Guide : [Moins de pub, pas de nouvelles applis](./fewer-ads-and-no-new-apps.md).
+
+### Écran allumé {/* #1140-keep-the-screen-on */}
+
+- Gardez l’écran allumé une heure, quatre heures, pendant la charge ou jusqu’à ce que vous le désactiviez.
+- Ajoutez sa tuile à vos réglages rapides.
+- Guide : [Écran allumé](./keep-the-screen-on.md).
 
 ## 1.7.0 — 2026-12-24 {/* #170--2026-12-24 */}
 

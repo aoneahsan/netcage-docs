@@ -6,56 +6,56 @@ sidebar_position: 13
 tags: [changelog, releases]
 ---
 
-Latest first. Version 1.14.0, versionCode 14, is the current release, available as a signed APK from the [NetCage website](https://netcage.aoneahsan.com/download). It uses the same signing certificate as 1.13.0. The 1.0.0/code 1 and 1.2.0/code 2 store candidates were built and superseded before
+Latest first. Version 1.14.0, versionCode 14, is the current release, available as a signed APK from the [NetCage website](https://netcage.aoneahsan.com/download). It uses the same signing certificate as 1.7.0. The 1.0.0/code 1 and 1.2.0/code 2 store candidates were built and superseded before
 upload, so both codes are spent. Earlier sideloaded builds remain recorded under the numbers they used at
 the time.
 
-## 1.14.0 — @@DATE_1_14_0@@ {/* #1140--@@DATE_1_14_0@@ */}
+## 1.14.0 — 2027-01-02 {/* #1140--2027-01-02 */}
+
+- Cages come back by themselves after a restart and after a day pass. In 1.7.0 the cage could stay off until you turned it on again.
+- Your caged apps stay listed as caged when you turn the main switch off, so you can see that nothing was lost.
+- Clear all cages and Clear event log ask before they do it, and say when it’s done.
+- Opening the same link to an app’s page twice works. In 1.7.0 the second one kept loading.
+
+### Messages {/* #1140-messages */}
 
 - Copy your SMS to your NetCage account and read them on the website, codes included. You need NetCage Messages, a separate app.
 - Each message is locked on your phone first. Only you can open it.
 - Guide: [Messages](./messages.md).
 
-## 1.13.0 — @@DATE_1_13_0@@ {/* #1130--@@DATE_1_13_0@@ */}
-
-- Keep the screen on for an hour, for four, while it charges, or until you turn it off.
-- Add the “Keep screen on” tile to your quick settings.
-- Guide: [Keep the screen on](./keep-the-screen-on.md).
-
-## 1.12.0 — @@DATE_1_12_0@@ {/* #1120--@@DATE_1_12_0@@ */}
-
-- Stop new apps from being installed until you turn it off with your PIN.
-- See fewer ads in apps and on websites, through AdGuard DNS.
-- Seeing fewer ads needs Android 9 or newer.
-- Guide: [Fewer ads, no new apps](./fewer-ads-and-no-new-apps.md).
-
-## 1.11.0 — @@DATE_1_11_0@@ {/* #1110--@@DATE_1_11_0@@ */}
-
-- Switch off or remove apps your phone came with. NetCage only touches the ones we’ve checked.
-- Bring any of them back later from the same page.
-- Needs Android 12 or newer.
-- Guide: [Preinstalled apps](./preinstalled-apps.md).
-
-## 1.10.0 — @@DATE_1_10_0@@ {/* #1100--@@DATE_1_10_0@@ */}
-
-- Lock any app with a PIN or your fingerprint.
-- Hide an app from your home screen, app list and search, and bring it back whenever you like.
-- Hiding needs Android 12 or newer.
-- Guide: [App lock and hidden apps](./app-lock-and-hidden-apps.md).
-
-## 1.9.0 — @@DATE_1_9_0@@ {/* #190--@@DATE_1_9_0@@ */}
+### Spam calls {/* #1140-spam-calls */}
 
 - Block spam calls: a number, everything that starts the same way, or whole countries. Saved contacts always ring.
 - Report a spam number, and it can be blocked for everyone once enough people agree.
 - Needs Android 10 or newer.
 - Guide: [Spam calls](./spam-calls.md).
 
-## 1.8.0 — @@DATE@@ {/* #180--@@DATE@@ */}
+### App lock and hidden apps {/* #1140-app-lock-and-hidden-apps */}
 
-- Cages come back by themselves after a restart and after a day pass. In 1.7.0 the cage could stay off until you turned it on again.
-- Your caged apps stay listed as caged when you turn the main switch off, so you can see that nothing was lost.
-- Clear all cages and Clear event log ask before they do it, and say when it’s done.
-- Opening the same link to an app’s page twice works. In 1.7.0 the second one kept loading.
+- Lock any app with a PIN or your fingerprint.
+- Hide an app from your home screen, app list and search, and bring it back whenever you like.
+- Hiding needs Android 12 or newer.
+- Guide: [App lock and hidden apps](./app-lock-and-hidden-apps.md).
+
+### Preinstalled apps {/* #1140-preinstalled-apps */}
+
+- Switch off or remove apps your phone came with. NetCage only touches the ones we’ve checked.
+- Bring any of them back later from the same page.
+- Needs Android 12 or newer.
+- Guide: [Preinstalled apps](./preinstalled-apps.md).
+
+### Fewer ads, no new apps {/* #1140-fewer-ads-and-no-new-apps */}
+
+- Stop new apps from being installed until you turn it off with your PIN.
+- See fewer ads in apps and on websites, through AdGuard DNS.
+- Seeing fewer ads needs Android 9 or newer.
+- Guide: [Fewer ads, no new apps](./fewer-ads-and-no-new-apps.md).
+
+### Keep the screen on {/* #1140-keep-the-screen-on */}
+
+- Keep the screen on for an hour, for four, while it charges, or until you turn it off.
+- Add the “Keep screen on” tile to your quick settings.
+- Guide: [Keep the screen on](./keep-the-screen-on.md).
 
 ## 1.7.0 — 2026-12-24 {/* #170--2026-12-24 */}
 

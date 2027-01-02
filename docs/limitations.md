@@ -43,7 +43,7 @@ internet, because there is nothing at the far end. The notice is cosmetic and no
 
 NetCage sets no DNS server. A caged app may inherit the default network’s resolver, but its DNS packet
 enters the same tunnel and receives a local refusal. NetCage does not read or log the hostname the app
-requested. From version 1.12.0, **Fewer ads** can have Android ask AdGuard DNS, a service we don’t run, which refuses known ad servers.
+requested. From version 1.14.0, **Fewer ads** can have Android ask AdGuard DNS, a service we don’t run, which refuses known ad servers.
 
 ## Why do transport rules follow the default network? {/* #why-do-transport-rules-follow-the-default-network */}
 
@@ -63,6 +63,10 @@ one, the figure covers all of them, and the detail view says so.
 
 Usage Access is optional; denying it changes nothing about caging — you simply do not see the
 totals.
+
+## Does NetCage copy RCS chats? {/* #does-netcage-copy-rcs-chats */}
+
+NetCage copies SMS only. RCS chats in Google Messages aren’t copied.
 
 ## Which apps can NetCage list? {/* #which-apps-can-netcage-list */}
 

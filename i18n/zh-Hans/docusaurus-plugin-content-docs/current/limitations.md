@@ -34,7 +34,7 @@ Android 会探测 VPN 网络，并可能报告这一点。它说得没错：隧�
 
 ## DNS 会怎样？ {/* #what-happens-to-dns */}
 
-NetCage 不设置任何 DNS 服务器。已断网的应用可能会沿用默认网络的解析服务器，但它的 DNS 数据包会进入同一条隧道，并在本机收到拒绝答复。NetCage 不读取、也不记录应用请求的主机名。从 1.12.0 版起，**少看广告**可以让 Android 向 AdGuard DNS 查询，由这个并非我们运营的服务拒绝已知的广告服务器。
+NetCage 不设置任何 DNS 服务器。已断网的应用可能会沿用默认网络的解析服务器，但它的 DNS 数据包会进入同一条隧道，并在本机收到拒绝答复。NetCage 不读取、也不记录应用请求的主机名。从 1.14.0 版起，**少看广告**可以让 Android 向 AdGuard DNS 查询，由这个并非我们运营的服务拒绝已知的广告服务器。
 
 ## 为什么按网络设定的规则跟随默认网络？ {/* #why-do-transport-rules-follow-the-default-network */}
 
@@ -49,6 +49,10 @@ NetCage 不设置任何 DNS 服务器。已断网的应用可能会沿用默认�
 **流量用量**的数字来自 Android 自己的统计，而它按用户 ID 计算。几个应用共用一个 ID 时，这个数字包含它们全部，详情页也会说明。
 
 使用情况访问权限是可选的；不授予，对断网没有任何影响，只是看不到这些总量。
+
+## NetCage 会复制 RCS 聊天吗？ {/* #does-netcage-copy-rcs-chats */}
+
+NetCage 只复制短信，不复制 Google Messages 里的 RCS 聊天。
 
 ## NetCage 能列出哪些应用？ {/* #which-apps-can-netcage-list */}
 

@@ -37,7 +37,7 @@ N’écrivez rien de ce qui suit à propos de NetCage. Chacune est fausse.
 
 | Affirmation fausse | Le fait |
 |---|---|
-| « Bloqueur de publicité » ou « bloqueur de contenu » | Il ne filtre aucun domaine, n’a pas de fichier hosts, n’intercepte pas le DNS et ne bloque aucun contenu. Il bloque une appli entièrement ou pas du tout. Depuis la version 1.12.0, Moins de publicités peut faire interroger AdGuard DNS par Android, un service que nous ne gérons pas et qui refuse les serveurs publicitaires connus |
+| « Bloqueur de publicité » ou « bloqueur de contenu » | Il ne filtre aucun domaine, n’a pas de fichier hosts, n’intercepte pas le DNS et ne bloque aucun contenu. Il bloque une appli entièrement ou pas du tout. Depuis la version 1.14.0, Moins de publicités peut faire interroger AdGuard DNS par Android, un service que nous ne gérons pas et qui refuse les serveurs publicitaires connus |
 | « Aucun champ de paquet n’est lu » | NetCage examine en mémoire les champs de destination et d’en-tête de transport pour adresser le refus ; il n’inspecte ni les contenus ni les noms d’hôte |
 | « Un service VPN » / « fait passer le trafic par un serveur » | Il n’y a aucun serveur à l’autre bout. Le tunnel est sans issue ; cette absence est le mécanisme |
 | « Demande un accès root » | Non. Le moteur root est facultatif et n’a jamais tourné sur un appareil rooté |

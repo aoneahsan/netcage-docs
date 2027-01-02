@@ -6,54 +6,54 @@ sidebar_position: 13
 tags: [changelog, releases]
 ---
 
-De la más reciente a la más antigua. La versión 1.14.0, versionCode 14, es la actual y está disponible como APK firmado en el [sitio web de NetCage](https://netcage.aoneahsan.com/download). Usa el mismo certificado de firma que la 1.13.0. Las candidatas para tienda 1.0.0/código 1 y 1.2.0/código 2 se compilaron y se reemplazaron antes de subirse, así que los dos códigos están gastados. Las compilaciones anteriores instaladas a mano siguen registradas con los números que usaban entonces.
+De la más reciente a la más antigua. La versión 1.14.0, versionCode 14, es la actual y está disponible como APK firmado en el [sitio web de NetCage](https://netcage.aoneahsan.com/download). Usa el mismo certificado de firma que la 1.7.0. Las candidatas para tienda 1.0.0/código 1 y 1.2.0/código 2 se compilaron y se reemplazaron antes de subirse, así que los dos códigos están gastados. Las compilaciones anteriores instaladas a mano siguen registradas con los números que usaban entonces.
 
-## 1.14.0 — @@DATE_1_14_0@@ {/* #1140--@@DATE_1_14_0@@ */}
+## 1.14.0 — 2027-01-02 {/* #1140--2027-01-02 */}
+
+- El corte vuelve por sí solo después de un reinicio y al terminar un pase temporal. En la 1.7.0 podía quedarse apagado hasta que lo encendieras de nuevo.
+- Tus apps sin internet siguen apareciendo así cuando apagas el interruptor general, y ves que no se perdió nada.
+- “Quitar todos los cortes” y “Vaciar el registro de eventos” preguntan antes y te avisan al terminar.
+- Abrir dos veces el mismo enlace a la página de una app funciona. En la 1.7.0, el segundo se quedaba cargando.
+
+### Mensajes {/* #1140-messages */}
 
 - Copia tus SMS a tu cuenta de NetCage y léelos en la web, códigos incluidos. Necesitas NetCage Messages, una app aparte.
 - Cada mensaje se bloquea antes en tu teléfono. Solo tú puedes abrirlo.
 - Guía: [Mensajes](./messages.md).
 
-## 1.13.0 — @@DATE_1_13_0@@ {/* #1130--@@DATE_1_13_0@@ */}
-
-- Mantén la pantalla encendida una hora, cuatro, mientras se carga o hasta que lo desactives.
-- Añade su mosaico a los ajustes rápidos.
-- Guía: [Pantalla encendida](./keep-the-screen-on.md).
-
-## 1.12.0 — @@DATE_1_12_0@@ {/* #1120--@@DATE_1_12_0@@ */}
-
-- Impide que se instalen apps nuevas hasta que lo desactives con tu PIN.
-- Ve menos anuncios en apps y webs, mediante AdGuard DNS.
-- Para ver menos anuncios hace falta Android 9 o posterior.
-- Guía: [Menos anuncios, sin apps nuevas](./fewer-ads-and-no-new-apps.md).
-
-## 1.11.0 — @@DATE_1_11_0@@ {/* #1110--@@DATE_1_11_0@@ */}
-
-- Desactiva o quita apps que venían con tu teléfono. NetCage solo toca las que hemos comprobado.
-- Recupera cualquiera de ellas después desde la misma página.
-- Necesita Android 12 o posterior.
-- Guía: [Apps preinstaladas](./preinstalled-apps.md).
-
-## 1.10.0 — @@DATE_1_10_0@@ {/* #1100--@@DATE_1_10_0@@ */}
-
-- Bloquea cualquier app con un PIN o tu huella.
-- Oculta una app de la pantalla de inicio, la lista de apps y la búsqueda, y recupérala cuando quieras.
-- Para ocultar apps hace falta Android 12 o posterior.
-- Guía: [Bloqueo de apps y apps ocultas](./app-lock-and-hidden-apps.md).
-
-## 1.9.0 — @@DATE_1_9_0@@ {/* #190--@@DATE_1_9_0@@ */}
+### Llamadas spam {/* #1140-spam-calls */}
 
 - Bloquea llamadas spam: un número, todos los que empiezan igual o países enteros. Tus contactos guardados siempre suenan.
 - Denuncia un número spam y, si bastante gente coincide, puede bloquearse para todos.
 - Necesita Android 10 o posterior.
 - Guía: [Llamadas spam](./spam-calls.md).
 
-## 1.8.0 — @@DATE@@ {/* #180--@@DATE@@ */}
+### Bloqueo de apps y apps ocultas {/* #1140-app-lock-and-hidden-apps */}
 
-- El corte vuelve por sí solo después de un reinicio y al terminar un pase temporal. En la 1.7.0 podía quedarse apagado hasta que lo encendieras de nuevo.
-- Tus apps sin internet siguen apareciendo así cuando apagas el interruptor general, y ves que no se perdió nada.
-- “Quitar todos los cortes” y “Vaciar el registro de eventos” preguntan antes y te avisan al terminar.
-- Abrir dos veces el mismo enlace a la página de una app funciona. En la 1.7.0, el segundo se quedaba cargando.
+- Bloquea cualquier app con un PIN o tu huella.
+- Oculta una app de la pantalla de inicio, la lista de apps y la búsqueda, y recupérala cuando quieras.
+- Para ocultar apps hace falta Android 12 o posterior.
+- Guía: [Bloqueo de apps y apps ocultas](./app-lock-and-hidden-apps.md).
+
+### Apps preinstaladas {/* #1140-preinstalled-apps */}
+
+- Desactiva o quita apps que venían con tu teléfono. NetCage solo toca las que hemos comprobado.
+- Recupera cualquiera de ellas después desde la misma página.
+- Necesita Android 12 o posterior.
+- Guía: [Apps preinstaladas](./preinstalled-apps.md).
+
+### Menos anuncios, sin apps nuevas {/* #1140-fewer-ads-and-no-new-apps */}
+
+- Impide que se instalen apps nuevas hasta que lo desactives con tu PIN.
+- Ve menos anuncios en apps y webs, mediante AdGuard DNS.
+- Para ver menos anuncios hace falta Android 9 o posterior.
+- Guía: [Menos anuncios, sin apps nuevas](./fewer-ads-and-no-new-apps.md).
+
+### Pantalla encendida {/* #1140-keep-the-screen-on */}
+
+- Mantén la pantalla encendida una hora, cuatro, mientras se carga o hasta que lo desactives.
+- Añade su mosaico a los ajustes rápidos.
+- Guía: [Pantalla encendida](./keep-the-screen-on.md).
 
 ## 1.7.0 — 2026-12-24 {/* #170--2026-12-24 */}
 

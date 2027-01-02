@@ -18,7 +18,7 @@ O NetCage então mostra dez códigos de recuperação. Você os vê uma vez. Cop
 
 Depois do login do Google, **Confira seu app autenticador** pede o código atual. Cinco códigos errados seguidos iniciam uma espera de cinco minutos.
 
-No app para Android, você pode marcar **Lembrar este dispositivo por 7 dias**. A opção começa desmarcada. Um dispositivo lembrado pula o código por até sete dias; no site, **Lembrar este navegador por 30 dias** faz o mesmo, exceto no Safari e em um iPhone ou iPad, onde um código é pedido depois de cada login do Google.
+No app para Android, você digita um código uma vez por login, e ele vale até você sair da conta. No site, você pode marcar **Lembrar este navegador por 30 dias**. A opção começa desmarcada e pula o código por até trinta dias, exceto no Safari e em um iPhone ou iPad, onde um código é pedido depois de cada login do Google.
 
 ## O que vejo em Segurança? {/* #what-can-i-see-under-security */}
 

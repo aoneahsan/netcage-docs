@@ -34,7 +34,7 @@ Android teste les réseaux VPN et peut l’indiquer. C’est exact : le tunnel
 
 ## Que devient le DNS ? {/* #what-happens-to-dns */}
 
-NetCage ne définit aucun serveur DNS. Une appli bloquée peut hériter du résolveur du réseau par défaut, mais son paquet DNS entre dans le même tunnel et reçoit un refus local. NetCage ne lit ni ne journalise le nom d’hôte demandé par l’appli. Depuis la version 1.12.0, **Moins de publicités** peut faire interroger AdGuard DNS par Android, un service que nous ne gérons pas et qui refuse les serveurs publicitaires connus.
+NetCage ne définit aucun serveur DNS. Une appli bloquée peut hériter du résolveur du réseau par défaut, mais son paquet DNS entre dans le même tunnel et reçoit un refus local. NetCage ne lit ni ne journalise le nom d’hôte demandé par l’appli. Depuis la version 1.14.0, **Moins de publicités** peut faire interroger AdGuard DNS par Android, un service que nous ne gérons pas et qui refuse les serveurs publicitaires connus.
 
 ## Pourquoi les règles de réseau suivent-elles le réseau par défaut ? {/* #why-do-transport-rules-follow-the-default-network */}
 
@@ -49,6 +49,10 @@ Certains composants du système peuvent contourner un VPN tiers. Cela ne change 
 Les chiffres **Données utilisées** viennent de la comptabilité d’Android lui-même, tenue par identifiant d’utilisateur. Quand des applis en partagent un, le chiffre les couvre toutes, et la page de l’appli le dit.
 
 L’accès aux données d’utilisation est facultatif ; le refuser ne change rien au blocage : vous ne voyez simplement pas les totaux.
+
+## NetCage copie-t-il les discussions RCS ? {/* #does-netcage-copy-rcs-chats */}
+
+NetCage copie uniquement les SMS. Les discussions RCS de Google Messages ne sont pas copiées.
 
 ## Quelles applis NetCage peut-il lister ? {/* #which-apps-can-netcage-list */}
 

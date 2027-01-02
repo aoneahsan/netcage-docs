@@ -37,7 +37,7 @@ Não escreva nada disto sobre o NetCage. Cada uma é falsa.
 
 | Afirmação falsa | O fato |
 |---|---|
-| “Bloqueador de anúncios” ou “bloqueador de conteúdo” | Ele não filtra domínios, não tem arquivo hosts, não intercepta DNS e não bloqueia conteúdo. Ele bloqueia um app por inteiro ou não bloqueia. Desde a versão 1.12.0, Menos anúncios pode fazer o Android consultar o AdGuard DNS, um serviço que não é nosso e que recusa servidores de anúncios conhecidos |
+| “Bloqueador de anúncios” ou “bloqueador de conteúdo” | Ele não filtra domínios, não tem arquivo hosts, não intercepta DNS e não bloqueia conteúdo. Ele bloqueia um app por inteiro ou não bloqueia. Desde a versão 1.14.0, Menos anúncios pode fazer o Android consultar o AdGuard DNS, um serviço que não é nosso e que recusa servidores de anúncios conhecidos |
 | “Nenhum campo de pacote é lido” | O NetCage examina na memória os campos de destino e de cabeçalho de transporte para endereçar a recusa; ele não inspeciona conteúdo nem nomes de host |
 | “Um serviço de VPN” / “passa o tráfego por um servidor” | Não há servidor do outro lado. O túnel não tem saída; essa ausência é o mecanismo |
 | “Precisa de root” | Não precisa. O mecanismo root é opcional e nunca funcionou em um aparelho com root |

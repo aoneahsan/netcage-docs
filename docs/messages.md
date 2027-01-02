@@ -18,10 +18,16 @@ phone first. Only your messages password or your recovery key opens it.
 
 New SMS are copied from then on. Under **Messages settings** you can bring in older ones.
 
+NetCage copies SMS only. RCS chats in Google Messages aren’t copied.
+
 ## Why is there a second app? {/* #why-is-there-a-second-app */}
 
 So NetCage itself never asks to read your SMS, and nobody has to allow it who doesn’t want this. NetCage Messages has no internet
 permission. It can only hand messages to NetCage on the same phone.
+
+## Why does Android warn about the install? {/* #why-does-android-warn-about-the-install */}
+
+Play Protect checks apps from websites that can read SMS. If it blocks NetCage Messages, its message tells you what you can do.
 
 ## Where do I read them? {/* #where-do-i-read-them */}
 
@@ -43,6 +49,10 @@ your phone stay.
 
 Your plan sets the number, and [Plans](./plans-and-family.md) lists it. When your account is full, each new message replaces the oldest. You can
 delete one copy or all of them at any time.
+
+## Why do my SMS arrive late? {/* #why-do-my-sms-arrive-late */}
+
+Some phones stop apps to save battery, and SMS then reach your account late. Let NetCage and NetCage Messages run without limits.
 
 ## Why is a code late? {/* #why-is-a-code-late */}
 

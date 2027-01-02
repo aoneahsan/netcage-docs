@@ -41,7 +41,7 @@ lado. Es solo un aviso y no hay nada roto.
 ## ¿Qué pasa con el DNS? {/* #what-happens-to-dns */}
 
 NetCage no configura ningún servidor DNS. Una app sin internet puede heredar el servidor de nombres de la red predeterminada, pero
-su paquete de DNS entra en el mismo túnel y recibe un rechazo local. NetCage no lee ni registra el nombre de host que pidió la app. Desde la versión 1.12.0, **Menos anuncios** puede hacer que Android pregunte a AdGuard DNS, un servicio que no gestionamos nosotros y que rechaza los servidores de anuncios conocidos.
+su paquete de DNS entra en el mismo túnel y recibe un rechazo local. NetCage no lee ni registra el nombre de host que pidió la app. Desde la versión 1.14.0, **Menos anuncios** puede hacer que Android pregunte a AdGuard DNS, un servicio que no gestionamos nosotros y que rechaza los servidores de anuncios conocidos.
 
 ## ¿Por qué las reglas siguen la red predeterminada? {/* #why-do-transport-rules-follow-the-default-network */}
 
@@ -59,6 +59,10 @@ Las cifras de **Datos usados** vienen de la cuenta que lleva Android, que es por
 comparten uno, la cifra las incluye a todas, y la vista de detalle lo dice.
 
 El acceso a los datos de uso es opcional; negarlo no cambia nada del corte: simplemente no ves los totales.
+
+## ¿NetCage copia los chats RCS? {/* #does-netcage-copy-rcs-chats */}
+
+NetCage solo copia SMS. Los chats RCS de Google Messages no se copian.
 
 ## ¿Qué apps puede mostrar NetCage? {/* #which-apps-can-netcage-list */}
 
