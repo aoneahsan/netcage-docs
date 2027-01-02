@@ -4,7 +4,7 @@ import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 import OwnLink from '@site/src/components/OwnLink';
-import {ECOSYSTEM_PRODUCTS, PAGES_CHECKED_ON, type EcosystemProduct} from '@site/src/data/ecosystem';
+import {ECOSYSTEM_PRODUCTS, type EcosystemProduct} from '@site/src/data/ecosystem';
 import {SITE_URL} from '@site/src/data/publisher';
 import {localPath, type Locale} from '@site/src/i18n/locales';
 import {fill, longDate, useLocale} from '@site/src/i18n/words';
@@ -33,7 +33,7 @@ function schemaOf(product: EcosystemProduct, page: ProductWords, locale: Locale)
   return [
     {
       '@context': 'https://schema.org', '@type': 'WebPage', '@id': `${url}#page`, name: page.title, description: page.intro, url,
-      inLanguage: locale, dateModified: PAGES_CHECKED_ON, isPartOf: {'@id': `${SITE_URL}/#website`}, about,
+      inLanguage: locale, dateModified: product.checkedOn, isPartOf: {'@id': `${SITE_URL}/#website`}, about,
     },
     {
       '@context': 'https://schema.org',
@@ -85,7 +85,7 @@ export default function EcosystemProductPage({page}: {readonly page: ProductWord
           </section>
         ))}
         <p className={styles.checked}>
-          {beforeDate}<time dateTime={PAGES_CHECKED_ON}>{longDate(PAGES_CHECKED_ON, locale)}</time>{afterDate}
+          {beforeDate}<time dateTime={product.checkedOn}>{longDate(product.checkedOn, locale)}</time>{afterDate}
         </p>
         <nav aria-label={W['page.more']} className="pagination-nav">
           <Link className="pagination-nav__link pagination-nav__link--prev" to={`/ecosystem/${before.id}/`}>

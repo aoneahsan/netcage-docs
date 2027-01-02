@@ -1,5 +1,5 @@
 {
-  "vendoredOn": "2026-12-23",
+  "vendoredOn": "2027-01-02",
   "pagesCheckedOn": "2026-12-22",
   "products": [
     {
@@ -84,12 +84,12 @@
     },
     {
       "id": "achat",
-      "name": "AchatAI",
+      "name": "AChat",
       "kind": "web-app",
       "url": "https://achat.aoneahsan.com",
       "docsUrl": "https://achat-docs.aoneahsan.com",
       "logo": "/img/ecosystem/achat.svg",
-      "visitName": "AchatAI",
+      "visitName": "AChat",
       "mainOrder": 9
     },
     {
@@ -157,10 +157,11 @@
       "name": "Tilawah",
       "kind": "web-app",
       "url": "https://tilawah.aoneahsan.com",
-      "docsUrl": null,
+      "docsUrl": "https://tilawah-docs.aoneahsan.com",
       "logo": "/img/ecosystem/tilawah.svg",
       "visitName": "Tilawah",
-      "mainOrder": 17
+      "mainOrder": 17,
+      "checked": "2027-01-02"
     },
     {
       "id": "macleanup",
@@ -201,6 +202,17 @@
       "logo": "/img/ecosystem/capacitor-auth-manager.svg",
       "visitName": "Capacitor Auth Manager",
       "mainOrder": null
+    },
+    {
+      "id": "learnquest",
+      "name": "LearnQuest",
+      "kind": "web-app",
+      "url": "https://learnqai.aoneahsan.com",
+      "docsUrl": "https://learnqai-docs.aoneahsan.com",
+      "logo": "/img/ecosystem/learnquest.svg",
+      "visitName": "LearnQuest",
+      "mainOrder": null,
+      "checked": "2027-01-02"
     },
     {
       "id": "eatthis",
