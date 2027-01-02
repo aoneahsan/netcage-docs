@@ -86,6 +86,18 @@ itself.
 - Switch the cage from the notification shade : the Quick Settings tile and the home-screen
 widget.
 
+- Spam calls : Block a number, every number that starts the same way, whole countries or hidden callers on Android 10 and newer, and report spam so it counts for everyone.
+
+- App lock and hidden apps : Put a PIN or fingerprint on any app, or hide it from the home screen, app list and search, and what to do if you forget the PIN or remove NetCage.
+
+- Preinstalled apps : Switch off or remove the apps your phone came with, without a computer: which ones NetCage allows, how to bring them back, and how much space it frees.
+
+- Fewer ads, no new apps : Keep anyone from installing apps on your phone, and see fewer ads in apps and browsers through AdGuard DNS: how to turn each on, and what it can’t stop.
+
+- Keep the screen on : Keep the screen from turning off for one hour, four hours, while charging or until you stop it, in every app or only some, with a battery level where it ends.
+
+- Messages : Copy SMS from your Android phone to your NetCage account and read them on the website, codes included. They are locked on the phone, and only you can open them.
+
 - Send your setup to someone : a Cage Pack arrives switched off, so they can look before using it.
 
 - Move to a new phone : optional backup with Google sign-in, or a file you
@@ -274,7 +286,7 @@ among them.
 
 ### Which version do these pages describe?
 
-NetCage 1.7.0, released on 24 December 2026. The changelog lists what each version added, so you can tell whether a
+NetCage 1.14.0, released on 2 January 2027. The changelog lists what each version added, so you can tell whether a
 screen described here is on your phone yet.
 
 ### Is NetCage on Google Play?
@@ -322,7 +334,7 @@ Android grants internet access to any app that declares it, at install, and most
 
 ## How NetCage got here
 
-Each row is dated from a commit in the app, website or documentation repository, a recorded decision, or the release record. Steps nobody can date are left out. Version details are in the changelog . Date What happened Dated by 24 August 2026 The app repository starts with a specification and a build plan. App repository 25 August 2026 The tunnel engine works: caged apps are routed into it and refused, with profiles and schedules on top. App repository 27 August 2026 First commit of this documentation site. This repository 28 August 2026 The website goes live at netcage.aoneahsan.com with its privacy policy and terms. Website repository 31 August 2026 This site goes live at netcage-docs.aoneahsan.com. This repository 31 August 2026 Versions restart at 1.0.0, so no earlier test build reads as a release. App repository 7 November 2026 Ahsan records the vision behind NetCage. Recorded decision 12 November 2026 NetCage stays native Kotlin and is distributed as a signed APK from the website, not Google Play. Recorded decision 17 November 2026 1.4.0, the first public release, at the website’s download page. Release record 20 November 2026 Wording fixes start arriving as signed files, first proven on a phone. App repository 23 November 2026 1.5.0: two-step sign-in and single-use recovery codes. Release record 7 December 2026 1.6.0: the Uncaged filter, caged-app reminders, and setup that remembers permission choices. Release record 24 December 2026 1.7.0: ten languages, a tour of each main page, and backup that starts for a new account. Release record
+Each row is dated from a commit in the app, website or documentation repository, a recorded decision, or the release record. Steps nobody can date are left out. Version details are in the changelog . Date What happened Dated by 24 August 2026 The app repository starts with a specification and a build plan. App repository 25 August 2026 The tunnel engine works: caged apps are routed into it and refused, with profiles and schedules on top. App repository 27 August 2026 First commit of this documentation site. This repository 28 August 2026 The website goes live at netcage.aoneahsan.com with its privacy policy and terms. Website repository 31 August 2026 This site goes live at netcage-docs.aoneahsan.com. This repository 31 August 2026 Versions restart at 1.0.0, so no earlier test build reads as a release. App repository 7 November 2026 Ahsan records the vision behind NetCage. Recorded decision 12 November 2026 NetCage stays native Kotlin and is distributed as a signed APK from the website, not Google Play. Recorded decision 17 November 2026 1.4.0, the first public release, at the website’s download page. Release record 20 November 2026 Wording fixes start arriving as signed files, first proven on a phone. App repository 23 November 2026 1.5.0: two-step sign-in and single-use recovery codes. Release record 7 December 2026 1.6.0: the Uncaged filter, caged-app reminders, and setup that remembers permission choices. Release record 24 December 2026 1.7.0: ten languages, a tour of each main page, and backup that starts for a new account. Release record 2 January 2027 1.14.0 blocks spam calls, locks, hides and removes apps, shows fewer ads, keeps the screen on, and puts your SMS on your account, where only you can read them. Release record
 
 ## How it’s made
 
@@ -432,6 +444,61 @@ Last updated on 22 Dec 2026
 
 ---
 
+# Lock or hide apps on Android with NetCage
+
+Source: https://netcage-docs.aoneahsan.com/app-lock-and-hidden-apps/
+
+A locked app asks for your PIN when it opens. A hidden app leaves your home screen, app list and search until you bring it back.
+
+## How do I lock an app?
+
+Open Apps and choose a PIN. Allow NetCage in Android’s Accessibility settings, so it can see which app opens. Then switch on the
+apps you want locked. One PIN opens them all; an app you share with someone can have its own.
+
+Under When it asks again you choose: as soon as you leave the app, after 5 or 30 minutes away, or when the screen turns off.
+Restarting the phone closes every lock.
+
+The phone, emergency calls and your keyboard can’t be locked.
+
+## How do I hide an app?
+
+Set up the Phone connection once, then choose Hide under Apps › Hidden apps . NetCage switches the app off. Its data
+stays, but it can’t run or send notifications. Open once shows it until you leave it. Bring back returns it for good.
+
+## What is the Phone connection?
+
+Android lets only its own tools switch an app off. The Phone connection gives NetCage that right through Android’s Wireless
+debugging, on Android 12 and newer. NetCage shows each step: turn on Developer options and Wireless debugging, tap Pair device
+with pairing code , and type the six digits into NetCage’s notification.
+
+It needs Wi-Fi, but not the internet. NetCage turns Wireless debugging on for the moment it needs it, and off again after. You can
+disconnect at any time.
+
+Some banking apps won’t open while Developer options are on. You can switch Developer options off again; NetCage stays connected.
+
+## What if I forget the PIN?
+
+If you were signed in when you chose it, sign in again, wait an hour and choose a new one. The hour gives you time to notice if
+somebody else tried it. Without an account, removing NetCage is the only way out.
+
+## What if I remove NetCage?
+
+The locks go. Hidden apps stay switched off, so bring them back first. Afterwards you find them in Android’s Settings, under Apps,
+marked as disabled.
+
+## What can’t it do?
+
+- A lock keeps out someone who picks up your phone. It isn’t encryption.
+
+- Notifications from a locked app still appear, and the list of recent apps can show its last picture.
+
+- Someone who can open Android’s Settings can switch NetCage’s permission off. Lock Settings too.
+
+Edit this page (opens in a new tab)
+Last updated on 24 Dec 2026
+
+---
+
 # Updating the NetCage APK, step by step
 
 Source: https://netcage-docs.aoneahsan.com/app-updates/
@@ -464,7 +531,7 @@ Keep a backup. Android will reject a replacement whose signing certificate diffe
 ## Why does Android refuse the new version?
 
 The usual reason is the signing certificate. Android installs an APK over another only if both were signed by the same
-key. NetCage 1.7.0 uses the same certificate as 1.6.0, so that update goes straight over. A copy from somewhere other
+key. NetCage 1.14.0 uses the same certificate as 1.7.0, so that update goes straight over. A copy from somewhere other
 than the NetCage website may not match, and Android is right to refuse it.
 
 ## Which changes arrive without a new APK?
@@ -688,6 +755,7 @@ something it would match, so you never tap a chip that returns nothing:
 Group Chips Scope All · Caged · Uncaged · User · System Transport Wi-Fi only · Mobile only Category Browsers · Games · Social · Media · Shopping · Finance · News · Maps · Productivity
 
 Caged means effectively blocked right now — by hand or by a schedule.
+From version 1.14.0 that stays so while the master switch is off, so your choices never drop out of the list.
 
 Sort by is in the overflow menu (⋮) at the top right: Name, Caged first, Recently installed,
 Data used (7 days), Recently caged. The usage sort is offered only when Usage Access has been
@@ -766,7 +834,7 @@ Those rules are collected under Settings › Data › Rules for apps not on this
 opens a Rules for missing apps screen where each one can be Remove d. The row only appears
 when such rules exist.
 Edit this page (opens in a new tab)
-Last updated on 22 Dec 2026
+Last updated on 2 Jan 2027
 
 ---
 
@@ -774,9 +842,75 @@ Last updated on 22 Dec 2026
 
 Source: https://netcage-docs.aoneahsan.com/changelog/
 
-Latest first. Version 1.7.0, versionCode 7, is the current release, available as a signed APK from the NetCage website (opens in a new tab) . It uses the same signing certificate as 1.6.0. The 1.0.0/code 1 and 1.2.0/code 2 store candidates were built and superseded before
+Latest first. Version 1.14.0, versionCode 14, is the current release, available as a signed APK from the NetCage website (opens in a new tab) . It uses the same signing certificate as 1.7.0. The 1.0.0/code 1 and 1.2.0/code 2 store candidates were built and superseded before
 upload, so both codes are spent. Earlier sideloaded builds remain recorded under the numbers they used at
 the time.
+
+## 1.14.0 — 2027-01-02
+
+- Cages come back by themselves after a restart and after a day pass. In 1.7.0 the cage could stay off until you turned it on again.
+
+- Your caged apps stay listed as caged when you turn the main switch off, so you can see that nothing was lost.
+
+- Clear all cages and Clear event log ask before they do it, and say when it’s done.
+
+- Opening the same link to an app’s page twice works. In 1.7.0 the second one kept loading.
+
+### Messages
+
+- Copy your SMS to your NetCage account and read them on the website, codes included. You need NetCage Messages, a separate app.
+
+- Each message is locked on your phone first. Only you can open it.
+
+- Guide: Messages .
+
+### Spam calls
+
+- Block spam calls: a number, everything that starts the same way, or whole countries. Saved contacts always ring.
+
+- Report a spam number, and it can be blocked for everyone once enough people agree.
+
+- Needs Android 10 or newer.
+
+- Guide: Spam calls .
+
+### App lock and hidden apps
+
+- Lock any app with a PIN or your fingerprint.
+
+- Hide an app from your home screen, app list and search, and bring it back whenever you like.
+
+- Hiding needs Android 12 or newer.
+
+- Guide: App lock and hidden apps .
+
+### Preinstalled apps
+
+- Switch off or remove apps your phone came with. NetCage only touches the ones we’ve checked.
+
+- Bring any of them back later from the same page.
+
+- Needs Android 12 or newer.
+
+- Guide: Preinstalled apps .
+
+### Fewer ads, no new apps
+
+- Stop new apps from being installed until you turn it off with your PIN.
+
+- See fewer ads in apps and on websites, through AdGuard DNS.
+
+- Seeing fewer ads needs Android 9 or newer.
+
+- Guide: Fewer ads, no new apps .
+
+### Keep the screen on
+
+- Keep the screen on for an hour, for four, while it charges, or until you turn it off.
+
+- Add the “Keep screen on” tile to your quick settings.
+
+- Guide: Keep the screen on .
 
 ## 1.7.0 — 2026-12-24
 
@@ -910,7 +1044,7 @@ correctly.
 The first working build: per-app caging over the sinkhole VpnService , profiles, schedules, day
 passes, the Quick Settings tile and home-screen widgets.
 Edit this page (opens in a new tab)
-Last updated on 24 Dec 2026
+Last updated on 2 Jan 2027
 
 ---
 
@@ -924,7 +1058,7 @@ Each page says who should stay where they are, what stops working when you switc
 
 ## Which app are you coming from?
 
-App What it is Checked NetGuard A no-root Android firewall that allows or denies internet per app on Wi-Fi and mobile, with paid filtering by address. 20 December 2026 Rethink: DNS + Firewall + VPN An open-source Android app that combines a DNS resolver, a per-app firewall and WireGuard VPN connections. 20 December 2026 AFWall+ A front end for the iptables firewall on rooted Android phones, choosing which apps may use Wi-Fi, mobile data, roaming, LAN and VPN. 20 December 2026 InviZible Pro An Android privacy app bundling Tor, DNSCrypt and I2P, with a firewall that allows or blocks internet per app. 20 December 2026 TrackerControl A research project’s Android app that shows which tracking companies your apps contact and blocks trackers through a local VPN. 20 December 2026 Blokada An ad and tracker blocker for Android and iOS, with a free open-source app and subscription editions for cloud blocking, family controls and VPN. 20 December 2026 Karma Firewall A small open-source Android firewall on F-Droid: pick the apps whose traffic you want blocked, with no IP or port rules to learn. 20 December 2026 GlassWire Data Usage Monitor A data usage monitor for Android with graphs, data-limit alerts and a VpnService-based firewall for blocking apps. 20 December 2026 AdGuard Ad Blocker for Android An ad blocker for Android that filters ads and trackers in browsers and apps through a local VPN, sold as a yearly or lifetime licence. 20 December 2026 PCAPdroid An open-source network monitor for Android that captures and analyses app traffic without root, with a paid firewall add-on. 20 December 2026 Firewall No Root: App Firewall A no-root Android firewall from Germany that allows or blocks internet per app, separately for Wi-Fi and mobile data, with optional host rules and a DNS changer. 20 December 2026
+App What it is Checked NetGuard A no-root Android firewall that allows or denies internet per app on Wi-Fi and mobile, with paid filtering by address. 2 January 2027 Rethink: DNS + Firewall + VPN An open-source Android app that combines a DNS resolver, a per-app firewall and WireGuard VPN connections. 2 January 2027 AFWall+ A front end for the iptables firewall on rooted Android phones, choosing which apps may use Wi-Fi, mobile data, roaming, LAN and VPN. 2 January 2027 InviZible Pro An Android privacy app bundling Tor, DNSCrypt and I2P, with a firewall that allows or blocks internet per app. 2 January 2027 TrackerControl A research project’s Android app that shows which tracking companies your apps contact and blocks trackers through a local VPN. 2 January 2027 Blokada An ad and tracker blocker for Android and iOS, with a free open-source app and subscription editions for cloud blocking, family controls and VPN. 2 January 2027 Karma Firewall A small open-source Android firewall on F-Droid: pick the apps whose traffic you want blocked, with no IP or port rules to learn. 2 January 2027 GlassWire Data Usage Monitor A data usage monitor for Android with graphs, data-limit alerts and a VpnService-based firewall for blocking apps. 2 January 2027 AdGuard Ad Blocker for Android An ad blocker for Android that filters ads and trackers in browsers and apps through a local VPN, sold as a yearly or lifetime licence. 2 January 2027 PCAPdroid An open-source network monitor for Android that captures and analyses app traffic without root, with a paid firewall add-on. 2 January 2027 Firewall No Root: App Firewall A no-root Android firewall from Germany that allows or blocks internet per app, separately for Wi-Fi and mobile data, with optional host rules and a DNS changer. 2 January 2027
 
 ## What is the same whichever app I leave?
 
@@ -938,11 +1072,11 @@ App What it is Checked NetGuard A no-root Android firewall that allows or denies
 
 ## What should I know about NetCage first?
 
-It does one thing: it refuses a chosen app’s connections on this phone and leaves other apps alone. It isn’t an ad blocker or a content filter. Limitations lists what that costs you, and How it works explains the tunnel.
+Its firewall does one thing: it refuses a chosen app’s connections on this phone and leaves other apps alone. It isn’t an ad blocker or a content filter. Limitations lists what that costs you, and How it works explains the tunnel.
 
 The same comparison is on the NetCage website (opens in a new tab) .
 Edit this page (opens in a new tab)
-Last updated on 20 Dec 2026
+Last updated on 2 Jan 2027
 
 ---
 
@@ -996,13 +1130,13 @@ None of your AdGuard filters come across; NetCage imports nothing from it. Read 
 
 ## What does each one state?
 
-One row could be read on adguard.com on 20 December 2026. The site doesn’t say whether AdGuard blocks one chosen app’s internet, keeps blocking in the background, is open source, shows ads or sells in-app purchases, so five rows are left out.
+One row could be read on adguard.com on 2 January 2027. The site doesn’t say whether AdGuard blocks one chosen app’s internet, keeps blocking in the background, is open source, shows ads or sells in-app purchases, so five rows are left out.
 
 Feature AdGuard Ad Blocker for Android NetCage Needs no root Yes ( adguard.com (opens in a new tab) ) Yes
 
 ## What does AdGuard cost?
 
-Plan Price As stated Source Checked Free version Free The free version blocks ads in browsers; the site says it cannot filter apps adguard.com (opens in a new tab) 20 December 2026 Personal licence Current quote Covers 3 devices; one-year and lifetime options are offered. The accessible page did not expose a current price; check the purchase page for a quote adguard.com (opens in a new tab) 20 December 2026 Family licence Current quote Covers 9 devices; one-year and lifetime options are offered. The accessible page did not expose a current price; check the purchase page for a quote adguard.com (opens in a new tab) 20 December 2026
+Plan Price As stated Source Checked Free version Free The free version blocks ads in browsers; the site says it cannot filter apps adguard.com (opens in a new tab) 2 January 2027 Personal licence Current quote Covers 3 devices; one-year and lifetime options are offered. The accessible page did not expose a current price; check the purchase page for a quote adguard.com (opens in a new tab) 2 January 2027 Family licence Current quote Covers 9 devices; one-year and lifetime options are offered. The accessible page did not expose a current price; check the purchase page for a quote adguard.com (opens in a new tab) 2 January 2027
 
 NetCage has no device licence. The firewall is free on every phone you install it on, and Family is about accounts, not devices.
 
@@ -1015,7 +1149,7 @@ NetCage has no device licence. The firewall is free on every phone you install i
 - All comparisons
 
 Edit this page (opens in a new tab)
-Last updated on 20 Dec 2026
+Last updated on 2 Jan 2027
 
 ---
 
@@ -1067,13 +1201,13 @@ Your rules stay in AFWall+, since NetCage has no importer for them. These pages 
 
 ## What does each one state?
 
-AFWall+’s answers come from its F-Droid and Google Play pages, read on 20 December 2026; NetCage’s come from its code. The root row is the one to read first.
+AFWall+’s answers come from its F-Droid and Google Play pages, read on 2 January 2027; NetCage’s come from its code. The root row is the one to read first.
 
 Feature AFWall+ NetCage Blocks one chosen app’s internet Yes ( play.google.com (opens in a new tab) ) Yes Keeps blocking while the app is in the background Not stated on the pages we checked Yes Needs no root No ( f-droid.org (opens in a new tab) ) Yes Open source Yes ( f-droid.org (opens in a new tab) ) No Shows ads No ( play.google.com (opens in a new tab) ) Partly. Promotions for the developer’s own apps only, no ad network In-app purchases No ( play.google.com (opens in a new tab) ) No
 
 ## What does AFWall+ cost?
 
-Plan Price As stated Source Checked App Free Free install on Google Play with no ads or in-app purchase label; the GitHub README offers a separate paid unlocker key on Google Play, price not confirmed on the pages we read play.google.com (opens in a new tab) 20 December 2026
+Plan Price As stated Source Checked App Free Free install on Google Play with no ads or in-app purchase label play.google.com (opens in a new tab) 2 January 2027 AFWall+ (Donate) US$9.99 once The paid edition on Google Play in the United States. The GitHub README links it as the unlocker key; importing AFWall+ preferences and log statistics are its extras play.google.com (opens in a new tab) 2 January 2027
 
 On NetCage’s side there is no unlocker. Every firewall feature is in the free app, and Plus and Family are for the online account.
 
@@ -1090,7 +1224,7 @@ On NetCage’s side there is no unlocker. Every firewall feature is in the free 
 - All comparisons
 
 Edit this page (opens in a new tab)
-Last updated on 20 Dec 2026
+Last updated on 2 Jan 2027
 
 ---
 
@@ -1110,7 +1244,7 @@ Android lets one app hold the VPN slot at a time. The Blokada pages we read don�
 
 - Somebody has an iPhone. Blokada covers Android and iOS. NetCage is an Android app and there is no iPhone version.
 
-- The complaint is ads. Blokada. NetCage blocks no ads in any app or browser.
+- The complaint is ads. Blokada. NetCage blocks no ads in any app or browser. From version 1.14.0, Fewer ads can have Android ask AdGuard DNS.
 
 - The complaint is one app. A game a child keeps opening online, or an app that syncs on mobile data all day. NetCage
 takes that app offline and leaves the others as they were.
@@ -1145,13 +1279,13 @@ NetCage imports nothing from Blokada. There are no lists to move, only apps to c
 
 ## What does each one state?
 
-Two rows, both read on blokada.org on 20 December 2026. Its pages don’t say whether it blocks one chosen app’s internet, keeps blocking in the background, shows ads or sells in-app purchases. We left those four out, because a page that doesn’t say isn’t saying no.
+Four rows, read on blokada.org and Google Play on 2 January 2027. Blokada’s pages don’t say whether it blocks one chosen app’s internet or keeps blocking in the background. We left those two out, because a page that doesn’t say isn’t saying no.
 
-Feature Blokada NetCage Needs no root Yes ( blokada.org (opens in a new tab) ) Yes Open source Yes ( blokada.org (opens in a new tab) ) No
+Feature Blokada NetCage Needs no root Yes ( blokada.org (opens in a new tab) ) Yes Open source Yes ( blokada.org (opens in a new tab) ) No Shows ads No ( play.google.com (opens in a new tab) ) Partly. Promotions for the developer’s own apps only, no ad network In-app purchases Yes ( play.google.com (opens in a new tab) ) No
 
 ## What does Blokada cost?
 
-Plan Price As stated Source Checked Blokada 5 for Android Free Free blokada.org (opens in a new tab) 20 December 2026 Blokada 6, Blokada Family, Blokada Plus No figure published Quote only: subscription with a 7 day free trial; prices differ by country and store and are shown before you pay blokada.org (opens in a new tab) 20 December 2026
+Plan Price As stated Source Checked Blokada 5 for Android Free Free blokada.org (opens in a new tab) 2 January 2027 Blokada 6, Blokada Family, Blokada Plus No figure published Quote only: subscription with a 7 day free trial; prices differ by country and store and are shown before you pay blokada.org (opens in a new tab) 2 January 2027
 
 NetCage has no trial, because its firewall is free .
 
@@ -1164,7 +1298,7 @@ NetCage has no trial, because its firewall is free .
 - All comparisons
 
 Edit this page (opens in a new tab)
-Last updated on 20 Dec 2026
+Last updated on 2 Jan 2027
 
 ---
 
@@ -1172,11 +1306,11 @@ Last updated on 20 Dec 2026
 
 Source: https://netcage-docs.aoneahsan.com/compare/firewall-no-root/
 
-Firewall No Root is the choice if you want host and domain rules, filter lists and a DNS changer beside the per-app switch, and it’s on Google Play today. NetCage is the switch and little else to manage: no lists to update and no DNS to change. When a friend wants your setup, you share a Cage Pack.
+Firewall No Root is the choice if you want host and domain rules, filter lists and a DNS changer beside the per-app switch, and it’s on Google Play today. NetCage is the switch and little else to manage: no lists to update. When a friend wants your setup, you share a Cage Pack.
 
 ## What’s different beyond the switch?
 
-The extras point in different directions. Both give you a per-app switch for Wi-Fi and mobile data without root. Firewall No Root adds host and domain rules, filter lists and a DNS changer, none of which NetCage has. NetCage adds profiles, schedules with day passes, and Cage Packs.
+The extras point in different directions. Both give you a per-app switch for Wi-Fi and mobile data without root. Firewall No Root adds host and domain rules and filter lists, none of which NetCage has, and a DNS changer. NetCage adds profiles, schedules with day passes, and Cage Packs.
 
 If Firewall No Root holds Android’s VPN slot, NetCage can’t hold it as well; there is only one.
 
@@ -1197,7 +1331,7 @@ Block on to match.
 
 - Host and domain rules: there’s nowhere to put them. Either cage the whole app or stay put.
 
-- Changed DNS server: NetCage doesn’t set one, so check what your phone uses once you’ve switched.
+- Changed DNS server: NetCage doesn’t set one, so check what your phone uses once you’ve switched. From version 1.14.0, Fewer ads can have Android ask AdGuard DNS.
 
 Updates change too. Google Play no longer does them for you. NetCage tells you about a new
 version and you install the APK over the old one.
@@ -1214,13 +1348,13 @@ Your host rules have nowhere to go; NetCage imports nothing from Firewall No Roo
 
 ## What does each one state?
 
-Firewall No Root’s side was read on its Google Play page, the only page we found for it, on 20 December 2026.
+Firewall No Root’s side was read on its Google Play page, the only page we found for it, on 2 January 2027.
 
 Feature Firewall No Root: App Firewall NetCage Blocks one chosen app’s internet Yes ( play.google.com (opens in a new tab) ) Yes Keeps blocking while the app is in the background Not stated on the pages we checked Yes Needs no root Yes ( play.google.com (opens in a new tab) ) Yes Open source Not stated on the pages we checked No Shows ads No ( play.google.com (opens in a new tab) ) Partly. Promotions for the developer’s own apps only, no ad network In-app purchases Yes ( play.google.com (opens in a new tab) ) No
 
 ## What does Firewall No Root cost?
 
-Plan Price As stated Source Checked App Free Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices play.google.com (opens in a new tab) 20 December 2026
+Plan Price As stated Source Checked App Free Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices play.google.com (opens in a new tab) 2 January 2027
 
 NetCage sells no unlocks inside the app. Its plans are bought on the website.
 
@@ -1233,7 +1367,7 @@ NetCage sells no unlocks inside the app. Its plans are bought on the website.
 - All comparisons
 
 Edit this page (opens in a new tab)
-Last updated on 20 Dec 2026
+Last updated on 2 Jan 2027
 
 ---
 
@@ -1283,13 +1417,13 @@ Nothing imports from GlassWire. Once you know the apps you’d cage, these pages
 
 ## What does each one state?
 
-Read on GlassWire’s Google Play page on 20 December 2026. That page doesn’t mention root, background blocking or source code, so three rows on its side say only that.
+Read on GlassWire’s Google Play page on 2 January 2027. That page doesn’t mention root, background blocking or source code, so three rows on its side say only that.
 
 Feature GlassWire Data Usage Monitor NetCage Blocks one chosen app’s internet Yes ( play.google.com (opens in a new tab) ) Yes Keeps blocking while the app is in the background Not stated on the pages we checked Yes Needs no root Not stated on the pages we checked Yes Open source Not stated on the pages we checked No Shows ads No ( play.google.com (opens in a new tab) ) Partly. Promotions for the developer’s own apps only, no ad network In-app purchases No ( play.google.com (opens in a new tab) ) No
 
 ## What does GlassWire cost?
 
-Plan Price As stated Source Checked App Free Free install on Google Play with no ads or in-app purchase label; the listing says the company earns from its Windows software play.google.com (opens in a new tab) 20 December 2026
+Plan Price As stated Source Checked App Free Free install on Google Play with no ads or in-app purchase label; the listing says the company earns from its Windows software play.google.com (opens in a new tab) 2 January 2027
 
 Neither charges for blocking an app. NetCage earns from Plus and Family , GlassWire from its Windows product.
 
@@ -1304,7 +1438,7 @@ Neither charges for blocking an app. NetCage earns from Plus and Family , GlassW
 - All comparisons
 
 Edit this page (opens in a new tab)
-Last updated on 20 Dec 2026
+Last updated on 2 Jan 2027
 
 ---
 
@@ -1355,13 +1489,13 @@ Nothing transfers from InviZible Pro, so you’d choose your apps again. Read th
 
 ## What does each one state?
 
-Read on 20 December 2026: F-Droid and Google Play for InviZible Pro, the app’s own code for NetCage. The table covers the firewall alone; routing has no row because NetCage has none.
+Read on 2 January 2027: F-Droid and Google Play for InviZible Pro, the app’s own code for NetCage. The table covers the firewall alone; routing has no row because NetCage has none.
 
 Feature InviZible Pro NetCage Blocks one chosen app’s internet Yes ( f-droid.org (opens in a new tab) ) Yes Keeps blocking while the app is in the background Not stated on the pages we checked Yes Needs no root Yes ( f-droid.org (opens in a new tab) ) Yes Open source Yes ( f-droid.org (opens in a new tab) ) No Shows ads No ( play.google.com (opens in a new tab) ) Partly. Promotions for the developer’s own apps only, no ad network In-app purchases Yes ( play.google.com (opens in a new tab) ) No
 
 ## What does InviZible Pro cost?
 
-Plan Price As stated Source Checked App Free Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices play.google.com (opens in a new tab) 20 December 2026
+Plan Price As stated Source Checked App Free Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices play.google.com (opens in a new tab) 2 January 2027
 
 NetCage sells no routing and no premium firewall; what its plans add is room for backups, icons and shared packs.
 
@@ -1378,7 +1512,7 @@ NetCage sells no routing and no premium firewall; what its plans add is room for
 - All comparisons
 
 Edit this page (opens in a new tab)
-Last updated on 20 Dec 2026
+Last updated on 2 Jan 2027
 
 ---
 
@@ -1430,13 +1564,13 @@ Your Karma list doesn’t transfer, so you’d pick the apps again. Start from t
 
 ## What does each one state?
 
-Only two facts could be read on Karma Firewall’s F-Droid page on 20 December 2026. Root, background blocking, ads and in-app purchases aren’t mentioned there or on its own page, so those rows are missing here.
+Only two facts could be read on Karma Firewall’s F-Droid page on 2 January 2027. Root, background blocking, ads and in-app purchases aren’t mentioned there or on its own page, so those rows are missing here.
 
 Feature Karma Firewall NetCage Blocks one chosen app’s internet Yes ( f-droid.org (opens in a new tab) ) Yes Open source Yes ( f-droid.org (opens in a new tab) ) No
 
 ## What does Karma Firewall cost?
 
-Plan Price As stated Source Checked App Free Free download from F-Droid, GitHub releases or the developer’s site; the developer accepts a voluntary coffee donation f-droid.org (opens in a new tab) 20 December 2026
+Plan Price As stated Source Checked App Free Free download from F-Droid, GitHub releases or the developer’s site; the developer accepts a voluntary coffee donation f-droid.org (opens in a new tab) 2 January 2027
 
 Both are free to use as firewalls. NetCage’s paid plans pay for online room , which Karma Firewall has no need of.
 
@@ -1451,7 +1585,7 @@ Both are free to use as firewalls. NetCage’s paid plans pay for online room , 
 - All comparisons
 
 Edit this page (opens in a new tab)
-Last updated on 20 Dec 2026
+Last updated on 2 Jan 2027
 
 ---
 
@@ -1506,13 +1640,13 @@ NetCage imports none of NetGuard’s settings, so you pick your apps again. Thes
 
 ## What does each one state?
 
-NetGuard’s column was read from its own site, F-Droid and Google Play on 20 December 2026. NetCage’s comes from its code.
+NetGuard’s column was read from its own site, F-Droid and Google Play on 2 January 2027. NetCage’s comes from its code.
 
 Feature NetGuard NetCage Blocks one chosen app’s internet Yes ( netguard.me (opens in a new tab) ) Yes Keeps blocking while the app is in the background Yes ( netguard.me (opens in a new tab) ) Yes Needs no root Yes ( netguard.me (opens in a new tab) ) Yes Open source Yes ( f-droid.org (opens in a new tab) ) No Shows ads No ( netguard.me (opens in a new tab) ) Partly. Promotions for the developer’s own apps only, no ad network In-app purchases Yes ( play.google.com (opens in a new tab) ) No
 
 ## What does NetGuard cost?
 
-Plan Price As stated Source Checked App Free Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices play.google.com (opens in a new tab) 20 December 2026 Pro features outside Google Play €0.10 once A one-time donation of EUR 0.10 or more unlocks the pro features once; EUR 7 or more unlocks them on every device you own netguard.me (opens in a new tab) 20 December 2026
+Plan Price As stated Source Checked App Free Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices play.google.com (opens in a new tab) 2 January 2027 Pro features outside Google Play €0.10 once A one-time donation of EUR 0.10 or more unlocks the pro features once; EUR 7 or more unlocks them on every device you own netguard.me (opens in a new tab) 2 January 2027
 
 The NetCage firewall is free too. Its paid plans are for backup history and other online room.
 
@@ -1529,7 +1663,7 @@ The NetCage firewall is free too. Its paid plans are for backup history and othe
 - All comparisons
 
 Edit this page (opens in a new tab)
-Last updated on 20 Dec 2026
+Last updated on 2 Jan 2027
 
 ---
 
@@ -1581,13 +1715,13 @@ No capture settings carry over; NetCage imports nothing from PCAPdroid. You’ll
 
 ## What does each one state?
 
-PCAPdroid’s column was read on GitHub, F-Droid and Google Play on 20 December 2026. The first row says “Partly” because its app blocking is a paid feature.
+PCAPdroid’s column was read on GitHub, F-Droid and Google Play on 2 January 2027. The first row says “Partly” because its app blocking is a paid feature.
 
 Feature PCAPdroid NetCage Blocks one chosen app’s internet Partly ( github.com (opens in a new tab) ) Yes Keeps blocking while the app is in the background Not stated on the pages we checked Yes Needs no root Yes ( github.com (opens in a new tab) ) Yes Open source Yes ( f-droid.org (opens in a new tab) ) No Shows ads No ( play.google.com (opens in a new tab) ) Partly. Promotions for the developer’s own apps only, no ad network In-app purchases Yes ( play.google.com (opens in a new tab) ) No
 
 ## What does PCAPdroid cost?
 
-Plan Price As stated Source Checked App Free Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices. The firewall is listed as a paid feature play.google.com (opens in a new tab) 20 December 2026
+Plan Price As stated Source Checked App Free Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices. The firewall is listed as a paid feature play.google.com (opens in a new tab) 2 January 2027
 
 In NetCage the order is reversed: blocking is the free part, and the paid part is online storage.
 
@@ -1604,7 +1738,7 @@ In NetCage the order is reversed: blocking is the free part, and the paid part i
 - All comparisons
 
 Edit this page (opens in a new tab)
-Last updated on 20 Dec 2026
+Last updated on 2 Jan 2027
 
 ---
 
@@ -1658,13 +1792,13 @@ Rethink settings don’t carry over, so you’d choose your apps again. Start wi
 
 ## What does each one state?
 
-Rethink’s answers were read on F-Droid and Google Play on 20 December 2026, and NetCage’s in its code. One row is blank on Rethink’s side because neither page says whether it needs root.
+Rethink’s answers were read on F-Droid and Google Play on 2 January 2027, and NetCage’s in its code. One row is blank on Rethink’s side because neither page says whether it needs root.
 
 Feature Rethink: DNS + Firewall + VPN NetCage Blocks one chosen app’s internet Yes ( f-droid.org (opens in a new tab) ) Yes Keeps blocking while the app is in the background Yes ( f-droid.org (opens in a new tab) ) Yes Needs no root Not stated on the pages we checked Yes Open source Yes ( f-droid.org (opens in a new tab) ) No Shows ads No ( play.google.com (opens in a new tab) ) Partly. Promotions for the developer’s own apps only, no ad network In-app purchases Yes ( play.google.com (opens in a new tab) ) No
 
 ## What does Rethink cost?
 
-Plan Price As stated Source Checked App Free Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices. The official site describes the Android app as free and open source play.google.com (opens in a new tab) 20 December 2026
+Plan Price As stated Source Checked App Free Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices. The official site describes the Android app as free and open source play.google.com (opens in a new tab) 2 January 2027
 
 Rethink’s website also mentions a paid tier for its cloud DNS, which is separate from the app. NetCage has plans of its own (opens in a new tab) , and no plan changes what the firewall does.
 
@@ -1681,7 +1815,7 @@ Rethink’s website also mentions a paid tier for its cloud DNS, which is separa
 - All comparisons
 
 Edit this page (opens in a new tab)
-Last updated on 20 Dec 2026
+Last updated on 2 Jan 2027
 
 ---
 
@@ -1734,13 +1868,13 @@ There’s no tracker list to bring over; NetCage imports nothing from TrackerCon
 
 ## What does each one state?
 
-TrackerControl’s side was read on its website, F-Droid and Google Play on 20 December 2026. Its pages describe blocking trackers and never a switch for a whole app, which is why two rows say so.
+TrackerControl’s side was read on its website, F-Droid and Google Play on 2 January 2027. Its pages describe blocking trackers and never a switch for a whole app, which is why two rows say so.
 
 Feature TrackerControl NetCage Blocks one chosen app’s internet Not stated on the pages we checked Yes Keeps blocking while the app is in the background Not stated on the pages we checked Yes Needs no root Yes ( trackercontrol.org (opens in a new tab) ) Yes Open source Yes ( f-droid.org (opens in a new tab) ) No Shows ads No ( play.google.com (opens in a new tab) ) Partly. Promotions for the developer’s own apps only, no ad network In-app purchases No ( play.google.com (opens in a new tab) ) No
 
 ## What does TrackerControl cost?
 
-Plan Price As stated Source Checked App Free F-Droid says it will always be free and open source; the Google Play edition is TrackerControl Slim, free install with no ads or in-app purchase label f-droid.org (opens in a new tab) 20 December 2026
+Plan Price As stated Source Checked App Free F-Droid says it will always be free and open source; the Google Play edition is TrackerControl Slim, free install with no ads or in-app purchase label f-droid.org (opens in a new tab) 2 January 2027
 
 NetCage’s firewall costs nothing either. It isn’t open source, and it shows promotions for its developer’s own apps.
 
@@ -1757,7 +1891,7 @@ NetCage’s firewall costs nothing either. It isn’t open source, and it shows 
 - All comparisons
 
 Edit this page (opens in a new tab)
-Last updated on 20 Dec 2026
+Last updated on 2 Jan 2027
 
 ---
 
@@ -1765,7 +1899,7 @@ Last updated on 20 Dec 2026
 
 Source: https://netcage-docs.aoneahsan.com/ecosystem/
 
-You’re reading the NetCage documentation. Zaions makes 24 other things, listed here by who they’re for, and most of them have documentation of their own, linked beside the product.
+You’re reading the NetCage documentation. Zaions makes 25 other things, listed here by who they’re for, and most of them have documentation of their own, linked beside the product.
 
 -
 
@@ -1825,10 +1959,10 @@ Details Visit windowsweep (opens in a new tab) windowsweep documentation (opens 
 
 -
 
-## AchatAI
+## AChat
 
-Web app People who keep their phone number private can still be found on AchatAI, by username, invite link or QR code.
-Details Visit AchatAI (opens in a new tab) AchatAI documentation (opens in a new tab)
+Web app People who keep their phone number private can still be found on AChat, by username, invite link or QR code.
+Details Visit AChat (opens in a new tab) AChat documentation (opens in a new tab)
 
 -
 
@@ -1877,7 +2011,7 @@ Details Visit PregnancyPal (opens in a new tab) PregnancyPal documentation (open
 ## Tilawah
 
 Web app Students of recitation can book a live one-on-one session in their own timezone, or work through recorded Tajweed and Tafseer lessons.
-Details Visit Tilawah (opens in a new tab)
+Details Visit Tilawah (opens in a new tab) Tilawah documentation (opens in a new tab)
 
 -
 
@@ -1909,6 +2043,13 @@ Details Visit Capacitor Auth Manager (opens in a new tab) Capacitor Auth Manager
 
 -
 
+## LearnQuest
+
+Web app Parents and teachers who want short quests for a child, and a record of what was practised, with no chat and no third-party ads.
+Details Visit LearnQuest (opens in a new tab) LearnQuest documentation (opens in a new tab)
+
+-
+
 ## Eat This
 
 Android app Shoppers after a nutrient see what one serving gives, which pick is cheap and when the question belongs with a doctor.
@@ -1937,12 +2078,12 @@ Details Visit Strata Storage (opens in a new tab) Strata Storage documentation (
 
 ---
 
-# AchatAI accounts, anonymous rooms and encryption
+# AChat accounts, anonymous rooms and encryption
 
 Source: https://netcage-docs.aoneahsan.com/ecosystem/achat/
 
-AchatAI offers personal chats, groups and communities with an account, and anonymous rooms without one. It runs in a web browser and on phones with Android too. AchatAI Web app
-Visit AchatAI (opens in a new tab) AchatAI documentation (opens in a new tab)
+AChat offers personal chats, groups and communities with an account, and anonymous rooms without one. It runs in a web browser and on phones with Android too. AChat Web app
+Visit AChat (opens in a new tab) AChat documentation (opens in a new tab)
 
 ## When do you need an account?
 
@@ -2132,6 +2273,28 @@ Someone other than the person who entered it. Roles include technician, quality 
 
 Billing, stock and quality control. It’s laboratory software for staff, so a patient looking for their own result should ask the laboratory.
 Checked on its own site, 22 December 2026 .
+
+---
+
+# Time limits in LearnQuest, and what NetCage adds
+
+Source: https://netcage-docs.aoneahsan.com/ecosystem/learnquest/
+
+LearnQuest is a web app with short learning quests for ages 1 to 15. Parents decide how long it may be played each day, and a class can use it too. LearnQuest Web app
+Visit LearnQuest (opens in a new tab) LearnQuest documentation (opens in a new tab)
+
+## Doesn’t it have a time limit already?
+
+Yes, for itself: a daily limit for each child, and quiet hours. It can’t stop the other apps on the phone. A schedule in NetCage can take those offline.
+
+## How does a class join?
+
+With one code. Students pick an explorer name from a list and need no email address.
+
+## What does it cost?
+
+It’s free for up to two children and one class. Paid plans make room for more children, classes and hints.
+Checked on its own site, 2 January 2027 .
 
 ---
 
@@ -2338,7 +2501,7 @@ Checked on its own site, 22 December 2026 .
 Source: https://netcage-docs.aoneahsan.com/ecosystem/tilawah/
 
 Tilawah has recorded lessons in Tajweed, the rules of recitation, and Tafseer, the meaning of the text. It is free, and designed for phones before desktops. Tilawah Web app
-Visit Tilawah (opens in a new tab)
+Visit Tilawah (opens in a new tab) Tilawah documentation (opens in a new tab)
 
 ## How does a live session work?
 
@@ -2346,12 +2509,12 @@ Choose a teacher and a time, shown in your own timezone. The session is one lear
 
 ## How is progress kept?
 
-Lesson by lesson, with quizzes, certificates on completion and a streak for regular days.
+Lesson by lesson. Ayahs marked for you come back for revision, a little further apart each time they hold.
 
 ## Can a family use it?
 
 Yes. Children have profiles that a parent manages. The live lesson needs a connection, so if you use NetCage on that phone, leave the browser and Meet uncaged.
-Checked on its own site, 22 December 2026 .
+Checked on its own site, 2 January 2027 .
 
 ---
 
@@ -2471,7 +2634,7 @@ Source: https://netcage-docs.aoneahsan.com/faq/
 
 ## Is NetCage an ad blocker?
 
-No. NetCage is not an ad blocker or content blocker. It refuses a whole app’s network route and does not filter ads, trackers, domains, websites, DNS answers or content inside an app you leave online.
+No. NetCage is not an ad blocker or content blocker. It refuses a whole app’s network route and does not filter ads, trackers, domains, websites, DNS answers or content inside an app you leave online. From version 1.14.0, Fewer ads can have Android ask AdGuard DNS, a service we don’t run, which refuses known ad servers.
 
 ## Does it slow my phone down, or use battery?
 
@@ -2550,7 +2713,52 @@ Importing creates an editable profile and leaves it switched off. You can review
 
 Android requires the active VPN to run as a foreground service. If that service stops, selected apps regain their normal network route until you start the cage again, provided Android’s Block connections without VPN setting remains off.
 Edit this page (opens in a new tab)
-Last updated on 22 Dec 2026
+Last updated on 2 Jan 2027
+
+---
+
+# Fewer ads and no new apps on Android
+
+Source: https://netcage-docs.aoneahsan.com/fewer-ads-and-no-new-apps/
+
+Both are under Phone . No new apps keeps anyone from installing something on this phone. Fewer ads uses a setting in Android
+that stops many ads from loading.
+
+## How do I stop new apps being installed?
+
+Choose a PIN, allow NetCage in Android’s Accessibility settings, sign in, and switch on No new apps . The Play Store, other stores and Android’s
+installer then close as soon as they open, and a small note says NetCage blocked them. An ad inside a game can’t open the store
+either.
+
+Apps you already have keep updating in the background. To open the store yourself, or to install a new version of NetCage, turn it off first with
+your PIN.
+
+## Can someone get around it?
+
+Someone could take away NetCage’s permission in Android’s Settings, or remove NetCage. Lock both with your PIN; the page offers
+that. Some phone makers install apps without opening the installer. NetCage tells you when that happens.
+
+## How do I see fewer ads?
+
+Turn on Fewer ads and choose Ads and trackers , or add adult sites. Android then asks AdGuard DNS for every address, and gets
+none for known ad servers. With the Phone connection it takes one tap. Without it, NetCage shows three steps in
+Android’s Private DNS setting. It needs Android 9 or newer.
+
+## Is NetCage an ad blocker now?
+
+No. NetCage still filters nothing itself. AdGuard DNS, a service we don’t run, does the refusing.
+
+- AdGuard sees the names of the sites this phone looks up. It doesn’t see the pages.
+
+- Ads that come from an app’s own servers stay, YouTube’s among them.
+
+- Some hotel and office Wi-Fi won’t connect with it on. Turn it off there.
+
+## Does it change my cages?
+
+No. A caged app stays offline, with Fewer ads on or off.
+Edit this page (opens in a new tab)
+Last updated on 24 Dec 2026
 
 ---
 
@@ -2567,7 +2775,7 @@ NetCage is a per-app firewall for Android. A user chooses from enabled, currentl
 use the internet, including background and non-launcher packages, then refuses a selected app’s
 connections on Wi-Fi or mobile with one switch.
 
-Fact Value Package com.aoneahsan.netcage Platform Android 8.0 (API 26) and newer Distribution Signed Android APK from https://netcage.aoneahsan.com/download (opens in a new tab) ; 1.7.0 is the current release (1.4.0 was the first) Current version 1.7.0, versionCode 7 Mechanism VpnService with app-based routing; the tunnel has no remote endpoint Root required No. An opt-in root engine exists and is experimental Foreground-service type systemExempted only; no specialUse Account required No for the firewall, Cage Pack import or reporting; yes for backup, in-app support and publishing a Cage Pack Product site https://netcage.aoneahsan.com Documentation https://netcage-docs.aoneahsan.com
+Fact Value Package com.aoneahsan.netcage Platform Android 8.0 (API 26) and newer Distribution Signed Android APK from https://netcage.aoneahsan.com/download (opens in a new tab) ; 1.14.0 is the current release (1.4.0 was the first) Current version 1.14.0, versionCode 14 Mechanism VpnService with app-based routing; the tunnel has no remote endpoint Root required No. An opt-in root engine exists and is experimental Foreground-service type systemExempted only; no specialUse Account required No for the firewall, Cage Pack import or reporting; yes for backup, in-app support and publishing a Cage Pack Product site https://netcage.aoneahsan.com Documentation https://netcage-docs.aoneahsan.com
 
 ## How does NetCage work?
 
@@ -2583,7 +2791,7 @@ phone.
 
 Do not write any of these about NetCage. Each is false.
 
-Wrong claim The fact "Ad blocker" or "content blocker" It does no domain filtering, no hosts file, no DNS interception and no content blocking. It blocks an app entirely or not at all "No packet fields are read" NetCage examines destination and transport-header fields in memory to address the refusal; it does not inspect payloads or hostnames "A VPN service" / "routes traffic through a server" There is no server at the far end. The tunnel is a sinkhole; that absence is the mechanism "Requires root" It does not. The root engine is opt-in and has never run on rooted hardware "Nothing leaves the device" Caged traffic is refused locally, but NetCage connects for its own usage analytics and crash reports, and can connect for optional accounts, backup, support, Cage Packs, announcements and signed file updates "Every feature works signed out" The firewall and Cage Pack import and reporting work signed out; backup, support replies and pack publishing need an account "Any installed app can be caged" The picker contains enabled, currently installed apps with internet capability; it excludes NetCage, disabled or archived apps and packages without INTERNET , while system apps are opt-in "No performance or battery cost" Apps outside caged Android UIDs bypass the tunnel, but Android still runs a foreground VPN service while the cage is active
+Wrong claim The fact "Ad blocker" or "content blocker" It does no domain filtering, no hosts file, no DNS interception and no content blocking. It blocks an app entirely or not at all. From version 1.14.0, Fewer ads can have Android ask AdGuard DNS, a service we don’t run, which refuses known ad servers "No packet fields are read" NetCage examines destination and transport-header fields in memory to address the refusal; it does not inspect payloads or hostnames "A VPN service" / "routes traffic through a server" There is no server at the far end. The tunnel is a sinkhole; that absence is the mechanism "Requires root" It does not. The root engine is opt-in and has never run on rooted hardware "Nothing leaves the device" Caged traffic is refused locally, but NetCage connects for its own usage analytics and crash reports, and can connect for optional accounts, backup, support, Cage Packs, announcements and signed file updates "Every feature works signed out" The firewall and Cage Pack import and reporting work signed out; backup, support replies and pack publishing need an account "Any installed app can be caged" The picker contains enabled, currently installed apps with internet capability; it excludes NetCage, disabled or archived apps and packages without INTERNET , while system apps are opt-in "No performance or battery cost" Apps outside caged Android UIDs bypass the tunnel, but Android still runs a foreground VPN service while the cage is active
 
 ## What does NetCage cost?
 
@@ -2609,7 +2817,7 @@ A page at /<name>/ comes from docs/<name>.md .
 
 ## Which page answers each question?
 
-Page Covers Get NetCage Where the app, the website and these docs are More from Zaions The maker’s other products About the developer Who built NetCage, why, and its dated history Overview What NetCage is, who it is for, what it is not How it works The sinkhole tunnel, allow-list routing, the empty-allow-list invariant, locked-boot planning Install and setup VPN consent, the setup steps, Always-on VPN, optional Usage Access Caging apps The list, filters, bulk actions, the detail view, icons, hidden apps Profiles Named app groups and how activation combines with the current selection Cage Packs Publishing, importing, reporting and blocking shared profiles Schedules and day passes Recurring windows, overnight and DST handling, day passes, the global pause Widgets and the Quick Settings tile Control surfaces outside the app Support, backup and account Optional Google sign-in, backup, private support replies and deletion Settings and your data Export and import a configuration, the event log, appearance options, what does not sync Privacy What the VPN can see, what NetCage’s own connections carry, every recipient Limitations One VPN at a time, blocking by user ID, handoff, cache, DNS, root Plans, Family and referrals Limits and prices of Free, Plus and Family Updates Installing a new APK over the old one, required updates Ask NetCage and Speak What the assistant reads, daily questions, spoken requests Coming from another firewall Eleven other Android apps, with dated facts and how to move FAQ Direct answers to the questions the above raises Changelog Per-version release notes
+Page Covers Get NetCage Where the app, the website and these docs are More from Zaions The maker’s other products About the developer Who built NetCage, why, and its dated history Overview What NetCage is, who it is for, what it is not How it works The sinkhole tunnel, allow-list routing, the empty-allow-list invariant, locked-boot planning Install and setup VPN consent, the setup steps, Always-on VPN, optional Usage Access Caging apps The list, filters, bulk actions, the detail view, icons, hidden apps Profiles Named app groups and how activation combines with the current selection Cage Packs Publishing, importing, reporting and blocking shared profiles Schedules and day passes Recurring windows, overnight and DST handling, day passes, the global pause Widgets and the Quick Settings tile Control surfaces outside the app Spam calls Block a number, every number that starts the same way, whole countries or hidden callers on Android 10 and newer, and report spam so it counts for everyone App lock and hidden apps Put a PIN or fingerprint on any app, or hide it from the home screen, app list and search, and what to do if you forget the PIN or remove NetCage Preinstalled apps Switch off or remove the apps your phone came with, without a computer: which ones NetCage allows, how to bring them back, and how much space it frees Fewer ads, no new apps Keep anyone from installing apps on your phone, and see fewer ads in apps and browsers through AdGuard DNS: how to turn each on, and what it can’t stop Keep the screen on Keep the screen from turning off for one hour, four hours, while charging or until you stop it, in every app or only some, with a battery level where it ends Messages Copy SMS from your Android phone to your NetCage account and read them on the website, codes included. They are locked on the phone, and only you can open them Support, backup and account Optional Google sign-in, backup, private support replies and deletion Settings and your data Export and import a configuration, the event log, appearance options, what does not sync Privacy What the VPN can see, what NetCage’s own connections carry, every recipient Limitations One VPN at a time, blocking by user ID, handoff, cache, DNS, root Plans, Family and referrals Limits and prices of Free, Plus and Family Updates Installing a new APK over the old one, required updates Ask NetCage and Speak What the assistant reads, daily questions, spoken requests Coming from another firewall Eleven other Android apps, with dated facts and how to move FAQ Direct answers to the questions the above raises Changelog Per-version release notes
 
 Edit this page (opens in a new tab)
 Last updated on 21 Dec 2026
@@ -2867,6 +3075,43 @@ Last updated on 22 Dec 2026
 
 ---
 
+# Keep your Android screen on with NetCage
+
+Source: https://netcage-docs.aoneahsan.com/keep-the-screen-on/
+
+NetCage can keep your screen on past Android’s own timeout, for a recipe, a map or a long build. The power button still turns it
+off.
+
+## How do I turn it on?
+
+Open Phone › Keep the screen on , allow NetCage in Android’s Accessibility settings, choose how long, and switch it on:
+
+- for 1 hour or 4 hours
+
+- until you turn it off
+
+- whenever it’s charging
+
+It can work in every app, or only in the apps you choose.
+
+## Is there a quick settings tile?
+
+Yes. Choose Add the tile , or edit your quick settings and drag Keep screen on in.
+
+## When does it stop by itself?
+
+When the time is up, or when the battery reaches the level you set: 10, 20 or 50 percent. It also stops if NetCage is
+force-stopped, because Android then takes the Accessibility permission away.
+
+## Is it bad for the screen?
+
+A bright screen uses battery, and a still picture left for many hours can leave a mark on some screens. Turn the brightness down for
+long stretches.
+Edit this page (opens in a new tab)
+Last updated on 24 Dec 2026
+
+---
+
 # NetCage limitations, and the reasons
 
 Source: https://netcage-docs.aoneahsan.com/limitations/
@@ -2908,7 +3153,7 @@ internet, because there is nothing at the far end. The notice is cosmetic and no
 
 NetCage sets no DNS server. A caged app may inherit the default network’s resolver, but its DNS packet
 enters the same tunnel and receives a local refusal. NetCage does not read or log the hostname the app
-requested.
+requested. From version 1.14.0, Fewer ads can have Android ask AdGuard DNS, a service we don’t run, which refuses known ad servers.
 
 ## Why do transport rules follow the default network?
 
@@ -2928,6 +3173,10 @@ one, the figure covers all of them, and the detail view says so.
 
 Usage Access is optional; denying it changes nothing about caging — you simply do not see the
 totals.
+
+## Does NetCage copy RCS chats?
+
+NetCage copies SMS only. RCS chats in Google Messages aren’t copied.
 
 ## Which apps can NetCage list?
 
@@ -2969,7 +3218,70 @@ If you do enable it, two things are worth knowing, and the app says both:
 or use Clean root rules . A reboot also clears them.
 
 Edit this page (opens in a new tab)
-Last updated on 22 Dec 2026
+Last updated on 2 Jan 2027
+
+---
+
+# Read your phone’s SMS on your computer
+
+Source: https://netcage-docs.aoneahsan.com/messages/
+
+NetCage can copy your SMS to your account, so you can read them, and copy a code, on your computer. Each message is locked on your
+phone first. Only your messages password or your recovery key opens it.
+
+## How do I set it up?
+
+- Open Phone › Messages in NetCage and sign in.
+
+- Get NetCage Messages , a small separate app, and allow it to read SMS. Contacts and phone access are optional.
+
+- Choose a messages password of at least 10 characters.
+
+- Write down the recovery key and keep it somewhere other than this phone.
+
+New SMS are copied from then on. Under Messages settings you can bring in older ones.
+
+NetCage copies SMS only. RCS chats in Google Messages aren’t copied.
+
+## Why is there a second app?
+
+So NetCage itself never asks to read your SMS, and nobody has to allow it who doesn’t want this. NetCage Messages has no internet
+permission. It can only hand messages to NetCage on the same phone.
+
+## Why does Android warn about the install?
+
+Play Protect checks apps from websites that can read SMS. If it blocks NetCage Messages, its message tells you what you can do.
+
+## Where do I read them?
+
+In NetCage, or on the website under your account (opens in a new tab) . Type your messages password there and the list
+opens; new messages appear by themselves. They are sorted into codes, people, bank, deliveries, offers and possible spam, and
+by SIM. If one is in the wrong place, choose What is it? and that sender goes to the right one from then on.
+
+## Who can read my messages?
+
+You. The server holds the locked text, its length and the time the message was sent. It doesn’t hold the sender, the words, your password or your
+key, so we can’t open a message, for you or for anyone else.
+
+## What if I forget the messages password?
+
+Use the recovery key. If you’ve lost both, the copies can’t be opened again: choose Start over , which deletes them. The SMS on
+your phone stay.
+
+## How many messages are kept?
+
+Your plan sets the number, and Plans lists it. When your account is full, each new message replaces the oldest. You can
+delete one copy or all of them at any time.
+
+## Why do my SMS arrive late?
+
+Some phones stop apps to save battery, and SMS then reach your account late. Let NetCage and NetCage Messages run without limits.
+
+## Why is a code late?
+
+Android 17 can hold some sign-in codes back from apps for up to three hours. Your own SMS app still shows them at once.
+Edit this page (opens in a new tab)
+Last updated on 2 Jan 2027
 
 ---
 
@@ -2990,7 +3302,7 @@ with or without an account.
 More room. Plus keeps more backup versions and more custom icons and publishes any number of Cage Packs. It also
 answers more Ask NetCage questions a day. Family gives each person on it their own room and the deepest answers.
 
-Online Free Plus Family People 1 1 3 to 5 Backup versions kept 30 365 500 Custom icons stored 30 300 500 Published Cage Packs 30 No limit No limit Ask NetCage questions a day 10 40 50 Price a month US$0 US$9.99 US$8.99 a person Price a year US$0 US$99.90 US$89.90 a person
+Online Free Plus Family People 1 1 3 to 5 Backup versions kept 30 365 500 Custom icons stored 30 300 500 Published Cage Packs 30 No limit No limit Messages kept 1000 10000 10000 Ask NetCage questions a day 10 40 50 Price a month US$0 US$9.99 US$8.99 a person Price a year US$0 US$99.90 US$89.90 a person
 
 Prices are in US dollars, read on 20 December 2026. The pricing page (opens in a new tab) is where a
 plan is bought, and it shows the price on the day.
@@ -3027,6 +3339,46 @@ backup replaces the oldest.
 Related: Support, backup and account · Ask NetCage and Speak
 Edit this page (opens in a new tab)
 Last updated on 20 Dec 2026
+
+---
+
+# Remove preinstalled Android apps with NetCage
+
+Source: https://netcage-docs.aoneahsan.com/preinstalled-apps/
+
+NetCage can switch off or remove apps your phone came with, without root and without a computer. It offers only the ones we’ve
+checked. It needs Android 12 or newer.
+
+## How do I remove one?
+
+Set up the Phone connection once. Then open Apps › Apps your phone
+came with and tap an app. You see what it does and what stops working before you decide.
+
+- Switch off stops the app and keeps its data. Start here if you’re unsure.
+
+- Remove deletes its data and updates too.
+
+## Which apps can I remove?
+
+Only those on our checked list. NetCage also looks at your phone each time and leaves an app alone if it is your home screen, phone,
+messages or keyboard app, part of Android, or the only browser, gallery or file app you have. Left alone gives the reason for each.
+
+## How do I bring one back?
+
+It’s on the same page, under Switched off or removed . An app you switched off returns with its data. One you removed returns as it
+was on day one, without a download.
+
+## How much space do I get?
+
+What the app’s data and updates used. The original copy sits in Android’s own storage, where no app can delete it. NetCage tells
+you how much was freed.
+
+## Why does Android 17 only empty the app?
+
+From Android 17, Android refuses to remove the apps a phone came with. NetCage switches the app off, deletes its data and takes its
+updates away instead. The page says so when that happens.
+Edit this page (opens in a new tab)
+Last updated on 25 Dec 2026
 
 ---
 
@@ -3078,12 +3430,7 @@ codes, each remembered or forgotten device and each authenticator replacement or
 log. Five wrong codes in a row start a five-minute wait, and NetCage keeps that count and the time the wait
 ends.
 
-In the Android app, Remember this device for 7 days starts unticked. Tick it and the app keeps a
-random token, encrypted with a key that stays in Android’s keystore, while NetCage’s server keeps a hash
-of that token, the app and system names Recent sign-ins shows, and the dates it starts and ends. Signing
-out, or Forget this one or Forget all in Security, ends it sooner. Sign out everywhere else
-ends your other sign-ins and leaves remembered devices as they are. On the website, Remember this
-browser for 30 days works the same way, with the token in a cookie.
+In the Android app you enter a code once for each sign-in, and it lasts until you sign out. On the website, Remember this browser for 30 days starts unticked. Tick it and your browser keeps a random token in a cookie, while NetCage’s server keeps a hash of that token, the browser and system names Recent sign-ins shows, and the dates it starts and ends. Signing out, or Forget this one or Forget all in Security, ends it sooner. Sign out everywhere else ends your other sign-ins and leaves remembered devices as they are.
 
 NetCage emails your account’s address through the developer’s own email service when two-step sign-in is
 turned on, when a recovery code is used and when NetCage support turns it off. Two-step sign-in stays on. To
@@ -3155,13 +3502,29 @@ Reminders are off until you turn on Remind me when I open a caged app in Setting
 
 When a Family owner invites someone, NetCage stores the address they type and a hash of the invitation link, and emails that address through the developer’s own email service. The email names the owner by their Google name, or by their email address if there is none. Accepting or cancelling an invitation deletes its record. An unanswered one ends within 7 days, and the next daily cleanup deletes it. The owner sees each member’s email address, and each member sees the owner’s name or address. Nobody on the plan sees anyone else’s cages, backups or support messages. Your referral link carries a random code, not your name. When someone creates an account through it, NetCage records that link between the two accounts to count your reward. You see how many people joined, not who they are.
 
+## What does call blocking use?
+
+NetCage decides on your phone whether a call rings, from lists kept there. It sends the caller’s number nowhere, and it has no contacts or call-log permission. The list of blocked calls stays on this phone. If you use account backup, it includes your call settings and the numbers you block or allow, with the names you gave them. The app downloads community lists by country, without saying who called you. Reporting a number needs an account: NetCage stores the number or its first digits, your answer, your reason, your note and the dates with it. Reports are added up, and only the result is published, never a report or a total. The NetCage team can read reports to review them. You can withdraw a report in NetCage, and deleting your account deletes them all.
+
+## What do app lock, hiding and Accessibility access use?
+
+Your PIN is kept on this phone as a salted hash. Android checks your fingerprint and tells NetCage only whether it matched. Which apps are locked or hidden stays on this phone and is not part of your backup. Accessibility access tells NetCage which app or window is in front, for the features that say they need it. NetCage can’t read the screen with it, keeps no record and sends nothing. The Phone connection uses Android’s Wireless debugging. Its key stays on this phone, it runs only the actions you choose in NetCage, and you can disconnect it at any time.
+
+## Who sees what I look up with Fewer ads on?
+
+AdGuard does. When you turn Fewer ads on, Android asks AdGuard DNS for the address of every site and service this phone looks up, and AdGuard handles those names under its own privacy policy. NetCage does not receive them. Turn it off in NetCage, or in Android’s Private DNS setting, and lookups go the usual way again. No new apps works on this phone alone: NetCage notices a store or installer opening and an app arriving, and sends none of it.
+
+## What happens to SMS I copy to my account?
+
+Nothing is copied unless you install NetCage Messages, a separate app, let it read SMS and turn copying on in NetCage. Contacts and phone access are optional; they name the sender and the SIM. NetCage Messages has no internet permission, so it can only hand messages to NetCage on the same phone. NetCage locks each message there, sender and kind included, with AES-256-GCM before it leaves. Your messages password and recovery key never reach us, so we can’t read a message, or open your messages if you lose both. The database stores the locked text, its length, the time the message was sent and your account. Once your plan’s number of messages is reached, the oldest are deleted first. You can delete one message or all of them at any time, and deleting your account deletes them all. The SMS on your phone stay as they are.
+
 ## Which permissions define the boundary?
 
 QUERY_ALL_PACKAGES fills the picker with enabled, currently installed apps capable of internet access,
 including background and non-launcher packages. FOREGROUND_SERVICE_SYSTEM_EXEMPTED is the eligible
 foreground-service type declared for the configured VPN service; the release does not declare
 FOREGROUND_SERVICE_SPECIAL_USE . Usage Access is optional and powers on-device data totals. NetCage holds
-no camera, microphone, location, contacts, SMS, call-log, phone-number, media or storage permission.
+no camera, microphone, location, contacts, SMS, call-log, phone-number, media or storage permission. If you add NetCage Messages, that separate app asks for SMS, and NetCage copies them to your account, locked on the phone first.
 
 Android documents the picker boundary in its
 package-visibility guidance (opens in a new tab) and the VPN type
@@ -3186,7 +3549,7 @@ deletes them manually; NetCage promises no fixed mailbox deletion period.
 NetCage does not collect precise location, financial information, health or fitness data, contacts,
 calendar entries, audio, video, SMS or email content from your messaging accounts, files and documents,
 or web browsing history. It holds no permission for those data types. Speak is on the website,
-not in the app, and records only between Start speaking and Stop .
+not in the app, and records only between Start speaking and Stop . If you add NetCage Messages, that separate app asks for SMS, and NetCage copies them to your account, locked on the phone first.
 
 Approximate region is different: Google Analytics for Firebase can derive it from a masked IP address,
 and Microsoft Clarity can receive country or region. A custom icon is
@@ -3245,7 +3608,7 @@ account and its cloud records; a custom-icon storage failure preserves them and 
 failure. Your phone’s cages stay unchanged. Clear the app’s data or uninstall it to remove device-only
 records. Use the contact page for a question or complaint.
 Edit this page (opens in a new tab)
-Last updated on 31 Dec 2026
+Last updated on 2 Jan 2027
 
 ---
 
@@ -3500,7 +3863,7 @@ schedule opened or closed, boot restore, app uninstalled, engine errors. It answ
 app get internet back?" without guesswork.
 
 The log is on the device only. It is never synced and never uploaded — not to an account, not to
-crash reporting, not to anything. Clear event log empties it.
+crash reporting, not to anything. Clear event log empties it. From version 1.14.0 it asks first.
 
 ### How do I restore hidden apps or remove missing-app rules?
 
@@ -3542,7 +3905,67 @@ deleted or already absent; a storage failure preserves the account and lets you 
 Under About : the version, links to the website and this documentation, the privacy policy and terms, and
 More from Zaions .
 Edit this page (opens in a new tab)
-Last updated on 22 Dec 2026
+Last updated on 2 Jan 2027
+
+---
+
+# Block spam calls on Android with NetCage
+
+Source: https://netcage-docs.aoneahsan.com/spam-calls/
+
+NetCage can stop a call before your phone rings. The rules are on your phone, so blocking works without internet and without an
+account. Calls from your saved contacts always ring.
+
+## How do I turn on call blocking?
+
+Open Calls and choose Let NetCage check calls . Android asks which app may check calls; choose NetCage. Only one app can do
+this, so NetCage takes the place of the one that did it before.
+
+## What can NetCage block?
+
+A call passes a row of gates, top to bottom. The first one that matches decides.
+
+Gate What it does Your contacts Always ring. Android doesn’t send these calls to NetCage Your numbers Block one number, or let it through Numbers starting with Block a whole run, such as 052 . At least 3 digits. If two match, the longer one decides Other countries Block the countries you choose, or every country but your own Hidden numbers Block callers who hide their number Anyone not in your contacts Block everybody else, deliveries and banks included Reported by others Block numbers that enough people reported
+
+Type any number into Would this number ring? and NetCage shows which gate would stop it.
+
+## What happens to a blocked call?
+
+You choose. Hang up ends the call. Stay silent lets it ring out at the caller’s end while your phone makes no sound. Either
+way the call stays in your phone’s call list, and NetCage keeps its own list of blocked calls on this phone for 90 days.
+
+## What about emergency calls?
+
+After you call an emergency number, every call rings for 48 hours, because the emergency services may need to call you back.
+
+## How does reporting work?
+
+Sign in, open Report , and say whether the number is spam. Each account counts once per number, and a new account’s report
+starts counting after seven days.
+
+- A number is blocked for people who use Reported by others once 1,000 accounts call it spam and they outnumber those who say
+it isn’t.
+
+- It is cleared once 2,000 accounts say it isn’t spam and they outnumber the rest.
+
+- For the first digits of a number the limits are 5,000 and 10,000.
+
+Your own choice for a number always comes before the reports.
+
+## What if my own number is blocked?
+
+Open the contact page (opens in a new tab) and add your number. A person looks at the reports.
+
+## What can’t it do?
+
+- It goes by the number shown, and a caller can fake one.
+
+- To block a saved contact, delete the contact first.
+
+- The list of reported numbers starts empty. It helps once enough people report.
+
+Edit this page (opens in a new tab)
+Last updated on 24 Dec 2026
 
 ---
 
@@ -3568,9 +3991,7 @@ can reach without this phone. Each one works once.
 After Google sign-in, Check your authenticator asks for the current code. Five wrong codes in a row start
 a five-minute wait.
 
-In the Android app you can tick Remember this device for 7 days . It starts unticked. A remembered
-device skips the code for up to seven days; on the website, Remember this browser for 30 days does
-the same, except in Safari and on an iPhone or iPad, which ask for a code after every Google sign-in.
+In the Android app you enter a code once for each sign-in, and it lasts until you sign out. On the website you can tick Remember this browser for 30 days . It starts unticked, and it skips the code for up to thirty days, except in Safari and on an iPhone or iPad, which ask for a code after every Google sign-in.
 
 ## What can I see under Security?
 
@@ -3597,7 +4018,7 @@ The setup key sits with Supabase Auth so it can check your codes. NetCage keeps 
 recovery codes and a log of when codes were tried or used. The privacy
 page lists every record and how long it stays.
 Edit this page (opens in a new tab)
-Last updated on 1 Jan 2027
+Last updated on 2 Jan 2027
 
 ---
 

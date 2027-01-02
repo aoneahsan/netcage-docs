@@ -7,6 +7,13 @@
     <description>Release notes for NetCage, the per-app Android firewall.</description>
     <language>en</language>
     <item>
+      <title>NetCage 1.14.0</title>
+      <link>https://netcage-docs.aoneahsan.com/changelog/#1140--2027-01-02</link>
+      <guid isPermaLink="false">netcage-1.14.0</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>- Cages come back by themselves after a restart and after a day pass. In 1.7.0 the cage could stay off until you turned it on again. - Your caged apps stay listed as caged when you turn the main switch off, so you can see that nothing was lost. - Clear all cages and Clear event log ask before they do it, and say when it’s done. - Opening the same link to an app’s page twice works. In 1.7.0 the second one kept loading.</description>
+    </item>
+    <item>
       <title>NetCage 1.7.0</title>
       <link>https://netcage-docs.aoneahsan.com/changelog/#170--2026-12-24</link>
       <guid isPermaLink="false">netcage-1.7.0</guid>

@@ -29,6 +29,7 @@ foreground VPN service while a cage is active, so NetCage does not promise an ex
 
 - **Not an ad blocker.** It does no domain filtering, no hosts file, no DNS interception, and no
   content blocking of any kind. It blocks an app, entirely or not at all.
+  From version 1.14.0, Fewer ads can have Android ask AdGuard DNS, a service NetCage doesn’t run.
 - **Not a packet-content inspector.** Refusing a caged app's connection needs destination and
   transport-header fields. Packet payloads and hostnames are not inspected, and no DNS, URL or traffic
   log is kept.
@@ -44,6 +45,12 @@ foreground VPN service while a cage is active, so NetCage does not promise an ex
 - [Cage Packs](https://netcage-docs.aoneahsan.com/cage-packs/)
 - [Schedules and day passes](https://netcage-docs.aoneahsan.com/schedules-and-day-passes/)
 - [Widgets and the Quick Settings tile](https://netcage-docs.aoneahsan.com/widgets-and-tile/)
+- [Spam calls](https://netcage-docs.aoneahsan.com/spam-calls/)
+- [App lock and hidden apps](https://netcage-docs.aoneahsan.com/app-lock-and-hidden-apps/)
+- [Preinstalled apps](https://netcage-docs.aoneahsan.com/preinstalled-apps/)
+- [Fewer ads, no new apps](https://netcage-docs.aoneahsan.com/fewer-ads-and-no-new-apps/)
+- [Keep the screen on](https://netcage-docs.aoneahsan.com/keep-the-screen-on/)
+- [Messages](https://netcage-docs.aoneahsan.com/messages/)
 - [Support, backup and account](https://netcage-docs.aoneahsan.com/account-and-sync/)
 - [Two-step sign-in](https://netcage-docs.aoneahsan.com/two-step-sign-in/)
 - [Settings and your data](https://netcage-docs.aoneahsan.com/settings-and-data/)
@@ -68,7 +75,7 @@ foreground VPN service while a cage is active, so NetCage does not promise an ex
 - [Video Controls Plus](https://netcage-docs.aoneahsan.com/ecosystem/video-controls-plus/): Viewers who take notes get timestamps, screenshots and 40+ shortcuts on top of frame-step and speed control.
 - [ZTools](https://netcage-docs.aoneahsan.com/ecosystem/ztools/): Visitors with a small job find converters, encoders and a random picker here, on the web, Google Play and the Chrome Web Store.
 - [windowsweep](https://netcage-docs.aoneahsan.com/ecosystem/windowsweep/): Windows users choose personal files row by row; npx windowsweep or the desktop app names each path first.
-- [AchatAI](https://netcage-docs.aoneahsan.com/ecosystem/achat/): People who keep their phone number private can still be found on AchatAI, by username, invite link or QR code.
+- [AChat](https://netcage-docs.aoneahsan.com/ecosystem/achat/): People who keep their phone number private can still be found on AChat, by username, invite link or QR code.
 - [ClearHire](https://netcage-docs.aoneahsan.com/ecosystem/clearhire/): Job seekers can ask a past employer to confirm the title and the dates, and the answer shows beside that line.
 - [HabitForge](https://netcage-docs.aoneahsan.com/ecosystem/habitforge/): Friends can join a challenge or a leaderboard, and leave it, while each habit shows as a rope on the web and Android.
 - [Empora](https://netcage-docs.aoneahsan.com/ecosystem/empora/): Shop owners on WooCommerce get their extra modules from a single plugin, and manage its licences from the web.
@@ -80,6 +87,7 @@ foreground VPN service while a cage is active, so NetCage does not promise an ex
 - [linux-cleanup](https://netcage-docs.aoneahsan.com/ecosystem/linux-cleanup/): Terminal users run it with npx, everyone else takes the AppImage or .deb; scan and dry run never delete.
 - [Waylock](https://netcage-docs.aoneahsan.com/ecosystem/waylock/): Drivers with several stops will be able to hold one in place while the others are reordered; it is still in internal testing.
 - [Capacitor Auth Manager](https://netcage-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/): Capacitor developers write one Google sign-in call and reuse it on web, Android and iOS; version 4 enables Google only.
+- [LearnQuest](https://netcage-docs.aoneahsan.com/ecosystem/learnquest/): Parents and teachers who want short quests for a child, and a record of what was practised, with no chat and no third-party ads.
 - [Eat This](https://netcage-docs.aoneahsan.com/ecosystem/eatthis/): Shoppers after a nutrient see what one serving gives, which pick is cheap and when the question belongs with a doctor.
 - [SlackVault](https://netcage-docs.aoneahsan.com/ecosystem/slackvault/): Slack teams that lose old threads can sync them every 15 minutes, read-only, into Firebase storage of their own, at no cost.
 - [SMS App](https://netcage-docs.aoneahsan.com/ecosystem/smsapp/): Senders in Pakistan build a job from contacts, a CSV or typed numbers, and nothing goes out until they release it.
