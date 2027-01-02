@@ -5,14 +5,14 @@ sidebar_label: "从 Firewall No Root 换过来"
 sidebar_position: 12
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
-如果你在按应用的开关之外，还想要主机和域名规则、过滤列表和 DNS 更换功能，就选 Firewall No Root，它现在就在 Google Play 上。NetCage 就是开关，别的几乎都不用管：没有列表要更新，没有 DNS 要改。朋友想要你的配置时，分享一个 Cage Pack 就行。
+如果你在按应用的开关之外，还想要主机和域名规则、过滤列表和 DNS 更换功能，就选 Firewall No Root，它现在就在 Google Play 上。NetCage 就是开关，别的几乎都不用管：没有列表要更新。朋友想要你的配置时，分享一个 Cage Pack 就行。
 
 ## 开关之外，有什么不同？ {/* #whats-different-beyond-the-switch */}
 
-多出来的功能方向不同。两者都不需要 Root，都能按应用开关 Wi-Fi 和移动网络。Firewall No Root 多了主机和域名规则、过滤列表和 DNS 更换功能，这些 NetCage 都没有。NetCage 多了配置方案、带临时放行的时间表，以及 Cage Pack。
+多出来的功能方向不同。两者都不需要 Root，都能按应用开关 Wi-Fi 和移动网络。Firewall No Root 多了主机和域名规则、过滤列表，这些 NetCage 都没有；另外还有 DNS 更换功能。NetCage 多了配置方案、带临时放行的时间表，以及 Cage Pack。
 
 如果 Firewall No Root 占用了 Android 的 VPN 通道，NetCage 就不能同时占用；通道只有一个。
 
@@ -35,7 +35,7 @@ last_update:
 1. Wi-Fi 和移动网络都拦截的：在 NetCage 里拨一下开关就好。
 2. 只拦截其中一种的：断开应用的网络，再把[断开哪种网络](../caging-apps.md#how-do-i-change-one-apps-rule)设成一样。
 3. 主机和域名规则：没有地方可放。要么断开整个应用的网络，要么留在原处。
-4. 更换过的 DNS 服务器：NetCage 不设置 DNS，所以换过来之后，请看看手机用的是哪个。
+4. 更换过的 DNS 服务器：NetCage 不设置 DNS，所以换过来之后，请看看手机用的是哪个。从 1.14.0 版起，[少看广告](../fewer-ads-and-no-new-apps.md)可以让 Android 向 AdGuard DNS 查询。
 
 更新方式也变了。Google Play 不再替你更新。NetCage 会[告诉你有新版本](../app-updates.md)，由你用新的 APK 覆盖旧的。
 
@@ -49,7 +49,7 @@ last_update:
 
 ## 双方各自怎么说？ {/* #what-does-each-one-state */}
 
-Firewall No Root 一栏于 2026 年 12 月 20 日读自它的 Google Play 页面，那是我们找到的唯一一个页面。
+Firewall No Root 一栏于 2027 年 1 月 2 日读自它的 Google Play 页面，那是我们找到的唯一一个页面。
 
 | 功能 | Firewall No Root: App Firewall | NetCage |
 |---|---|---|
@@ -64,7 +64,7 @@ Firewall No Root 一栏于 2026 年 12 月 20 日读自它的 Google Play 页面
 
 | 套餐 | 价格 | 页面说明 | 来源 | 核对日期 |
 |---|---|---|---|---|
-| 应用 | 免费 | 在 Google Play 上免费安装；目前能访问的页面标有应用内购买，但没有显示各项价格 | [play.google.com](https://play.google.com/store/apps/details?id=com.cbinnovations.firewall) | 2026 年 12 月 20 日 |
+| 应用 | 免费 | 在 Google Play 上免费安装；目前能访问的页面标有应用内购买，但没有显示各项价格 | [play.google.com](https://play.google.com/store/apps/details?id=com.cbinnovations.firewall) | 2027 年 1 月 2 日 |
 
 NetCage 不在应用里出售任何解锁项。[它的套餐](../plans-and-family.md)在网站上购买。
 

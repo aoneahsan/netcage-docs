@@ -5,7 +5,7 @@ sidebar_label: "Karma Firewall から"
 sidebar_position: 8
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 自身はインターネットの権限を持たない、F-Droid のごく小さなオープンソースアプリがほしいなら、Karma Firewall が向いています。NetCage はもっと大きなアプリです。Wi-Fi とモバイルのルール、スケジュール、共有できる Cage Pack、再起動後も遮断を続けるフォアグラウンドサービスがあります。
@@ -43,7 +43,7 @@ Karma Firewall の一覧は引き継げないので、アプリは選び直す�
 
 ## それぞれ何と書いていますか？ {/* #what-does-each-one-state */}
 
-2026年12月20日に Karma Firewall の F-Droid のページで読み取れた事実は、2 つだけです。root 化、バックグラウンドでのブロック、広告、アプリ内購入については、そこにも公式ページにも書かれていないため、ここでは行を省いています。
+2027年1月2日に Karma Firewall の F-Droid のページで読み取れた事実は、2 つだけです。root 化、バックグラウンドでのブロック、広告、アプリ内購入については、そこにも公式ページにも書かれていないため、ここでは行を省いています。
 
 | 機能 | Karma Firewall | NetCage |
 |---|---|---|
@@ -54,7 +54,7 @@ Karma Firewall の一覧は引き継げないので、アプリは選び直す�
 
 | プラン | 料金 | 記載内容 | 出典 | 確認日 |
 |---|---|---|---|---|
-| アプリ | 無料 | F-Droid、GitHub のリリース、開発者のサイトから無料でダウンロード。開発者は、コーヒー代としての任意の寄付を受け付けています | [f-droid.org](https://f-droid.org/en/packages/net.stargw.fok/) | 2026年12月20日 |
+| アプリ | 無料 | F-Droid、GitHub のリリース、開発者のサイトから無料でダウンロード。開発者は、コーヒー代としての任意の寄付を受け付けています | [f-droid.org](https://f-droid.org/en/packages/net.stargw.fok/) | 2027年1月2日 |
 
 どちらもファイアウォールとしては無料で使えます。NetCage の有料プランは[オンラインの枠](../plans-and-family.md)のためのもので、Karma Firewall には必要のないものです。
 

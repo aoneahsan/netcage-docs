@@ -5,7 +5,7 @@ sidebar_label: "Do Rethink"
 sidebar_position: 3
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 O Rethink serve para você se quer DNS criptografado, listas de bloqueio e WireGuard no mesmo app e não se incomoda em configurá-los. O NetCage serve se você só quer cortar a internet de apps escolhidos e deixar DNS, servidores VPN e listas de bloqueio como estão.
@@ -43,7 +43,7 @@ As configurações do Rethink não vêm junto, então você escolheria seus apps
 
 ## O que cada um afirma? {/* #what-does-each-one-state */}
 
-As respostas do Rethink foram lidas no F-Droid e no Google Play em 20 de dezembro de 2026, e as do NetCage, no código dele. Uma linha fica sem resposta do lado do Rethink, porque nenhuma das duas páginas diz se ele precisa de root.
+As respostas do Rethink foram lidas no F-Droid e no Google Play em 2 de janeiro de 2027, e as do NetCage, no código dele. Uma linha fica sem resposta do lado do Rethink, porque nenhuma das duas páginas diz se ele precisa de root.
 
 | Recurso | Rethink: DNS + Firewall + VPN | NetCage |
 |---|---|---|
@@ -58,7 +58,7 @@ As respostas do Rethink foram lidas no F-Droid e no Google Play em 20 de dezembr
 
 | Plano | Preço | Como está na fonte | Fonte | Verificado |
 |---|---|---|---|---|
-| App | Grátis | Instalação gratuita no Google Play; a página atual indica compras no app, mas não mostra os preços dos itens. O site oficial descreve o app para Android como gratuito e de código aberto | [play.google.com](https://play.google.com/store/apps/details?id=com.celzero.bravedns) | 20 de dezembro de 2026 |
+| App | Grátis | Instalação gratuita no Google Play; a página atual indica compras no app, mas não mostra os preços dos itens. O site oficial descreve o app para Android como gratuito e de código aberto | [play.google.com](https://play.google.com/store/apps/details?id=com.celzero.bravedns) | 2 de janeiro de 2027 |
 
 O site do Rethink também menciona um nível pago do DNS online dele, separado do app. O NetCage tem [os próprios planos](https://netcage.aoneahsan.com/pricing), e nenhum muda o que o firewall faz.
 

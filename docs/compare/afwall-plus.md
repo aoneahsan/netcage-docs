@@ -5,7 +5,7 @@ sidebar_label: "From AFWall+"
 sidebar_position: 4
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 AFWall+ is the right tool on a rooted phone: iptables rules, profiles and Tasker hooks, without taking Android’s VPN slot; NetCage is for a phone that isn’t rooted. Its supported engine uses the VPN slot and asks for nothing more.
@@ -45,7 +45,7 @@ Your rules stay in AFWall+, since NetCage has no importer for them. These pages 
 
 ## What does each one state? {/* #what-does-each-one-state */}
 
-AFWall+’s answers come from its F-Droid and Google Play pages, read on 20 December 2026; NetCage’s come from its code. The root row is the one to read first.
+AFWall+’s answers come from its F-Droid and Google Play pages, read on 2 January 2027; NetCage’s come from its code. The root row is the one to read first.
 
 | Feature | AFWall+ | NetCage |
 |---|---|---|
@@ -60,7 +60,8 @@ AFWall+’s answers come from its F-Droid and Google Play pages, read on 20 Dece
 
 | Plan | Price | As stated | Source | Checked |
 |---|---|---|---|---|
-| App | Free | Free install on Google Play with no ads or in-app purchase label; the GitHub README offers a separate paid unlocker key on Google Play, price not confirmed on the pages we read | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall) | 20 December 2026 |
+| App | Free | Free install on Google Play with no ads or in-app purchase label | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall) | 2 January 2027 |
+| AFWall+ (Donate) | US$9.99 once | The paid edition on Google Play in the United States. The GitHub README links it as the unlocker key; importing AFWall+ preferences and log statistics are its extras | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall.donate) | 2 January 2027 |
 
 On NetCage’s side there is no unlocker. Every firewall feature is in the free app, and [Plus and Family](../plans-and-family.md) are for the online account.
 

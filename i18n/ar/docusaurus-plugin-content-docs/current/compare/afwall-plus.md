@@ -5,7 +5,7 @@ sidebar_label: "من AFWall+"
 sidebar_position: 4
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 الأداة المناسبة على هاتف بصلاحيات الروت هي AFWall+: قواعد iptables وملفات إعدادات وربط مع Tasker، من دون شغل خانة VPN في Android. أما NetCage فلهاتف بلا روت. يستخدم محرّكه المدعوم خانة VPN ولا يطلب أكثر من ذلك.
@@ -42,7 +42,7 @@ last_update:
 
 ## ماذا يعلن كل منهما؟ {/* #what-does-each-one-state */}
 
-إجابات AFWall+ مأخوذة من صفحتيه على F-Droid وGoogle Play، كما قُرئتا في 20 ديسمبر 2026، وإجابات NetCage من شيفرته. وصف الروت هو الأجدر بالقراءة أولًا.
+إجابات AFWall+ مأخوذة من صفحتيه على F-Droid وGoogle Play، كما قُرئتا في 2 يناير 2027، وإجابات NetCage من شيفرته. وصف الروت هو الأجدر بالقراءة أولًا.
 
 | الميزة | AFWall+ | NetCage |
 |---|---|---|
@@ -57,7 +57,8 @@ last_update:
 
 | الخطة | السعر | كما هو معلن | المصدر | تاريخ المراجعة |
 |---|---|---|---|---|
-| التطبيق | مجاني | تثبيت مجاني على Google Play بلا وسم إعلانات أو مشتريات داخل التطبيق، ويعرض ملف README على GitHub مفتاح فتح مدفوعًا ومنفصلًا على Google Play، ولم يتأكد سعره في الصفحات التي قرأناها | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall) | 20 ديسمبر 2026 |
+| التطبيق | مجاني | تثبيت مجاني على Google Play بلا وسم إعلانات أو مشتريات داخل التطبيق | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall) | 2 يناير 2027 |
+| AFWall+ (Donate) | US$9.99 مرة واحدة | النسخة المدفوعة على Google Play في الولايات المتحدة. يربط بها ملف README على GitHub بوصفها مفتاح الفتح، وتضيف استيراد تفضيلات AFWall+ وإحصاءات السجل | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall.donate) | 2 يناير 2027 |
 
 أما NetCage فلا مفتاح فتح فيه. كل ميزة في جدار الحماية موجودة في التطبيق المجاني، وخطتا [Plus وFamily](../plans-and-family.md) للحساب على الإنترنت.
 

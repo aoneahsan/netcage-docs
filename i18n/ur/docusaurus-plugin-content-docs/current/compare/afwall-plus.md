@@ -5,7 +5,7 @@ sidebar_label: "AFWall+ سے"
 sidebar_position: 4
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 روٹ کیے ہوئے فون پر AFWall+ ہی صحیح اوزار ہے: iptables کے اصول، پروفائل اور Tasker کے ساتھ جوڑ، اور وہ بھی Android میں VPN کی جگہ لیے بغیر۔ NetCage اُس فون کے لیے ہے جو روٹ نہیں کیا گیا۔ اس کا تعاون یافتہ انجن VPN کی جگہ استعمال کرتا ہے اور اس سے زیادہ کچھ نہیں مانگتا۔
@@ -41,7 +41,7 @@ NetCage میں ایک روٹ انجن بھی ہے، مگر وہ آپ کی مرض
 
 ## دونوں اپنے بارے میں کیا بتاتی ہیں؟ {/* #what-does-each-one-state */}
 
-AFWall+ کے جواب اس کے F-Droid اور Google Play کے صفحوں سے ہیں، جو 20 دسمبر 2026 کو پڑھے گئے؛ NetCage کے جواب اس کے کوڈ سے ہیں۔ سب سے پہلے روٹ والی سطر پڑھیں۔
+AFWall+ کے جواب اس کے F-Droid اور Google Play کے صفحوں سے ہیں، جو 2 جنوری 2027 کو پڑھے گئے؛ NetCage کے جواب اس کے کوڈ سے ہیں۔ سب سے پہلے روٹ والی سطر پڑھیں۔
 
 | فیچر | AFWall+ | NetCage |
 |---|---|---|
@@ -56,7 +56,8 @@ AFWall+ کے جواب اس کے F-Droid اور Google Play کے صفحوں سے 
 
 | پلان | قیمت | وہاں کیا لکھا ہے | ماخذ | دیکھا گیا |
 |---|---|---|---|---|
-| ایپ | مفت | Google Play پر مفت انسٹال، اشتہار یا ایپ کے اندر خریداری کے لیبل کے بغیر؛ GitHub کا README،‏ Google Play پر الگ ادا شدہ ان لاکر کلید بتاتا ہے، جس کی قیمت کی تصدیق ہمارے پڑھے ہوئے صفحوں سے نہیں ہوئی | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall) | 20 دسمبر 2026 |
+| ایپ | مفت | Google Play پر مفت انسٹال، اشتہار یا ایپ کے اندر خریداری کے لیبل کے بغیر | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall) | 2 جنوری 2027 |
+| AFWall+ (Donate) | US$9.99 ایک بار | امریکہ کے Google Play پر ادا شدہ ایڈیشن۔ GitHub کا README اسے ان لاکر کلید کے طور پر لنک کرتا ہے؛ AFWall+ کی ترجیحات امپورٹ کرنا اور لاگ کے اعداد و شمار اس کی اضافی سہولتیں ہیں | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall.donate) | 2 جنوری 2027 |
 
 NetCage میں کوئی ان لاکر نہیں۔ فائر وال کا ہر فیچر مفت ایپ میں ہے، اور [Plus اور Family](../plans-and-family.md) آن لائن اکاؤنٹ کے لیے ہیں۔
 

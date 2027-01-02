@@ -5,7 +5,7 @@ sidebar_label: "De TrackerControl"
 sidebar_position: 6
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 TrackerControl sert à voir à quelles entreprises parle une appli et à bloquer les traqueurs pendant qu’elle reste en ligne. NetCage sert plutôt à mettre l’appli entière hors ligne. Il ne filtre rien dans une appli que vous laissez en ligne.
@@ -42,7 +42,7 @@ Il n’y a pas de liste de traqueurs à apporter ; NetCage n’importe rien de
 
 ## Que déclare chacune ? {/* #what-does-each-one-state */}
 
-Le côté de TrackerControl a été relevé sur son site, F-Droid et Google Play le 20 décembre 2026. Ses pages décrivent le blocage de traqueurs et jamais un interrupteur pour une appli entière : c’est pourquoi deux lignes le disent.
+Le côté de TrackerControl a été relevé sur son site, F-Droid et Google Play le 2 janvier 2027. Ses pages décrivent le blocage de traqueurs et jamais un interrupteur pour une appli entière : c’est pourquoi deux lignes le disent.
 
 | Fonction | TrackerControl | NetCage |
 |---|---|---|
@@ -57,7 +57,7 @@ Le côté de TrackerControl a été relevé sur son site, F-Droid et Google Play
 
 | Forfait | Prix | Selon la source | Source | Vérifié |
 |---|---|---|---|---|
-| Appli | Gratuit | F-Droid indique qu’elle sera toujours gratuite et open source ; l’édition Google Play est TrackerControl Slim, à l’installation gratuite, sans mention de publicités ni d’achats intégrés | [f-droid.org](https://f-droid.org/en/packages/net.kollnig.missioncontrol.fdroid/) | 20 décembre 2026 |
+| Appli | Gratuit | F-Droid indique qu’elle sera toujours gratuite et open source ; l’édition Google Play est TrackerControl Slim, à l’installation gratuite, sans mention de publicités ni d’achats intégrés | [f-droid.org](https://f-droid.org/en/packages/net.kollnig.missioncontrol.fdroid/) | 2 janvier 2027 |
 
 Le pare-feu de NetCage ne coûte rien non plus. Il n’est pas open source, et il affiche des promotions pour les propres applis de son développeur.
 

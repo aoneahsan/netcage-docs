@@ -5,7 +5,7 @@ sidebar_label: "From TrackerControl"
 sidebar_position: 6
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 TrackerControl is for watching which companies an app talks to and blocking the trackers while the app stays online. NetCage is for taking the whole app offline instead. It doesn’t filter inside an app you leave online.
@@ -47,7 +47,7 @@ There’s no tracker list to bring over; NetCage imports nothing from TrackerCon
 
 ## What does each one state? {/* #what-does-each-one-state */}
 
-TrackerControl’s side was read on its website, F-Droid and Google Play on 20 December 2026. Its pages describe blocking trackers and never a switch for a whole app, which is why two rows say so.
+TrackerControl’s side was read on its website, F-Droid and Google Play on 2 January 2027. Its pages describe blocking trackers and never a switch for a whole app, which is why two rows say so.
 
 | Feature | TrackerControl | NetCage |
 |---|---|---|
@@ -62,7 +62,7 @@ TrackerControl’s side was read on its website, F-Droid and Google Play on 20 D
 
 | Plan | Price | As stated | Source | Checked |
 |---|---|---|---|---|
-| App | Free | F-Droid says it will always be free and open source; the Google Play edition is TrackerControl Slim, free install with no ads or in-app purchase label | [f-droid.org](https://f-droid.org/en/packages/net.kollnig.missioncontrol.fdroid/) | 20 December 2026 |
+| App | Free | F-Droid says it will always be free and open source; the Google Play edition is TrackerControl Slim, free install with no ads or in-app purchase label | [f-droid.org](https://f-droid.org/en/packages/net.kollnig.missioncontrol.fdroid/) | 2 January 2027 |
 
 NetCage’s firewall costs nothing either. It isn’t open source, and it shows promotions for its developer’s own apps.
 

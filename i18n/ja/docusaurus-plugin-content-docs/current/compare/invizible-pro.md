@@ -5,7 +5,7 @@ sidebar_label: "InviZible Pro から"
 sidebar_position: 5
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 Tor、暗号化 DNS、I2P の経路を使いたく、ファイアウォールはその一部でよいなら、InviZible Pro はそのために作られています。NetCage は、通信をどこにも経由させないためのものです。通信オフのアプリの接続はこのスマートフォンで終わり、ほかはすべて通常の経路を通ります。
@@ -42,7 +42,7 @@ InviZible Pro から引き継げるものはないので、アプリは選び直
 
 ## それぞれ何と書いていますか？ {/* #what-does-each-one-state */}
 
-2026年12月20日に、InviZible Pro は F-Droid と Google Play で、NetCage はアプリ自身のコードで確認しました。表の対象はファイアウォールだけです。NetCage に経路の機能はないため、その行はありません。
+2027年1月2日に、InviZible Pro は F-Droid と Google Play で、NetCage はアプリ自身のコードで確認しました。表の対象はファイアウォールだけです。NetCage に経路の機能はないため、その行はありません。
 
 | 機能 | InviZible Pro | NetCage |
 |---|---|---|
@@ -57,7 +57,7 @@ InviZible Pro から引き継げるものはないので、アプリは選び直
 
 | プラン | 料金 | 記載内容 | 出典 | 確認日 |
 |---|---|---|---|---|
-| アプリ | 無料 | Google Play で無料インストール。現在確認できる掲載ページにはアプリ内購入の表示がありますが、各アイテムの価格は示されていません | [play.google.com](https://play.google.com/store/apps/details?id=pan.alexander.tordnscrypt.gp) | 2026年12月20日 |
+| アプリ | 無料 | Google Play で無料インストール。現在確認できる掲載ページにはアプリ内購入の表示がありますが、各アイテムの価格は示されていません | [play.google.com](https://play.google.com/store/apps/details?id=pan.alexander.tordnscrypt.gp) | 2027年1月2日 |
 
 NetCage は、経路の機能も有料版のファイアウォールも販売していません。[プランで増えるもの](../plans-and-family.md#what-do-plus-and-family-add)は、バックアップ、アイコン、共有パックの枠です。
 

@@ -5,7 +5,7 @@ sidebar_label: "From GlassWire"
 sidebar_position: 9
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 GlassWire suits the question of which app is eating your data plan, with blocking as the second step. NetCage starts after that question: you already know which app should be offline, and you cage it with one switch, without a usage dashboard in the way.
@@ -45,7 +45,7 @@ Nothing imports from GlassWire. Once you know the apps you’d cage, these pages
 
 ## What does each one state? {/* #what-does-each-one-state */}
 
-Read on GlassWire’s Google Play page on 20 December 2026. That page doesn’t mention root, background blocking or source code, so three rows on its side say only that.
+Read on GlassWire’s Google Play page on 2 January 2027. That page doesn’t mention root, background blocking or source code, so three rows on its side say only that.
 
 | Feature | GlassWire Data Usage Monitor | NetCage |
 |---|---|---|
@@ -60,7 +60,7 @@ Read on GlassWire’s Google Play page on 20 December 2026. That page doesn’t 
 
 | Plan | Price | As stated | Source | Checked |
 |---|---|---|---|---|
-| App | Free | Free install on Google Play with no ads or in-app purchase label; the listing says the company earns from its Windows software | [play.google.com](https://play.google.com/store/apps/details?id=com.glasswire.android) | 20 December 2026 |
+| App | Free | Free install on Google Play with no ads or in-app purchase label; the listing says the company earns from its Windows software | [play.google.com](https://play.google.com/store/apps/details?id=com.glasswire.android) | 2 January 2027 |
 
 Neither charges for blocking an app. NetCage earns from [Plus and Family](../plans-and-family.md), GlassWire from its Windows product.
 

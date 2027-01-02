@@ -5,7 +5,7 @@ sidebar_label: "Do InviZible Pro"
 sidebar_position: 5
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 Se você quer Tor, DNS criptografado e roteamento por I2P, com um firewall entre o resto, o InviZible Pro foi feito para isso. O NetCage serve para não mandar seu tráfego a lugar nenhum: as conexões bloqueadas terminam neste celular, e todo o resto segue o caminho normal.
@@ -42,7 +42,7 @@ Nada vem do InviZible Pro, então você escolheria seus apps de novo. Leia estas
 
 ## O que cada um afirma? {/* #what-does-each-one-state */}
 
-Lido em 20 de dezembro de 2026: F-Droid e Google Play para o InviZible Pro, o código do app para o NetCage. A tabela trata só do firewall; o roteamento não tem linha porque o NetCage não faz nenhum.
+Lido em 2 de janeiro de 2027: F-Droid e Google Play para o InviZible Pro, o código do app para o NetCage. A tabela trata só do firewall; o roteamento não tem linha porque o NetCage não faz nenhum.
 
 | Recurso | InviZible Pro | NetCage |
 |---|---|---|
@@ -57,7 +57,7 @@ Lido em 20 de dezembro de 2026: F-Droid e Google Play para o InviZible Pro, o c�
 
 | Plano | Preço | Como está na fonte | Fonte | Verificado |
 |---|---|---|---|---|
-| App | Grátis | Instalação gratuita no Google Play; a página atual indica compras no app, mas não mostra os preços dos itens | [play.google.com](https://play.google.com/store/apps/details?id=pan.alexander.tordnscrypt.gp) | 20 de dezembro de 2026 |
+| App | Grátis | Instalação gratuita no Google Play; a página atual indica compras no app, mas não mostra os preços dos itens | [play.google.com](https://play.google.com/store/apps/details?id=pan.alexander.tordnscrypt.gp) | 2 de janeiro de 2027 |
 
 O NetCage não vende roteamento nem firewall premium; [o que os planos dele acrescentam](../plans-and-family.md#what-do-plus-and-family-add) é espaço para backups, ícones e packs compartilhados.
 

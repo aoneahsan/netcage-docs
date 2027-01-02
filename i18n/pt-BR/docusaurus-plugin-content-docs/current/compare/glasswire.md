@@ -5,7 +5,7 @@ sidebar_label: "Do GlassWire"
 sidebar_position: 9
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 O GlassWire serve para a pergunta “qual app está comendo meu pacote de dados?”, com o bloqueio em segundo lugar. O NetCage começa depois dela: você já sabe qual app deve ficar offline e corta a internet dele com uma chave, sem um painel de consumo no caminho.
@@ -39,7 +39,7 @@ Nada é importado do GlassWire. Quando você souber quais apps bloquear, estas p
 
 ## O que cada um afirma? {/* #what-does-each-one-state */}
 
-Lido na página do GlassWire no Google Play em 20 de dezembro de 2026. Essa página não menciona root, bloqueio em segundo plano nem código-fonte, então três linhas do lado dele dizem só isso.
+Lido na página do GlassWire no Google Play em 2 de janeiro de 2027. Essa página não menciona root, bloqueio em segundo plano nem código-fonte, então três linhas do lado dele dizem só isso.
 
 | Recurso | GlassWire Data Usage Monitor | NetCage |
 |---|---|---|
@@ -54,7 +54,7 @@ Lido na página do GlassWire no Google Play em 20 de dezembro de 2026. Essa pág
 
 | Plano | Preço | Como está na fonte | Fonte | Verificado |
 |---|---|---|---|---|
-| App | Grátis | Instalação gratuita no Google Play, sem indicação de anúncios nem de compras no app; a página diz que a empresa ganha com o software para Windows | [play.google.com](https://play.google.com/store/apps/details?id=com.glasswire.android) | 20 de dezembro de 2026 |
+| App | Grátis | Instalação gratuita no Google Play, sem indicação de anúncios nem de compras no app; a página diz que a empresa ganha com o software para Windows | [play.google.com](https://play.google.com/store/apps/details?id=com.glasswire.android) | 2 de janeiro de 2027 |
 
 Nenhum dos dois cobra para bloquear um app. O NetCage ganha com [Plus e Family](../plans-and-family.md), e o GlassWire com o produto dele para Windows.
 

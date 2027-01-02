@@ -5,7 +5,7 @@ sidebar_label: "PCAPdroid から"
 sidebar_position: 11
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 PCAPdroid は、パケットを見るための道具です。通信を記録し、TLS を復号し、PCAP ファイルを書き出せます。アプリのブロックは、有料の追加機能です。NetCage は、何かを調べたいわけではない人のためのものです。拒否を返すために必要なヘッダーだけを読み、通信を決して記録しません。
@@ -42,7 +42,7 @@ NetCage は、何にも答えません。調べ終わって十分にわかり、
 
 ## それぞれ何と書いていますか？ {/* #what-does-each-one-state */}
 
-PCAPdroid の列は、GitHub、F-Droid、Google Play を 2026年12月20日に読んだものです。アプリのブロックが有料機能なので、最初の行は「一部」としています。
+PCAPdroid の列は、GitHub、F-Droid、Google Play を 2027年1月2日に読んだものです。アプリのブロックが有料機能なので、最初の行は「一部」としています。
 
 | 機能 | PCAPdroid | NetCage |
 |---|---|---|
@@ -57,7 +57,7 @@ PCAPdroid の列は、GitHub、F-Droid、Google Play を 2026年12月20日に読
 
 | プラン | 料金 | 記載内容 | 出典 | 確認日 |
 |---|---|---|---|---|
-| アプリ | 無料 | Google Play で無料インストール。現在確認できる掲載ページにはアプリ内購入の表示がありますが、各アイテムの価格は示されていません。ファイアウォールは有料機能とされています | [play.google.com](https://play.google.com/store/apps/details?id=com.emanuelef.remote_capture) | 2026年12月20日 |
+| アプリ | 無料 | Google Play で無料インストール。現在確認できる掲載ページにはアプリ内購入の表示がありますが、各アイテムの価格は示されていません。ファイアウォールは有料機能とされています | [play.google.com](https://play.google.com/store/apps/details?id=com.emanuelef.remote_capture) | 2027年1月2日 |
 
 NetCage では逆になります。ブロックが無料の部分で、[有料の部分](../plans-and-family.md)はオンラインの保存枠です。
 

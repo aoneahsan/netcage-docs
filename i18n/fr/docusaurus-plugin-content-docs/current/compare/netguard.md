@@ -5,7 +5,7 @@ sidebar_label: "De NetGuard"
 sidebar_position: 2
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 NetGuard est celui à garder si vous voulez un pare-feu open source disponible dès maintenant sur Google Play ou F-Droid, avec un filtrage facultatif par adresse et des journaux de trafic. NetCage est plus limité : un interrupteur par appli et rien à régler. Une appli bloquée est refusée sur ce téléphone, au premier plan comme en arrière-plan, et le reste du téléphone reste en ligne.
@@ -41,7 +41,7 @@ NetCage n’importe aucun réglage de NetGuard : vous choisissez donc vos appl
 
 ## Que déclare chacune ? {/* #what-does-each-one-state */}
 
-La colonne de NetGuard a été relevée sur son propre site, F-Droid et Google Play le 20 décembre 2026. Celle de NetCage vient de son code.
+La colonne de NetGuard a été relevée sur son propre site, F-Droid et Google Play le 2 janvier 2027. Celle de NetCage vient de son code.
 
 | Fonction | NetGuard | NetCage |
 |---|---|---|
@@ -56,8 +56,8 @@ La colonne de NetGuard a été relevée sur son propre site, F-Droid et Google P
 
 | Forfait | Prix | Selon la source | Source | Vérifié |
 |---|---|---|---|---|
-| Appli | Gratuit | Installation gratuite sur Google Play ; la fiche accessible actuelle indique des achats intégrés mais n’en affiche pas les prix | [play.google.com](https://play.google.com/store/apps/details?id=eu.faircode.netguard) | 20 décembre 2026 |
-| Fonctions pro hors de Google Play | 0.10 € une seule fois | Un don unique de 0,10 EUR ou plus débloque les fonctions pro une fois ; 7 EUR ou plus les débloquent sur tous vos appareils | [netguard.me](https://netguard.me/) | 20 décembre 2026 |
+| Appli | Gratuit | Installation gratuite sur Google Play ; la fiche accessible actuelle indique des achats intégrés mais n’en affiche pas les prix | [play.google.com](https://play.google.com/store/apps/details?id=eu.faircode.netguard) | 2 janvier 2027 |
+| Fonctions pro hors de Google Play | 0.10 € une seule fois | Un don unique de 0,10 EUR ou plus débloque les fonctions pro une fois ; 7 EUR ou plus les débloquent sur tous vos appareils | [netguard.me](https://netguard.me/) | 2 janvier 2027 |
 
 Le pare-feu de NetCage est gratuit aussi. Ses [forfaits payants](../plans-and-family.md#what-do-plus-and-family-add) concernent l’historique des sauvegardes et le reste de la place en ligne.
 

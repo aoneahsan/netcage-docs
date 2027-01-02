@@ -5,7 +5,7 @@ sidebar_label: "من PCAPdroid"
 sidebar_position: 11
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 أداة رؤية الحزم هي PCAPdroid: التقاط وفك تشفير TLS وتصدير ملفات PCAP، وحظر التطبيقات كإضافة مدفوعة فوق ذلك. أما NetCage فلمن لا يريد فحص أي شيء. لا يقرأ إلا الترويسة التي يحتاج إليها لإرسال الرفض، ولا يسجّل حركة بياناتك أبدًا.
@@ -46,7 +46,7 @@ last_update:
 
 ## ماذا يعلن كل منهما؟ {/* #what-does-each-one-state */}
 
-قُرئ عمود PCAPdroid على GitHub وF-Droid وGoogle Play في 20 ديسمبر 2026. ويقول الصف الأول «جزئيًا» لأن حظر التطبيقات فيه ميزة مدفوعة.
+قُرئ عمود PCAPdroid على GitHub وF-Droid وGoogle Play في 2 يناير 2027. ويقول الصف الأول «جزئيًا» لأن حظر التطبيقات فيه ميزة مدفوعة.
 
 | الميزة | PCAPdroid | NetCage |
 |---|---|---|
@@ -61,7 +61,7 @@ last_update:
 
 | الخطة | السعر | كما هو معلن | المصدر | تاريخ المراجعة |
 |---|---|---|---|---|
-| التطبيق | مجاني | تثبيت مجاني على Google Play، وتشير الصفحة المتاحة حاليًا إلى مشتريات داخل التطبيق من دون إظهار أسعارها. وجدار الحماية مذكور كميزة مدفوعة | [play.google.com](https://play.google.com/store/apps/details?id=com.emanuelef.remote_capture) | 20 ديسمبر 2026 |
+| التطبيق | مجاني | تثبيت مجاني على Google Play، وتشير الصفحة المتاحة حاليًا إلى مشتريات داخل التطبيق من دون إظهار أسعارها. وجدار الحماية مذكور كميزة مدفوعة | [play.google.com](https://play.google.com/store/apps/details?id=com.emanuelef.remote_capture) | 2 يناير 2027 |
 
 في NetCage الترتيب معكوس: الحظر هو الجزء المجاني، و[الجزء المدفوع](../plans-and-family.md) هو التخزين على الإنترنت.
 

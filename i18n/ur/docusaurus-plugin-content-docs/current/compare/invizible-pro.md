@@ -5,7 +5,7 @@ sidebar_label: "InviZible Pro سے"
 sidebar_position: 5
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 اگر Tor، انکرپٹڈ DNS اور I2P روٹنگ چاہیے، اور فائر وال اسی پیکج کا ایک حصہ ہو، تو InviZible Pro اسی کے لیے بنی ہے۔ NetCage اُس وقت کے لیے ہے جب ٹریفک کو کہیں سے گزارنا ہی نہ ہو: بند ایپس کے کنکشنز اسی فون پر ختم ہوتے ہیں، اور باقی سب اپنے معمول کے راستے پر چلتا ہے۔
@@ -42,7 +42,7 @@ InviZible Pro سے کچھ منتقل نہیں ہوتا، اس لیے ایپس د
 
 ## دونوں اپنے بارے میں کیا بتاتی ہیں؟ {/* #what-does-each-one-state */}
 
-20 دسمبر 2026 کو پڑھا گیا: InviZible Pro کے لیے F-Droid اور Google Play،‏ NetCage کے لیے ایپ کا اپنا کوڈ۔ جدول صرف فائر وال کا ہے؛ روٹنگ کی سطر نہیں، کیونکہ NetCage میں روٹنگ ہے ہی نہیں۔
+2 جنوری 2027 کو پڑھا گیا: InviZible Pro کے لیے F-Droid اور Google Play،‏ NetCage کے لیے ایپ کا اپنا کوڈ۔ جدول صرف فائر وال کا ہے؛ روٹنگ کی سطر نہیں، کیونکہ NetCage میں روٹنگ ہے ہی نہیں۔
 
 | فیچر | InviZible Pro | NetCage |
 |---|---|---|
@@ -57,7 +57,7 @@ InviZible Pro سے کچھ منتقل نہیں ہوتا، اس لیے ایپس د
 
 | پلان | قیمت | وہاں کیا لکھا ہے | ماخذ | دیکھا گیا |
 |---|---|---|---|---|
-| ایپ | مفت | Google Play پر مفت انسٹال؛ موجودہ قابلِ رسائی لسٹنگ ایپ کے اندر خریداری بتاتی ہے مگر چیزوں کی قیمتیں نہیں دکھاتی | [play.google.com](https://play.google.com/store/apps/details?id=pan.alexander.tordnscrypt.gp) | 20 دسمبر 2026 |
+| ایپ | مفت | Google Play پر مفت انسٹال؛ موجودہ قابلِ رسائی لسٹنگ ایپ کے اندر خریداری بتاتی ہے مگر چیزوں کی قیمتیں نہیں دکھاتی | [play.google.com](https://play.google.com/store/apps/details?id=pan.alexander.tordnscrypt.gp) | 2 جنوری 2027 |
 
 NetCage نہ روٹنگ بیچتی ہے نہ کوئی پریمیم فائر وال؛ [اس کے پلان جو بڑھاتے ہیں](../plans-and-family.md#what-do-plus-and-family-add) وہ بیک اپ، آئیکنز اور شیئر کیے ہوئے پیکس کی جگہ ہے۔
 

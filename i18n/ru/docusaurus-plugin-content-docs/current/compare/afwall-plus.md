@@ -5,7 +5,7 @@ sidebar_label: "С AFWall+"
 sidebar_position: 4
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 AFWall+ — правильный инструмент для телефона с root: правила iptables, профили и связка с Tasker, а место VPN в Android остаётся свободным. NetCage — для телефона, на котором root нет. Его поддерживаемый механизм использует место VPN и больше ничего не просит.
@@ -41,7 +41,7 @@ AFWall+ — правильный инструмент для телефона с
 
 ## Что о каждом из них указано? {/* #what-does-each-one-state */}
 
-Ответы об AFWall+ взяты с его страниц на F-Droid и в Google Play, прочитанных 20 декабря 2026 года, а о NetCage — из его кода. Сначала прочитайте строку о root.
+Ответы об AFWall+ взяты с его страниц на F-Droid и в Google Play, прочитанных 2 января 2027 года, а о NetCage — из его кода. Сначала прочитайте строку о root.
 
 | Функция | AFWall+ | NetCage |
 |---|---|---|
@@ -56,7 +56,8 @@ AFWall+ — правильный инструмент для телефона с
 
 | Тариф | Цена | Как указано | Источник | Проверено |
 |---|---|---|---|---|
-| Приложение | Бесплатно | Бесплатная установка из Google Play, пометок о рекламе и покупках в приложении нет; в README на GitHub предлагается отдельный платный ключ разблокировки в Google Play, его цена на прочитанных нами страницах не подтверждена | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall) | 20 декабря 2026 года |
+| Приложение | Бесплатно | Бесплатная установка из Google Play, пометок о рекламе и покупках в приложении нет | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall) | 2 января 2027 года |
+| AFWall+ (Donate) | 9,99 $ один раз | Платная версия в Google Play для США. README на GitHub ссылается на неё как на ключ разблокировки; она добавляет импорт настроек AFWall+ и статистику журнала | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall.donate) | 2 января 2027 года |
 
 У NetCage ключа разблокировки нет. Все функции файрвола есть в бесплатном приложении, а [Plus и Family](../plans-and-family.md) нужны для онлайн-аккаунта.
 

@@ -5,7 +5,7 @@ sidebar_label: "AFWall+ から"
 sidebar_position: 4
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 root 化したスマートフォンには、AFWall+ が向いています。Android の VPN 機能を使わずに、iptables のルール、プロファイル、Tasker との連携を使えます。NetCage は、root 化していないスマートフォンのためのものです。サポート対象のエンジンは VPN 機能を使い、それ以上のものは求めません。
@@ -41,7 +41,7 @@ NetCage に AFWall+ のルールのインポート機能はないので、ルー
 
 ## それぞれ何と書いていますか？ {/* #what-does-each-one-state */}
 
-AFWall+ の内容は、F-Droid と Google Play のページを 2026年12月20日に読んだものです。NetCage の内容は、コードをもとにしています。最初に読むべきなのは、root 化の行です。
+AFWall+ の内容は、F-Droid と Google Play のページを 2027年1月2日に読んだものです。NetCage の内容は、コードをもとにしています。最初に読むべきなのは、root 化の行です。
 
 | 機能 | AFWall+ | NetCage |
 |---|---|---|
@@ -56,7 +56,8 @@ AFWall+ の内容は、F-Droid と Google Play のページを 2026年12月20日
 
 | プラン | 料金 | 記載内容 | 出典 | 確認日 |
 |---|---|---|---|---|
-| アプリ | 無料 | Google Play で無料インストール。広告とアプリ内購入の表示はありません。GitHub の README では、Google Play の別売りの有料解除キーを案内しています。価格は、確認したページではわかりませんでした | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall) | 2026年12月20日 |
+| アプリ | 無料 | Google Play で無料インストール。広告とアプリ内購入の表示はありません | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall) | 2027年1月2日 |
+| AFWall+ (Donate) | US$9.99（1 回払い） | 米国の Google Play にある有料版。GitHub の README では解除キーとしてリンクされています。AFWall+ の設定の読み込みとログの統計が加わります | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall.donate) | 2027年1月2日 |
 
 NetCage に解除キーはありません。ファイアウォールの機能はすべて無料のアプリに入っていて、[Plus と Family](../plans-and-family.md) はオンラインのアカウントのためのものです。
 

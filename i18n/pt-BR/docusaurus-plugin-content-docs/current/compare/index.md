@@ -5,7 +5,7 @@ sidebar_label: "Vindo de outro firewall"
 sidebar_position: 1
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 Todo app desta página quer decidir o que seus outros apps podem alcançar, e a maioria usa para isso a única vaga de VPN do Android. Por isso, a dúvida raramente é acrescentar o NetCage ao que você já tem. Você está escolhendo qual deles ocupa a vaga.
@@ -16,17 +16,17 @@ Cada página diz quem deve ficar, o que deixa de funcionar na troca e como refaz
 
 | App | O que é | Verificado |
 |---|---|---|
-| [NetGuard](./netguard.md) | Um firewall para Android sem root que permite ou nega a internet por app no Wi-Fi e nos dados móveis, com filtragem paga por endereço. | 20 de dezembro de 2026 |
-| [Rethink: DNS + Firewall + VPN](./rethinkdns.md) | Um app Android de código aberto que reúne um resolvedor de DNS, um firewall por aplicativo e conexões de VPN WireGuard. | 20 de dezembro de 2026 |
-| [AFWall+](./afwall-plus.md) | Uma interface para o firewall iptables em celulares Android com root, que escolhe quais apps podem usar Wi-Fi, dados móveis, roaming, LAN e VPN. | 20 de dezembro de 2026 |
-| [InviZible Pro](./invizible-pro.md) | Um app de privacidade para Android que reúne Tor, DNSCrypt e I2P, com um firewall que permite ou bloqueia a internet por app. | 20 de dezembro de 2026 |
-| [TrackerControl](./trackercontrol.md) | O app Android de um projeto de pesquisa que mostra quais empresas de rastreamento seus apps contatam e bloqueia rastreadores por uma VPN local. | 20 de dezembro de 2026 |
-| [Blokada](./blokada.md) | Um bloqueador de anúncios e rastreadores para Android e iOS, com um app gratuito de código aberto e edições por assinatura para bloqueio na nuvem, controles para a família e VPN. | 20 de dezembro de 2026 |
-| [Karma Firewall](./karma-firewall.md) | Um pequeno firewall de código aberto para Android no F-Droid: escolha os apps cujo tráfego quer bloquear, sem regras de IP ou porta para aprender. | 20 de dezembro de 2026 |
-| [GlassWire Data Usage Monitor](./glasswire.md) | Um monitor de uso de dados para Android com gráficos, alertas de limite de dados e um firewall baseado em VpnService para bloquear apps. | 20 de dezembro de 2026 |
-| [AdGuard Ad Blocker for Android](./adguard-android.md) | Um bloqueador de anúncios para Android que filtra anúncios e rastreadores em navegadores e apps por uma VPN local, vendido com licença anual ou vitalícia. | 20 de dezembro de 2026 |
-| [PCAPdroid](./pcapdroid.md) | Um monitor de rede de código aberto para Android que captura e analisa o tráfego dos apps sem root, com um firewall pago à parte. | 20 de dezembro de 2026 |
-| [Firewall No Root: App Firewall](./firewall-no-root.md) | Um firewall para Android sem root, da Alemanha, que permite ou bloqueia a internet por app, separadamente no Wi-Fi e nos dados móveis, com regras de host opcionais e troca de DNS. | 20 de dezembro de 2026 |
+| [NetGuard](./netguard.md) | Um firewall para Android sem root que permite ou nega a internet por app no Wi-Fi e nos dados móveis, com filtragem paga por endereço. | 2 de janeiro de 2027 |
+| [Rethink: DNS + Firewall + VPN](./rethinkdns.md) | Um app Android de código aberto que reúne um resolvedor de DNS, um firewall por aplicativo e conexões de VPN WireGuard. | 2 de janeiro de 2027 |
+| [AFWall+](./afwall-plus.md) | Uma interface para o firewall iptables em celulares Android com root, que escolhe quais apps podem usar Wi-Fi, dados móveis, roaming, LAN e VPN. | 2 de janeiro de 2027 |
+| [InviZible Pro](./invizible-pro.md) | Um app de privacidade para Android que reúne Tor, DNSCrypt e I2P, com um firewall que permite ou bloqueia a internet por app. | 2 de janeiro de 2027 |
+| [TrackerControl](./trackercontrol.md) | O app Android de um projeto de pesquisa que mostra quais empresas de rastreamento seus apps contatam e bloqueia rastreadores por uma VPN local. | 2 de janeiro de 2027 |
+| [Blokada](./blokada.md) | Um bloqueador de anúncios e rastreadores para Android e iOS, com um app gratuito de código aberto e edições por assinatura para bloqueio na nuvem, controles para a família e VPN. | 2 de janeiro de 2027 |
+| [Karma Firewall](./karma-firewall.md) | Um pequeno firewall de código aberto para Android no F-Droid: escolha os apps cujo tráfego quer bloquear, sem regras de IP ou porta para aprender. | 2 de janeiro de 2027 |
+| [GlassWire Data Usage Monitor](./glasswire.md) | Um monitor de uso de dados para Android com gráficos, alertas de limite de dados e um firewall baseado em VpnService para bloquear apps. | 2 de janeiro de 2027 |
+| [AdGuard Ad Blocker for Android](./adguard-android.md) | Um bloqueador de anúncios para Android que filtra anúncios e rastreadores em navegadores e apps por uma VPN local, vendido com licença anual ou vitalícia. | 2 de janeiro de 2027 |
+| [PCAPdroid](./pcapdroid.md) | Um monitor de rede de código aberto para Android que captura e analisa o tráfego dos apps sem root, com um firewall pago à parte. | 2 de janeiro de 2027 |
+| [Firewall No Root: App Firewall](./firewall-no-root.md) | Um firewall para Android sem root, da Alemanha, que permite ou bloqueia a internet por app, separadamente no Wi-Fi e nos dados móveis, com regras de host opcionais e troca de DNS. | 2 de janeiro de 2027 |
 
 ## O que não muda, seja qual for o app que você deixa? {/* #what-is-the-same-whichever-app-i-leave */}
 

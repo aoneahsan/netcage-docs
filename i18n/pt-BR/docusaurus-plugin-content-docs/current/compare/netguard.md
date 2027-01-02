@@ -5,7 +5,7 @@ sidebar_label: "Do NetGuard"
 sidebar_position: 2
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 Fique com o NetGuard se você quer um firewall de código aberto que já está no Google Play e no F-Droid, com filtragem opcional por endereço e registros de tráfego. O NetCage é mais restrito: uma chave por app e nada para ajustar. Um app bloqueado é recusado neste celular, em primeiro e em segundo plano, e o resto do celular continua online.
@@ -41,7 +41,7 @@ O NetCage não importa nenhuma configuração do NetGuard, então você escolhe 
 
 ## O que cada um afirma? {/* #what-does-each-one-state */}
 
-A coluna do NetGuard foi lida no site dele, no F-Droid e no Google Play em 20 de dezembro de 2026. A do NetCage vem do código dele.
+A coluna do NetGuard foi lida no site dele, no F-Droid e no Google Play em 2 de janeiro de 2027. A do NetCage vem do código dele.
 
 | Recurso | NetGuard | NetCage |
 |---|---|---|
@@ -56,8 +56,8 @@ A coluna do NetGuard foi lida no site dele, no F-Droid e no Google Play em 20 de
 
 | Plano | Preço | Como está na fonte | Fonte | Verificado |
 |---|---|---|---|---|
-| App | Grátis | Instalação gratuita no Google Play; a página atual indica compras no app, mas não mostra os preços dos itens | [play.google.com](https://play.google.com/store/apps/details?id=eu.faircode.netguard) | 20 de dezembro de 2026 |
-| Recursos pro fora do Google Play | 0.10 €, pagamento único | Uma doação única de EUR 0,10 ou mais libera os recursos pro uma vez; EUR 7 ou mais os libera em todos os seus dispositivos | [netguard.me](https://netguard.me/) | 20 de dezembro de 2026 |
+| App | Grátis | Instalação gratuita no Google Play; a página atual indica compras no app, mas não mostra os preços dos itens | [play.google.com](https://play.google.com/store/apps/details?id=eu.faircode.netguard) | 2 de janeiro de 2027 |
+| Recursos pro fora do Google Play | 0.10 €, pagamento único | Uma doação única de EUR 0,10 ou mais libera os recursos pro uma vez; EUR 7 ou mais os libera em todos os seus dispositivos | [netguard.me](https://netguard.me/) | 2 de janeiro de 2027 |
 
 O firewall do NetCage também é grátis. Os [planos pagos](../plans-and-family.md#what-do-plus-and-family-add) tratam do histórico de backup e do resto do espaço online.
 

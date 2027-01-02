@@ -5,7 +5,7 @@ sidebar_label: "D’InviZible Pro"
 sidebar_position: 5
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 Si vous voulez Tor, le DNS chiffré et le routage I2P, avec un pare-feu parmi le reste, InviZible Pro est fait pour cela. NetCage sert à n’envoyer votre trafic nulle part : les connexions bloquées se terminent sur ce téléphone, et tout le reste suit son chemin normal.
@@ -42,7 +42,7 @@ Rien ne se transfère d’InviZible Pro : vous choisiriez donc vos applis de n
 
 ## Que déclare chacune ? {/* #what-does-each-one-state */}
 
-Relevé le 20 décembre 2026 : F-Droid et Google Play pour InviZible Pro, le code de l’appli pour NetCage. Le tableau ne couvre que le pare-feu ; le routage n’a pas de ligne, car NetCage n’en fait pas.
+Relevé le 2 janvier 2027 : F-Droid et Google Play pour InviZible Pro, le code de l’appli pour NetCage. Le tableau ne couvre que le pare-feu ; le routage n’a pas de ligne, car NetCage n’en fait pas.
 
 | Fonction | InviZible Pro | NetCage |
 |---|---|---|
@@ -57,7 +57,7 @@ Relevé le 20 décembre 2026 : F-Droid et Google Play pour InviZible Pro, le c
 
 | Forfait | Prix | Selon la source | Source | Vérifié |
 |---|---|---|---|---|
-| Appli | Gratuit | Installation gratuite sur Google Play ; la fiche accessible actuelle indique des achats intégrés mais n’en affiche pas les prix | [play.google.com](https://play.google.com/store/apps/details?id=pan.alexander.tordnscrypt.gp) | 20 décembre 2026 |
+| Appli | Gratuit | Installation gratuite sur Google Play ; la fiche accessible actuelle indique des achats intégrés mais n’en affiche pas les prix | [play.google.com](https://play.google.com/store/apps/details?id=pan.alexander.tordnscrypt.gp) | 2 janvier 2027 |
 
 NetCage ne vend ni routage ni pare-feu premium ; [ce qu’ajoutent ses forfaits](../plans-and-family.md#what-do-plus-and-family-add), c’est de la place pour les sauvegardes, les icônes et les packs partagés.
 

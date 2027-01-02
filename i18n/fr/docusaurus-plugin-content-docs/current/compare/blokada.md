@@ -5,7 +5,7 @@ sidebar_label: "De Blokada"
 sidebar_position: 7
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 Blokada est ce qu’il vous faut si le but est de retirer publicités et traqueurs dans toutes les applis et tous les navigateurs, avec une édition familiale en plus. NetCage fait autre chose : il met une appli choisie entièrement hors ligne en fermant sa route, et laisse les listes de publicités et le filtrage de contenu à des applis comme Blokada.
@@ -19,7 +19,7 @@ Android ne laisse qu’une appli à la fois occuper l’emplacement VPN. Les pag
 ## Laquelle convient à votre foyer ? {/* #which-one-fits-your-household */}
 
 - **Quelqu’un a un iPhone.** Blokada couvre Android et iOS. NetCage est une appli Android, et il n’existe pas de version iPhone.
-- **Le problème, ce sont les publicités.** Blokada. NetCage ne bloque aucune publicité, dans aucune appli ni aucun navigateur.
+- **Le problème, ce sont les publicités.** Blokada. NetCage ne bloque aucune publicité, dans aucune appli ni aucun navigateur. Depuis la version 1.14.0, [Moins de publicités](../fewer-ads-and-no-new-apps.md) peut faire interroger AdGuard DNS par Android.
 - **Le problème, c’est une appli.** Un jeu qu’un enfant ouvre sans cesse en ligne, ou une appli qui se synchronise toute la journée en données mobiles. NetCage met cette appli hors ligne et laisse les autres comme elles étaient.
 
 ## Qu’est-ce qui revient si je change ? {/* #what-comes-back-if-i-switch */}
@@ -44,19 +44,21 @@ NetCage n’importe rien de Blokada. Il n’y a pas de listes à transférer, se
 
 ## Que déclare chacune ? {/* #what-does-each-one-state */}
 
-Deux lignes, toutes deux relevées sur blokada.org le 20 décembre 2026. Ses pages ne disent pas si elle coupe Internet à une appli choisie, continue de bloquer en arrière-plan, affiche des publicités ou vend des achats intégrés. Nous avons laissé ces quatre lignes de côté, car une page qui ne dit rien ne dit pas non.
+Quatre lignes, relevées sur blokada.org et Google Play le 2 janvier 2027. Les pages de Blokada ne disent pas si elle coupe Internet à une appli choisie ni si elle continue de bloquer en arrière-plan. Nous avons laissé ces deux lignes de côté, car une page qui ne dit rien ne dit pas non.
 
 | Fonction | Blokada | NetCage |
 |---|---|---|
 | Sans root | Oui ([blokada.org](https://blokada.org/)) | Oui |
 | Code open source | Oui ([blokada.org](https://blokada.org/)) | Non |
+| Affiche des publicités | Non ([play.google.com](https://play.google.com/store/apps/details?id=org.blokada.sex)) | En partie. Des promotions pour les propres applis du développeur seulement. Aucune régie publicitaire. |
+| Achats intégrés | Oui ([play.google.com](https://play.google.com/store/apps/details?id=org.blokada.sex)) | Non |
 
 ## Combien coûte Blokada ? {/* #what-does-blokada-cost */}
 
 | Forfait | Prix | Selon la source | Source | Vérifié |
 |---|---|---|---|---|
-| Blokada 5 pour Android | Gratuit | Gratuit | [blokada.org](https://blokada.org/faq/#what-does-blokada-cost) | 20 décembre 2026 |
-| Blokada 6, Blokada Family et Blokada Plus | Aucun montant publié | Sur devis seulement : abonnement avec un essai gratuit de 7 jours ; les prix varient selon le pays et le store et s’affichent avant le paiement | [blokada.org](https://blokada.org/faq/#what-does-blokada-cost) | 20 décembre 2026 |
+| Blokada 5 pour Android | Gratuit | Gratuit | [blokada.org](https://blokada.org/faq/#what-does-blokada-cost) | 2 janvier 2027 |
+| Blokada 6, Blokada Family et Blokada Plus | Aucun montant publié | Sur devis seulement : abonnement avec un essai gratuit de 7 jours ; les prix varient selon le pays et le store et s’affichent avant le paiement | [blokada.org](https://blokada.org/faq/#what-does-blokada-cost) | 2 janvier 2027 |
 
 NetCage n’a pas d’essai, car [son pare-feu est gratuit](../plans-and-family.md#do-i-need-a-plan-to-cage-apps).
 

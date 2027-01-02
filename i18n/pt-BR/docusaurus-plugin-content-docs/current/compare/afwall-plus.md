@@ -5,7 +5,7 @@ sidebar_label: "Do AFWall+"
 sidebar_position: 4
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 O AFWall+ é a ferramenta certa em um celular com root: regras de iptables, perfis e integração com o Tasker, sem ocupar a vaga de VPN do Android. O NetCage é para um celular sem root. O mecanismo com suporte dele usa a vaga de VPN e não pede mais nada.
@@ -41,7 +41,7 @@ Suas regras ficam no AFWall+, porque o NetCage não tem importação para elas. 
 
 ## O que cada um afirma? {/* #what-does-each-one-state */}
 
-As respostas do AFWall+ vêm das páginas dele no F-Droid e no Google Play, lidas em 20 de dezembro de 2026; as do NetCage vêm do código dele. A linha sobre root é a que vale ler primeiro.
+As respostas do AFWall+ vêm das páginas dele no F-Droid e no Google Play, lidas em 2 de janeiro de 2027; as do NetCage vêm do código dele. A linha sobre root é a que vale ler primeiro.
 
 | Recurso | AFWall+ | NetCage |
 |---|---|---|
@@ -56,7 +56,8 @@ As respostas do AFWall+ vêm das páginas dele no F-Droid e no Google Play, lida
 
 | Plano | Preço | Como está na fonte | Fonte | Verificado |
 |---|---|---|---|---|
-| App | Grátis | Instalação gratuita no Google Play, sem indicação de anúncios nem de compras no app; o README no GitHub oferece uma chave de desbloqueio paga, separada, no Google Play, com preço não confirmado nas páginas que lemos | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall) | 20 de dezembro de 2026 |
+| App | Grátis | Instalação gratuita no Google Play, sem indicação de anúncios nem de compras no app | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall) | 2 de janeiro de 2027 |
+| AFWall+ (Donate) | US$ 9,99, pagamento único | A edição paga no Google Play dos Estados Unidos. O README no GitHub aponta para ela como a chave de desbloqueio; ela acrescenta a importação das preferências do AFWall+ e estatísticas do registro | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall.donate) | 2 de janeiro de 2027 |
 
 O NetCage não tem chave de desbloqueio. Todos os recursos do firewall estão no app grátis, e [Plus e Family](../plans-and-family.md) tratam da conta online.
 

@@ -5,7 +5,7 @@ sidebar_label: "TrackerControl から"
 sidebar_position: 6
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 TrackerControl は、アプリがどの企業と通信しているかを見て、アプリをオンラインにしたままトラッカーをブロックするためのものです。NetCage は、代わりにアプリ全体をオフラインにするためのものです。オンラインのままのアプリの中はフィルタリングしません。
@@ -42,7 +42,7 @@ TrackerControl の一覧にあるアプリの 1 つ 1 つについて、考え�
 
 ## それぞれ何と書いていますか？ {/* #what-does-each-one-state */}
 
-TrackerControl の側は、公式サイト、F-Droid、Google Play を 2026年12月20日に読んだものです。どのページにもトラッカーのブロックの説明はありますが、アプリ全体を切るスイッチの記載はなく、2 つの行にそう書いているのはそのためです。
+TrackerControl の側は、公式サイト、F-Droid、Google Play を 2027年1月2日に読んだものです。どのページにもトラッカーのブロックの説明はありますが、アプリ全体を切るスイッチの記載はなく、2 つの行にそう書いているのはそのためです。
 
 | 機能 | TrackerControl | NetCage |
 |---|---|---|
@@ -57,7 +57,7 @@ TrackerControl の側は、公式サイト、F-Droid、Google Play を 2026年12
 
 | プラン | 料金 | 記載内容 | 出典 | 確認日 |
 |---|---|---|---|---|
-| アプリ | 無料 | F-Droid には、今後もずっと無料でオープンソースであると書かれています。Google Play 版は TrackerControl Slim で、無料インストール、広告とアプリ内購入の表示はありません | [f-droid.org](https://f-droid.org/en/packages/net.kollnig.missioncontrol.fdroid/) | 2026年12月20日 |
+| アプリ | 無料 | F-Droid には、今後もずっと無料でオープンソースであると書かれています。Google Play 版は TrackerControl Slim で、無料インストール、広告とアプリ内購入の表示はありません | [f-droid.org](https://f-droid.org/en/packages/net.kollnig.missioncontrol.fdroid/) | 2027年1月2日 |
 
 NetCage のファイアウォールも無料です。ただしオープンソースではなく、開発者自身のアプリの宣伝を表示します。
 

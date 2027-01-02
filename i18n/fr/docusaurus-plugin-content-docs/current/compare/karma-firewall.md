@@ -5,7 +5,7 @@ sidebar_label: "De Karma Firewall"
 sidebar_position: 8
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 Karma Firewall vous convient si vous voulez une toute petite appli open source, venue de F-Droid, qui n’a elle-même aucune autorisation Internet. NetCage est la plus grosse des deux : règles Wi-Fi et mobile, horaires, Cage Packs à partager, et un service de premier plan qui maintient le blocage après un redémarrage.
@@ -43,7 +43,7 @@ Votre liste de Karma Firewall ne se transfère pas : vous choisiriez donc les 
 
 ## Que déclare chacune ? {/* #what-does-each-one-state */}
 
-Deux faits seulement ont pu être relevés sur la page F-Droid de Karma Firewall le 20 décembre 2026. Ni root, ni le blocage en arrière-plan, ni les publicités, ni les achats intégrés n’y sont mentionnés, pas plus que sur sa propre page : ces lignes manquent donc ici.
+Deux faits seulement ont pu être relevés sur la page F-Droid de Karma Firewall le 2 janvier 2027. Ni root, ni le blocage en arrière-plan, ni les publicités, ni les achats intégrés n’y sont mentionnés, pas plus que sur sa propre page : ces lignes manquent donc ici.
 
 | Fonction | Karma Firewall | NetCage |
 |---|---|---|
@@ -54,7 +54,7 @@ Deux faits seulement ont pu être relevés sur la page F-Droid de Karma Firewall
 
 | Forfait | Prix | Selon la source | Source | Vérifié |
 |---|---|---|---|---|
-| Appli | Gratuit | Téléchargement gratuit depuis F-Droid, les versions GitHub ou le site du développeur ; le développeur accepte un don volontaire, le prix d’un café | [f-droid.org](https://f-droid.org/en/packages/net.stargw.fok/) | 20 décembre 2026 |
+| Appli | Gratuit | Téléchargement gratuit depuis F-Droid, les versions GitHub ou le site du développeur ; le développeur accepte un don volontaire, le prix d’un café | [f-droid.org](https://f-droid.org/en/packages/net.stargw.fok/) | 2 janvier 2027 |
 
 Les deux sont gratuites comme pare-feu. Les forfaits payants de NetCage paient de la [place en ligne](../plans-and-family.md), dont Karma Firewall n’a pas besoin.
 

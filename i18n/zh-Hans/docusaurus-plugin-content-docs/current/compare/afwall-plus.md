@@ -5,7 +5,7 @@ sidebar_label: "从 AFWall+ 换过来"
 sidebar_position: 4
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 在已 Root 的手机上，AFWall+ 是合适的工具：有 iptables 规则、配置文件和 Tasker 联动，又不占用 Android 的 VPN 通道。NetCage 则是给没有 Root 的手机用的，它受支持的引擎使用 VPN 通道，除此之外别无要求。
@@ -41,7 +41,7 @@ NetCage 确实带有 Root 引擎，但它要你自己开启，属于实验性功
 
 ## 双方各自怎么说？ {/* #what-does-each-one-state */}
 
-AFWall+ 的答案于 2026 年 12 月 20 日读自它的 F-Droid 和 Google Play 页面；NetCage 的来自它的代码。请先看 Root 那一行。
+AFWall+ 的答案于 2027 年 1 月 2 日读自它的 F-Droid 和 Google Play 页面；NetCage 的来自它的代码。请先看 Root 那一行。
 
 | 功能 | AFWall+ | NetCage |
 |---|---|---|
@@ -56,7 +56,8 @@ AFWall+ 的答案于 2026 年 12 月 20 日读自它的 F-Droid 和 Google Play 
 
 | 套餐 | 价格 | 页面说明 | 来源 | 核对日期 |
 |---|---|---|---|---|
-| 应用 | 免费 | 在 Google Play 上免费安装，没有广告或应用内购买标记；GitHub README 提到 Google Play 上另有付费的解锁密钥，我们阅读的页面上未能确认价格 | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall) | 2026 年 12 月 20 日 |
+| 应用 | 免费 | 在 Google Play 上免费安装，没有广告或应用内购买标记 | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall) | 2027 年 1 月 2 日 |
+| AFWall+ (Donate) | 一次性 US$9.99 | Google Play 美国区的付费版。GitHub README 把它作为解锁密钥链接；它多出的是导入 AFWall+ 偏好设置和日志统计 | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall.donate) | 2027 年 1 月 2 日 |
 
 NetCage 这边没有解锁密钥。防火墙的每项功能都在免费应用里，[Plus 和 Family](../plans-and-family.md) 是为在线账号准备的。
 

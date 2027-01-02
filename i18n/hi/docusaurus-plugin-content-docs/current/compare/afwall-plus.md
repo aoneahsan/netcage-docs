@@ -5,7 +5,7 @@ sidebar_label: "AFWall+ से"
 sidebar_position: 4
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 रूट किए हुए फ़ोन पर AFWall+ सही औज़ार है: iptables के नियम, प्रोफ़ाइल और Tasker से जुड़ाव, और Android का VPN स्लॉट ख़ाली। NetCage उस फ़ोन के लिए है जो रूट नहीं है। जिस इंजन के लिए हम सहायता देते हैं, वह VPN स्लॉट इस्तेमाल करता है और उससे ज़्यादा कुछ नहीं माँगता।
@@ -41,7 +41,7 @@ NetCage में एक रूट इंजन भी है, पर वह व
 
 ## दोनों अपने बारे में क्या बताते हैं? {/* #what-does-each-one-state */}
 
-AFWall+ के जवाब 20 दिसंबर 2026 को उसके F-Droid और Google Play पेज पर पढ़े गए; NetCage के उसके कोड से हैं। सबसे पहले रूट वाली पंक्ति देखें।
+AFWall+ के जवाब 2 जनवरी 2027 को उसके F-Droid और Google Play पेज पर पढ़े गए; NetCage के उसके कोड से हैं। सबसे पहले रूट वाली पंक्ति देखें।
 
 | सुविधा | AFWall+ | NetCage |
 |---|---|---|
@@ -56,7 +56,8 @@ AFWall+ के जवाब 20 दिसंबर 2026 को उसके F-Dro
 
 | प्लान | क़ीमत | स्रोत में क्या लिखा है | स्रोत | जाँच की तारीख़ |
 |---|---|---|---|---|
-| ऐप | मुफ़्त | Google Play पर मुफ़्त इंस्टॉल, विज्ञापन या ऐप के भीतर ख़रीदारी का लेबल नहीं; GitHub का README Google Play पर एक अलग पेड अनलॉक कुंजी बताता है, जिसकी क़ीमत की पुष्टि हमारे पढ़े हुए पेज पर नहीं हुई | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall) | 20 दिसंबर 2026 |
+| ऐप | मुफ़्त | Google Play पर मुफ़्त इंस्टॉल, विज्ञापन या ऐप के भीतर ख़रीदारी का लेबल नहीं | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall) | 2 जनवरी 2027 |
+| AFWall+ (Donate) | US$9.99 एक बार | अमेरिका के Google Play पर पेड संस्करण। GitHub का README इसे अनलॉक कुंजी के रूप में लिंक करता है; AFWall+ की प्राथमिकताएँ इंपोर्ट करना और लॉग के आँकड़े इसकी अतिरिक्त सुविधाएँ हैं | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall.donate) | 2 जनवरी 2027 |
 
 NetCage में अनलॉक करने वाला कोई अलग ऐप नहीं है। फ़ायरवॉल की हर सुविधा मुफ़्त ऐप में है, और [Plus और Family](../plans-and-family.md) ऑनलाइन खाते के लिए हैं।
 

@@ -5,7 +5,7 @@ sidebar_label: "NetGuard から"
 sidebar_position: 2
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 現在 Google Play と F-Droid で入手でき、必要に応じてアドレス別のフィルタリングと通信ログを使えるオープンソースのファイアウォールがほしいなら、NetGuard を使い続けてください。NetCage はもっと役割が狭く、アプリごとに 1 つのスイッチがあるだけで、細かい調整はありません。通信オフのアプリは、フォアグラウンドでもバックグラウンドでも、このスマートフォン上で拒否されます。ほかはオンラインのままです。
@@ -41,7 +41,7 @@ NetCage は NetGuard の設定をインポートしないので、アプリは�
 
 ## それぞれ何と書いていますか？ {/* #what-does-each-one-state */}
 
-NetGuard の列は、公式サイト、F-Droid、Google Play を 2026年12月20日に読んだものです。NetCage の列は、コードをもとにしています。
+NetGuard の列は、公式サイト、F-Droid、Google Play を 2027年1月2日に読んだものです。NetCage の列は、コードをもとにしています。
 
 | 機能 | NetGuard | NetCage |
 |---|---|---|
@@ -56,8 +56,8 @@ NetGuard の列は、公式サイト、F-Droid、Google Play を 2026年12月20�
 
 | プラン | 料金 | 記載内容 | 出典 | 確認日 |
 |---|---|---|---|---|
-| アプリ | 無料 | Google Play で無料インストール。現在確認できる掲載ページにはアプリ内購入の表示がありますが、各アイテムの価格は示されていません | [play.google.com](https://play.google.com/store/apps/details?id=eu.faircode.netguard) | 2026年12月20日 |
-| Google Play 以外での Pro 機能 | €0.10（1 回払い） | EUR 0.10 以上の 1 回の寄付で Pro 機能を 1 回解除。EUR 7 以上で、所有するすべての端末で解除 | [netguard.me](https://netguard.me/) | 2026年12月20日 |
+| アプリ | 無料 | Google Play で無料インストール。現在確認できる掲載ページにはアプリ内購入の表示がありますが、各アイテムの価格は示されていません | [play.google.com](https://play.google.com/store/apps/details?id=eu.faircode.netguard) | 2027年1月2日 |
+| Google Play 以外での Pro 機能 | €0.10（1 回払い） | EUR 0.10 以上の 1 回の寄付で Pro 機能を 1 回解除。EUR 7 以上で、所有するすべての端末で解除 | [netguard.me](https://netguard.me/) | 2027年1月2日 |
 
 NetCage のファイアウォールも無料です。[有料プラン](../plans-and-family.md#what-do-plus-and-family-add)は、バックアップの履歴など、オンラインの枠のためのものです。
 

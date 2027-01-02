@@ -5,7 +5,7 @@ sidebar_label: "从 AdGuard 换过来"
 sidebar_position: 10
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 AdGuard 用来过滤掉常用应用里的广告和跟踪器，一份许可覆盖多部设备。NetCage 直接拒绝选定的应用联网，而不是过滤它，不用安装证书，也不用管理许可。
@@ -41,7 +41,7 @@ NetCage 的安装方式你应该不陌生：和 AdGuard Android 版一样，它�
 
 ## 双方各自怎么说？ {/* #what-does-each-one-state */}
 
-2026 年 12 月 20 日，在 adguard.com 上只能读到一行。网站没有说明 AdGuard 是否能断开选定的某个应用的网络、是否在后台仍然拦截、是否开源、是否显示广告，以及是否有应用内购买，所以有五行没有列出。
+2027 年 1 月 2 日，在 adguard.com 上只能读到一行。网站没有说明 AdGuard 是否能断开选定的某个应用的网络、是否在后台仍然拦截、是否开源、是否显示广告，以及是否有应用内购买，所以有五行没有列出。
 
 | 功能 | AdGuard Ad Blocker for Android | NetCage |
 |---|---|---|
@@ -51,9 +51,9 @@ NetCage 的安装方式你应该不陌生：和 AdGuard Android 版一样，它�
 
 | 套餐 | 价格 | 页面说明 | 来源 | 核对日期 |
 |---|---|---|---|---|
-| 免费版本 | 免费 | 免费版本拦截浏览器中的广告；网站上写明它不能过滤应用 | [adguard.com](https://adguard.com/en/adguard-android/overview.html) | 2026 年 12 月 20 日 |
-| 个人许可 | 以当前报价为准 | 覆盖 3 部设备，提供一年和终身两种选择。能访问的页面没有显示当前价格，请到购买页面查看报价 | [adguard.com](https://adguard.com/en/license.html) | 2026 年 12 月 20 日 |
-| 家庭许可 | 以当前报价为准 | 覆盖 9 部设备，提供一年和终身两种选择。能访问的页面没有显示当前价格，请到购买页面查看报价 | [adguard.com](https://adguard.com/en/license.html) | 2026 年 12 月 20 日 |
+| 免费版本 | 免费 | 免费版本拦截浏览器中的广告；网站上写明它不能过滤应用 | [adguard.com](https://adguard.com/en/adguard-android/overview.html) | 2027 年 1 月 2 日 |
+| 个人许可 | 以当前报价为准 | 覆盖 3 部设备，提供一年和终身两种选择。能访问的页面没有显示当前价格，请到购买页面查看报价 | [adguard.com](https://adguard.com/en/license.html) | 2027 年 1 月 2 日 |
+| 家庭许可 | 以当前报价为准 | 覆盖 9 部设备，提供一年和终身两种选择。能访问的页面没有显示当前价格，请到购买页面查看报价 | [adguard.com](https://adguard.com/en/license.html) | 2027 年 1 月 2 日 |
 
 NetCage 没有按设备计算的许可。装在哪部手机上，防火墙都免费；[Family](../plans-and-family.md#how-does-family-work) 按账号计算，不按设备计算。
 

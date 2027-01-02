@@ -5,7 +5,7 @@ sidebar_label: "Rethink から"
 sidebar_position: 3
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 暗号化 DNS、ブロックリスト、WireGuard も同じアプリで使いたく、設定も苦にならないなら、Rethink が向いています。選んだアプリの通信を止めたいだけで、DNS、VPN サーバー、ブロックリストには触れたくないなら、NetCage が向いています。
@@ -43,7 +43,7 @@ Rethink の設定は引き継げないので、アプリは選び直すことに
 
 ## それぞれ何と書いていますか？ {/* #what-does-each-one-state */}
 
-Rethink の内容は F-Droid と Google Play で、NetCage の内容はコードで、2026年12月20日に確認しました。どちらのページにも root 化が必要かどうかが書かれていないため、Rethink の側に 1 行だけ空白があります。
+Rethink の内容は F-Droid と Google Play で、NetCage の内容はコードで、2027年1月2日に確認しました。どちらのページにも root 化が必要かどうかが書かれていないため、Rethink の側に 1 行だけ空白があります。
 
 | 機能 | Rethink: DNS + Firewall + VPN | NetCage |
 |---|---|---|
@@ -58,7 +58,7 @@ Rethink の内容は F-Droid と Google Play で、NetCage の内容はコード
 
 | プラン | 料金 | 記載内容 | 出典 | 確認日 |
 |---|---|---|---|---|
-| アプリ | 無料 | Google Play で無料インストール。現在確認できる掲載ページにはアプリ内購入の表示がありますが、各アイテムの価格は示されていません。公式サイトは、Android アプリを無料かつオープンソースと説明しています | [play.google.com](https://play.google.com/store/apps/details?id=com.celzero.bravedns) | 2026年12月20日 |
+| アプリ | 無料 | Google Play で無料インストール。現在確認できる掲載ページにはアプリ内購入の表示がありますが、各アイテムの価格は示されていません。公式サイトは、Android アプリを無料かつオープンソースと説明しています | [play.google.com](https://play.google.com/store/apps/details?id=com.celzero.bravedns) | 2027年1月2日 |
 
 Rethink のウェブサイトには、アプリとは別に、クラウド DNS の有料プランについての記載もあります。NetCage にも[独自のプラン](https://netcage.aoneahsan.com/pricing)がありますが、どのプランでもファイアウォールの働きは変わりません。
 

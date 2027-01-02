@@ -5,7 +5,7 @@ sidebar_label: "من TrackerControl"
 sidebar_position: 6
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 الغرض من TrackerControl هو معرفة الشركات التي يتواصل معها تطبيق وحظر أدوات التتبع مع بقاء التطبيق متصلًا. أما NetCage فلقطع الاتصال عن التطبيق كله بدل ذلك. ولا يرشّح داخل تطبيق تركته متصلًا.
@@ -43,7 +43,7 @@ last_update:
 
 ## ماذا يعلن كل منهما؟ {/* #what-does-each-one-state */}
 
-قُرئ جانب TrackerControl على موقعه وعلى F-Droid وGoogle Play في 20 ديسمبر 2026. تصف صفحاته حظر أدوات التتبع ولا تصف أبدًا مفتاحًا لتطبيق كامل، ولهذا يذكر صفان ذلك.
+قُرئ جانب TrackerControl على موقعه وعلى F-Droid وGoogle Play في 2 يناير 2027. تصف صفحاته حظر أدوات التتبع ولا تصف أبدًا مفتاحًا لتطبيق كامل، ولهذا يذكر صفان ذلك.
 
 | الميزة | TrackerControl | NetCage |
 |---|---|---|
@@ -58,7 +58,7 @@ last_update:
 
 | الخطة | السعر | كما هو معلن | المصدر | تاريخ المراجعة |
 |---|---|---|---|---|
-| التطبيق | مجاني | يقول F-Droid إنه سيبقى دائمًا مجانيًا ومفتوح المصدر، ونسخة Google Play هي TrackerControl Slim، بتثبيت مجاني وبلا وسم إعلانات أو مشتريات داخل التطبيق | [f-droid.org](https://f-droid.org/en/packages/net.kollnig.missioncontrol.fdroid/) | 20 ديسمبر 2026 |
+| التطبيق | مجاني | يقول F-Droid إنه سيبقى دائمًا مجانيًا ومفتوح المصدر، ونسخة Google Play هي TrackerControl Slim، بتثبيت مجاني وبلا وسم إعلانات أو مشتريات داخل التطبيق | [f-droid.org](https://f-droid.org/en/packages/net.kollnig.missioncontrol.fdroid/) | 2 يناير 2027 |
 
 جدار الحماية في NetCage بلا تكلفة أيضًا. لكنه ليس مفتوح المصدر، ويعرض ترويجًا لتطبيقات مطوّره نفسه.
 

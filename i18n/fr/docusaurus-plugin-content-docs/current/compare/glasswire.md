@@ -5,7 +5,7 @@ sidebar_label: "De GlassWire"
 sidebar_position: 9
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 GlassWire convient à la question de savoir quelle appli dévore votre forfait de données, le blocage venant ensuite. NetCage commence après cette question : vous savez déjà quelle appli doit être hors ligne, et vous la bloquez d’un interrupteur, sans tableau de consommation sur le chemin.
@@ -39,7 +39,7 @@ Rien ne s’importe de GlassWire. Quand vous savez quelles applis bloquer, ces p
 
 ## Que déclare chacune ? {/* #what-does-each-one-state */}
 
-Relevé sur la page Google Play de GlassWire le 20 décembre 2026. Cette page ne parle ni de root, ni du blocage en arrière-plan, ni du code source : trois lignes de son côté ne disent donc que cela.
+Relevé sur la page Google Play de GlassWire le 2 janvier 2027. Cette page ne parle ni de root, ni du blocage en arrière-plan, ni du code source : trois lignes de son côté ne disent donc que cela.
 
 | Fonction | GlassWire Data Usage Monitor | NetCage |
 |---|---|---|
@@ -54,7 +54,7 @@ Relevé sur la page Google Play de GlassWire le 20 décembre 2026. Cette page ne
 
 | Forfait | Prix | Selon la source | Source | Vérifié |
 |---|---|---|---|---|
-| Appli | Gratuit | Installation gratuite sur Google Play, sans mention de publicités ni d’achats intégrés ; la fiche indique que l’entreprise tire ses revenus de son logiciel Windows | [play.google.com](https://play.google.com/store/apps/details?id=com.glasswire.android) | 20 décembre 2026 |
+| Appli | Gratuit | Installation gratuite sur Google Play, sans mention de publicités ni d’achats intégrés ; la fiche indique que l’entreprise tire ses revenus de son logiciel Windows | [play.google.com](https://play.google.com/store/apps/details?id=com.glasswire.android) | 2 janvier 2027 |
 
 Aucune des deux ne fait payer le blocage d’une appli. NetCage vit de [Plus et Family](../plans-and-family.md), GlassWire de son produit pour Windows.
 

@@ -5,7 +5,7 @@ sidebar_label: "从 PCAPdroid 换过来"
 sidebar_position: 11
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 想查看数据包，就用 PCAPdroid：捕获、解密 TLS、导出 PCAP 文件，另外付费还能拦截应用。NetCage 适合什么都不想分析的人。它只读取发送拒绝答复所需的头部，从不记录你的流量。
@@ -42,7 +42,7 @@ NetCage 什么都不回答。它用在调查之后：你已经看够了，只想
 
 ## 双方各自怎么说？ {/* #what-does-each-one-state */}
 
-PCAPdroid 一栏于 2026 年 12 月 20 日读自 GitHub、F-Droid 和 Google Play。第一行写着“部分”，因为它拦截应用是付费功能。
+PCAPdroid 一栏于 2027 年 1 月 2 日读自 GitHub、F-Droid 和 Google Play。第一行写着“部分”，因为它拦截应用是付费功能。
 
 | 功能 | PCAPdroid | NetCage |
 |---|---|---|
@@ -57,7 +57,7 @@ PCAPdroid 一栏于 2026 年 12 月 20 日读自 GitHub、F-Droid 和 Google Pla
 
 | 套餐 | 价格 | 页面说明 | 来源 | 核对日期 |
 |---|---|---|---|---|
-| 应用 | 免费 | 在 Google Play 上免费安装；目前能访问的页面标有应用内购买，但没有显示各项价格。防火墙被列为付费功能 | [play.google.com](https://play.google.com/store/apps/details?id=com.emanuelef.remote_capture) | 2026 年 12 月 20 日 |
+| 应用 | 免费 | 在 Google Play 上免费安装；目前能访问的页面标有应用内购买，但没有显示各项价格。防火墙被列为付费功能 | [play.google.com](https://play.google.com/store/apps/details?id=com.emanuelef.remote_capture) | 2027 年 1 月 2 日 |
 
 在 NetCage 这里正好相反：断网是免费的，[付费的部分](../plans-and-family.md)是在线存储。
 

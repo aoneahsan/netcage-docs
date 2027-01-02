@@ -5,7 +5,7 @@ sidebar_label: "De Rethink"
 sidebar_position: 3
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 Rethink vous convient si vous voulez le DNS chiffré, des listes de blocage et WireGuard dans la même appli, et que les configurer ne vous dérange pas. NetCage vous convient si vous voulez seulement couper Internet à des applis choisies, sans toucher au DNS, aux serveurs VPN ni aux listes de blocage.
@@ -43,7 +43,7 @@ Les réglages de Rethink ne se transfèrent pas : vous choisiriez donc vos app
 
 ## Que déclare chacune ? {/* #what-does-each-one-state */}
 
-Les réponses de Rethink ont été relevées sur F-Droid et Google Play le 20 décembre 2026, et celles de NetCage dans son code. Une ligne reste sans réponse du côté de Rethink, car aucune des deux pages ne dit s’il a besoin de root.
+Les réponses de Rethink ont été relevées sur F-Droid et Google Play le 2 janvier 2027, et celles de NetCage dans son code. Une ligne reste sans réponse du côté de Rethink, car aucune des deux pages ne dit s’il a besoin de root.
 
 | Fonction | Rethink: DNS + Firewall + VPN | NetCage |
 |---|---|---|
@@ -58,7 +58,7 @@ Les réponses de Rethink ont été relevées sur F-Droid et Google Play le 20 d�
 
 | Forfait | Prix | Selon la source | Source | Vérifié |
 |---|---|---|---|---|
-| Appli | Gratuit | Installation gratuite sur Google Play ; la fiche accessible actuelle indique des achats intégrés mais n’en affiche pas les prix. Le site officiel présente l’appli Android comme gratuite et open source | [play.google.com](https://play.google.com/store/apps/details?id=com.celzero.bravedns) | 20 décembre 2026 |
+| Appli | Gratuit | Installation gratuite sur Google Play ; la fiche accessible actuelle indique des achats intégrés mais n’en affiche pas les prix. Le site officiel présente l’appli Android comme gratuite et open source | [play.google.com](https://play.google.com/store/apps/details?id=com.celzero.bravedns) | 2 janvier 2027 |
 
 Le site de Rethink mentionne aussi une offre payante pour son DNS en ligne, distincte de l’appli. NetCage a [ses propres forfaits](https://netcage.aoneahsan.com/pricing), et aucun ne change ce que fait le pare-feu.
 

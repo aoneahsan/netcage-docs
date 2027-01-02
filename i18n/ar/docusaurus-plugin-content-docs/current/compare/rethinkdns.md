@@ -5,7 +5,7 @@ sidebar_label: "من Rethink"
 sidebar_position: 3
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 الأنسب هو Rethink إن أردت DNS مشفّرًا وقوائم حظر وWireGuard في التطبيق نفسه، ولم يكن ضبطها عبئًا عليك. والأنسب هو NetCage إن كان المطلوب مجرد قطع الإنترنت عن تطبيقات مختارة، من دون التدخل في DNS أو خوادم VPN أو قوائم الحظر.
@@ -47,7 +47,7 @@ last_update:
 
 ## ماذا يعلن كل منهما؟ {/* #what-does-each-one-state */}
 
-قُرئت إجابات Rethink على F-Droid وGoogle Play في 20 ديسمبر 2026، وإجابات NetCage في شيفرته. وهناك صف بلا إجابة من جانب Rethink لأن أيًا من الصفحتين لا تذكر ما إذا كان يحتاج إلى الروت.
+قُرئت إجابات Rethink على F-Droid وGoogle Play في 2 يناير 2027، وإجابات NetCage في شيفرته. وهناك صف بلا إجابة من جانب Rethink لأن أيًا من الصفحتين لا تذكر ما إذا كان يحتاج إلى الروت.
 
 | الميزة | Rethink: DNS + Firewall + VPN | NetCage |
 |---|---|---|
@@ -62,7 +62,7 @@ last_update:
 
 | الخطة | السعر | كما هو معلن | المصدر | تاريخ المراجعة |
 |---|---|---|---|---|
-| التطبيق | مجاني | تثبيت مجاني على Google Play، وتشير الصفحة المتاحة حاليًا إلى مشتريات داخل التطبيق من دون إظهار أسعارها. ويصف الموقع الرسمي تطبيق Android بأنه مجاني ومفتوح المصدر | [play.google.com](https://play.google.com/store/apps/details?id=com.celzero.bravedns) | 20 ديسمبر 2026 |
+| التطبيق | مجاني | تثبيت مجاني على Google Play، وتشير الصفحة المتاحة حاليًا إلى مشتريات داخل التطبيق من دون إظهار أسعارها. ويصف الموقع الرسمي تطبيق Android بأنه مجاني ومفتوح المصدر | [play.google.com](https://play.google.com/store/apps/details?id=com.celzero.bravedns) | 2 يناير 2027 |
 
 يذكر موقع Rethink أيضًا مستوى مدفوعًا لخدمة DNS السحابية لديه، وهو منفصل عن التطبيق. ولدى NetCage [خططه هو](https://netcage.aoneahsan.com/pricing)، ولا تغيّر أي خطة ما يفعله جدار الحماية.
 

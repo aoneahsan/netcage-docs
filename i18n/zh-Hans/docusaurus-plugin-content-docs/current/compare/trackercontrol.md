@@ -5,7 +5,7 @@ sidebar_label: "从 TrackerControl 换过来"
 sidebar_position: 6
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 TrackerControl 用来看一个应用在和哪些公司通信，并在应用保持在线的同时拦截跟踪器。NetCage 则是让整个应用离线。对于你允许联网的应用，它不会过滤其中的内容。
@@ -42,7 +42,7 @@ TrackerControl 也以本地 VPN 的方式运行，所以两者会争用 Android 
 
 ## 双方各自怎么说？ {/* #what-does-each-one-state */}
 
-TrackerControl 一栏于 2026 年 12 月 20 日读自它的网站、F-Droid 和 Google Play。它的页面讲的是拦截跟踪器，从没提到针对整个应用的开关，所以有两行这样写。
+TrackerControl 一栏于 2027 年 1 月 2 日读自它的网站、F-Droid 和 Google Play。它的页面讲的是拦截跟踪器，从没提到针对整个应用的开关，所以有两行这样写。
 
 | 功能 | TrackerControl | NetCage |
 |---|---|---|
@@ -57,7 +57,7 @@ TrackerControl 一栏于 2026 年 12 月 20 日读自它的网站、F-Droid 和 
 
 | 套餐 | 价格 | 页面说明 | 来源 | 核对日期 |
 |---|---|---|---|---|
-| 应用 | 免费 | F-Droid 上写明它会一直免费且开源；Google Play 上的版本是 TrackerControl Slim，免费安装，没有广告或应用内购买标记 | [f-droid.org](https://f-droid.org/en/packages/net.kollnig.missioncontrol.fdroid/) | 2026 年 12 月 20 日 |
+| 应用 | 免费 | F-Droid 上写明它会一直免费且开源；Google Play 上的版本是 TrackerControl Slim，免费安装，没有广告或应用内购买标记 | [f-droid.org](https://f-droid.org/en/packages/net.kollnig.missioncontrol.fdroid/) | 2027 年 1 月 2 日 |
 
 NetCage 的防火墙也不花钱。它不是开源的，并且会推广开发者自己的其他应用。
 

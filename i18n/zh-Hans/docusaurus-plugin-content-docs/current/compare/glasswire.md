@@ -5,7 +5,7 @@ sidebar_label: "从 GlassWire 换过来"
 sidebar_position: 9
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 如果你想知道是哪个应用在耗流量，拦截只是第二步，GlassWire 适合你。NetCage 从这个问题之后开始：你已经知道哪个应用该离线，拨一下开关就断网，不用先看一个用量面板。
@@ -39,7 +39,7 @@ GlassWire 里没有能导入的东西。知道要断开哪些应用之后，就�
 
 ## 双方各自怎么说？ {/* #what-does-each-one-state */}
 
-于 2026 年 12 月 20 日读自 GlassWire 的 Google Play 页面。那个页面没有提到 Root、后台拦截或源代码，所以它那一栏有三行只写了这一点。
+于 2027 年 1 月 2 日读自 GlassWire 的 Google Play 页面。那个页面没有提到 Root、后台拦截或源代码，所以它那一栏有三行只写了这一点。
 
 | 功能 | GlassWire Data Usage Monitor | NetCage |
 |---|---|---|
@@ -54,7 +54,7 @@ GlassWire 里没有能导入的东西。知道要断开哪些应用之后，就�
 
 | 套餐 | 价格 | 页面说明 | 来源 | 核对日期 |
 |---|---|---|---|---|
-| 应用 | 免费 | 在 Google Play 上免费安装，没有广告或应用内购买标记；页面上写明公司靠其 Windows 软件盈利 | [play.google.com](https://play.google.com/store/apps/details?id=com.glasswire.android) | 2026 年 12 月 20 日 |
+| 应用 | 免费 | 在 Google Play 上免费安装，没有广告或应用内购买标记；页面上写明公司靠其 Windows 软件盈利 | [play.google.com](https://play.google.com/store/apps/details?id=com.glasswire.android) | 2027 年 1 月 2 日 |
 
 两者拦截应用都不收费。NetCage 靠 [Plus 和 Family](../plans-and-family.md) 盈利，GlassWire 靠它的 Windows 产品。
 

@@ -5,7 +5,7 @@ sidebar_label: "من Blokada"
 sidebar_position: 7
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 المطلوب هو Blokada إن كان الهدف إزالة الإعلانات وأدوات التتبع في كل تطبيق ومتصفح، مع نسخة للعائلة أيضًا. أما NetCage فيفعل شيئًا آخر: يقطع الاتصال تمامًا عن تطبيق مختار بإغلاق مساره، ويترك قوائم الإعلانات وترشيح المحتوى لتطبيقات مثل Blokada.
@@ -19,7 +19,7 @@ last_update:
 ## أيهما يناسب أهل بيتك؟ {/* #which-one-fits-your-household */}
 
 - **لدى أحدهم هاتف iPhone.** يغطي Blokada نظامي Android وiOS. أما NetCage فتطبيق لنظام Android ولا نسخة منه لهاتف iPhone.
-- **الشكوى من الإعلانات.** الأنسب هو Blokada. لا يحظر NetCage أي إعلانات في أي تطبيق أو متصفح.
+- **الشكوى من الإعلانات.** الأنسب هو Blokada. لا يحظر NetCage أي إعلانات في أي تطبيق أو متصفح. ابتداءً من الإصدار 1.14.0 يستطيع [إعلانات أقل](../fewer-ads-and-no-new-apps.md) أن يجعل Android يسأل AdGuard DNS.
 - **الشكوى من تطبيق واحد.** لعبة يظل طفل يفتحها متصلة، أو تطبيق يتزامن على بيانات الهاتف طوال اليوم. يقطع NetCage الاتصال عن ذلك التطبيق ويترك البقية
   كما كانت.
 
@@ -46,19 +46,21 @@ last_update:
 
 ## ماذا يعلن كل منهما؟ {/* #what-does-each-one-state */}
 
-صفان، قُرئ كلاهما على blokada.org في 20 ديسمبر 2026. ولا تذكر صفحاته ما إذا كان يحظر الإنترنت عن تطبيق واحد مختار، أو يستمر حظره في الخلفية، أو يعرض إعلانات، أو يبيع مشتريات داخل التطبيق. وقد تركنا هذه الأربعة، لأن الصفحة التي لا تذكر شيئًا لا تقول «لا».
+أربعة صفوف، قُرئت على blokada.org وGoogle Play في 2 يناير 2027. ولا تذكر صفحات Blokada ما إذا كان يحظر الإنترنت عن تطبيق واحد مختار أو يستمر حظره في الخلفية. وقد تركنا هذين، لأن الصفحة التي لا تذكر شيئًا لا تقول «لا».
 
 | الميزة | Blokada | NetCage |
 |---|---|---|
 | لا يحتاج إلى الروت | نعم ([blokada.org](https://blokada.org/)) | نعم |
 | مفتوح المصدر | نعم ([blokada.org](https://blokada.org/)) | لا |
+| يعرض إعلانات | لا ([play.google.com](https://play.google.com/store/apps/details?id=org.blokada.sex)) | جزئيًا. ترويج لتطبيقات المطوّر نفسه فقط، من دون شبكة إعلانات |
+| مشتريات داخل التطبيق | نعم ([play.google.com](https://play.google.com/store/apps/details?id=org.blokada.sex)) | لا |
 
 ## كم يكلّف Blokada؟ {/* #what-does-blokada-cost */}
 
 | الخطة | السعر | كما هو معلن | المصدر | تاريخ المراجعة |
 |---|---|---|---|---|
-| تطبيق Blokada 5 لنظام Android | مجاني | مجاني | [blokada.org](https://blokada.org/faq/#what-does-blokada-cost) | 20 ديسمبر 2026 |
-| النسخ Blokada 6 وBlokada Family وBlokada Plus | لا رقم منشورًا | السعر عند الطلب فقط: اشتراك مع تجربة مجانية مدتها 7 أيام، وتختلف الأسعار بحسب البلد والمتجر وتظهر قبل الدفع | [blokada.org](https://blokada.org/faq/#what-does-blokada-cost) | 20 ديسمبر 2026 |
+| تطبيق Blokada 5 لنظام Android | مجاني | مجاني | [blokada.org](https://blokada.org/faq/#what-does-blokada-cost) | 2 يناير 2027 |
+| النسخ Blokada 6 وBlokada Family وBlokada Plus | لا رقم منشورًا | السعر عند الطلب فقط: اشتراك مع تجربة مجانية مدتها 7 أيام، وتختلف الأسعار بحسب البلد والمتجر وتظهر قبل الدفع | [blokada.org](https://blokada.org/faq/#what-does-blokada-cost) | 2 يناير 2027 |
 
 لا فترة تجريبية في NetCage، لأن [جدار الحماية فيه مجاني](../plans-and-family.md#do-i-need-a-plan-to-cage-apps).
 

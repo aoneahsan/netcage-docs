@@ -5,7 +5,7 @@ sidebar_label: "从 Rethink 换过来"
 sidebar_position: 3
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 如果你想在同一个应用里使用加密 DNS、拦截列表和 WireGuard，也愿意自己配置，Rethink 适合你。如果你只想断开选定应用的网络，不想牵涉 DNS、VPN 服务器和拦截列表，NetCage 适合你。
@@ -43,7 +43,7 @@ Rethink 的设置带不过来，所以要重新选一遍应用。请先看 DNS�
 
 ## 双方各自怎么说？ {/* #what-does-each-one-state */}
 
-Rethink 的答案于 2026 年 12 月 20 日读自 F-Droid 和 Google Play，NetCage 的来自它的代码。Rethink 那边有一行未说明，因为两个页面都没有写它是否需要 Root。
+Rethink 的答案于 2027 年 1 月 2 日读自 F-Droid 和 Google Play，NetCage 的来自它的代码。Rethink 那边有一行未说明，因为两个页面都没有写它是否需要 Root。
 
 | 功能 | Rethink: DNS + Firewall + VPN | NetCage |
 |---|---|---|
@@ -58,7 +58,7 @@ Rethink 的答案于 2026 年 12 月 20 日读自 F-Droid 和 Google Play，NetC
 
 | 套餐 | 价格 | 页面说明 | 来源 | 核对日期 |
 |---|---|---|---|---|
-| 应用 | 免费 | 在 Google Play 上免费安装；目前能访问的页面标有应用内购买，但没有显示各项价格。官方网站称这款 Android 应用免费且开源 | [play.google.com](https://play.google.com/store/apps/details?id=com.celzero.bravedns) | 2026 年 12 月 20 日 |
+| 应用 | 免费 | 在 Google Play 上免费安装；目前能访问的页面标有应用内购买，但没有显示各项价格。官方网站称这款 Android 应用免费且开源 | [play.google.com](https://play.google.com/store/apps/details?id=com.celzero.bravedns) | 2027 年 1 月 2 日 |
 
 Rethink 的网站还提到它的云端 DNS 有付费等级，那与应用是分开的。NetCage 有[自己的套餐](https://netcage.aoneahsan.com/pricing)，没有哪个套餐会改变防火墙的作用。
 

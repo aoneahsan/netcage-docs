@@ -5,7 +5,7 @@ sidebar_label: "从 InviZible Pro 换过来"
 sidebar_position: 5
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 如果你想要 Tor、加密 DNS 和 I2P 路由，防火墙只是其中一部分，InviZible Pro 就是为此而做的。NetCage 适合不想让流量绕道任何地方的人：已断网应用的连接在这部手机上结束，其他一切照常走原来的网络。
@@ -42,7 +42,7 @@ InviZible Pro 的设置都带不过来，所以要重新选一遍应用。读下
 
 ## 双方各自怎么说？ {/* #what-does-each-one-state */}
 
-读取于 2026 年 12 月 20 日：InviZible Pro 来自 F-Droid 和 Google Play，NetCage 来自应用自己的代码。这张表只涉及防火墙；没有路由那一行，因为 NetCage 没有路由功能。
+读取于 2027 年 1 月 2 日：InviZible Pro 来自 F-Droid 和 Google Play，NetCage 来自应用自己的代码。这张表只涉及防火墙；没有路由那一行，因为 NetCage 没有路由功能。
 
 | 功能 | InviZible Pro | NetCage |
 |---|---|---|
@@ -57,7 +57,7 @@ InviZible Pro 的设置都带不过来，所以要重新选一遍应用。读下
 
 | 套餐 | 价格 | 页面说明 | 来源 | 核对日期 |
 |---|---|---|---|---|
-| 应用 | 免费 | 在 Google Play 上免费安装；目前能访问的页面标有应用内购买，但没有显示各项价格 | [play.google.com](https://play.google.com/store/apps/details?id=pan.alexander.tordnscrypt.gp) | 2026 年 12 月 20 日 |
+| 应用 | 免费 | 在 Google Play 上免费安装；目前能访问的页面标有应用内购买，但没有显示各项价格 | [play.google.com](https://play.google.com/store/apps/details?id=pan.alexander.tordnscrypt.gp) | 2027 年 1 月 2 日 |
 
 NetCage 不出售路由功能，也没有高级版防火墙；[它的套餐增加的](../plans-and-family.md#what-do-plus-and-family-add)是存放备份、图标和分享的 Cage Pack 的空间。
 

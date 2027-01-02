@@ -5,7 +5,7 @@ sidebar_label: "Desde PCAPdroid"
 sidebar_position: 11
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 PCAPdroid es la herramienta para ver paquetes: capturas, descifrado de TLS y exportación de archivos PCAP, con el bloqueo de apps como extra de pago. NetCage es para quien no quiere inspeccionar nada. Lee solo la cabecera que necesita para enviar un rechazo y nunca registra tu tráfico.
@@ -47,7 +47,7 @@ Ningún ajuste de captura se traslada; NetCage no importa nada de PCAPdroid. Que
 
 ## ¿Qué declara cada una? {/* #what-does-each-one-state */}
 
-La columna de PCAPdroid se leyó en GitHub, F-Droid y Google Play el 20 de diciembre de 2026. La primera fila dice “En parte” porque su bloqueo de apps es una función de pago.
+La columna de PCAPdroid se leyó en GitHub, F-Droid y Google Play el 2 de enero de 2027. La primera fila dice “En parte” porque su bloqueo de apps es una función de pago.
 
 | Función | PCAPdroid | NetCage |
 |---|---|---|
@@ -62,7 +62,7 @@ La columna de PCAPdroid se leyó en GitHub, F-Droid y Google Play el 20 de dicie
 
 | Plan | Precio | Según la fuente | Fuente | Revisado |
 |---|---|---|---|---|
-| App | Gratis | Instalación gratuita en Google Play; la ficha accesible hoy indica compras dentro de la app, pero no muestra el precio de cada una. El firewall figura como función de pago | [play.google.com](https://play.google.com/store/apps/details?id=com.emanuelef.remote_capture) | 20 de diciembre de 2026 |
+| App | Gratis | Instalación gratuita en Google Play; la ficha accesible hoy indica compras dentro de la app, pero no muestra el precio de cada una. El firewall figura como función de pago | [play.google.com](https://play.google.com/store/apps/details?id=com.emanuelef.remote_capture) | 2 de enero de 2027 |
 
 En NetCage el orden es el inverso: bloquear es lo gratuito, y [lo que se paga](../plans-and-family.md) es almacenamiento en línea.
 

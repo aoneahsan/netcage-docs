@@ -5,7 +5,7 @@ sidebar_label: "すべての比較"
 sidebar_position: 1
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 このページのアプリはどれも、ほかのアプリの接続先を管理するためのもので、その多くは Android に 1 つしかない VPN 機能を使います。そのため、今の環境に NetCage を足すという話になることはまれです。VPN 機能をどのアプリに任せるかを選ぶことになります。
@@ -16,17 +16,17 @@ last_update:
 
 | アプリ | どんなアプリか | 確認日 |
 |---|---|---|
-| [NetGuard](./netguard.md) | root 化が不要な Android ファイアウォール。Wi-Fi とモバイルの通信をアプリごとに許可または拒否し、アドレス別のフィルタリングは有料です。 | 2026年12月20日 |
-| [Rethink: DNS + Firewall + VPN](./rethinkdns.md) | DNS リゾルバー、アプリごとのファイアウォール、WireGuard の VPN 接続を 1 つにした、オープンソースの Android アプリです。 | 2026年12月20日 |
-| [AFWall+](./afwall-plus.md) | root 化した Android スマートフォンの iptables ファイアウォールを操作するアプリ。Wi-Fi、モバイルデータ、ローミング、LAN、VPN を使えるアプリを選べます。 | 2026年12月20日 |
-| [InviZible Pro](./invizible-pro.md) | Tor、DNSCrypt、I2P をまとめた Android のプライバシーアプリ。アプリごとに通信を許可またはブロックするファイアウォールも備えています。 | 2026年12月20日 |
-| [TrackerControl](./trackercontrol.md) | 研究プロジェクトの Android アプリ。アプリの接続先の追跡企業を表示し、端末内の VPN でトラッカーをブロックします。 | 2026年12月20日 |
-| [Blokada](./blokada.md) | Android と iOS の広告とトラッカーのブロッカー。無料のオープンソースアプリと、クラウドでのブロック、家族向けの管理、VPN を備えた定期購入版があります。 | 2026年12月20日 |
-| [Karma Firewall](./karma-firewall.md) | F-Droid にある、小さなオープンソースの Android ファイアウォール。通信をブロックしたいアプリを選ぶだけで、IP やポートのルールを覚える必要はありません。 | 2026年12月20日 |
-| [GlassWire Data Usage Monitor](./glasswire.md) | Android のデータ使用量モニター。グラフ、データ上限の警告、アプリをブロックする VpnService ベースのファイアウォールを備えています。 | 2026年12月20日 |
-| [AdGuard Ad Blocker for Android](./adguard-android.md) | Android の広告ブロッカー。端末内の VPN でブラウザとアプリの広告とトラッカーをフィルタリングし、1 年または永久ライセンスで販売しています。 | 2026年12月20日 |
-| [PCAPdroid](./pcapdroid.md) | Android のオープンソースのネットワークモニター。root 化なしでアプリの通信を記録して分析し、有料のファイアウォール機能を追加できます。 | 2026年12月20日 |
-| [Firewall No Root: App Firewall](./firewall-no-root.md) | root 化が不要な、ドイツ製の Android ファイアウォール。Wi-Fi とモバイルを分けて、アプリごとに通信を許可またはブロックします。必要に応じて、ホストのルールと DNS の変更も使えます。 | 2026年12月20日 |
+| [NetGuard](./netguard.md) | root 化が不要な Android ファイアウォール。Wi-Fi とモバイルの通信をアプリごとに許可または拒否し、アドレス別のフィルタリングは有料です。 | 2027年1月2日 |
+| [Rethink: DNS + Firewall + VPN](./rethinkdns.md) | DNS リゾルバー、アプリごとのファイアウォール、WireGuard の VPN 接続を 1 つにした、オープンソースの Android アプリです。 | 2027年1月2日 |
+| [AFWall+](./afwall-plus.md) | root 化した Android スマートフォンの iptables ファイアウォールを操作するアプリ。Wi-Fi、モバイルデータ、ローミング、LAN、VPN を使えるアプリを選べます。 | 2027年1月2日 |
+| [InviZible Pro](./invizible-pro.md) | Tor、DNSCrypt、I2P をまとめた Android のプライバシーアプリ。アプリごとに通信を許可またはブロックするファイアウォールも備えています。 | 2027年1月2日 |
+| [TrackerControl](./trackercontrol.md) | 研究プロジェクトの Android アプリ。アプリの接続先の追跡企業を表示し、端末内の VPN でトラッカーをブロックします。 | 2027年1月2日 |
+| [Blokada](./blokada.md) | Android と iOS の広告とトラッカーのブロッカー。無料のオープンソースアプリと、クラウドでのブロック、家族向けの管理、VPN を備えた定期購入版があります。 | 2027年1月2日 |
+| [Karma Firewall](./karma-firewall.md) | F-Droid にある、小さなオープンソースの Android ファイアウォール。通信をブロックしたいアプリを選ぶだけで、IP やポートのルールを覚える必要はありません。 | 2027年1月2日 |
+| [GlassWire Data Usage Monitor](./glasswire.md) | Android のデータ使用量モニター。グラフ、データ上限の警告、アプリをブロックする VpnService ベースのファイアウォールを備えています。 | 2027年1月2日 |
+| [AdGuard Ad Blocker for Android](./adguard-android.md) | Android の広告ブロッカー。端末内の VPN でブラウザとアプリの広告とトラッカーをフィルタリングし、1 年または永久ライセンスで販売しています。 | 2027年1月2日 |
+| [PCAPdroid](./pcapdroid.md) | Android のオープンソースのネットワークモニター。root 化なしでアプリの通信を記録して分析し、有料のファイアウォール機能を追加できます。 | 2027年1月2日 |
+| [Firewall No Root: App Firewall](./firewall-no-root.md) | root 化が不要な、ドイツ製の Android ファイアウォール。Wi-Fi とモバイルを分けて、アプリごとに通信を許可またはブロックします。必要に応じて、ホストのルールと DNS の変更も使えます。 | 2027年1月2日 |
 
 ## どのアプリから移っても同じことは？ {/* #what-is-the-same-whichever-app-i-leave */}
 

@@ -5,7 +5,7 @@ sidebar_label: "From NetGuard"
 sidebar_position: 2
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 NetGuard is the one to keep if you want an open-source firewall you can get today, from Google Play or F-Droid, with optional per-address filtering and traffic logs. NetCage is narrower: one switch per app and nothing to tune. A caged app is refused on this phone, in the foreground and the background, and the rest of your phone stays online.
@@ -48,7 +48,7 @@ NetCage imports none of NetGuard’s settings, so you pick your apps again. Thes
 
 ## What does each one state? {/* #what-does-each-one-state */}
 
-NetGuard’s column was read from its own site, F-Droid and Google Play on 20 December 2026. NetCage’s comes from its code.
+NetGuard’s column was read from its own site, F-Droid and Google Play on 2 January 2027. NetCage’s comes from its code.
 
 | Feature | NetGuard | NetCage |
 |---|---|---|
@@ -63,8 +63,8 @@ NetGuard’s column was read from its own site, F-Droid and Google Play on 20 De
 
 | Plan | Price | As stated | Source | Checked |
 |---|---|---|---|---|
-| App | Free | Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices | [play.google.com](https://play.google.com/store/apps/details?id=eu.faircode.netguard) | 20 December 2026 |
-| Pro features outside Google Play | €0.10 once | A one-time donation of EUR 0.10 or more unlocks the pro features once; EUR 7 or more unlocks them on every device you own | [netguard.me](https://netguard.me/) | 20 December 2026 |
+| App | Free | Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices | [play.google.com](https://play.google.com/store/apps/details?id=eu.faircode.netguard) | 2 January 2027 |
+| Pro features outside Google Play | €0.10 once | A one-time donation of EUR 0.10 or more unlocks the pro features once; EUR 7 or more unlocks them on every device you own | [netguard.me](https://netguard.me/) | 2 January 2027 |
 
 The NetCage firewall is free too. Its [paid plans](../plans-and-family.md#what-do-plus-and-family-add) are for backup history and other online room.
 

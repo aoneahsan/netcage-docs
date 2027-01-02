@@ -5,7 +5,7 @@ sidebar_label: "Desde AdGuard"
 sidebar_position: 10
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 AdGuard sirve para quitar anuncios y rastreadores de apps que sigues usando, en varios dispositivos con una sola licencia. NetCage rechaza del todo las conexiones de la app que elijas en lugar de filtrarlas, sin certificado que instalar ni licencia que llevar.
@@ -47,7 +47,7 @@ Ninguno de tus filtros de AdGuard se traslada; NetCage no importa nada de él. L
 
 ## ¿Qué declara cada una? {/* #what-does-each-one-state */}
 
-En adguard.com se pudo leer una sola fila el 20 de diciembre de 2026. El sitio no dice si AdGuard bloquea el internet de una app elegida, si sigue bloqueando en segundo plano, si es de código abierto, si muestra anuncios o si vende compras dentro de la app, así que faltan cinco filas.
+En adguard.com se pudo leer una sola fila el 2 de enero de 2027. El sitio no dice si AdGuard bloquea el internet de una app elegida, si sigue bloqueando en segundo plano, si es de código abierto, si muestra anuncios o si vende compras dentro de la app, así que faltan cinco filas.
 
 | Función | AdGuard Ad Blocker for Android | NetCage |
 |---|---|---|
@@ -57,9 +57,9 @@ En adguard.com se pudo leer una sola fila el 20 de diciembre de 2026. El sitio n
 
 | Plan | Precio | Según la fuente | Fuente | Revisado |
 |---|---|---|---|---|
-| Versión gratuita | Gratis | La versión gratuita bloquea anuncios en navegadores; el sitio dice que no puede filtrar apps | [adguard.com](https://adguard.com/en/adguard-android/overview.html) | 20 de diciembre de 2026 |
-| Licencia personal | Consultar el precio actual | Cubre 3 dispositivos; se ofrecen opciones de un año y de por vida. La página accesible no mostraba un precio actual; consúltalo en la página de compra | [adguard.com](https://adguard.com/en/license.html) | 20 de diciembre de 2026 |
-| Licencia familiar | Consultar el precio actual | Cubre 9 dispositivos; se ofrecen opciones de un año y de por vida. La página accesible no mostraba un precio actual; consúltalo en la página de compra | [adguard.com](https://adguard.com/en/license.html) | 20 de diciembre de 2026 |
+| Versión gratuita | Gratis | La versión gratuita bloquea anuncios en navegadores; el sitio dice que no puede filtrar apps | [adguard.com](https://adguard.com/en/adguard-android/overview.html) | 2 de enero de 2027 |
+| Licencia personal | Consultar el precio actual | Cubre 3 dispositivos; se ofrecen opciones de un año y de por vida. La página accesible no mostraba un precio actual; consúltalo en la página de compra | [adguard.com](https://adguard.com/en/license.html) | 2 de enero de 2027 |
+| Licencia familiar | Consultar el precio actual | Cubre 9 dispositivos; se ofrecen opciones de un año y de por vida. La página accesible no mostraba un precio actual; consúltalo en la página de compra | [adguard.com](https://adguard.com/en/license.html) | 2 de enero de 2027 |
 
 NetCage no tiene licencia por dispositivo. El firewall es gratuito en cada teléfono en el que lo instales, y [Family](../plans-and-family.md#how-does-family-work) trata de cuentas, no de dispositivos.
 

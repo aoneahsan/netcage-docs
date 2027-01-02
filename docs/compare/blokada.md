@@ -5,7 +5,7 @@ sidebar_label: "From Blokada"
 sidebar_position: 7
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 Blokada is what you want if the goal is ads and trackers removed across every app and browser, with a family edition on top. NetCage does something else: it takes a chosen app fully offline by closing its route, and leaves ad lists and content filtering to apps like Blokada.
@@ -19,7 +19,7 @@ Android lets one app hold the VPN slot at a time. The Blokada pages we read don�
 ## Which one fits your household? {/* #which-one-fits-your-household */}
 
 - **Somebody has an iPhone.** Blokada covers Android and iOS. NetCage is an Android app and there is no iPhone version.
-- **The complaint is ads.** Blokada. NetCage blocks no ads in any app or browser.
+- **The complaint is ads.** Blokada. NetCage blocks no ads in any app or browser. From version 1.14.0, [Fewer ads](../fewer-ads-and-no-new-apps.md) can have Android ask AdGuard DNS.
 - **The complaint is one app.** A game a child keeps opening online, or an app that syncs on mobile data all day. NetCage
   takes that app offline and leaves the others as they were.
 
@@ -49,19 +49,21 @@ NetCage imports nothing from Blokada. There are no lists to move, only apps to c
 
 ## What does each one state? {/* #what-does-each-one-state */}
 
-Two rows, both read on blokada.org on 20 December 2026. Its pages don’t say whether it blocks one chosen app’s internet, keeps blocking in the background, shows ads or sells in-app purchases. We left those four out, because a page that doesn’t say isn’t saying no.
+Four rows, read on blokada.org and Google Play on 2 January 2027. Blokada’s pages don’t say whether it blocks one chosen app’s internet or keeps blocking in the background. We left those two out, because a page that doesn’t say isn’t saying no.
 
 | Feature | Blokada | NetCage |
 |---|---|---|
 | Needs no root | Yes ([blokada.org](https://blokada.org/)) | Yes |
 | Open source | Yes ([blokada.org](https://blokada.org/)) | No |
+| Shows ads | No ([play.google.com](https://play.google.com/store/apps/details?id=org.blokada.sex)) | Partly. Promotions for the developer’s own apps only, no ad network |
+| In-app purchases | Yes ([play.google.com](https://play.google.com/store/apps/details?id=org.blokada.sex)) | No |
 
 ## What does Blokada cost? {/* #what-does-blokada-cost */}
 
 | Plan | Price | As stated | Source | Checked |
 |---|---|---|---|---|
-| Blokada 5 for Android | Free | Free | [blokada.org](https://blokada.org/faq/#what-does-blokada-cost) | 20 December 2026 |
-| Blokada 6, Blokada Family, Blokada Plus | No figure published | Quote only: subscription with a 7 day free trial; prices differ by country and store and are shown before you pay | [blokada.org](https://blokada.org/faq/#what-does-blokada-cost) | 20 December 2026 |
+| Blokada 5 for Android | Free | Free | [blokada.org](https://blokada.org/faq/#what-does-blokada-cost) | 2 January 2027 |
+| Blokada 6, Blokada Family, Blokada Plus | No figure published | Quote only: subscription with a 7 day free trial; prices differ by country and store and are shown before you pay | [blokada.org](https://blokada.org/faq/#what-does-blokada-cost) | 2 January 2027 |
 
 NetCage has no trial, because [its firewall is free](../plans-and-family.md#do-i-need-a-plan-to-cage-apps).
 

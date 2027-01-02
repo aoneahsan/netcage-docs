@@ -5,7 +5,7 @@ sidebar_label: "InviZible Pro से"
 sidebar_position: 5
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 InviZible Pro उस काम के लिए बना है जिसमें Tor, एन्क्रिप्टेड DNS और I2P का रास्ता चाहिए और फ़ायरवॉल उसका एक हिस्सा हो। NetCage में आपका ट्रैफ़िक कहीं और से होकर नहीं जाता: इंटरनेट बंद वाले ऐप के कनेक्शन इसी फ़ोन पर ख़त्म होते हैं, और बाकी सब अपने सामान्य रास्ते से जाता है।
@@ -42,7 +42,7 @@ InviZible Pro से कुछ नहीं आता, इसलिए ऐप �
 
 ## दोनों अपने बारे में क्या बताते हैं? {/* #what-does-each-one-state */}
 
-20 दिसंबर 2026 को पढ़ा गया: InviZible Pro के लिए F-Droid और Google Play, NetCage के लिए ऐप का अपना कोड। तालिका सिर्फ़ फ़ायरवॉल की है; रास्ते की कोई पंक्ति नहीं है, क्योंकि NetCage में वह है ही नहीं।
+2 जनवरी 2027 को पढ़ा गया: InviZible Pro के लिए F-Droid और Google Play, NetCage के लिए ऐप का अपना कोड। तालिका सिर्फ़ फ़ायरवॉल की है; रास्ते की कोई पंक्ति नहीं है, क्योंकि NetCage में वह है ही नहीं।
 
 | सुविधा | InviZible Pro | NetCage |
 |---|---|---|
@@ -57,7 +57,7 @@ InviZible Pro से कुछ नहीं आता, इसलिए ऐप �
 
 | प्लान | क़ीमत | स्रोत में क्या लिखा है | स्रोत | जाँच की तारीख़ |
 |---|---|---|---|---|
-| ऐप | मुफ़्त | Google Play पर मुफ़्त इंस्टॉल; इस समय दिखने वाली लिस्टिंग ऐप के भीतर ख़रीदारी बताती है, पर उनकी क़ीमत नहीं दिखाती | [play.google.com](https://play.google.com/store/apps/details?id=pan.alexander.tordnscrypt.gp) | 20 दिसंबर 2026 |
+| ऐप | मुफ़्त | Google Play पर मुफ़्त इंस्टॉल; इस समय दिखने वाली लिस्टिंग ऐप के भीतर ख़रीदारी बताती है, पर उनकी क़ीमत नहीं दिखाती | [play.google.com](https://play.google.com/store/apps/details?id=pan.alexander.tordnscrypt.gp) | 2 जनवरी 2027 |
 
 NetCage न कोई रास्ता बेचता है, न प्रीमियम फ़ायरवॉल; [उसके प्लान में जो जुड़ता है](../plans-and-family.md#what-do-plus-and-family-add) वह बैकअप, आइकन और साझा पैक की जगह है।
 

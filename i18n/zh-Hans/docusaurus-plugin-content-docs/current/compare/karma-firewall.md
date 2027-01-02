@@ -5,7 +5,7 @@ sidebar_label: "从 Karma Firewall 换过来"
 sidebar_position: 8
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 如果你想从 F-Droid 获取一款很小的开源应用，而且它自己没有联网权限，Karma Firewall 适合你。NetCage 是更大的那一款：有 Wi-Fi 和移动数据规则、时间表、可以分享的 Cage Pack，以及重启后让防火墙保持开启的前台服务。
@@ -43,7 +43,7 @@ last_update:
 
 ## 双方各自怎么说？ {/* #what-does-each-one-state */}
 
-2026 年 12 月 20 日，在 Karma Firewall 的 F-Droid 页面上只能读到两项事实。Root、后台拦截、广告和应用内购买，那里和它自己的页面都没有提到，所以这里没有这些行。
+2027 年 1 月 2 日，在 Karma Firewall 的 F-Droid 页面上只能读到两项事实。Root、后台拦截、广告和应用内购买，那里和它自己的页面都没有提到，所以这里没有这些行。
 
 | 功能 | Karma Firewall | NetCage |
 |---|---|---|
@@ -54,7 +54,7 @@ last_update:
 
 | 套餐 | 价格 | 页面说明 | 来源 | 核对日期 |
 |---|---|---|---|---|
-| 应用 | 免费 | 可从 F-Droid、GitHub 发布页或开发者网站免费下载；开发者接受自愿捐一杯咖啡 | [f-droid.org](https://f-droid.org/en/packages/net.stargw.fok/) | 2026 年 12 月 20 日 |
+| 应用 | 免费 | 可从 F-Droid、GitHub 发布页或开发者网站免费下载；开发者接受自愿捐一杯咖啡 | [f-droid.org](https://f-droid.org/en/packages/net.stargw.fok/) | 2027 年 1 月 2 日 |
 
 作为防火墙，两者都可以免费使用。NetCage 的付费套餐买的是[在线空间](../plans-and-family.md)，Karma Firewall 用不着这个。
 

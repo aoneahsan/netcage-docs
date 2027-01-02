@@ -5,7 +5,7 @@ sidebar_label: "GlassWire から"
 sidebar_position: 9
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 どのアプリがデータ量を使っているかをまず知りたく、ブロックはその次なら、GlassWire が向いています。NetCage は、その疑問が片付いたところから始まります。オフラインにしたいアプリはすでに決まっていて、使用量の画面を挟まずに 1 つのスイッチで通信をオフにします。
@@ -39,7 +39,7 @@ GlassWire からインポートできるものはありません。通信オフ�
 
 ## それぞれ何と書いていますか？ {/* #what-does-each-one-state */}
 
-2026年12月20日に、GlassWire の Google Play のページで確認しました。root 化、バックグラウンドでのブロック、ソースコードについては書かれていないため、GlassWire の側の 3 行にはそう書いています。
+2027年1月2日に、GlassWire の Google Play のページで確認しました。root 化、バックグラウンドでのブロック、ソースコードについては書かれていないため、GlassWire の側の 3 行にはそう書いています。
 
 | 機能 | GlassWire Data Usage Monitor | NetCage |
 |---|---|---|
@@ -54,7 +54,7 @@ GlassWire からインポートできるものはありません。通信オフ�
 
 | プラン | 料金 | 記載内容 | 出典 | 確認日 |
 |---|---|---|---|---|
-| アプリ | 無料 | Google Play で無料インストール。広告とアプリ内購入の表示はありません。掲載ページには、会社の収入源は Windows 用ソフトウェアだと書かれています | [play.google.com](https://play.google.com/store/apps/details?id=com.glasswire.android) | 2026年12月20日 |
+| アプリ | 無料 | Google Play で無料インストール。広告とアプリ内購入の表示はありません。掲載ページには、会社の収入源は Windows 用ソフトウェアだと書かれています | [play.google.com](https://play.google.com/store/apps/details?id=com.glasswire.android) | 2027年1月2日 |
 
 どちらも、アプリのブロックは無料です。NetCage の収入は [Plus と Family](../plans-and-family.md) から、GlassWire の収入は Windows の製品から得ています。
 

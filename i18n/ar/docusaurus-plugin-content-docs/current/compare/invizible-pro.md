@@ -5,7 +5,7 @@ sidebar_label: "من InviZible Pro"
 sidebar_position: 5
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 إن أردت Tor وDNS مشفّرًا والتوجيه عبر I2P، مع جدار حماية بوصفه جزءًا من ذلك، فقد بُني InviZible Pro لهذا. أما NetCage فلمن لا يريد توجيه بياناته إلى أي مكان: تنتهي الاتصالات المحظورة على هذا الهاتف، وكل ما عداها يسلك مساره المعتاد.
@@ -45,7 +45,7 @@ last_update:
 
 ## ماذا يعلن كل منهما؟ {/* #what-does-each-one-state */}
 
-قُرئت في 20 ديسمبر 2026: صفحتا F-Droid وGoogle Play في ما يخص InviZible Pro، وشيفرة التطبيق نفسه في ما يخص NetCage. ويغطي الجدول جدار الحماية وحده، ولا صف للتوجيه لأن NetCage بلا توجيه.
+قُرئت في 2 يناير 2027: صفحتا F-Droid وGoogle Play في ما يخص InviZible Pro، وشيفرة التطبيق نفسه في ما يخص NetCage. ويغطي الجدول جدار الحماية وحده، ولا صف للتوجيه لأن NetCage بلا توجيه.
 
 | الميزة | InviZible Pro | NetCage |
 |---|---|---|
@@ -60,7 +60,7 @@ last_update:
 
 | الخطة | السعر | كما هو معلن | المصدر | تاريخ المراجعة |
 |---|---|---|---|---|
-| التطبيق | مجاني | تثبيت مجاني على Google Play، وتشير الصفحة المتاحة حاليًا إلى مشتريات داخل التطبيق من دون إظهار أسعارها | [play.google.com](https://play.google.com/store/apps/details?id=pan.alexander.tordnscrypt.gp) | 20 ديسمبر 2026 |
+| التطبيق | مجاني | تثبيت مجاني على Google Play، وتشير الصفحة المتاحة حاليًا إلى مشتريات داخل التطبيق من دون إظهار أسعارها | [play.google.com](https://play.google.com/store/apps/details?id=pan.alexander.tordnscrypt.gp) | 2 يناير 2027 |
 
 لا يبيع NetCage توجيهًا ولا جدار حماية مميزًا، و[ما تضيفه خططه](../plans-and-family.md#what-do-plus-and-family-add) هو مساحة للنسخ الاحتياطية والأيقونات والحزم المشتركة.
 

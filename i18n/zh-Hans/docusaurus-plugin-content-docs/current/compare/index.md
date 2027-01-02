@@ -5,7 +5,7 @@ sidebar_label: "所有对比"
 sidebar_position: 1
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 本页的每款应用，都想控制你的其他应用能连到哪里，而且大多要占用 Android 唯一的 VPN 通道。所以这通常不是在现有应用之外再加一个 NetCage，而是选择由哪一款来占用这个通道。
@@ -16,17 +16,17 @@ last_update:
 
 | 应用 | 它是什么 | 核对日期 |
 |---|---|---|
-| [NetGuard](./netguard.md) | 一款不需要 Root 的 Android 防火墙，可以按应用允许或拒绝通过 Wi-Fi 和移动数据联网，付费后可按地址过滤。 | 2026 年 12 月 20 日 |
-| [Rethink: DNS + Firewall + VPN](./rethinkdns.md) | 一款开源 Android 应用，集 DNS 解析器、按应用控制的防火墙和 WireGuard VPN 连接于一身。 | 2026 年 12 月 20 日 |
-| [AFWall+](./afwall-plus.md) | 已 Root 的 Android 手机上 iptables 防火墙的操作界面，可以选择哪些应用能使用 Wi-Fi、移动数据、漫游、局域网和 VPN。 | 2026 年 12 月 20 日 |
-| [InviZible Pro](./invizible-pro.md) | 一款 Android 隐私应用，集成 Tor、DNSCrypt 和 I2P，并带有可以按应用允许或拦截联网的防火墙。 | 2026 年 12 月 20 日 |
-| [TrackerControl](./trackercontrol.md) | 一个研究项目的 Android 应用，显示你的应用联系了哪些跟踪公司，并通过本地 VPN 拦截跟踪器。 | 2026 年 12 月 20 日 |
-| [Blokada](./blokada.md) | 一款适用于 Android 和 iOS 的广告与跟踪器拦截应用，有免费的开源应用，也有包含云端拦截、家庭管控和 VPN 的订阅版本。 | 2026 年 12 月 20 日 |
-| [Karma Firewall](./karma-firewall.md) | F-Droid 上的一款小型开源 Android 防火墙：选出要拦截流量的应用即可，不用学习 IP 或端口规则。 | 2026 年 12 月 20 日 |
-| [GlassWire Data Usage Monitor](./glasswire.md) | 一款 Android 流量用量监控应用，有图表、流量上限提醒，以及基于 VpnService、可以拦截应用的防火墙。 | 2026 年 12 月 20 日 |
-| [AdGuard Ad Blocker for Android](./adguard-android.md) | 一款 Android 广告拦截应用，通过本地 VPN 过滤浏览器和应用中的广告与跟踪器，以一年或终身许可出售。 | 2026 年 12 月 20 日 |
-| [PCAPdroid](./pcapdroid.md) | 一款开源的 Android 网络监控应用，不需要 Root 就能捕获和分析应用流量，防火墙是付费附加功能。 | 2026 年 12 月 20 日 |
-| [Firewall No Root: App Firewall](./firewall-no-root.md) | 一款来自德国、不需要 Root 的 Android 防火墙，可以按应用分别允许或拦截 Wi-Fi 和移动网络，另有可选的主机规则和 DNS 更换功能。 | 2026 年 12 月 20 日 |
+| [NetGuard](./netguard.md) | 一款不需要 Root 的 Android 防火墙，可以按应用允许或拒绝通过 Wi-Fi 和移动数据联网，付费后可按地址过滤。 | 2027 年 1 月 2 日 |
+| [Rethink: DNS + Firewall + VPN](./rethinkdns.md) | 一款开源 Android 应用，集 DNS 解析器、按应用控制的防火墙和 WireGuard VPN 连接于一身。 | 2027 年 1 月 2 日 |
+| [AFWall+](./afwall-plus.md) | 已 Root 的 Android 手机上 iptables 防火墙的操作界面，可以选择哪些应用能使用 Wi-Fi、移动数据、漫游、局域网和 VPN。 | 2027 年 1 月 2 日 |
+| [InviZible Pro](./invizible-pro.md) | 一款 Android 隐私应用，集成 Tor、DNSCrypt 和 I2P，并带有可以按应用允许或拦截联网的防火墙。 | 2027 年 1 月 2 日 |
+| [TrackerControl](./trackercontrol.md) | 一个研究项目的 Android 应用，显示你的应用联系了哪些跟踪公司，并通过本地 VPN 拦截跟踪器。 | 2027 年 1 月 2 日 |
+| [Blokada](./blokada.md) | 一款适用于 Android 和 iOS 的广告与跟踪器拦截应用，有免费的开源应用，也有包含云端拦截、家庭管控和 VPN 的订阅版本。 | 2027 年 1 月 2 日 |
+| [Karma Firewall](./karma-firewall.md) | F-Droid 上的一款小型开源 Android 防火墙：选出要拦截流量的应用即可，不用学习 IP 或端口规则。 | 2027 年 1 月 2 日 |
+| [GlassWire Data Usage Monitor](./glasswire.md) | 一款 Android 流量用量监控应用，有图表、流量上限提醒，以及基于 VpnService、可以拦截应用的防火墙。 | 2027 年 1 月 2 日 |
+| [AdGuard Ad Blocker for Android](./adguard-android.md) | 一款 Android 广告拦截应用，通过本地 VPN 过滤浏览器和应用中的广告与跟踪器，以一年或终身许可出售。 | 2027 年 1 月 2 日 |
+| [PCAPdroid](./pcapdroid.md) | 一款开源的 Android 网络监控应用，不需要 Root 就能捕获和分析应用流量，防火墙是付费附加功能。 | 2027 年 1 月 2 日 |
+| [Firewall No Root: App Firewall](./firewall-no-root.md) | 一款来自德国、不需要 Root 的 Android 防火墙，可以按应用分别允许或拦截 Wi-Fi 和移动网络，另有可选的主机规则和 DNS 更换功能。 | 2027 年 1 月 2 日 |
 
 ## 无论从哪款换过来，哪些步骤都一样？ {/* #what-is-the-same-whichever-app-i-leave */}
 

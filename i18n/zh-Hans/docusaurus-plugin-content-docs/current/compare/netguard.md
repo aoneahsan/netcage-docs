@@ -5,7 +5,7 @@ sidebar_label: "从 NetGuard 换过来"
 sidebar_position: 2
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 如果你想要一款现在就能从 Google Play 或 F-Droid 获取的开源防火墙，还可以选用按地址过滤和流量日志，就留在 NetGuard。NetCage 的范围更窄：每个应用一个开关，什么都不用调。已断网的应用在这部手机上会被拒绝联网，前台后台都一样，手机上的其他应用照常在线。
@@ -41,7 +41,7 @@ NetCage 不会导入 NetGuard 的任何设置，所以要重新选一遍应用�
 
 ## 双方各自怎么说？ {/* #what-does-each-one-state */}
 
-NetGuard 一栏于 2026 年 12 月 20 日读自它自己的网站、F-Droid 和 Google Play。NetCage 一栏来自它的代码。
+NetGuard 一栏于 2027 年 1 月 2 日读自它自己的网站、F-Droid 和 Google Play。NetCage 一栏来自它的代码。
 
 | 功能 | NetGuard | NetCage |
 |---|---|---|
@@ -56,8 +56,8 @@ NetGuard 一栏于 2026 年 12 月 20 日读自它自己的网站、F-Droid 和 
 
 | 套餐 | 价格 | 页面说明 | 来源 | 核对日期 |
 |---|---|---|---|---|
-| 应用 | 免费 | 在 Google Play 上免费安装；目前能访问的页面标有应用内购买，但没有显示各项价格 | [play.google.com](https://play.google.com/store/apps/details?id=eu.faircode.netguard) | 2026 年 12 月 20 日 |
-| Google Play 以外的专业功能 | 一次性 €0.10 | 一次性捐赠 0.10 欧元或以上，可解锁一次专业功能；捐赠 7 欧元或以上，可在你拥有的每部设备上解锁 | [netguard.me](https://netguard.me/) | 2026 年 12 月 20 日 |
+| 应用 | 免费 | 在 Google Play 上免费安装；目前能访问的页面标有应用内购买，但没有显示各项价格 | [play.google.com](https://play.google.com/store/apps/details?id=eu.faircode.netguard) | 2027 年 1 月 2 日 |
+| Google Play 以外的专业功能 | 一次性 €0.10 | 一次性捐赠 0.10 欧元或以上，可解锁一次专业功能；捐赠 7 欧元或以上，可在你拥有的每部设备上解锁 | [netguard.me](https://netguard.me/) | 2027 年 1 月 2 日 |
 
 NetCage 的防火墙也是免费的。它的[付费套餐](../plans-and-family.md#what-do-plus-and-family-add)提供的是备份历史和其他在线空间。
 

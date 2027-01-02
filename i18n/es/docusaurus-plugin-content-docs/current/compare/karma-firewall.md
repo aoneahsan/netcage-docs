@@ -5,7 +5,7 @@ sidebar_label: "Desde Karma Firewall"
 sidebar_position: 8
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 Karma Firewall te conviene si quieres una app diminuta de código abierto de F-Droid que ni siquiera tiene permiso de internet. NetCage es la app más grande: reglas para Wi-Fi y datos móviles, horarios, Cage Packs para compartir y un servicio en primer plano que mantiene el corte después de un reinicio.
@@ -46,7 +46,7 @@ Tu lista de Karma no se traslada, así que volverías a elegir las apps. Empieza
 
 ## ¿Qué declara cada una? {/* #what-does-each-one-state */}
 
-En la página de Karma Firewall en F-Droid solo se pudieron leer dos datos el 20 de diciembre de 2026. El root, el bloqueo en segundo plano, los anuncios y las compras dentro de la app no se mencionan ahí ni en su propia página, así que esas filas faltan aquí.
+En la página de Karma Firewall en F-Droid solo se pudieron leer dos datos el 2 de enero de 2027. El root, el bloqueo en segundo plano, los anuncios y las compras dentro de la app no se mencionan ahí ni en su propia página, así que esas filas faltan aquí.
 
 | Función | Karma Firewall | NetCage |
 |---|---|---|
@@ -57,7 +57,7 @@ En la página de Karma Firewall en F-Droid solo se pudieron leer dos datos el 20
 
 | Plan | Precio | Según la fuente | Fuente | Revisado |
 |---|---|---|---|---|
-| App | Gratis | Descarga gratuita desde F-Droid, las versiones publicadas en GitHub o el sitio del desarrollador; el desarrollador acepta una donación voluntaria para un café | [f-droid.org](https://f-droid.org/en/packages/net.stargw.fok/) | 20 de diciembre de 2026 |
+| App | Gratis | Descarga gratuita desde F-Droid, las versiones publicadas en GitHub o el sitio del desarrollador; el desarrollador acepta una donación voluntaria para un café | [f-droid.org](https://f-droid.org/en/packages/net.stargw.fok/) | 2 de enero de 2027 |
 
 Las dos son gratuitas como firewall. Los planes de pago de NetCage pagan [espacio en línea](../plans-and-family.md), algo que Karma Firewall no necesita.
 

@@ -5,14 +5,14 @@ sidebar_label: "From Firewall No Root"
 sidebar_position: 12
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
-Firewall No Root is the choice if you want host and domain rules, filter lists and a DNS changer beside the per-app switch, and it’s on Google Play today. NetCage is the switch and little else to manage: no lists to update and no DNS to change. When a friend wants your setup, you share a Cage Pack.
+Firewall No Root is the choice if you want host and domain rules, filter lists and a DNS changer beside the per-app switch, and it’s on Google Play today. NetCage is the switch and little else to manage: no lists to update. When a friend wants your setup, you share a Cage Pack.
 
 ## What’s different beyond the switch? {/* #whats-different-beyond-the-switch */}
 
-The extras point in different directions. Both give you a per-app switch for Wi-Fi and mobile data without root. Firewall No Root adds host and domain rules, filter lists and a DNS changer, none of which NetCage has. NetCage adds profiles, schedules with day passes, and Cage Packs.
+The extras point in different directions. Both give you a per-app switch for Wi-Fi and mobile data without root. Firewall No Root adds host and domain rules and filter lists, none of which NetCage has, and a DNS changer. NetCage adds profiles, schedules with day passes, and Cage Packs.
 
 If Firewall No Root holds Android’s VPN slot, NetCage can’t hold it as well; there is only one.
 
@@ -36,7 +36,7 @@ Better than from any other app here, as long as they’re per-app rules.
 2. Blocked on one of them: cage the app, then set
    [Block on](../caging-apps.md#how-do-i-change-one-apps-rule) to match.
 3. Host and domain rules: there’s nowhere to put them. Either cage the whole app or stay put.
-4. Changed DNS server: NetCage doesn’t set one, so check what your phone uses once you’ve switched.
+4. Changed DNS server: NetCage doesn’t set one, so check what your phone uses once you’ve switched. From version 1.14.0, [Fewer ads](../fewer-ads-and-no-new-apps.md) can have Android ask AdGuard DNS.
 
 Updates change too. Google Play no longer does them for you. NetCage [tells you about a new
 version](../app-updates.md) and you install the APK over the old one.
@@ -51,7 +51,7 @@ Your host rules have nowhere to go; NetCage imports nothing from Firewall No Roo
 
 ## What does each one state? {/* #what-does-each-one-state */}
 
-Firewall No Root’s side was read on its Google Play page, the only page we found for it, on 20 December 2026.
+Firewall No Root’s side was read on its Google Play page, the only page we found for it, on 2 January 2027.
 
 | Feature | Firewall No Root: App Firewall | NetCage |
 |---|---|---|
@@ -66,7 +66,7 @@ Firewall No Root’s side was read on its Google Play page, the only page we fou
 
 | Plan | Price | As stated | Source | Checked |
 |---|---|---|---|---|
-| App | Free | Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices | [play.google.com](https://play.google.com/store/apps/details?id=com.cbinnovations.firewall) | 20 December 2026 |
+| App | Free | Free install on Google Play; the current accessible listing marks in-app purchases but does not expose item prices | [play.google.com](https://play.google.com/store/apps/details?id=com.cbinnovations.firewall) | 2 January 2027 |
 
 NetCage sells no unlocks inside the app. [Its plans](../plans-and-family.md) are bought on the website.
 

@@ -5,7 +5,7 @@ sidebar_label: "Blokada سے"
 sidebar_position: 7
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 اگر مقصد ہر ایپ اور براؤزر سے اشتہار اور ٹریکر ہٹانا ہے، اور ساتھ فیملی ایڈیشن بھی چاہیے، تو Blokada آپ کے کام کی ہے۔ NetCage کا کام اور ہے: یہ چنی ہوئی ایپ کا راستہ بند کر کے اسے پوری طرح آف لائن کر دیتی ہے، اور اشتہاروں کی فہرستیں اور مواد فلٹر کرنا Blokada جیسی ایپس پر چھوڑتی ہے۔
@@ -19,7 +19,7 @@ Android ایک وقت میں ایک ہی ایپ کو VPN کی جگہ دیتا ہ
 ## آپ کے گھر کے لیے کون سی ٹھیک ہے؟ {/* #which-one-fits-your-household */}
 
 - **گھر میں کسی کے پاس iPhone ہے۔** Blokada،‏ Android اور iOS دونوں کے لیے ہے۔ NetCage صرف Android ایپ ہے اور iPhone کے لیے اس کا کوئی ورژن نہیں۔
-- **شکایت اشتہاروں کی ہے۔** Blokada۔ NetCage کسی ایپ یا براؤزر میں اشتہار نہیں روکتی۔
+- **شکایت اشتہاروں کی ہے۔** Blokada۔ NetCage کسی ایپ یا براؤزر میں اشتہار نہیں روکتی۔ ورژن 1.14.0 سے [کم اشتہار](../fewer-ads-and-no-new-apps.md) آن کرنے پر Android،‏ AdGuard DNS سے پوچھ سکتا ہے۔
 - **شکایت ایک ایپ کی ہے۔** کوئی گیم جسے بچہ بار بار آن لائن کھولتا ہے، یا ایسی ایپ جو سارا دن موبائل ڈیٹا پر سنک کرتی ہے۔ NetCage اُس ایپ کو آف لائن کر دیتی ہے اور باقی کو ویسا ہی رہنے دیتی ہے۔
 
 ## بدلنے پر کیا واپس آتا ہے؟ {/* #what-comes-back-if-i-switch */}
@@ -44,19 +44,21 @@ NetCage،‏ Blokada سے کچھ امپورٹ نہیں کرتی۔ منتقل ک�
 
 ## دونوں اپنے بارے میں کیا بتاتی ہیں؟ {/* #what-does-each-one-state */}
 
-دو سطریں، دونوں 20 دسمبر 2026 کو blokada.org پر پڑھی گئیں۔ اس کے صفحے نہیں بتاتے کہ یہ کسی ایک چنی ہوئی ایپ کا انٹرنیٹ روکتی ہے، پس منظر میں روکتی رہتی ہے، اشتہار دکھاتی ہے یا ایپ کے اندر چیزیں بیچتی ہے۔ ہم نے یہ چار چھوڑ دیں، کیونکہ کسی صفحے کا نہ بتانا “نہیں” کہنا نہیں ہوتا۔
+چار سطریں، 2 جنوری 2027 کو blokada.org اور Google Play پر پڑھی گئیں۔ Blokada کے صفحے نہیں بتاتے کہ یہ کسی ایک چنی ہوئی ایپ کا انٹرنیٹ روکتی ہے یا پس منظر میں روکتی رہتی ہے۔ ہم نے یہ دو چھوڑ دیں، کیونکہ کسی صفحے کا نہ بتانا “نہیں” کہنا نہیں ہوتا۔
 
 | فیچر | Blokada | NetCage |
 |---|---|---|
 | روٹ نہیں چاہیے | ہاں ([blokada.org](https://blokada.org/)) | ہاں |
 | اوپن سورس | ہاں ([blokada.org](https://blokada.org/)) | نہیں |
+| اشتہار دکھاتی ہے | نہیں ([play.google.com](https://play.google.com/store/apps/details?id=org.blokada.sex)) | جزوی۔ صرف ڈیویلپر کی اپنی ایپس کی پروموشن، کوئی اشتہاری نیٹ ورک نہیں |
+| ایپ کے اندر خریداری | ہاں ([play.google.com](https://play.google.com/store/apps/details?id=org.blokada.sex)) | نہیں |
 
 ## Blokada کی قیمت کیا ہے؟ {/* #what-does-blokada-cost */}
 
 | پلان | قیمت | وہاں کیا لکھا ہے | ماخذ | دیکھا گیا |
 |---|---|---|---|---|
-| Android کے لیے Blokada 5 | مفت | مفت | [blokada.org](https://blokada.org/faq/#what-does-blokada-cost) | 20 دسمبر 2026 |
-| Blokada 6،‏ Blokada Family،‏ Blokada Plus | کوئی رقم شائع نہیں | قیمت صرف پوچھنے پر: 7 دن کی مفت آزمائش کے ساتھ سبسکرپشن؛ قیمتیں ملک اور اسٹور کے حساب سے بدلتی ہیں اور ادائیگی سے پہلے دکھائی جاتی ہیں | [blokada.org](https://blokada.org/faq/#what-does-blokada-cost) | 20 دسمبر 2026 |
+| Android کے لیے Blokada 5 | مفت | مفت | [blokada.org](https://blokada.org/faq/#what-does-blokada-cost) | 2 جنوری 2027 |
+| Blokada 6،‏ Blokada Family،‏ Blokada Plus | کوئی رقم شائع نہیں | قیمت صرف پوچھنے پر: 7 دن کی مفت آزمائش کے ساتھ سبسکرپشن؛ قیمتیں ملک اور اسٹور کے حساب سے بدلتی ہیں اور ادائیگی سے پہلے دکھائی جاتی ہیں | [blokada.org](https://blokada.org/faq/#what-does-blokada-cost) | 2 جنوری 2027 |
 
 NetCage میں آزمائش کی مدت نہیں، کیونکہ [اس کی فائر وال مفت ہے](../plans-and-family.md#do-i-need-a-plan-to-cage-apps)۔
 

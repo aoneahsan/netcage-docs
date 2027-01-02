@@ -5,7 +5,7 @@ sidebar_label: "Desde Rethink"
 sidebar_position: 3
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 Rethink te conviene si quieres DNS cifrado, listas de bloqueo y WireGuard en la misma app, y no te molesta configurarlos. NetCage te conviene si solo quieres quitarles internet a ciertas apps y dejar fuera el DNS, los servidores VPN y las listas de bloqueo.
@@ -47,7 +47,7 @@ Los ajustes de Rethink no se trasladan, así que volverías a elegir tus apps. E
 
 ## ¿Qué declara cada una? {/* #what-does-each-one-state */}
 
-Las respuestas de Rethink se leyeron en F-Droid y Google Play el 20 de diciembre de 2026, y las de NetCage, en su código. Una fila queda sin respuesta del lado de Rethink porque ninguna de las dos páginas dice si necesita root.
+Las respuestas de Rethink se leyeron en F-Droid y Google Play el 2 de enero de 2027, y las de NetCage, en su código. Una fila queda sin respuesta del lado de Rethink porque ninguna de las dos páginas dice si necesita root.
 
 | Función | Rethink: DNS + Firewall + VPN | NetCage |
 |---|---|---|
@@ -62,7 +62,7 @@ Las respuestas de Rethink se leyeron en F-Droid y Google Play el 20 de diciembre
 
 | Plan | Precio | Según la fuente | Fuente | Revisado |
 |---|---|---|---|---|
-| App | Gratis | Instalación gratuita en Google Play; la ficha accesible hoy indica compras dentro de la app, pero no muestra el precio de cada una. El sitio oficial describe la app para Android como gratuita y de código abierto | [play.google.com](https://play.google.com/store/apps/details?id=com.celzero.bravedns) | 20 de diciembre de 2026 |
+| App | Gratis | Instalación gratuita en Google Play; la ficha accesible hoy indica compras dentro de la app, pero no muestra el precio de cada una. El sitio oficial describe la app para Android como gratuita y de código abierto | [play.google.com](https://play.google.com/store/apps/details?id=com.celzero.bravedns) | 2 de enero de 2027 |
 
 El sitio web de Rethink también menciona un nivel de pago para su DNS en la nube, que es aparte de la app. NetCage tiene [sus propios planes](https://netcage.aoneahsan.com/pricing), y ninguno cambia lo que hace el firewall.
 

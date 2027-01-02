@@ -5,7 +5,7 @@ sidebar_label: "Desde NetGuard"
 sidebar_position: 2
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 NetGuard es el que conviene conservar si quieres un firewall de código abierto que ya está en Google Play y F-Droid, con filtrado opcional por dirección y registros de tráfico. NetCage es más limitado: un interruptor por app y nada que ajustar. Las conexiones de una app sin internet se rechazan en este teléfono, en primer y segundo plano, y el resto del teléfono sigue en línea.
@@ -48,7 +48,7 @@ NetCage no importa ningún ajuste de NetGuard, así que vuelves a elegir tus app
 
 ## ¿Qué declara cada una? {/* #what-does-each-one-state */}
 
-La columna de NetGuard se leyó en su propio sitio, F-Droid y Google Play el 20 de diciembre de 2026. La de NetCage sale de su código.
+La columna de NetGuard se leyó en su propio sitio, F-Droid y Google Play el 2 de enero de 2027. La de NetCage sale de su código.
 
 | Función | NetGuard | NetCage |
 |---|---|---|
@@ -63,8 +63,8 @@ La columna de NetGuard se leyó en su propio sitio, F-Droid y Google Play el 20 
 
 | Plan | Precio | Según la fuente | Fuente | Revisado |
 |---|---|---|---|---|
-| App | Gratis | Instalación gratuita en Google Play; la ficha accesible hoy indica compras dentro de la app, pero no muestra el precio de cada una | [play.google.com](https://play.google.com/store/apps/details?id=eu.faircode.netguard) | 20 de diciembre de 2026 |
-| Funciones pro fuera de Google Play | 0.10 € una sola vez | Una donación única de 0.10 EUR o más desbloquea las funciones pro una vez; 7 EUR o más las desbloquea en todos tus dispositivos | [netguard.me](https://netguard.me/) | 20 de diciembre de 2026 |
+| App | Gratis | Instalación gratuita en Google Play; la ficha accesible hoy indica compras dentro de la app, pero no muestra el precio de cada una | [play.google.com](https://play.google.com/store/apps/details?id=eu.faircode.netguard) | 2 de enero de 2027 |
+| Funciones pro fuera de Google Play | 0.10 € una sola vez | Una donación única de 0.10 EUR o más desbloquea las funciones pro una vez; 7 EUR o más las desbloquea en todos tus dispositivos | [netguard.me](https://netguard.me/) | 2 de enero de 2027 |
 
 El firewall de NetCage también es gratuito. Sus [planes de pago](../plans-and-family.md#what-do-plus-and-family-add) son para el historial de copias y otro espacio en línea.
 

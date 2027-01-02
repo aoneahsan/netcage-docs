@@ -5,7 +5,7 @@ sidebar_label: "D’AFWall+"
 sidebar_position: 4
 tags: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2027-01-02
 ---
 
 AFWall+ est le bon outil sur un téléphone rooté : règles iptables, profils et liens avec Tasker, sans prendre l’emplacement VPN d’Android. NetCage est fait pour un téléphone qui n’est pas rooté. Son moteur pris en charge utilise l’emplacement VPN et ne demande rien de plus.
@@ -41,7 +41,7 @@ Vos règles restent dans AFWall+, car NetCage n’a pas d’import pour elles. C
 
 ## Que déclare chacune ? {/* #what-does-each-one-state */}
 
-Les réponses d’AFWall+ viennent de ses pages F-Droid et Google Play, relevées le 20 décembre 2026 ; celles de NetCage viennent de son code. La ligne sur root est à lire en premier.
+Les réponses d’AFWall+ viennent de ses pages F-Droid et Google Play, relevées le 2 janvier 2027 ; celles de NetCage viennent de son code. La ligne sur root est à lire en premier.
 
 | Fonction | AFWall+ | NetCage |
 |---|---|---|
@@ -56,7 +56,8 @@ Les réponses d’AFWall+ viennent de ses pages F-Droid et Google Play, relevée
 
 | Forfait | Prix | Selon la source | Source | Vérifié |
 |---|---|---|---|---|
-| Appli | Gratuit | Installation gratuite sur Google Play, sans mention de publicités ni d’achats intégrés ; le README sur GitHub propose une clé de déblocage payante, séparée, sur Google Play, au prix non confirmé sur les pages que nous avons lues | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall) | 20 décembre 2026 |
+| Appli | Gratuit | Installation gratuite sur Google Play, sans mention de publicités ni d’achats intégrés | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall) | 2 janvier 2027 |
+| AFWall+ (Donate) | 9,99 $US une seule fois | L’édition payante sur Google Play aux États-Unis. Le README sur GitHub y renvoie comme clé de déblocage ; elle ajoute l’import des préférences d’AFWall+ et les statistiques du journal | [play.google.com](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall.donate) | 2 janvier 2027 |
 
 Du côté de NetCage, il n’y a pas de clé de déblocage. Toutes les fonctions du pare-feu sont dans l’appli gratuite, et [Plus et Family](../plans-and-family.md) concernent le compte en ligne.
 
